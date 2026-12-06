@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/branding/chronosentinel.svg" alt="ChronoSentinel — Explorez les lieux. Traversez les siècles." width="100%">
+  <img src="assets/branding/chronosentinel.webp" alt="ChronoSentinel — Explorez les lieux. Traversez les siècles." width="100%">
 </p>
 
 <p align="center"><strong>Le musée numérique immersif de Champigneulles.</strong><br>

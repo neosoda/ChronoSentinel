@@ -17,3 +17,6 @@
 | CS-013 | V5 | Exploration 3D facultative | prototype photoréaliste, coût et faisabilité validés, décision explicite | non engagé |
 
 CS-002 à 004 peuvent avancer en parallèle avec maquettes UX. Les prototypes conjecturaux ne sont pas des restitutions géoréférencées. V1 et V2 constituent un produit complet sans V3–V5. Pas de 3D ni production massive avant validation de la première collection. À chaque checkpoint : commit, preuves, captures, décisions et prochain ticket. Trois tentatives par blocage, isoler puis avancer ; arrêt lorsque critères démontrés ou blocage externe documenté. Aucun résultat applicatif n'est revendiqué à cette phase.
+
+## Checkpoint design 2026-12-06
+Direction des trois maquettes approuvée. Un prototype autonome est livré séparément sous forme de ZIP ; import des médias et du code encore nécessaire. Voir [références, recette et limites](design/README.md). CS-004 à CS-008 restent ouverts : bible, angles distincts, carte réelle, implémentation React et recette complète non validés.

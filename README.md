@@ -39,6 +39,7 @@ Distinguer **attesté**, **hypothèse plausible**, **inconnu**. Une image géné
 
 - [Vision et cahier des charges](docs/CAHIER_DES_CHARGES.md)
 - [Parcours visiteur et conception UX](docs/EXPERIENCE_VISITEUR.md)
+- [Références visuelles approuvées et prototype](docs/design/README.md)
 - [Direction artistique](docs/DIRECTION_ARTISTIQUE.md) · [Bible de Saint-Barthélemy](docs/illustrations/BIBLE_SAINT_BARTHELEMY.md)
 - [Architecture](docs/ARCHITECTURE.md) · [Cartographie](docs/CARTOGRAPHIE.md)
 - [Dossier Saint-Barthélemy](docs/histoire/SAINT_BARTHELEMY.md) · [Registre des preuves](docs/histoire/SOURCES.md)

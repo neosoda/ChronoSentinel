@@ -1,0 +1,44 @@
+{
+  "filename": "LHD_FXX_0932_6852_MNT_O_0M50_LAMB93_IGN69.tif",
+  "crs": "EPSG:2154",
+  "resolution_m": [
+    0.5,
+    0.5
+  ],
+  "shape": [
+    2000,
+    2000
+  ],
+  "nodata": -9999,
+  "bounds_lambert93": [
+    931999.75,
+    6851000.25,
+    932999.75,
+    6852000.25
+  ],
+  "corners_wgs84_lon_lat": [
+    [
+      6.154306943162622,
+      48.71742607907324
+    ],
+    [
+      6.167888555436003,
+      48.71706610679113
+    ],
+    [
+      6.168433817538151,
+      48.72605314502266
+    ],
+    [
+      6.154849872563688,
+      48.72641317645536
+    ],
+    [
+      6.154306943162622,
+      48.71742607907324
+    ]
+  ],
+  "coverage": "Fourasse uniquement ; ne couvre pas Bellefontaine",
+  "vertical_datum": "à vérifier dans la documentation IGN",
+  "source": "export IGN fourni par utilisateur"
+}

@@ -1,0 +1,6 @@
+id,nom,latitude,longitude,statut,source
+bellefontaine,Maison forestière de Bellefontaine,48.72176,6.1341,repere moderne,OSM way 116579139 / S08
+fourasse,Fourasse — repère général,48.72474,6.16379,repere approximatif,"conversation, point OSM rapporté ; à contrôler"
+rempart-n,Rempart présumé — nord,48.724459,6.162966,hypothese non validee,analyse LiDAR conversation
+rempart-m,Rempart présumé — milieu,48.723335,6.163932,hypothese non validee,analyse LiDAR conversation
+rempart-s,Rempart présumé — sud,48.721798,6.164519,hypothese non validee,analyse LiDAR conversation

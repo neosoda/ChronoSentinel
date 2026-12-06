@@ -7,7 +7,7 @@
 | CS-003 | V1 | H203/H204, Lepage, Geindre, S05/S07 | originaux ou blocages, registre actualisé | ouvert |
 | CS-004 | V1 | Bible, analogues, plan de travail | hypothèses sourcées, revue humaine | ouvert |
 | CS-005 | V1 | Trio maître illustré puis collection | cohérence des vues, droits, revue | ouvert |
-| CS-006 | V1 | UX accueil/carte/chronologie/dossiers | maquettes desktop/mobile choisies puis build local | ouvert |
+| CS-006 | V1 | UX portail communal/carte générale/chronologie/dossiers | Champigneulles au premier plan ; lieux et périodes extensibles, maquettes puis build local | ouvert |
 | CS-007 | V2 | Visite plein écran et POI | graphe de scènes, ≥5 POI, mini-carte ou schéma, recette | ouvert |
 | CS-008 | V1/V2 | Accessibilité, performance, sécurité, Docker | rapports de recette à chaque version | ouvert |
 | CS-009 | V1/V2 | Déploiement autorisé | healthcheck, rollback, domaine vérifiés | ouvert |
@@ -20,3 +20,6 @@ CS-002 à 004 peuvent avancer en parallèle avec maquettes UX. Les prototypes co
 
 ## Checkpoint design 2026-12-06
 Direction des trois maquettes approuvée. Un prototype autonome est livré séparément sous forme de ZIP ; import des médias et du code encore nécessaire. Voir [références, recette et limites](design/README.md). CS-004 à CS-008 restent ouverts : bible, angles distincts, carte réelle, implémentation React et recette complète non validés.
+
+## Recentrage éditorial — 2026-12-06
+Champigneulles devient le titre principal de l'accueil ; Saint-Barthélemy est un chapitre du musée. Prototype HTML révisé livré en ZIP séparé : sept périodes, catalogue général, carte contemporaine externe, archives communales et première visite. Les tests de navigation desktop/mobile sont passés ; l'atlas MapLibre et le produit React restent à réaliser. Import des médias et du code dans Git encore nécessaire.

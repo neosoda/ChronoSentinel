@@ -4,6 +4,7 @@
 Trio aérien/chemin/cœur cohérent, revue de la bible, proportions, relief et orientation, mêmes éléments entre vues, lumière et saison compatibles, aucune anomalie IA flagrante, anachronisme non signalé ou localisation trompeuse. Validation humaine bloquante pour publication. Légendes, alt, sources, statut et droits pour chaque illustration ; assertions factuelles reliées aux preuves. MNT adéquat et métadonnées si restitution géoréférencée revendiquée ; conversion numérique aller-retour <1 m et points indépendants, non assimilés à une précision historique.
 
 ## Fonctionnel V1–V2
+Le titre principal, la carte, la chronologie et les archives concernent Champigneulles dans son ensemble. Vérifier la distinction entre dossier de recherche et visite disponible, l'accès au premier chapitre et le retour au portail général. Les sept périodes doivent être présentes sans inventer des visites, des dates ou des points géographiques.
 npm ci, lint, typecheck, unit, build et Docker reproductibles. Validation des schémas, ID, assets, sources, liens et coordonnées. E2E Playwright desktop/mobile : accueil → carte/frise → lieu → dossier ; V2 : visite → scène suivante/retour → POI → carte → retour, lien direct et navigation navigateur. Au moins 5 POI documentés en V2. Pas de lien mort, d'erreur console critique, ni de faux curseur géographique. Captures réelles desktop/mobile comparées aux maquettes choisies ; pas de confusion entre image conceptuelle et capture du site.
 
 ## Performance

@@ -2,12 +2,14 @@
   <img src="assets/branding/chronosentinel.webp" alt="ChronoSentinel — Explorez les lieux. Traversez les siècles." width="100%">
 </p>
 
-<p align="center"><strong>Le musée numérique immersif de Champigneulles.</strong><br>
+<p align="center"><strong>Champigneulles à travers les siècles. Le musée numérique immersif de toute la commune.</strong><br>
 De la Préhistoire à nos jours, redécouvrir les paysages et lieux disparus grâce à des reconstitutions illustrées photoréalistes, des cartes et des visites interactives.</p>
 
 ## Une ville, plusieurs siècles
 
 ChronoSentinel est exclusivement consacré à Champigneulles (Meurthe-et-Moselle). L'ambition : un documentaire historique interactif, accessible dans un navigateur, plutôt qu'un jeu vidéo. Le projet est conçu pour être réalisable en vibe coding, sans expertise manuelle en modélisation 3D.
+
+Le portail, l'atlas, la chronologie et les archives présentent l'ensemble de Champigneulles. Chaque lieu est un chapitre du musée, et non son sujet exclusif.
 
 Premier voyage : **Saint-Barthélemy, vers 1350**, dans le vallon de Bellefontaine. Cette date est un cadre de restitution ; l'emplacement précis et l'architecture des bâtiments restent à établir.
 

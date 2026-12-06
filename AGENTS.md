@@ -2,6 +2,9 @@
 
 Projet patrimonial exclusivement consacré à Champigneulles, de la Préhistoire à nos jours. Premier parcours : Saint-Barthélemy vers 1350, vallon de Bellefontaine. Signature : Explorez les lieux. Traversez les siècles.
 
+## Identité et hiérarchie éditoriale
+Champigneulles est le sujet principal, de la Préhistoire à nos jours. L'accueil, la navigation, la carte générale, les époques et les archives restent communaux ; Saint-Barthélemy est seulement la première visite disponible. Ne pas réduire le portail au premier hameau, ni généraliser son iconographie à toutes les périodes. Chaque lieu a son dossier, ses preuves et sa visite. Les périodes non couvertes sont présentées comme dossiers de recherche ou futures visites, sans simuler leur disponibilité.
+
 ## Priorité absolue
 Musée illustré et visite interactive 2D (V1–V2), réalisables en vibe coding. Le rendu doit être photoréaliste, moderne et soigné. Ne pas commencer par une scène 3D, des cubes, des assets Blender, un moteur WebGL d'exploration ou une infrastructure complexe. V3 (360°/audio) et V4 (avant/après) sont des extensions ; V5 3D reste facultative, soumise à un prototype convaincant et à une décision explicite. MapLibre peut utiliser WebGL pour la carte, avec alternative accessible.
 

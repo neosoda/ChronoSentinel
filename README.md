@@ -55,7 +55,7 @@ Il s'agit de la pile envisagée, pas d'une application déjà opérationnelle.
 | [docs/donnees/lidar](docs/donnees/lidar/) | Métadonnées de la dalle IGN disponible |
 | [docs/illustrations](docs/illustrations/) | Statut des reconstitutions et règles d'utilisation |
 
-Les fichiers binaires originaux (MNT et illustrations) sont conservés dans le dossier de travail ; leur import et leur contrôle de diffusion restent à réaliser.
+Les fichiers binaires originaux (MNT et illustrations) sont conservés hors Git ; voir le [guide d'import et le manifeste](docs/IMPORT-SOURCES.md). Le [catalogue CSV des sources](docs/recherche/SOURCES.csv) est disponible dans le dépôt. Leur contrôle de diffusion reste à réaliser.
 
 ## Feuille de route
 

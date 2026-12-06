@@ -1,9 +1,12 @@
-# Ressources complémentaires
+# Complément de ressources ChronoSentinel
 
-Le dépôt public contient les dossiers de recherche et les repères cartographiques. Le complément local `ChronoSentinel-complement-sources.zip` contient les 15 ressources binaires recensées dans [MANIFESTE-BINAIRES-EXTERNES.sha256](MANIFESTE-BINAIRES-EXTERNES.sha256). Elles ne sont pas présentes dans Git. Le manifeste sert à vérifier les fichiers après extraction dans un dossier de travail, avec `sha256sum -c docs/MANIFESTE-BINAIRES-EXTERNES.sha256` depuis la racine du dossier extrait (copier le manifeste externe au préalable).
+Ces fichiers complètent le dépôt privé `neosoda/ChronoSentinel`. Décompresser à la racine du clone, sans remplacer le README principal. Les fichiers originaux de cartographie, de terrain et les illustrations du corpus sont conservés sans modification. La bannière conceptuelle a été convertie en WebP.
 
-- Le MNT IGN couvre la Fourasse, pas Bellefontaine. Vérifier la licence et ajouter les crédits avant publication.
-- Les illustrations sont des propositions IA, pas des preuves historiques ; les versions antérieures comportent des erreurs documentées.
-- Ne pas extraire l'archive directement dans un clone public avant examen individuel des droits et des crédits ; ne pas écraser le catalogue CSV versionné.
-- La bannière WebP conceptuelle est une alternative à la bannière SVG actuellement affichée.
-- Le [catalogue CSV](recherche/SOURCES.csv) reprend les 28 références du répertoire Markdown et leurs statuts, sans nouvelle validation historique.
+- Le GeoTIFF IGN couvre la Fourasse, pas Bellefontaine. Vérifier la licence et ajouter les crédits avant diffusion.
+- Les illustrations de reconstitution sont générées par IA et ne constituent pas des preuves historiques. Les versions anciennes de la Fourasse sont conservées pour transparence.
+- Essey et le ZIP IGN redondant sont exclus. Les PDF historiques ne figuraient pas dans le corpus.
+- Pour afficher la bannière illustrée, remplacer `assets/branding/chronosentinel.svg` par `assets/branding/chronosentinel.webp` dans le README principal. Mettre à jour la feuille de route et les mentions d'import des ressources binaires dans le README et `docs/illustrations/README.md` après vérification.
+- Description GitHub proposée : Musée numérique immersif de Champigneulles : histoire locale, cartographie LiDAR et reconstitutions 3D documentées, de la Préhistoire à nos jours.
+- Site cible : https://chrono.techsentinel.fr (déploiement non vérifié).
+
+Le fichier `docs/MANIFESTE-SOURCES.sha256` permet de vérifier les ressources transférées. Ne pas publier les ressources tierces tant que leurs droits n'ont pas été vérifiés.

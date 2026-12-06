@@ -11,3 +11,6 @@ Projet patrimonial exclusivement consacré à Champigneulles, de la Préhistoire
 - Mettre à jour la documentation, les hypothèses, les sources et la feuille de route à chaque changement significatif.
 
 Identité : ChronoSentinel. Signature : Explorez les lieux. Traversez les siècles.
+
+## Règles de réalisation obligatoires
+Lire docs/CAHIER_DES_CHARGES.md, docs/DIRECTION_ARTISTIQUE.md, docs/RECETTE.md et docs/ROADMAP.md avant toute contribution. Aucun cube ni low-poly visible dans le produit final ; primitives uniquement pour collisions/tests internes. Réalisme visuel et exactitude historique sont deux axes distincts. Asset héros Blender/PBR, tranche verticale, captures navigateur multiangles et revue humaine bloquante avant extension. Ne pas publier de localisation archéologique sensible non validée. Ne pas présenter une scène non géoréférencée comme restitution réelle. Tests locaux ou runner autorisé uniquement ; pas de quotas Actions par défaut. Pas de déploiement public sans autorisation. Trois tentatives par blocage, isoler puis avancer ; rapporter les preuves, jamais les résultats supposés. Maintenir les sources, licences, hypothèses et mesures à chaque checkpoint.

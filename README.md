@@ -72,3 +72,18 @@ Les fichiers binaires originaux (MNT et illustrations) sont conservés hors Git 
 ---
 
 <p align="center"><em>Explorez les lieux. Traversez les siècles.</em></p>
+
+## Spécifications de production (2026-12-06)
+
+**Le produit final doit être photoréaliste : aucune maquette de cubes ou décor low-poly ne constitue un livrable acceptable.**
+
+- [Cahier des charges](docs/CAHIER_DES_CHARGES.md)
+- [Direction artistique et portes qualité](docs/DIRECTION_ARTISTIQUE.md)
+- [Architecture et pipeline 3D](docs/ARCHITECTURE.md)
+- [SIG et géoréférencement](docs/CARTOGRAPHIE.md)
+- [Dossiers historiques consolidés et registre des preuves](docs/histoire/SOURCES.md) (les dossiers initiaux restent dans docs/recherche)
+- [Saint-Barthélemy : brief de restitution](docs/histoire/SAINT_BARTHELEMY.md)
+- [Plan de réalisation](docs/ROADMAP.md) · [Recette](docs/RECETTE.md) · [Exploitation](docs/OPERATIONS.md)
+- [Inventaire du corpus et ressources](resources/README.md)
+
+Phase documentaire uniquement : aucune scène finale ni recette applicative exécutée.

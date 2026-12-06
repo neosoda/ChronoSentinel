@@ -1,0 +1,10 @@
+# Critères de recette (cibles, non résultats)
+## Rendu
+Trois captures du moteur réel (sol, chemin, aérien) et deux détails de l'asset héros ; comparaison à une planche de références et revue humaine. Pas de primitive visible, de textures étirées/flottantes, de répétition flagrante, d'anachronisme non signalé ni de raccord terrain cassé. Même implantation entre toutes les vues ; échelle humaine, lumière, matériaux et végétation réalistes. Contrôle du plan historique et du relief. Le test visuel est bloquant : une scène fonctionnelle mais pauvre ne passe pas.
+
+## Fonctionnel et historique
+npm ci, lint, typecheck, unit, build et Docker reproductibles. E2E Playwright : accueil → visite → POI → carte → changement de mode → retour, desktop et mobile ; zéro erreur console critique. Au moins 5 POI, source accessible par assertion factuelle, statut visible, zones inconnues non précisées. MNT correct et métadonnées ; conversion aller-retour <1 m (précision numérique, pas historique), contrôle points indépendants, nord et unités. Sans preuve géographique : pas de publication de restitution géoréférencée.
+## Performance
+Desktop WebGL2 cible 60 FPS, seuil cible minimum 30 en parcours représentatif ; mobile cible 30 FPS avec qualité adaptative et alternative 2D. Mesurer configuration, navigateur, résolution, FPS médian/1% low, temps de chargement, mémoire, draw calls et triangles sur parcours fixe. Initial <15 Mo compressés hors tuiles externes ; chargement différé et mesure des écarts. Ne pas sacrifier l'aspect visuel au budget sans arbitrage.
+## Accessibilité et sécurité
+390/768/1440 px, clavier/focus, contrastes AA, mouvement réduit, mode WebGL indisponible, erreurs réseau, audio opt-in. Pas de secrets, trackers, services payants critiques ni contenu externe non autorisé. Tester CSP et dépendances. Vérifier healthcheck, rollback, conteneur non-root. Rapport de recette avec commandes, versions, résultats réellement observés et captures. Aucun test applicatif exécuté à cette phase documentaire.

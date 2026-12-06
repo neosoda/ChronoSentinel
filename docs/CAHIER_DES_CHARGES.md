@@ -1,19 +1,22 @@
-# Cahier des charges v1.0 — 2026-12-06
+# Cahier des charges v2 — 2026-12-06
+
 ## Vision
-Un musée numérique vivant, gratuit, en français, accessible dans un navigateur sans compte ni traceurs. Qualité visuelle d'une expérience contemporaine d'exploration historique : environnement réellement tridimensionnel, immersif, réaliste, soigné. Pas de rendu low-poly visible, de village générique, de fantasy ou de plans IA présentés comme preuves. Le réalisme des matériaux ne signifie pas l'exactitude de l'histoire.
+Un musée numérique vivant, gratuit, en français, accessible dans un navigateur sans compte ni traceurs. Qualité éditoriale d'un documentaire historique interactif : des illustrations photoréalistes, une carte et une narration permettant de remonter le temps. Ambitieux sur le rendu, pragmatique sur la technique. Réalisable en vibe coding ; aucune compétence manuelle en modélisation 3D requise.
 
 ## Périmètre
-Commune de Champigneulles exclusivement. Saint-Barthélemy vers 1350 constitue le premier parcours ; 1350 est une cible narrative, pas une date de relevé. Les autres secteurs (Fourasse, Sarrazin, centre ancien, châteaux, industrie) sont réservés aux incréments suivants. Pas de Frouard, Essey ou Nancy. Les comparaisons régionales ne deviennent pas des destinations.
+Champigneulles exclusivement. Saint-Barthélemy vers 1350 est le premier parcours ; 1350 est un cadre narratif, pas une date de relevé. Fourasse, Sarrazin, centre ancien, châteaux et industrie restent des extensions. Les comparaisons régionales sont des sources, pas des destinations.
 
-## Fonctionnalités
-Accueil éditorial immersif, sélection d'époque, lancement de la visite. Déplacement libre à hauteur humaine avec collisions et pentes, caméra aérienne/orbite, retour au départ, visite guidée optionnelle. Cinq à huit POI documentés ; fiche courte, approfondissement, source et incertitude. Carte contemporaine synchronisée avec caméra, emprise, POI, orientation et attributions. Frise permettant de sélectionner uniquement les scènes effectivement disponibles. Mode tactile, clavier accessible, parcours textuel/2D si WebGL absent. Sons optionnels et muets initialement. Pas de compte, achat, jeu de combat ni collecte personnelle.
+## Versions et fonctionnalités
+- V1 : accueil immersif, carte des lieux documentés, frise des périodes disponibles, fiches, illustrations et sources. Première collection cohérente à Saint-Barthélemy.
+- V2 : visite de scène en scène façon Street View, images plein écran, flèches/points de navigation, mini-carte, itinéraire guidé et fiches de cinq à huit POI documentés. Les POI géographiques incertains sont des zones ou de simples repères narratifs.
+- V3 : panoramas 360° équirectangulaires et son/narration opt-in, après preuve de faisabilité.
+- V4 : comparateur passé/présent lorsque les vues sont appariables ; navigation entre états historiques documentés.
+- V5 : 3D seulement si prototype autonome convaincant, coût maîtrisé et validation explicite. Non nécessaire au succès du produit.
 
-## UX/UI
-Identité éditoriale de musée contemporain. Grand viewport 3D, HUD minimal, typographie accessible, palette forêt/pierre/lin, navigation claire. Éviter les gradients gadgets, cartes empilées et ornements génériques. Contrastes WCAG AA, focus, commandes documentées, mouvement réduit, pause audio. Les états de chargement, erreur, données manquantes et hypothèse sont explicites. Une scène non géoréférencée ne doit pas afficher un faux curseur géographique.
+## UX et production
+Interface éditoriale de musée contemporain : palette forêt/pierre/lin, typographie lisible, images dominantes, commandes discrètes, transitions sobres. Pas de fantasy, village générique, low-poly, HUD de jeu ni interface générique. Navigation tactile et clavier, contrastes WCAG AA, focus, mouvement réduit, alternative textuelle et liste de lieux si carte indisponible. Aucun son automatique.
 
-## Exigences de production
-Terrain IGN mesuré pour le secteur correct ; archives et analogues régionaux documentés ; architecture et végétation fabriquées avec un pipeline Blender reproductible. Échelle 1:1, matériaux PBR, variation maîtrisée, lumières et ombres crédibles. Les emplacements, formes, densités et matériaux incertains restent identifiés. Ne pas mettre en ligne un décor simplifié comme produit définitif.
-Métriques et seuils : voir RECETTE.md. Hébergement statique Docker/Coolify, pas de GPU serveur ni API IA obligatoire. Domaine cible chrono.techsentinel.fr, non configuré.
+Constituer une bible historique, artistique et géographique par lieu : preuves, analogies, plan hypothétique, inventaire stable des éléments, directions de vues, relief et lumière cohérents. Les images IA existantes sont des concepts ; produire et valider les scènes avant publication. MNT de Bellefontaine requis pour revendiquer une restitution géoréférencée précise. Une visite explicitement conjecturale peut être prototypée en parallèle, sans faux repères.
 
 ## Livrables
-Sources, registre des preuves, données et licences, scènes GLB, scripts SIG et assets, application, documentation, tests, captures comparatives et rapport de recette. Documentation autonome et versionnée. La phase actuelle ne livre que les fondations documentaires.
+Sources et licences, registre des preuves, bible, images originales et dérivés Web, données de scènes/POI et liens, application statique, tests, captures, recette. React/TypeScript/Vite, MapLibre et Docker/Coolify envisagés ; aucun GPU serveur, backend ou IA au runtime au MVP. Domaine cible chrono.techsentinel.fr, déploiement non vérifié. Voir EXPERIENCE_VISITEUR.md et RECETTE.md.

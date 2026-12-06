@@ -1,5 +1,8 @@
 # Illustrations et reconstitutions
 
-Tous les PNG de reconstitution du corpus initial sont générés par IA et ne constituent pas des photographies historiques. Les versions de la Fourasse sont conservées pour transparence : les premières ont des erreurs de relief, d'orientation et d'échelle. Les variantes finales restent hypothétiques. Les scènes de Saint-Barthélemy proposent une ambiance vers 1350, sans localisation ni architecture authentifiées. Les mini-cartes et échelles incrustées sont illustratives, non géoréférencées. Les images d'Essey sont hors périmètre et à ne pas intégrer au site. Les photos web externes et leurs droits restent à récupérer via les sources.
+Les dix PNG de Champigneulles du corpus initial sont présents dans le dépôt et générés par IA : ce sont des concepts, pas des photographies historiques. Les premières vues de la Fourasse ont des erreurs de relief, orientation et échelle ; les variantes finales restent hypothétiques. Les scènes de Saint-Barthélemy proposent une ambiance vers 1350, sans localisation ni architecture authentifiées. Mini-cartes et échelles incrustées sont illustratives, non géoréférencées. Essey est hors périmètre. Photos web externes et droits restent à vérifier.
 
-La bannière vectorielle du dépôt est un visuel d'identité conceptuel, sans valeur de restitution archéologique. Les ressources binaires restent à importer.
+La bannière illustrée est un visuel d'identité, non une preuve archéologique. Les originaux du corpus sont conservés sans modification ; voir le manifeste d'import.
+
+## Nouvelle production
+Les illustrations constituent le cœur du produit V1–V2. Suivre la [direction artistique](../DIRECTION_ARTISTIQUE.md) et la [bible Saint-Barthélemy](BIBLE_SAINT_BARTHELEMY.md). Produire les vues par référence à une image maîtresse et un plan hypothétique stable. Conserver métadonnées, sources, prompts, versions et décisions ; dérivés Web séparés. Revue humaine et droits vérifiés avant publication. Aucune image n'est automatiquement validée du fait de sa présence dans Git.

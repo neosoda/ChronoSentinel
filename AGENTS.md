@@ -1,16 +1,17 @@
-# ChronoSentinel
+# ChronoSentinel — règles des agents
 
-Projet patrimonial exclusivement consacré à Champigneulles, de la Préhistoire à nos jours. Premier scénario : Saint-Barthélemy vers 1350, vallon de Bellefontaine.
+Projet patrimonial exclusivement consacré à Champigneulles, de la Préhistoire à nos jours. Premier parcours : Saint-Barthélemy vers 1350, vallon de Bellefontaine. Signature : Explorez les lieux. Traversez les siècles.
 
-- Distinguer faits attestés, hypothèses plausibles et inconnues. Associer les sources, dates, crédits, droits et incertitudes.
-- Ne pas présenter les rendus IA comme des preuves, ni les repères modernes comme des localisations médiévales certaines.
-- Respecter le relief réel, les orientations, les distances, le système de coordonnées et les unités. La dalle IGN disponible couvre la Fourasse uniquement.
-- Architecture cible : React, TypeScript, Three.js / React Three Fiber, Blender / glTF, MapLibre, IGN, Docker / Coolify.
-- Travailler en boucle : analyser, rechercher, planifier, exécuter, tester, corriger, valider, documenter. Préférer des livraisons vérifiables et des choix simples.
-- Vérifier les droits de diffusion avant publication des ressources. Ne pas choisir une licence globale pour des sources tierces.
-- Mettre à jour la documentation, les hypothèses, les sources et la feuille de route à chaque changement significatif.
+## Priorité absolue
+Musée illustré et visite interactive 2D (V1–V2), réalisables en vibe coding. Le rendu doit être photoréaliste, moderne et soigné. Ne pas commencer par une scène 3D, des cubes, des assets Blender, un moteur WebGL d'exploration ou une infrastructure complexe. V3 (360°/audio) et V4 (avant/après) sont des extensions ; V5 3D reste facultative, soumise à un prototype convaincant et à une décision explicite. MapLibre peut utiliser WebGL pour la carte, avec alternative accessible.
 
-Identité : ChronoSentinel. Signature : Explorez les lieux. Traversez les siècles.
-
-## Règles de réalisation obligatoires
-Lire docs/CAHIER_DES_CHARGES.md, docs/DIRECTION_ARTISTIQUE.md, docs/RECETTE.md et docs/ROADMAP.md avant toute contribution. Aucun cube ni low-poly visible dans le produit final ; primitives uniquement pour collisions/tests internes. Réalisme visuel et exactitude historique sont deux axes distincts. Asset héros Blender/PBR, tranche verticale, captures navigateur multiangles et revue humaine bloquante avant extension. Ne pas publier de localisation archéologique sensible non validée. Ne pas présenter une scène non géoréférencée comme restitution réelle. Tests locaux ou runner autorisé uniquement ; pas de quotas Actions par défaut. Pas de déploiement public sans autorisation. Trois tentatives par blocage, isoler puis avancer ; rapporter les preuves, jamais les résultats supposés. Maintenir les sources, licences, hypothèses et mesures à chaque checkpoint.
+## Avant toute contribution
+Lire docs/CAHIER_DES_CHARGES.md, docs/EXPERIENCE_VISITEUR.md, docs/DIRECTION_ARTISTIQUE.md, docs/ARCHITECTURE.md, docs/RECETTE.md, docs/ROADMAP.md et la bible du lieu.
+- Réutiliser les données, sources et composants existants ; aucune duplication inutile.
+- Distinguer attesté, plausible et inconnu ; associer sources, dates, crédits, droits et incertitudes. Ne jamais présenter les images IA comme preuves.
+- Respecter relief, orientation, distances et proportions ; la dalle IGN disponible couvre uniquement la Fourasse. Ne pas inventer d'emplacement précis ni publier de localisation archéologique sensible.
+- Générer les illustrations hors runtime avec des outils IA adaptés ; conserver références, prompts, versions, décisions et validation humaine. Maintenir une continuité spatiale entre vues, sans prétendre qu'un plan de travail est archéologiquement attesté.
+- Utiliser les skills et agents disponibles pour recherche, design, code, tests et contrôle visuel. Boucle : analyser → rechercher → planifier → exécuter → tester → corriger → valider → documenter. Trois tentatives par blocage, puis isoler et avancer. Ne pas prétendre avoir testé ce qui ne l'a pas été.
+- Réaliser une tranche verticale illustrée avant d'élargir le catalogue. Revue humaine bloquante pour publication d'une restitution.
+- Tests locaux ou runner autorisé uniquement ; pas de quotas Actions par défaut. Pas de déploiement public sans autorisation. Pas de dépendance payante obligatoire ni d'API IA au runtime.
+- Mettre à jour documentation, preuves, hypothèses et roadmap à chaque checkpoint.

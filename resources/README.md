@@ -1,5 +1,5 @@
 # Corpus historique initial
-Archive source disponible dans le projet ChatGPT : Sentinel-Heritage-Champigneulles.zip (~68 Mio, 33 entrées dont manifeste). Ancien nom conservé uniquement pour provenance. Les fichiers binaires ne sont pas transférés dans ce commit : conserver le ZIP original et son manifeste, puis importer avec Git LFS ou stockage d'objets autorisé après vérification des droits. Ne jamais prétendre qu'ils sont dans Git.
+Archive source disponible dans le projet ChatGPT : Sentinel-Heritage-Champigneulles.zip (~68 Mio, 33 entrées dont manifeste). Ancien nom conservé uniquement pour provenance. Les illustrations de Champigneulles, les cartes et le GeoTIFF Fourasse ont depuis été importés dans Git. Conserver le ZIP original et son manifeste ; droits de diffusion à vérifier. Les éléments exclus restent hors dépôt ; prévoir Git LFS ou stockage d'objets autorisé pour les futurs gros fichiers.
 
 ## Inventaire
 - 00-LIRE-MOI.md, PROMPT_PROJET.md, MANIFESTE.sha256.
@@ -10,4 +10,4 @@ Archive source disponible dans le projet ChatGPT : Sentinel-Heritage-Champigneul
 - illustrations/saint-barthelemy/ : 01-hameau.png, 02-vers-1350.png, 03-vue-annotee.png, 04-vue-immersive.png.
 - annexes-hors-perimetre/ : deux illustrations d'Essey, exclues du produit.
 
-Les dix illustrations de Champigneulles sont des concepts IA. Ne pas utiliser en preuve ni comme environnement 3D. Les archives et données brutes doivent porter leurs licences et crédits ; aucune licence globale n'est supposée. Les modèles et textures futurs doivent disposer de métadonnées de provenance et d'une licence compatible. Sources candidates : IGN, archives, Poly Haven (vérifier licence de chaque asset), Blender et productions originales. Éviter les gros binaires dans Git classique.
+Les dix illustrations de Champigneulles sont des concepts IA. Ne pas utiliser en preuve ni comme environnement 3D. Les archives et données brutes doivent porter leurs licences et crédits ; aucune licence globale n'est supposée. Les futures illustrations et leurs dérivés doivent disposer de métadonnées de provenance et de droits compatibles. Sources candidates : IGN, archives, analogues régionaux et productions originales. Modèles et textures 3D uniquement si V5 engagée. Éviter les gros binaires dans Git classique.

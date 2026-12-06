@@ -1,14 +1,21 @@
-# Architecture et production
-## Choix initial
-React + Vite + TypeScript strict ; Three.js, React Three Fiber et Drei ; MapLibre GL JS ; données JSON/GeoJSON versionnées, glTF/GLB. Application statique, sans base ni backend au MVP. Vérifier les versions compatibles dans les documentations officielles avant installation : https://threejs.org/docs/ ; https://r3f.docs.pmnd.rs/ ; https://maplibre.org/maplibre-gl-js/docs/ ; https://docs.blender.org/manual/ ; https://www.khronos.org/gltf/. Ne pas inventer de versions.
+# Architecture — illustration d'abord
 
-## Organisation cible
-src/{app,features,scene,terrain,controls,map,history,ui}, public/scenes, data/{evidence,periods}, assets-source (hors Git si lourd), scripts/{gis,blender}, tests. Moteur séparé des contenus ; une scène peut être remplacée sans toucher à la navigation. JSON Schema versionné : sceneId, période et limites, bbox, origine Lambert93/altitude, north, mesh, assets, spawn, POI, sources, hypothèses, qualité, licences. Les POI incertains utilisent une zone, pas un point arbitraire. Modes 3D/2D partagent les mêmes preuves.
+## V1–V2
+React + Vite + TypeScript strict ; MapLibre GL JS pour la carte contemporaine ; JSON/GeoJSON versionnés. Site statique sans backend, base de données, compte ou IA au runtime. Vérifier versions compatibles et licences à l'implémentation (documentation officielle Vite/React/MapLibre). Docker multi-stage et serveur statique non-root, Coolify après autorisation. Une seule application Web responsive.
 
-## Pipeline
-Acquérir MNT → valider et mosaïquer → produire mesh métrique et LOD → implanter assets sur un plan hypothétique documenté → modéliser sous Blender en unités mètres → UV/PBR → exporter glTF → optimiser meshopt/Draco et KTX2 après mesure → importer R3F → contrôles et captures fixes → revue historique/artistique → recette.
-Conserver modèles sources et scripts/export presets ; nommage stable, pivots, UV et normals contrôlés. Colliders simplifiés distincts des meshes visibles ; végétation instanciée, LOD et frustum culling ; occlusion et lightmaps si gain vérifié. Adaptation automatique de qualité (DPR, ombres, distance, végétation). Assets chargés par zone et cache versionné ; budgets GPU et réseau mesurés. Pas de shaders coûteux sans benchmark.
-WebGL2 comme base compatible ; WebGPU seulement optionnel si bénéfice vérifié. Pas de moteur serveur. Pas de promesse de photoréalisme sans revue des captures.
+Organisation proposée : src/{app,features,components,styles}, data/{places,periods,scenes,evidence}, public/media, scripts/{gis,media,validation}, tests. Contenus séparés du rendu. Les sources maîtres lourdes restent dans le corpus ou stockage autorisé ; dérivés Web responsives WebP/AVIF avec dimensions, alt, source et checksum. Chargement différé et préchargement limité aux scènes voisines.
+
+## Contrat de données (à implémenter)
+- Place : id, titre, période, description, emprise ou repère et statut de localisation, sources.
+- Scene : id, placeId, image, alt, dimensions, légende, période, version de bible, statut de restitution, pose/direction si connue, sources, hypothèses, crédits/licence.
+- Link : destination sceneId, position normalisée x/y facultative, libellé et direction narrative ; navigation alternative accessible.
+- POI : id, titre, contenu, statut, evidenceIds ; position normalisée dans une image ou zone géographique uniquement si justifiée.
+- Evidence : id, référence, URL/cote, date, nature, extrait autorisé, statut, limites, droits.
+
+Valider schémas, unicité, références et liens de retour, coordonnées WGS84 lon/lat pour GeoJSON, distinction entre ancrage image et localisation réelle. Ne pas exiger de pose métrique lorsque inconnue. Les contenus n'ont pas besoin de connaître la bibliothèque de rendu.
+
+## Extensions
+V3 : Pannellum ou équivalent à évaluer sur un panorama équirectangulaire 2:1 continu, testé aux raccords et aux pôles. Audio opt-in, transcription. V4 : comparateur 2D sur vues appariées, dates et incertitudes visibles ; sinon comparaison côte à côte. V5 : Three.js/R3F, Blender/glTF et terrain métrique seulement après décision et prototype réaliste ; pas de dépendance à ces outils dans V1–V4. Le contrat de contenu peut être étendu sans migration du parcours existant.
 
 ## Sécurité/maintenance
-Dépendances verrouillées, audit des vulnérabilités, pas de secrets dans bundle. CSP restrictive et testée avec sources cartographiques autorisées ; contenu historique traité comme données et non HTML arbitraire. Pas d'API IA au runtime, pas de collecte. Tests de coordonnées, données, navigation, rendu et erreurs. Docker multi-stage, runtime non-root, healthcheck, version épinglée, rollback.
+Dépendances verrouillées, audit, CSP et origines cartographiques autorisées, données traitées sans HTML arbitraire, aucun secret frontend, aucune collecte. Tests locaux de données, navigation, erreurs, accessibilité et rendu. Pas de service payant indispensable. Cache versionné, rollback par SHA. Aucun code applicatif livré à cette phase.

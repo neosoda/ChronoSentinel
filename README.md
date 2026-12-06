@@ -3,87 +3,48 @@
 </p>
 
 <p align="center"><strong>Le musée numérique immersif de Champigneulles.</strong><br>
-De la Préhistoire à nos jours, redécouvrir les paysages, les lieux disparus et la vie quotidienne à travers des reconstitutions 3D documentées.</p>
-
-<p align="center">
-  <a href="docs/recherche/SAINT-BARTHELEMY.md">Premier voyage : Saint-Barthélemy</a> ·
-  <a href="docs/recherche/SOURCES.md">Sources historiques</a> ·
-  <a href="docs/cartographie/README.md">Cartographie</a>
-</p>
+De la Préhistoire à nos jours, redécouvrir les paysages et lieux disparus grâce à des reconstitutions illustrées photoréalistes, des cartes et des visites interactives.</p>
 
 ## Une ville, plusieurs siècles
 
-ChronoSentinel est un projet patrimonial exclusivement consacré à Champigneulles (Meurthe-et-Moselle). Son ambition est de rendre l'histoire locale accessible depuis un navigateur, en combinant recherche historique, terrain réel et exploration immersive.
+ChronoSentinel est exclusivement consacré à Champigneulles (Meurthe-et-Moselle). L'ambition : un documentaire historique interactif, accessible dans un navigateur, plutôt qu'un jeu vidéo. Le projet est conçu pour être réalisable en vibe coding, sans expertise manuelle en modélisation 3D.
 
-### Premier voyage : Saint-Barthélemy, vers 1350
-
-Le vallon de Bellefontaine accueille le premier scénario de recherche : redonner une présence au hameau disparu de Saint-Barthélemy. La date de 1350 constitue un cadre de restitution, non une photographie certaine du passé. L'emplacement précis des bâtiments et leur architecture restent à établir.
+Premier voyage : **Saint-Barthélemy, vers 1350**, dans le vallon de Bellefontaine. Cette date est un cadre de restitution ; l'emplacement précis et l'architecture des bâtiments restent à établir.
 
 | Période | Lieux et thèmes envisagés |
-| --- | --- |
+|---|---|
 | Préhistoire et âge du Fer | Occupations anciennes et enceinte de la Fourasse |
 | Antiquité | Villa gallo-romaine Au Sarrazin |
 | Moyen Âge | Saint-Barthélemy, Saint-Epvre, habitat rural |
 | Époque moderne | Châteaux, transformations du vallon |
 | XIXe–XXIe siècles | Brasserie, canal, chemin de fer, évolution urbaine |
 
-## L'expérience envisagée
+## Feuille de route
 
-- Exploration à la première personne et vues aériennes.
-- Navigation chronologique et carte contemporaine.
-- Terrain géoréférencé à partir des données IGN LiDAR HD.
-- Notices historiques, sources consultables et ambiances sonores.
-- Reconstitutions optimisées pour le Web et utilisables au clavier.
+| Version | Expérience |
+|---|---|
+| V1 | Musée illustré, carte contemporaine, chronologie et notices |
+| V2 | Visite de scène en scène, flèches, mini-carte et points d'intérêt |
+| V3 | Panoramas 360° et audio facultatifs, après prototype |
+| V4 | Comparaisons passé/présent et évolution des lieux |
+| V5 | Exploration 3D facultative, uniquement si faisable sans travail manuel disproportionné |
+
+V1 et V2 sont autonomes et constituent le premier produit complet. Aucune dépendance à Blender, Three.js ou à un service IA au runtime. React, TypeScript, Vite, MapLibre, données versionnées et Docker/Coolify forment la pile initiale proposée.
 
 ## Rigueur historique
 
-Chaque élément doit être distingué selon trois statuts : **attesté**, **hypothèse plausible**, **inconnu**. Une illustration générée par IA ne constitue jamais une preuve historique. Les localisations approximatives ne sont pas des relevés archéologiques. Les droits et crédits des documents doivent être vérifiés avant publication.
+Distinguer **attesté**, **hypothèse plausible**, **inconnu**. Une image générée par IA ne constitue jamais une preuve. Les coordonnées approximatives ne sont pas des relevés archéologiques. Vérifier droits et crédits avant diffusion. La dalle LiDAR disponible couvre la Fourasse, pas Bellefontaine.
 
-## Architecture cible
+## Documentation
 
-React · TypeScript · Three.js / React Three Fiber · Blender / glTF · MapLibre · IGN · Docker / Coolify.
+- [Vision et cahier des charges](docs/CAHIER_DES_CHARGES.md)
+- [Parcours visiteur et conception UX](docs/EXPERIENCE_VISITEUR.md)
+- [Direction artistique](docs/DIRECTION_ARTISTIQUE.md) · [Bible de Saint-Barthélemy](docs/illustrations/BIBLE_SAINT_BARTHELEMY.md)
+- [Architecture](docs/ARCHITECTURE.md) · [Cartographie](docs/CARTOGRAPHIE.md)
+- [Dossier Saint-Barthélemy](docs/histoire/SAINT_BARTHELEMY.md) · [Registre des preuves](docs/histoire/SOURCES.md)
+- [Corpus initial et sources](resources/README.md) · [Illustrations](docs/illustrations/README.md)
+- [Roadmap](docs/ROADMAP.md) · [Recette](docs/RECETTE.md) · [Exploitation](docs/OPERATIONS.md)
 
-Il s'agit de la pile envisagée, pas d'une application déjà opérationnelle.
-
-## Explorer le dépôt
-
-| Dossier | Contenu |
-| --- | --- |
-| [assets/branding](assets/branding/) | Identité graphique |
-| [docs/recherche](docs/recherche/) | Dossiers historiques, bibliographie et pistes d'archives |
-| [docs/cartographie](docs/cartographie/) | Repères et conventions géographiques |
-| [docs/donnees/lidar](docs/donnees/lidar/) | Métadonnées de la dalle IGN disponible |
-| [docs/illustrations](docs/illustrations/) | Statut des reconstitutions et règles d'utilisation |
-
-Les fichiers binaires originaux (MNT et illustrations) sont conservés hors Git ; voir le [guide d'import et le manifeste](docs/IMPORT-SOURCES.md). Le [catalogue CSV des sources](docs/recherche/SOURCES.csv) est disponible dans le dépôt. Leur contrôle de diffusion reste à réaliser.
-
-## Feuille de route
-
-- [x] Définir le périmètre et le premier scénario.
-- [x] Constituer un premier corpus documentaire et cartographique.
-- [ ] Importer les ressources binaires retenues et vérifier les droits.
-- [ ] Obtenir les archives originales et le MNT du vallon de Bellefontaine.
-- [ ] Géoréférencer les hypothèses, puis créer une première scène 3D.
-- [ ] Développer l'exploration Web, tester les performances et l'accessibilité.
-- [ ] Déployer et documenter la première visite.
-
-**État : préparation et recherche.** Site cible : https://chrono.techsentinel.fr (déploiement non vérifié).
-
----
+**État : préparation et recherche.** Le corpus comprend déjà des illustrations conceptuelles et une dalle LiDAR de la Fourasse importées dans Git ; leur vérification de droits et la validation historique restent à faire. Aucune application opérationnelle ni visite validée. Site cible : https://chrono.techsentinel.fr (déploiement non vérifié).
 
 <p align="center"><em>Explorez les lieux. Traversez les siècles.</em></p>
-
-## Spécifications de production (2026-12-06)
-
-**Le produit final doit être photoréaliste : aucune maquette de cubes ou décor low-poly ne constitue un livrable acceptable.**
-
-- [Cahier des charges](docs/CAHIER_DES_CHARGES.md)
-- [Direction artistique et portes qualité](docs/DIRECTION_ARTISTIQUE.md)
-- [Architecture et pipeline 3D](docs/ARCHITECTURE.md)
-- [SIG et géoréférencement](docs/CARTOGRAPHIE.md)
-- [Dossiers historiques consolidés et registre des preuves](docs/histoire/SOURCES.md) (les dossiers initiaux restent dans docs/recherche)
-- [Saint-Barthélemy : brief de restitution](docs/histoire/SAINT_BARTHELEMY.md)
-- [Plan de réalisation](docs/ROADMAP.md) · [Recette](docs/RECETTE.md) · [Exploitation](docs/OPERATIONS.md)
-- [Inventaire du corpus et ressources](resources/README.md)
-
-Phase documentaire uniquement : aucune scène finale ni recette applicative exécutée.

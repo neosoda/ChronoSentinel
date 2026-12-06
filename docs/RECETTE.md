@@ -1,10 +1,15 @@
-# Critères de recette (cibles, non résultats)
-## Rendu
-Trois captures du moteur réel (sol, chemin, aérien) et deux détails de l'asset héros ; comparaison à une planche de références et revue humaine. Pas de primitive visible, de textures étirées/flottantes, de répétition flagrante, d'anachronisme non signalé ni de raccord terrain cassé. Même implantation entre toutes les vues ; échelle humaine, lumière, matériaux et végétation réalistes. Contrôle du plan historique et du relief. Le test visuel est bloquant : une scène fonctionnelle mais pauvre ne passe pas.
+# Critères de recette — cibles, non résultats
 
-## Fonctionnel et historique
-npm ci, lint, typecheck, unit, build et Docker reproductibles. E2E Playwright : accueil → visite → POI → carte → changement de mode → retour, desktop et mobile ; zéro erreur console critique. Au moins 5 POI, source accessible par assertion factuelle, statut visible, zones inconnues non précisées. MNT correct et métadonnées ; conversion aller-retour <1 m (précision numérique, pas historique), contrôle points indépendants, nord et unités. Sans preuve géographique : pas de publication de restitution géoréférencée.
+## Visuel et historique
+Trio aérien/chemin/cœur cohérent, revue de la bible, proportions, relief et orientation, mêmes éléments entre vues, lumière et saison compatibles, aucune anomalie IA flagrante, anachronisme non signalé ou localisation trompeuse. Validation humaine bloquante pour publication. Légendes, alt, sources, statut et droits pour chaque illustration ; assertions factuelles reliées aux preuves. MNT adéquat et métadonnées si restitution géoréférencée revendiquée ; conversion numérique aller-retour <1 m et points indépendants, non assimilés à une précision historique.
+
+## Fonctionnel V1–V2
+npm ci, lint, typecheck, unit, build et Docker reproductibles. Validation des schémas, ID, assets, sources, liens et coordonnées. E2E Playwright desktop/mobile : accueil → carte/frise → lieu → dossier ; V2 : visite → scène suivante/retour → POI → carte → retour, lien direct et navigation navigateur. Au moins 5 POI documentés en V2. Pas de lien mort, d'erreur console critique, ni de faux curseur géographique. Captures réelles desktop/mobile comparées aux maquettes choisies ; pas de confusion entre image conceptuelle et capture du site.
+
 ## Performance
-Desktop WebGL2 cible 60 FPS, seuil cible minimum 30 en parcours représentatif ; mobile cible 30 FPS avec qualité adaptative et alternative 2D. Mesurer configuration, navigateur, résolution, FPS médian/1% low, temps de chargement, mémoire, draw calls et triangles sur parcours fixe. Initial <15 Mo compressés hors tuiles externes ; chargement différé et mesure des écarts. Ne pas sacrifier l'aspect visuel au budget sans arbitrage.
+Cibles initiales à mesurer : LCP ≤2,5 s sur profil mobile simulé documenté ; CLS ≤0,1 ; page initiale ≤3 Mo transférés hors tuiles externes, images responsives et lazy loading ; scène suivante préchargée de manière bornée. Mesurer navigateur, résolution, profil réseau, cache et poids. Ajuster sur preuves sans sacrifier la qualité ; pas de seuil FPS d'un moteur 3D au MVP.
+
 ## Accessibilité et sécurité
-390/768/1440 px, clavier/focus, contrastes AA, mouvement réduit, mode WebGL indisponible, erreurs réseau, audio opt-in. Pas de secrets, trackers, services payants critiques ni contenu externe non autorisé. Tester CSP et dépendances. Vérifier healthcheck, rollback, conteneur non-root. Rapport de recette avec commandes, versions, résultats réellement observés et captures. Aucun test applicatif exécuté à cette phase documentaire.
+390/768/1440 px, clavier/focus, contrastes AA, mouvement réduit, alt, accès aux contenus sans hotspots ni carte, erreurs réseau, audio opt-in si présent. Aucun secret, traceur, service payant critique ou contenu externe non autorisé. Tester CSP, dépendances, healthcheck, rollback, non-root.
+
+V3 : panorama continu testé aux raccords/pôles, alternative 2D, audio muet initialement, transcription et droits. V4 : alignement honnête des vues et dates, pas de fausse correspondance. V5 : recette spécifique uniquement après décision explicite. Rapport avec commandes, versions, résultats observés et captures. Aucun test applicatif exécuté à cette phase documentaire.

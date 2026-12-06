@@ -1,15 +1,19 @@
-# Plan de réalisation
-| ID | Priorité | Travail | Critère de sortie | État |
-|---|---|---|---|---|
-| CS-001 | P0 | Vision, cahier des charges, règles, dossier historique | documentation versionnée | livré par ce commit |
-| CS-002 | P0 | Obtenir MNT Bellefontaine et vérifier coordonnées, datum | inventaire, mosaïque et contrôles | ouvert |
-| CS-003 | P0 | H203/H204, Lepage, Geindre, S05/S07 | originaux ou blocages et registre mis à jour | ouvert |
-| CS-004 | P0 | Moodboard et analogues régionaux, planche PBR | revue artistique et historique | ouvert |
-| CS-005 | P1 | Asset héros Blender et scène test terrain | captures comparatives, qualité approuvée | ouvert |
-| CS-006 | P1 | Moteur React/R3F et carte | build local, contrôles et transformation testés | ouvert |
-| CS-007 | P1 | Tranche verticale 1350 réaliste | 3 angles, 5 POI, modes visite, recette | ouvert |
-| CS-008 | P1 | Accessibilité, mobile, perf, sécurité, Docker | RECETTE et rapport de preuves | ouvert |
-| CS-009 | P2 | Déploiement privé puis public autorisé | healthcheck, rollback, domaine vérifiés | ouvert |
-| CS-010 | P2 | Autres époques de Champigneulles | dossier et recette par secteur | en attente MVP |
+# Feuille de route — illustration d'abord
 
-CS-002 à 004 peuvent avancer en parallèle. Ne pas étendre le catalogue ni produire des dizaines d'assets avant validation d'une tranche verticale. La scène de test sans MNT ne peut pas être présentée comme restitution réelle. À chaque checkpoint : commit, captures et métriques, décisions, incertitudes et prochain ticket. Stop quand critères démontrés ou blocage externe isolé ; pas de fausse réussite.
+| ID | Version | Travail | Critère de sortie | État |
+|---|---|---|---|---|
+| CS-001 | Préparation | Vision, règles, dossier et pivot illustré | documentation cohérente | documenté |
+| CS-002 | V1 | MNT Bellefontaine, coordonnées/datum | inventaire, mosaïque et contrôles | ouvert |
+| CS-003 | V1 | H203/H204, Lepage, Geindre, S05/S07 | originaux ou blocages, registre actualisé | ouvert |
+| CS-004 | V1 | Bible, analogues, plan de travail | hypothèses sourcées, revue humaine | ouvert |
+| CS-005 | V1 | Trio maître illustré puis collection | cohérence des vues, droits, revue | ouvert |
+| CS-006 | V1 | UX accueil/carte/chronologie/dossiers | maquettes desktop/mobile choisies puis build local | ouvert |
+| CS-007 | V2 | Visite plein écran et POI | graphe de scènes, ≥5 POI, mini-carte ou schéma, recette | ouvert |
+| CS-008 | V1/V2 | Accessibilité, performance, sécurité, Docker | rapports de recette à chaque version | ouvert |
+| CS-009 | V1/V2 | Déploiement autorisé | healthcheck, rollback, domaine vérifiés | ouvert |
+| CS-010 | Après MVP | Autres lieux de Champigneulles | bible, dossier et recette par lieu | en attente |
+| CS-011 | V3 | Panorama 360° et audio | prototype continu, mobile, transcription, budget acceptable | différé |
+| CS-012 | V4 | Passé/présent et évolution | vues appariables, dates/limites visibles | différé |
+| CS-013 | V5 | Exploration 3D facultative | prototype photoréaliste, coût et faisabilité validés, décision explicite | non engagé |
+
+CS-002 à 004 peuvent avancer en parallèle avec maquettes UX. Les prototypes conjecturaux ne sont pas des restitutions géoréférencées. V1 et V2 constituent un produit complet sans V3–V5. Pas de 3D ni production massive avant validation de la première collection. À chaque checkpoint : commit, preuves, captures, décisions et prochain ticket. Trois tentatives par blocage, isoler puis avancer ; arrêt lorsque critères démontrés ou blocage externe documenté. Aucun résultat applicatif n'est revendiqué à cette phase.

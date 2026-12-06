@@ -9,3 +9,5 @@ Les points sont documentés et leur niveau de certitude est affiché dans [coord
 - [Remonter le temps IGN](https://remonterletemps.ign.fr/)
 
 CSV latitude/longitude explicites. Le repère maison forestière a été recoupé avec Mapcarta/OSM lors du travail initial. Pour la future scène, utiliser une origine métrique locale et vérifier le nord. La dalle existante couvre la Fourasse, pas Bellefontaine.
+
+Ouvrir [carte.html](carte.html) localement avec Internet pour visualiser le fond OpenStreetMap ; [reperes.geojson](reperes.geojson) contient les mêmes sept entités en WGS84 (longitude, latitude). La carte est exploratoire et ne doit pas servir à la prospection intrusive.

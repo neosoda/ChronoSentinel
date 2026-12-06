@@ -1,0 +1,147 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1341,
+          48.72176
+        ]
+      },
+      "properties": {
+        "id": "bellefontaine",
+        "nom": "Maison forestière de Bellefontaine",
+        "statut": "repere moderne",
+        "source": "OSM way 116579139 / S08"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.16379,
+          48.72474
+        ]
+      },
+      "properties": {
+        "id": "fourasse",
+        "nom": "Fourasse — repère général",
+        "statut": "repere approximatif",
+        "source": "conversation, point OSM rapporté ; à contrôler"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.162966,
+          48.724459
+        ]
+      },
+      "properties": {
+        "id": "rempart-n",
+        "nom": "Rempart présumé — nord",
+        "statut": "hypothese non validee",
+        "source": "analyse LiDAR conversation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.163932,
+          48.723335
+        ]
+      },
+      "properties": {
+        "id": "rempart-m",
+        "nom": "Rempart présumé — milieu",
+        "statut": "hypothese non validee",
+        "source": "analyse LiDAR conversation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.164519,
+          48.721798
+        ]
+      },
+      "properties": {
+        "id": "rempart-s",
+        "nom": "Rempart présumé — sud",
+        "statut": "hypothese non validee",
+        "source": "analyse LiDAR conversation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.162966,
+            48.724459
+          ],
+          [
+            6.163932,
+            48.723335
+          ],
+          [
+            6.164519,
+            48.721798
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ligne-presumee",
+        "nom": "Ligne joignant les trois points antérieurs (pas un relevé)",
+        "statut": "hypothese non validee",
+        "source": "conversation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.154306943162622,
+              48.71742607907324
+            ],
+            [
+              6.167888555436003,
+              48.71706610679113
+            ],
+            [
+              6.168433817538151,
+              48.72605314502266
+            ],
+            [
+              6.154849872563688,
+              48.72641317645536
+            ],
+            [
+              6.154306943162622,
+              48.71742607907324
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "dalle-ign",
+        "nom": "Emprise du GeoTIFF IGN fourni",
+        "statut": "emprise mesuree",
+        "source": "métadonnées raster, transformation EPSG:2154 vers 4326"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "provenance": "Parcours pilote proposé par docs/EXPERIENCE_VISITEUR.md et docs/PRESENT_PASSE.md, réduit aux quatre vues illustrées existantes. Séquencement narratif, non carte de fouilles.",
+  "visits": [
+    {
+      "id": "saint-barthelemy-1350",
+      "titre": "Saint-Barthélemy, vers 1350",
+      "sousTitre": "Vallon de Bellefontaine · parcours illustré",
+      "placeId": "saint-barthelemy",
+      "periodeId": "moyen-age",
+      "statut": "disponible",
+      "intro": "Au cœur du vallon de Bellefontaine, une évocation du hameau médiéval de Saint-Barthélemy : entre histoire documentée (l'église attestée vers 1130) et hypothèses de restitution. 1350 est un cadre narratif, pas une date de relevé ; l'emplacement précis et l'architecture des bâtiments restent à établir.",
+      "avertissement": "Toutes les vues de ce parcours sont des reconstitutions hypothétiques générées par IA à partir de concepts du projet. Ce ne sont pas des photographies ni des preuves archéologiques. Les hotspots sont narratifs : ce ne sont pas des coordonnées.",
+      "sceneIds": ["sb-vue-generale", "sb-vue-aerienne", "sb-chemin", "sb-habitations"],
+      "sourceIds": ["R01", "A02", "S01", "S05"]
+    }
+  ]
+}

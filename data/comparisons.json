@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "provenance": "Mode documentaire exigé par docs/PRESENT_PASSE.md et docs/CAHIER_DES_CHARGES.md : aucune photographie contemporaine appariable n'a été acquise pour ce secteur, donc aucun curseur d'images alignées.",
+  "comparisons": [
+    {
+      "id": "cmp-saint-barthelemy-1350",
+      "placeId": "saint-barthelemy",
+      "sceneId": "sb-vue-generale",
+      "mode": "documentary",
+      "titre": "Saint-Barthélemy : d'aujourd'hui à vers 1350",
+      "explication": "Le vallon de Bellefontaine se reconnaît aujourd'hui sur la carte contemporaine (repère : maison forestière, OSM way 116579139). Aucune photographie datée appariable au cadrage de la restitution n'a encore été acquise : la comparaison est présentée en mode documentaire, sans superposition trompeuse.",
+      "contemporaryViewId": null,
+      "etatContemporain": "Non acquis. Repère moderne vérifié disponible (maison forestière de Bellefontaine, 6,1341 E ; 48,72176 N). Photographie réelle datée, pose et points d'appui à documenter avant tout appariement.",
+      "pointsAppui": [],
+      "limites": "L'emplacement du village, son plan et son architecture en 1350 sont inconnus (SB-04, niveau E). La dalle LiDAR disponible couvre la Fourasse, pas le vallon de Bellefontaine. Cinq étangs en 1350 : affirmation non démontrée (SB-08, niveau X). Aucune correspondance de point de vue n'est revendiquée.",
+      "sourceIds": ["R01", "A02", "S01", "S05", "R03"],
+      "claimIds": ["SB-02", "SB-04", "SB-08"]
+    }
+  ]
+}

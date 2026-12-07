@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "provenance": "Inventaire des illustrations présentes dans le dépôt (docs/illustrations/README.md, docs/cartographie/, prototype/media/). Toutes les images générées par IA sont des concepts, non validés, droits à valider avant publication. La dalle de relief est une donnée mesurée (MNT IGN 0,50 m, emprise Fourasse).",
+  "items": [
+    {
+      "id": "g-sb-01",
+      "placeId": "saint-barthelemy",
+      "titre": "Vue générale du hameau",
+      "file": "/media/sb-01-hameau.webp",
+      "alt": "Illustration conceptuelle d'un hameau médiéval dans le vallon boisé de Bellefontaine",
+      "legende": "Concept IA — Saint-Barthélemy vers 1350. Implantation hypothétique ; non géoréférencée.",
+      "statut": "concept",
+      "sourceDoc": "docs/illustrations/saint-barthelemy/01-hameau.png",
+      "credit": "Projet ChronoSentinel — image générée par IA, droits à valider",
+      "crop": {
+        "x": 0,
+        "y": 295,
+        "w": 1448,
+        "h": 680
+      }
+    },
+    {
+      "id": "g-sb-02",
+      "placeId": "saint-barthelemy",
+      "titre": "Le hameau vu du ciel",
+      "file": "/media/sb-02-vers-1350.webp",
+      "alt": "Vue aérienne conceptuelle du hameau et de son église dans la clairière",
+      "legende": "Concept IA — vue aérienne vers 1350. L'église est attestée vers 1130 dans une édition ; sa forme ici est conjecturale.",
+      "statut": "concept",
+      "sourceDoc": "docs/illustrations/saint-barthelemy/02-vers-1350.png",
+      "credit": "Projet ChronoSentinel — image générée par IA, droits à valider",
+      "crop": {
+        "x": 0,
+        "y": 295,
+        "w": 1448,
+        "h": 680
+      }
+    },
+    {
+      "id": "g-sb-03",
+      "placeId": "saint-barthelemy",
+      "titre": "Vue annotée",
+      "file": "/media/sb-03-vue-annotee.webp",
+      "alt": "Vue conceptuelle annotée du hameau, avec repères textuels incrustés (illustratifs, non géoréférencés)",
+      "legende": "Concept IA annoté. Les mini-cartes et échelles incrustées sont illustratives, non géoréférencées.",
+      "statut": "concept",
+      "sourceDoc": "docs/illustrations/saint-barthelemy/03-vue-annotee.png",
+      "credit": "Projet ChronoSentinel — image générée par IA, droits à valider"
+    },
+    {
+      "id": "g-sb-04",
+      "placeId": "saint-barthelemy",
+      "titre": "Vue immersive à hauteur humaine",
+      "file": "/media/sb-04-vue-immersive.webp",
+      "alt": "Chemin rural bordé de maisons à colombages, illustration hypothétique à hauteur humaine",
+      "legende": "Concept IA — vue au sol. Les hotspots et recadrages dérivés sont narratifs, pas des coordonnées.",
+      "statut": "concept",
+      "sourceDoc": "docs/illustrations/saint-barthelemy/04-vue-immersive.png",
+      "credit": "Projet ChronoSentinel — image générée par IA, droits à valider",
+      "crop": {
+        "x": 0,
+        "y": 295,
+        "w": 1448,
+        "h": 680
+      }
+    },
+    {
+      "id": "g-bellefontaine",
+      "placeId": "saint-barthelemy",
+      "titre": "Image maîtresse candidate — vallon de Bellefontaine",
+      "file": "/media/bellefontaine.webp",
+      "alt": "Évocation hypothétique du hameau de Saint-Barthélemy dans son vallon",
+      "legende": "Image maîtresse candidate du prototype, non validée. Candidate artistique, pas une restitution définitive.",
+      "statut": "concept",
+      "sourceDoc": "prototype/media/bellefontaine.webp",
+      "credit": "Projet ChronoSentinel — image générée par IA, droits à valider"
+    },
+    {
+      "id": "g-habitat",
+      "placeId": "saint-barthelemy",
+      "titre": "Cadrage — les habitations",
+      "file": "/media/habitat.webp",
+      "alt": "Détail des maisons de l'image maîtresse (cadrage, pas un déplacement réel)",
+      "legende": "Cadrage de l'image maîtresse. Matériaux et formes proposés à titre artistique.",
+      "statut": "concept",
+      "sourceDoc": "prototype/media/habitat.webp",
+      "credit": "Projet ChronoSentinel — image générée par IA, droits à valider"
+    },
+    {
+      "id": "g-chapelle",
+      "placeId": "saint-barthelemy",
+      "titre": "Cadrage — le lieu de culte",
+      "file": "/media/chapelle.webp",
+      "alt": "Détail de la chapelle conjecturale de l'image maîtresse",
+      "legende": "Cadrage de l'image maîtresse. Le clocher, les ouvertures et les matériaux ne sont pas attestés pour ce bâtiment.",
+      "statut": "concept",
+      "sourceDoc": "prototype/media/chapelle.webp",
+      "credit": "Projet ChronoSentinel — image générée par IA, droits à valider"
+    },
+    {
+      "id": "g-eau",
+      "placeId": "saint-barthelemy",
+      "titre": "Cadrage — l'eau et le ruisseau",
+      "file": "/media/eau.webp",
+      "alt": "Détail du ruisseau de l'image maîtresse",
+      "legende": "Cadrage de l'image maîtresse. L'aménagement de l'eau en 1350 demeure incertain.",
+      "statut": "concept",
+      "sourceDoc": "prototype/media/eau.webp",
+      "credit": "Projet ChronoSentinel — image générée par IA, droits à valider"
+    },
+    {
+      "id": "g-fourasse-04",
+      "placeId": "fourasse",
+      "titre": "Fourasse — version finale A",
+      "file": "/media/fourasse-04-finale-a.webp",
+      "alt": "Illustration hypothétique du promontoire fortifié de la Fourasse",
+      "legende": "Variante finale hypothétique. Les premières vues comportaient des erreurs de relief, orientation et échelle ; celle-ci reste un concept non validé.",
+      "statut": "hypothese",
+      "sourceDoc": "docs/illustrations/fourasse/04-version-finale-a.png",
+      "credit": "Projet ChronoSentinel — image générée par IA, droits à valider"
+    },
+    {
+      "id": "g-fourasse-05",
+      "placeId": "fourasse",
+      "titre": "Fourasse — version finale B",
+      "file": "/media/fourasse-05-finale-b.webp",
+      "alt": "Seconde variante hypothétique du site de la Fourasse",
+      "legende": "Variante finale hypothétique, non validée. La datation du rempart reste ouverte.",
+      "statut": "hypothese",
+      "sourceDoc": "docs/illustrations/fourasse/05-version-finale-b.png",
+      "credit": "Projet ChronoSentinel — image générée par IA, droits à valider"
+    },
+    {
+      "id": "g-fourasse-prototype",
+      "placeId": "fourasse",
+      "titre": "Fourasse — extrait du montage d'accueil",
+      "file": "/media/fourasse.webp",
+      "alt": "Détail artistique de la Fourasse utilisé dans le montage du prototype",
+      "legende": "Détail artistique hypothétique (montage d'accueil du prototype).",
+      "statut": "hypothese",
+      "sourceDoc": "prototype/media/fourasse.webp",
+      "credit": "Projet ChronoSentinel — image générée par IA, droits à valider"
+    },
+    {
+      "id": "g-relief",
+      "placeId": "fourasse",
+      "titre": "Relief local de la Fourasse — MNT IGN 0,50 m",
+      "file": "/media/fourasse-relief.webp",
+      "alt": "Hillshade du relief de la Fourasse dérivé du MNT LiDAR HD IGN à 0,50 m, emprise mesurée",
+      "legende": "Donnée mesurée : grille 10 m dérivée du MNT IGN 0,50 m (EPSG:2154 → WGS84). Couvre la Fourasse uniquement, pas Bellefontaine. Le LiDAR ne date pas les formes.",
+      "statut": "mesure",
+      "sourceDoc": "docs/cartographie/fourasse_relief_local.png (dalle docs/donnees/lidar/LHD_FXX_0932_6852_MNT_O_0M50_LAMB93_IGN69.tif)",
+      "credit": "IGN — MNT LiDAR HD (licence ouverte), dérivé projet"
+    },
+    {
+      "id": "g-rempart",
+      "placeId": "fourasse",
+      "titre": "Hypothèse de rempart — analyse LiDAR de conversation",
+      "file": "/media/fourasse-rempart-hypothese.webp",
+      "alt": "Visualisation de l'hypothèse de rempart de la Fourasse, non validée par expertise",
+      "legende": "Hypothèse non validée (points et ligne « rempart présumé »). Pas un relevé archéologique ; ne pas diffuser comme localisation sensible ni inviter à la prospection.",
+      "statut": "hypothese-non-validee",
+      "sourceDoc": "docs/cartographie/fourasse_rempart_hypothese.png",
+      "credit": "Projet ChronoSentinel — analyse de conversation, non expertisée"
+    }
+  ]
+}

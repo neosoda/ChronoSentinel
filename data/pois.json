@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "provenance": "Notices reprises du prototype approuvé (docs/design/prototype-v2/app.js) et des dossiers docs/histoire/SAINT_BARTHELEMY.md, NOIRVAL_BONNEFONTAINE.md. Les positions x/y sont des positions normalisées dans une image (ancrage image), jamais des coordonnées géographiques.",
+  "pois": [
+    {
+      "id": "poi-vallon",
+      "titre": "Le vallon de Bellefontaine",
+      "statut": "Secteur attesté · position du village inconnue",
+      "texte": "Les sources municipales identifient le vallon comme secteur de l'ancien village. Son relief et son paysage médiévaux restent à établir. La maison forestière est un repère moderne, pas la localisation du village.",
+      "claimIds": ["SB-04"],
+      "sourceIds": ["S01", "R03"]
+    },
+    {
+      "id": "poi-culte",
+      "titre": "Le lieu de culte",
+      "statut": "Mention attestée dans une édition · forme inconnue",
+      "texte": "Une édition diplomatique atteste une mention de l'église Saint-Barthélemy vers 1130 (TELMA 118146) ; l'acte original reste à examiner. L'architecture et l'implantation visibles sur les illustrations sont conjecturales.",
+      "claimIds": ["SB-02", "SB-12"],
+      "sourceIds": ["R01", "A02"]
+    },
+    {
+      "id": "poi-habitat",
+      "titre": "L'habitat rural",
+      "statut": "Hypothèse plausible (analogie régionale)",
+      "texte": "Pierre, bois et torchis sont des pistes à étayer par analogies régionales. Le nombre de maisons, les volumes et les plans sont inconnus ; aucune précision cartographique n'est attribuée à ces bâtiments.",
+      "claimIds": ["SB-07"],
+      "sourceIds": ["R01", "S06"]
+    },
+    {
+      "id": "poi-eau",
+      "titre": "L'eau et le paysage",
+      "statut": "État en 1350 inconnu",
+      "texte": "Les étangs et le ruisseau contemporains ne prouvent pas leur configuration médiévale. Trois autres étangs ont été aménagés au XVIe siècle selon le plan de gestion ; l'affirmation de cinq étangs en 1350 est rejetée. L'eau représentée est un choix artistique.",
+      "claimIds": ["SB-08"],
+      "sourceIds": ["S05", "R03"]
+    },
+    {
+      "id": "poi-fer",
+      "titre": "Fer et forêt",
+      "statut": "Activité documentée · lien au village à préciser",
+      "texte": "Un atelier de réduction du fer est attesté à Noirval-Bonnefontaine aux XIIIe–XIVe siècles. Aucun atelier n'est localisé dans cette scène. Près de mille charbons analysés, presque exclusivement du hêtre — sans extrapolation à tout le couvert forestier.",
+      "claimIds": ["SB-03", "SB-09", "SB-10", "SB-11"],
+      "sourceIds": ["S07", "R04", "R11"]
+    },
+    {
+      "id": "poi-disparition",
+      "titre": "La disparition du village",
+      "statut": "Récit municipal · chronologie ouverte",
+      "texte": "La mairie associe la disparition de Saint-Barthélemy aux guerres du XVIIe siècle. Les dates précises et les circonstances restent à documenter.",
+      "claimIds": [],
+      "sourceIds": ["S01"]
+    }
+  ]
+}

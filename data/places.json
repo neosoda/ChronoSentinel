@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "provenance": "Recomposé depuis docs/histoire/*.md, docs/histoire/donnees/sites.geojson et docs/cartographie/reperes.geojson. Géométries historiques nulles volontairement : aucune localisation archéologique fine publiée.",
+  "places": [
+    {
+      "id": "champigneulles",
+      "titre": "Champigneulles",
+      "sousTitre": "La commune · Meurthe-et-Moselle · Lorraine",
+      "periodeId": "contemporain",
+      "description": "Le portail du musée est consacré à la commune entière, de la Préhistoire à nos jours. Le cadrage cartographique proposé est un secteur de travail d'environ 2 km de côté autour du vallon de Bellefontaine ; il ne constitue pas l'emprise cadastrale de la commune ni aucun relevé archéologique.",
+      "locationStatus": "Carte contemporaine de la commune ; secteur de travail d'environ 2 km autour de Bellefontaine (cadrage cartographique, non emprise historique).",
+      "reperes": [],
+      "claimIds": ["CH-01", "CH-02", "CH-03", "CH-04", "CH-05", "CH-06", "CH-07"],
+      "sourceIds": ["S01", "R01", "R02", "R09", "R13"],
+      "visitIds": [],
+      "galerieIds": [],
+      "statut": "portail",
+      "cadrageCarte": { "center": [6.1445, 48.721], "zoom": 13.6 }
+    },
+    {
+      "id": "pestiferes",
+      "titre": "Les Pestiférés",
+      "sousTitre": "Lotissement de la Talinthe · Préhistoire",
+      "periodeId": "prehistoire",
+      "description": "Site fouillé en 1986 (F. Boura) après reconnaissance de 1985 : décapage d'environ 1 500 m², 1 200 m² fouillés et zone de rejets d'environ 250 m². Mobilier du Paléolithique supérieur, du Néolithique moyen, du Bronze moyen et du Bronze final I (ensemble E1 : 480 individus céramiques). Deux couches réunies en E1 ne démontrent pas deux villages successifs ; aucun plan d'habitat n'est établi.",
+      "locationStatus": "Pas de géométrie historique publiée dans ce lot. Aucun emplacement fin n'est affiché.",
+      "reperes": [],
+      "claimIds": ["P-01", "P-02", "P-03", "P-04", "P-05", "P-06", "P-07"],
+      "sourceIds": ["R06", "R10", "R16"],
+      "visitIds": [],
+      "galerieIds": [],
+      "statut": "dossier"
+    },
+    {
+      "id": "fourasse",
+      "titre": "La Fourasse",
+      "sousTitre": "Enceinte classée · Préhistoire / âge du Fer",
+      "periodeId": "age-du-fer",
+      "description": "Enceinte classée monument historique le 16 septembre 1923 (POP PA00106007, site 54 115 1 AH). Indice d'occupation au premier âge du Fer, vraisemblablement Hallstatt final (fibule à timbale signalée, non publiée) ; prolongement possible à La Tène ancienne. La datation certaine du rempart au Hallstatt final est rejetée ; la dalle LiDAR du projet couvre ce secteur (et non le vallon de Bellefontaine).",
+      "locationStatus": "Repère général approximatif (6,16379 E ; 48,72474 N, à contrôler). Les points et la ligne dits « rempart présumé » sont une hypothèse non validée, issue d'une analyse LiDAR de conversation — pas un relevé.",
+      "reperes": [
+        { "id": "fourasse", "label": "Fourasse — repère général", "coords": [6.16379, 48.72474], "kind": "approximate", "statut": "repère approximatif" },
+        { "id": "rempart-n", "label": "Rempart présumé — nord", "coords": [6.162966, 48.724459], "kind": "hypothesis", "statut": "hypothèse non validée" },
+        { "id": "rempart-m", "label": "Rempart présumé — milieu", "coords": [6.163932, 48.723335], "kind": "hypothesis", "statut": "hypothèse non validée" },
+        { "id": "rempart-s", "label": "Rempart présumé — sud", "coords": [6.164519, 48.721798], "kind": "hypothesis", "statut": "hypothèse non validée" }
+      ],
+      "zones": [
+        { "id": "dalle-ign", "label": "Emprise de la dalle MNT IGN 0,50 m (mesurée)", "kind": "measured", "polygon": [[6.154306943162622, 48.71742607907324], [6.167888555436003, 48.71706610679113], [6.168433817538151, 48.72605314502266], [6.154849872563688, 48.72641317645536], [6.154306943162622, 48.71742607907324]] }
+      ],
+      "claimIds": ["F-01", "F-02", "F-03", "F-04"],
+      "sourceIds": ["S11", "R05"],
+      "visitIds": [],
+      "galerieIds": ["g-fourasse-04", "g-fourasse-05", "g-fourasse-prototype", "g-relief", "g-rempart"],
+      "statut": "dossier",
+      "cadrageCarte": { "center": [6.1615, 48.7225], "zoom": 15.5 }
+    },
+    {
+      "id": "au-sarrazin",
+      "titre": "Au Sarrazin",
+      "sousTitre": "Établissement rural gallo-romain · Antiquité",
+      "periodeId": "antiquite",
+      "description": "Établissement rural gallo-romain fouillé en sauvetage (Geindre/Schneider, Gallia 1970 et 1972) : dépendances agricoles ou artisanales et espaces résidentiels, hypocauste, piscine, cave avec dépôt de bronzes probablement destiné à la refonte (dont un Dionysos adolescent lampadophore), second bâtiment avec bains et monnaies de Gallien à Magnence. Les plans et phases restent à extraire des rapports.",
+      "locationStatus": "Pas de géométrie historique publiée dans ce lot. Aucune localisation fine affichée.",
+      "reperes": [],
+      "claimIds": ["AR-01", "AR-02"],
+      "sourceIds": ["R07", "S15"],
+      "visitIds": [],
+      "galerieIds": [],
+      "statut": "dossier"
+    },
+    {
+      "id": "saint-barthelemy",
+      "titre": "Saint-Barthélemy",
+      "sousTitre": "Vallon de Bellefontaine · Moyen Âge · vers 1350",
+      "periodeId": "moyen-age",
+      "description": "La mairie identifie le vallon de Bellefontaine comme secteur de l'ancien village et berceau de Champigneulles. Une église Saint-Barthélemy dans la forêt de Haye, déjà consacrée par Henri de Lorraine, est attestée en octobre 1130 (TELMA 118146, édition ; original non examiné). Le plan, la population et l'architecture du village en 1350 sont inconnus. 1350 est un cadre de restitution, pas une date de relevé.",
+      "locationStatus": "Secteur du vallon de Bellefontaine attesté ; emplacement précis du village, de l'église et des bâtiments à établir. La maison forestière de Bellefontaine (6,1341 E ; 48,72176 N, OSM way 116579139) est un repère moderne, pas la localisation du village médiéval. Secteur de travail d'environ 2 km, non assimilable à l'emprise du village.",
+      "reperes": [
+        { "id": "bellefontaine", "label": "Maison forestière de Bellefontaine (repère moderne)", "coords": [6.1341, 48.72176], "kind": "modern", "statut": "repère moderne vérifié (OSM)" }
+      ],
+      "zones": [
+        { "id": "secteur-bellefontaine", "label": "Secteur de travail d'environ 2 km (non géoréférencé archéologiquement)", "kind": "work-zone", "polygon": [[6.1196, 48.71276], [6.1486, 48.71276], [6.1486, 48.73076], [6.1196, 48.73076], [6.1196, 48.71276]] }
+      ],
+      "claimIds": ["SB-02", "SB-04", "SB-07", "SB-08", "SB-12"],
+      "sourceIds": ["R01", "A01", "A02", "R03", "S01", "S05"],
+      "visitIds": ["saint-barthelemy-1350"],
+      "galerieIds": ["g-sb-01", "g-sb-02", "g-sb-03", "g-sb-04", "g-bellefontaine", "g-habitat", "g-chapelle", "g-eau"],
+      "statut": "visite",
+      "cadrageCarte": { "center": [6.1341, 48.72176], "zoom": 14.6 }
+    },
+    {
+      "id": "noirval-bonnefontaine",
+      "titre": "Noirval-Bonnefontaine",
+      "sousTitre": "Atelier de réduction du fer · XIIIe–XIVe siècles",
+      "periodeId": "moyen-age",
+      "description": "Atelier de réduction du fer attesté dans le vallon aux XIIIe–XIVe siècles (fouille 2013 ; rapport Inrap 2015 de 353 p. identifié, non obtenu). Étude dendro-anthracologique : près de mille charbons, presque exclusivement du hêtre, dans plus de vingt contextes. L'attribution à l'abbaye Saint-Arnould de Metz et le lien direct avec le village sont des hypothèses ; l'activité exacte en 1350 n'est pas vérifiée.",
+      "locationStatus": "Aucun emplacement fin diffusé. Secteur du vallon de Bellefontaine ; ne pas confondre réduction, forge et refonte.",
+      "reperes": [],
+      "claimIds": ["SB-03", "SB-09", "SB-10", "SB-11"],
+      "sourceIds": ["S07", "R04", "R11", "R12", "R13"],
+      "visitIds": [],
+      "galerieIds": [],
+      "statut": "dossier"
+    }
+  ]
+}

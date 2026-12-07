@@ -1,6 +1,7 @@
-**
+*
 !Dockerfile
-!frontend/
-!frontend/index.html
-!frontend/public/
-!frontend/public/**
+!frontend/**
+!data/**
+frontend/node_modules/**
+frontend/dist/**
+frontend/tests/**

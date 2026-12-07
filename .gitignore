@@ -15,3 +15,6 @@ Thumbs.db
 *.blend2
 resources/raw/
 assets-source/
+frontend/dist/
+qa/
+frontend/public/data/

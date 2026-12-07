@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "provenance": "Recomposé depuis docs/histoire/CHAMPIGNEULLES.md, docs/histoire/donnees/chronologie.json et docs/EXPERIENCE_VISITEUR.md. Aucun fait historique ajouté.",
+  "periods": [
+    {
+      "id": "prehistoire",
+      "label": "Préhistoire",
+      "sousTitre": "Paléolithique · Néolithique · Bronze",
+      "resume": "Les Pestiférés (lotissement de la Talinthe) : mobilier du Paléolithique supérieur, du Néolithique moyen, du Bronze moyen et du Bronze final I (fouilles de 1986). Le Mésolithique n'est pas documenté localement ; aucune occupation continue n'est démontrée.",
+      "statut": "dossier",
+      "placeIds": ["pestiferes"],
+      "timelineIds": ["T01", "T02", "T03", "T04", "T05"]
+    },
+    {
+      "id": "age-du-fer",
+      "label": "Âge du Fer",
+      "sousTitre": "Hallstatt final · La Tène",
+      "resume": "L'enceinte de la Fourasse, classée monument historique le 16 septembre 1923 : indice d'occupation vraisemblablement du Hallstatt final, prolongement possible à La Tène ancienne. La datation du rempart actuel reste ouverte.",
+      "statut": "dossier",
+      "placeIds": ["fourasse"],
+      "timelineIds": ["T06", "T07"]
+    },
+    {
+      "id": "antiquite",
+      "label": "Antiquité",
+      "sousTitre": "Gallo-romain · IIIe–IVe s.",
+      "resume": "Établissement rural gallo-romain Au Sarrazin : secteurs résidentiels et agricoles ou artisanaux, hypocauste, piscine, bains et monnaies de Gallien à Magnence. Le mobilier atteste une présence jusqu'au IVe siècle, non une occupation continue.",
+      "statut": "dossier",
+      "placeIds": ["au-sarrazin"],
+      "timelineIds": ["T08", "T09"]
+    },
+    {
+      "id": "moyen-age",
+      "label": "Moyen Âge",
+      "sousTitre": "vers 940 – XIVe siècle",
+      "resume": "Église Saint-Barthélemy attestée en octobre 1130 dans une édition diplomatique ; atelier de réduction du fer de Noirval-Bonnefontaine aux XIIIe–XIVe siècles ; acte de 1320 sur le bois mort en forêt de Haye. Première visite disponible : Saint-Barthélemy, vers 1350.",
+      "statut": "visite",
+      "placeIds": ["saint-barthelemy", "noirval-bonnefontaine", "champigneulles"],
+      "timelineIds": ["T10", "T11", "T12", "T13", "T14", "T15"]
+    },
+    {
+      "id": "epoque-moderne",
+      "label": "Époque moderne",
+      "sousTitre": "XVIe–XVIIIe siècles",
+      "resume": "Aménagements d'étangs (trois autres étangs aménagés au XVIe siècle selon le plan de gestion), disparition du hameau de Saint-Barthélemy liée aux guerres du XVIIe siècle selon la mairie (chronologie exacte ouverte), châteaux, rattachement de la Lorraine à la France en 1766.",
+      "statut": "dossier",
+      "placeIds": ["champigneulles", "saint-barthelemy"],
+      "timelineIds": []
+    },
+    {
+      "id": "epoque-industrielle",
+      "label": "XIXe–XXe siècles",
+      "sousTitre": "Canal · rail · brasserie",
+      "resume": "Canal, chemin de fer, industrialisation et gestion forestière ; brasserie fondée en 1897 ; habitat ouvrier ; mairie au Château de Haut ; libération de Champigneulles le 15 septembre 1944 selon la mairie.",
+      "statut": "dossier",
+      "placeIds": ["champigneulles"],
+      "timelineIds": []
+    },
+    {
+      "id": "contemporain",
+      "label": "Époque contemporaine",
+      "sousTitre": "XXIe siècle",
+      "resume": "Le paysage et le patrimoine actuels de Champigneulles : cartes aériennes datées, repères publics vérifiés et photographies réelles. C'est le point d'ancrage de toutes les restitutions du musée.",
+      "statut": "ancrage",
+      "placeIds": ["champigneulles"],
+      "timelineIds": []
+    }
+  ]
+}

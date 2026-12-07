@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "provenance": "Scènes du parcours pilote (docs/EXPERIENCE_VISITEUR.md) réalisées avec les illustrations conceptuelles existantes (docs/illustrations/saint-barthelemy/). Les recadrages (crop) sont des cadrages de la même image, pas des déplacements réels. Images 1448×1086.",
+  "scenes": [
+    {
+      "id": "sb-vue-generale",
+      "visitId": "saint-barthelemy-1350",
+      "ordre": 0,
+      "titre": "Vue générale du vallon",
+      "image": "/media/sb-01-hameau.webp",
+      "alt": "Illustration conceptuelle d'un hameau médiéval dans le vallon boisé de Bellefontaine",
+      "legende": "Vue générale · illustration candidate. Le secteur du vallon est attesté ; l'implantation des bâtiments est hypothétique.",
+      "statut": "reconstitution-hypothétique",
+      "periode": "Vers 1350 · cadre de restitution",
+      "hotspots": [
+        {
+          "poiId": "poi-vallon",
+          "x": 47,
+          "y": 46
+        },
+        {
+          "poiId": "poi-disparition",
+          "x": 68,
+          "y": 59
+        }
+      ],
+      "sourceIds": [
+        "S01",
+        "R01"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 295,
+        "w": 1448,
+        "h": 680
+      }
+    },
+    {
+      "id": "sb-vue-aerienne",
+      "visitId": "saint-barthelemy-1350",
+      "ordre": 1,
+      "titre": "Le hameau vu du ciel",
+      "image": "/media/sb-02-vers-1350.webp",
+      "alt": "Vue aérienne conceptuelle du hameau et de son église dans la clairière",
+      "legende": "Vue aérienne · illustration candidate. L'église est attestée vers 1130 dans une édition ; sa forme et sa position ici sont conjecturales.",
+      "statut": "reconstitution-hypothétique",
+      "periode": "Vers 1350 · cadre de restitution",
+      "hotspots": [
+        {
+          "poiId": "poi-culte",
+          "x": 35,
+          "y": 42
+        },
+        {
+          "poiId": "poi-habitat",
+          "x": 71,
+          "y": 23
+        }
+      ],
+      "sourceIds": [
+        "R01",
+        "A02"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 295,
+        "w": 1448,
+        "h": 680
+      }
+    },
+    {
+      "id": "sb-chemin",
+      "visitId": "saint-barthelemy-1350",
+      "ordre": 2,
+      "titre": "Le chemin du hameau",
+      "image": "/media/sb-04-vue-immersive.webp",
+      "alt": "Chemin rural bordé de maisons à colombages, illustration hypothétique à hauteur humaine",
+      "legende": "À hauteur humaine · illustration candidate. Séquence illustrative ; orientations non validées.",
+      "statut": "reconstitution-hypothétique",
+      "periode": "Vers 1350 · cadre de restitution",
+      "hotspots": [
+        {
+          "poiId": "poi-eau",
+          "x": 24,
+          "y": 67
+        },
+        {
+          "poiId": "poi-fer",
+          "x": 71,
+          "y": 23
+        },
+        {
+          "poiId": "poi-habitat",
+          "x": 40,
+          "y": 45
+        }
+      ],
+      "sourceIds": [
+        "S05",
+        "S07"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 295,
+        "w": 1448,
+        "h": 680
+      }
+    },
+    {
+      "id": "sb-habitations",
+      "visitId": "saint-barthelemy-1350",
+      "ordre": 3,
+      "titre": "Les habitations",
+      "image": "/media/sb-04-vue-immersive.webp",
+      "crop": {
+        "x": 100,
+        "y": 320,
+        "w": 850,
+        "h": 600
+      },
+      "alt": "Cadrage de détail sur les habitations de la vue immersive (même illustration, pas un déplacement réel)",
+      "legende": "Détail recadré de la vue précédente · pas un déplacement réel. La continuité architecturale entre vues n'est pas démontrée.",
+      "statut": "reconstitution-hypothétique",
+      "periode": "Vers 1350 · cadre de restitution",
+      "hotspots": [
+        {
+          "poiId": "poi-habitat",
+          "x": 40,
+          "y": 45
+        },
+        {
+          "poiId": "poi-culte",
+          "x": 72,
+          "y": 63
+        }
+      ],
+      "sourceIds": [
+        "R01",
+        "S06"
+      ]
+    }
+  ]
+}

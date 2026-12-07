@@ -54,6 +54,6 @@ Distinguer **attesté**, **hypothèse plausible**, **inconnu**. Une image géné
 - [Corpus initial et sources](resources/README.md) · [Illustrations](docs/illustrations/README.md)
 - [Roadmap](docs/ROADMAP.md) · [Recette](docs/RECETTE.md) · [Exploitation](docs/OPERATIONS.md)
 
-**État : préparation et recherche.** Le corpus comprend déjà des illustrations conceptuelles et une dalle LiDAR de la Fourasse importées dans Git ; leur vérification de droits et la validation historique restent à faire. Aucune application opérationnelle ni visite validée. Site cible : https://chrono.techsentinel.fr (déploiement non vérifié).
+**État : préparation et recherche.** Le corpus comprend déjà des illustrations conceptuelles et une dalle LiDAR de la Fourasse importées dans Git ; leur vérification de droits et la validation historique restent à faire. Une première application (React/TypeScript/Vite, voir [docs/APPLICATION.md](docs/APPLICATION.md)) est développée sur la branche `feat/app-react-v1` : accueil, atlas cartographique, chronologie, fiches, visite illustrée de Saint-Barthélemy, comparateur documentaire, galerie, archives et recherche. Aucune visite validée scientifiquement ; le moteur cartographique MapLibre (branche dédiée) s'y intégrera via `src/features/map`. Site cible : https://chrono.techsentinel.fr (déploiement non vérifié).
 
 <p align="center"><em>Explorez les lieux. Traversez les siècles.</em></p>

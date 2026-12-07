@@ -1,0 +1,29 @@
+{
+  "name": "chronosentinel-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "ChronoSentinel — musée numérique de Champigneulles à travers les siècles",
+  "scripts": {
+    "sync-data": "node scripts/sync-data.mjs",
+    "validate": "node scripts/sync-data.mjs && node scripts/validate-data.mjs",
+    "dev": "node scripts/sync-data.mjs && vite",
+    "build": "node scripts/sync-data.mjs && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run validate && vitest run"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.4",
+    "vitest": "^3.2.4"
+  }
+}

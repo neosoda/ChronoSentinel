@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "provenance": "Recomposé depuis docs/histoire/CHAMPIGNEULLES.md, docs/histoire/donnees/chronologie.json, docs/histoire/donnees/affirmations.json et docs/histoire/ACTES_MEDIEVAUX.md. La date de 1156 est un faux de 1580 (niveau X) : présentée comme document falsifié, jamais comme événement.",
+  "stories": [
+    {
+      "id": "st-940",
+      "dateLabel": "Vers 940",
+      "titre": "Une donation attribuée au comte Albolfe",
+      "type": "tradition",
+      "confidence": "C",
+      "placeId": "champigneulles",
+      "texte": "Une donation vers 940 est attribuée au comte Albolfe dans une copie tardive (AD54, série H, H203). L'original et la chaîne diplomatique n'ont pas été examinés : tradition à vérifier.",
+      "claimIds": ["CH-01"],
+      "sourceIds": ["A02"]
+    },
+    {
+      "id": "st-1130",
+      "dateLabel": "Octobre 1130 (9 octobre selon la formule romaine)",
+      "titre": "Saint-Epvre et l'église Saint-Barthélemy consacrées",
+      "type": "evenement",
+      "confidence": "A",
+      "placeId": "saint-barthelemy",
+      "texte": "Henri de Lorraine confirme Saint-Epvre à Champigneulles (Campaniolis) et une église Saint-Barthélemy dans la forêt de Haye, qu'il déclare avoir consacrée et exonérée de certaines charges (TELMA 118146 ; Calmet 1728, t. II, col. 291–292). L'acte atteste le lieu de culte et l'organisation ecclésiastique (dînes, offrandes, service alterné de Pixérécourt) — pas un village structuré, ni l'état des bâtiments en 1350. Original non examiné.",
+      "claimIds": ["CH-02", "SB-02", "CH-05"],
+      "sourceIds": ["R01"]
+    },
+    {
+      "id": "st-1156-faux",
+      "dateLabel": "1156 (date fictive) — faux fabriqué en 1580",
+      "titre": "Le faux de Mathieu Ier : une donation qui n'a pas eu lieu",
+      "type": "faux",
+      "confidence": "X",
+      "placeId": "champigneulles",
+      "texte": "Un acte attribué à Mathieu Ier, daté du 21 mars (ou 21 mai) 1156, aurait donné les dîmes de Champigneulles et Frouard. L'édition critique de Bautier (1987) établit qu'il s'agit d'un faux de François de Rosières fabriqué en 1580, mentionnant Champegneulle et Froardo. Ce document n'est pas une preuve de 1156 : ni l'événement ni la graphie médiévale ne sont attestés par lui. La « première mention au XIVe siècle » est réfutée par l'acte de 1130.",
+      "claimIds": ["CH-03", "CH-04", "CH-07"],
+      "sourceIds": ["R02", "R09"]
+    },
+    {
+      "id": "st-xiiixiv",
+      "dateLabel": "XIIIe–XIVe siècles",
+      "titre": "L'atelier de réduction du fer de Noirval-Bonnefontaine",
+      "type": "evenement",
+      "confidence": "A",
+      "placeId": "noirval-bonnefontaine",
+      "texte": "Un atelier de réduction du fer fonctionne dans le vallon aux XIIIe–XIVe siècles (fouille 2013 ; rapport Inrap 2015, 353 p., non obtenu). L'étude dendro-anthracologique porte sur près de mille charbons, presque exclusivement du hêtre, dans plus de vingt contextes. L'appartenance à l'abbaye Saint-Arnould de Metz reste hypothétique ; l'activité exacte en 1350 n'est pas vérifiée.",
+      "claimIds": ["SB-03", "SB-09", "SB-10", "SB-11"],
+      "sourceIds": ["S07", "R04", "R11", "R12"]
+    },
+    {
+      "id": "st-1320",
+      "dateLabel": "1320",
+      "titre": "Droit au bois mort en forêt de Haye",
+      "type": "evenement",
+      "confidence": "A",
+      "placeId": "champigneulles",
+      "texte": "Un acte de Ferry IV (AD54 G1029, TELMA Transcript 145859) réautorise les hommes de Champigneulles relevant de Saint-Arnoul à prendre du bois mort en forêt de Haye. Ce texte ne prouve pas l'approvisionnement de l'atelier de Noirval.",
+      "claimIds": ["CH-06"],
+      "sourceIds": ["R13"]
+    },
+    {
+      "id": "st-1526-1594",
+      "dateLabel": "1526–1594",
+      "titre": "Les noms du val dans les archives (Lepage, 1862)",
+      "type": "document",
+      "confidence": "A",
+      "placeId": "saint-barthelemy",
+      "texte": "Lepage (1862) relève les formes Vaulx de Saint-Bertremeu (1526, B7615), Étang et ruisseau Saint-Bertheleme (1560, B7622), Val Saint-Barthelemy (1590, B7646) et Saint-Bartholomey (1594, B7651). Les pièces originales restent à contrôler.",
+      "claimIds": [],
+      "sourceIds": ["R03", "A04"]
+    },
+    {
+      "id": "st-1626",
+      "dateLabel": "1626",
+      "titre": "Un étang à truites signalé",
+      "type": "document",
+      "confidence": "C",
+      "placeId": "saint-barthelemy",
+      "texte": "Lepage signale en 1626 un étang à truites ; la pièce originale reste à contrôler. Le plan de gestion de Bellefontaine indique par ailleurs trois autres étangs aménagés au XVIe siècle.",
+      "claimIds": ["SB-08"],
+      "sourceIds": ["R03", "S05"]
+    },
+    {
+      "id": "st-1741",
+      "dateLabel": "1741",
+      "titre": "H204 décrit les vestiges de la chapelle",
+      "type": "document",
+      "confidence": "A",
+      "placeId": "saint-barthelemy",
+      "texte": "L'inventaire AD54 (série H) décrit H204 comme un plan topographique des héritages du Val Saint-Barthélemy indiquant les vestiges des fondations de la chapelle. Le plan n'a pas été visualisé : aucune position de bâtiment n'est validée. H203 contient une confirmation indiquée « 1430 », en contradiction avec 1130, à résoudre sur pièce.",
+      "claimIds": ["SB-04"],
+      "sourceIds": ["A02"]
+    },
+    {
+      "id": "st-xvii",
+      "dateLabel": "XVIIe siècle",
+      "titre": "La disparition du hameau",
+      "type": "recit",
+      "confidence": "C",
+      "placeId": "saint-barthelemy",
+      "texte": "Selon la synthèse municipale, la disparition de Saint-Barthélemy est liée aux guerres du XVIIe siècle. Dates précises, épidémies, ermitage et survivance religieuse restent à documenter.",
+      "claimIds": [],
+      "sourceIds": ["S01"]
+    },
+    {
+      "id": "st-1766",
+      "dateLabel": "1766",
+      "titre": "La Lorraine rattachée à la France",
+      "type": "evenement",
+      "confidence": "A",
+      "placeId": "champigneulles",
+      "texte": "Rattachement de la Lorraine à la France. Selon la mairie, Voltaire aurait envisagé l'achat du château de Bas en 1758 ; les plans restent à obtenir.",
+      "claimIds": [],
+      "sourceIds": ["S01"]
+    },
+    {
+      "id": "st-1897",
+      "dateLabel": "1897",
+      "titre": "Fondation de la brasserie",
+      "type": "evenement",
+      "confidence": "A",
+      "placeId": "champigneulles",
+      "texte": "La brasserie de Champigneulles est fondée en 1897, témoin de l'industrialisation de la commune au XIXe siècle (canal, chemin de fer, forêt).",
+      "claimIds": [],
+      "sourceIds": ["S01"]
+    },
+    {
+      "id": "st-1944",
+      "dateLabel": "15 septembre 1944",
+      "titre": "La libération de Champigneulles",
+      "type": "recit",
+      "confidence": "C",
+      "placeId": "champigneulles",
+      "texte": "Libération de Champigneulles le 15 septembre 1944 selon la mairie (S01) ; archives et photographies datées à rassembler.",
+      "claimIds": [],
+      "sourceIds": ["S01"]
+    }
+  ]
+}

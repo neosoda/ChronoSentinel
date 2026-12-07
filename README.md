@@ -49,6 +49,7 @@ Distinguer **attesté**, **hypothèse plausible**, **inconnu**. Une image géné
 - [Direction artistique](docs/DIRECTION_ARTISTIQUE.md) · [Bible de Saint-Barthélemy](docs/illustrations/BIBLE_SAINT_BARTHELEMY.md)
 - [Architecture](docs/ARCHITECTURE.md) · [Cartographie](docs/CARTOGRAPHIE.md)
 - [Dossier Saint-Barthélemy](docs/histoire/SAINT_BARTHELEMY.md) · [Registre des preuves](docs/histoire/SOURCES.md)
+- [Outils de recherche historique, IA et API](docs/histoire/OUTILS_RECHERCHE.md)
 - [Corpus initial et sources](resources/README.md) · [Illustrations](docs/illustrations/README.md)
 - [Roadmap](docs/ROADMAP.md) · [Recette](docs/RECETTE.md) · [Exploitation](docs/OPERATIONS.md)
 

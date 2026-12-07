@@ -31,3 +31,22 @@ Champigneulles devient le titre principal de l'accueil ; Saint-Barthélemy est u
 
 ## Checkpoint recherche historique — 2026-12-07
 [Première passe](histoire/RECHERCHE_2026-12-07.md) et [seconde passe](histoire/RECHERCHE_CIBLEE_2026-12-07.md) intégrées. CS-003 ouvert : priorité H203/H204, G1029, Bautier, Boura 1986 (21 p.), Dohr-Leroy 2015 (353 p.), Lepage, cartulaires et études environnementales. CS-002 ouvert (MNT Bellefontaine absent). CS-004/005 : intégrer le faux de 1156, l'hydrologie, les céramiques et les contraintes de réduction du fer ; revue humaine. CS-014/012 restent prioritaires dès V1. Recherche non close, aucune validation de visite.
+
+## Socle cartographique V1 — 2026-12-07
+
+| ID | Version | Travail | Critère de sortie | État |
+|---|---|---|---|---|
+| CS-016 | V1 | Atlas MapLibre de toute la commune : limite officielle, masque, 3 fonds vérifiés, repli | carte utilisable hors ligne, tests e2e | **livré** |
+| CS-017 | V1 | ChronoMap : cartes anciennes (Cassini, état-major, 1950, orthophotos 1950–2022), relief LiDAR, cadastre, OHM, opacité, comparaison rideau/fondu, catalogue `/cartes` | couches testées sur Champigneulles, métadonnées visibles | **livré** |
+| CS-018 | V1 | Frise 11 périodes, année, plage, « Aujourd'hui », suggestions de cartes par époque | e2e desktop/mobile | **livré** |
+| CS-019 | V1 | Fiches historiques : variantes, dates, sources, certitude, précision, ancrage actuel, photos datées, liens externes | e2e | **livré** |
+| CS-020 | V1 | Administration privée : édition, dessin, statuts, validation, historique, médias, import/export JSON/GeoJSON | tests sécurité + e2e | **livré** |
+| CS-021 | V1 | Docker non root, healthcheck, guide Coolify | image construite et lancée localement | **livré** (déploiement non autorisé à ce stade) |
+| CS-022 | V1.1 | Contrôle visuel des tuiles réelles dans un navigateur connecté (le conteneur de test bloque les services externes) | captures avec tuiles IGN | ouvert |
+| CS-023 | V1.1 | Contrôler visuellement le filtre de dates OpenHistoricalMap (propriétés vérifiées) et la licence Cassini BnF | contrôle documenté | ouvert |
+| CS-024 | V1.1 | Saisie guidée (formulaires) des dates, variantes et comparaisons sans passer par le JSON avancé | ergonomie admin | ouvert |
+| CS-025 | V2 | Géoréférencer H 204 et le cadastre napoléonien (Allmaps/IIIF ou QGIS) puis les intégrer comme couches | résidus mesurés, points d'appui documentés | ouvert (originaux à obtenir) |
+| CS-026 | V2 | MNT LiDAR HD Bellefontaine (cf. CS-002) et profils | dalles acquises | ouvert |
+| CS-027 | V2 | Photos contemporaines propres (points de vue des comparaisons), Mapillary/Panoramax | photos datées, droits | ouvert |
+| CS-028 | V2 | Comptes multiples / rôles de relecture, sauvegarde automatique du volume | besoin confirmé | différé |
+| CS-029 | V5 | Placement 3D des reconstitutions (GLB) à partir des métadonnées déjà prévues | décision explicite | non engagé |

@@ -17,3 +17,38 @@ Carte MapLibre : fournisseur et usage légal validés, attribution visible, scè
 
 ## Checkpoint recherche 2026-12-07
 MNT Fourasse : plage globale 212,43–360,92 m selon rapport, non remesurée ici. H204 (1741) décrit les vestiges de fondations de la chapelle selon inventaire, scan manquant. Obtenir H204 et MNT Bellefontaine avant toute géométrie historique. [GeoJSON historique](histoire/donnees/sites.geojson) à géométries nulles volontairement ; repères modernes distincts. Aucune localisation fine nouvelle pour Pestiférés ou Noirval, rempart Fourasse conjectural. Comparaisons présent/passé seulement avec correspondance prouvée.
+
+## Socle cartographique V1 — 2026-12-07
+
+Implémenté dans l'atlas (voir [ARCHITECTURE.md](ARCHITECTURE.md)). Toutes les couches ci-dessous ont été testées par une requête de tuile sur Champigneulles le 2026-12-07 ; le catalogue machine est [`scripts/layers.ts`](../scripts/layers.ts), visible publiquement sur `/cartes` (ChronoMap) avec crédits, licences, dates et précision.
+
+### Limite communale
+IGN ADMIN EXPRESS COG (Licence Ouverte 2.0), INSEE 54115, MultiPolygon simplifié à 740 sommets (arrondi 1e-5°, ≈1 m) : [`data/geo/commune-54115.geojson`](../data/geo/commune-54115.geojson). Emprise 6.07361, 48.692567 – 6.1799, 48.747201. Le territoire voisin est assombri.
+
+### Catalogue vérifié
+
+| Id | Couche | Service | Années | Zooms |
+|---|---|---|---|---|
+| plan-ign | Plan IGN v2 | Géoplateforme WMTS | actuel | 0–19 |
+| ortho-ign | BD ORTHO | Géoplateforme WMTS | actuel | 0–19 |
+| osm | OpenStreetMap (secours) | tile.openstreetmap.org | actuel | 0–19 |
+| cassini-bnf / cassini-an | Carte de Cassini (BnF, Archives nationales) | Géoplateforme | 1756–1815 | 6–14 |
+| etat-major-40 | Minutes de l'état-major 1:40 000 | Géoplateforme | 1820–1866 | 6–15 |
+| scan50-1950 | Carte 1:50 000 type 1950 | Géoplateforme | 1950–1980 | 3–15 |
+| ortho-1950-1965 | Orthophotos historiques | Géoplateforme | 1950–1965 | 0–18 |
+| ortho-1965-1980 | Orthophotos historiques | Géoplateforme | 1965–1980 | 3–18 |
+| ortho-2009 … ortho-2022 | Orthophotos millésimées (2009, 2012, 2015, 2018, 2022) | Géoplateforme | année | 0–19 |
+| ohm | OpenHistoricalMap (CC0), filtré par année | vtiles.openhistoricalmap.org | variable | 0–14 |
+| lidar-hd-ombrage | Ombrage MNT LiDAR HD | Géoplateforme | 2021– | 0–18 |
+| estompage, courbes, pentes | Relief IGN | Géoplateforme | actuel | 6–18 |
+| terrain-3d | Terrarium (relief 3D d'ambiance) | AWS Open Data | actuel | 0–15 |
+| cadastre-parcellaire | Parcellaire Express | Géoplateforme | actuel | 0–19 |
+| lieux-dits | Lieux-dits cadastraux (44) | cadastre.data.gouv.fr (GeoJSON) | actuel | — |
+
+Couvertures absentes au test sur Champigneulles (non intégrées) : orthophotos 1980–1995, 2000, 2006, 2021, 2024 ; mission EDUGEO Metz-Nancy 1982 ; PLANIGN.LIDAR.TERRAIN.
+
+### Géométries des lieux
+Aucune géométrie n'est dessinée à la main ni inventée. Sources : objets OpenStreetMap (ODbL) pour les bâtiments et itinéraires actuels ; lieux-dits cadastraux (Etalab) pour les zones publiques des sites sensibles (Pestiférés/Talintes, Sarrazin, Fond du Noir Val) ; zones d'habitation BD TOPO ; coordonnée de la notice Mérimée PA00106007 pour la Fourasse (précision approximative) ; zone de travail du vallon (enveloppe d'un tampon de 150 m autour du ruisseau, explicitement non localisante pour Saint-Barthélemy). Le tracé conjectural du rempart de la Fourasse est conservé mais masqué et non publié. La dalle LiDAR de la Fourasse n'est utilisée pour aucun autre lieu.
+
+### Points ouverts
+MNT LiDAR HD de Bellefontaine non acquis ; plan H 204 non vu ; cadastre napoléonien (7 feuilles repérées) non géoréférencé ; dates exactes des missions aériennes et de la feuille Cassini de Nancy à relever ; conditions de réutilisation Cassini BnF à confirmer ; propriétés de date OpenHistoricalMap `start_decdate`/`end_decdate` présentes dans les tuiles (vérifié le 2026-12-07, couches transport_lines, water_lines, water_areas) ; rendu filtré à contrôler visuellement.

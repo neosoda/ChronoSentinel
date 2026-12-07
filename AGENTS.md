@@ -29,3 +29,12 @@ Lire docs/CAHIER_DES_CHARGES.md, docs/EXPERIENCE_VISITEUR.md, docs/DIRECTION_ART
 
 ## Référentiel historique actif
 Lire [seconde passe ciblée](docs/histoire/RECHERCHE_CIBLEE_2026-12-07.md), [première passe](docs/histoire/RECHERCHE_2026-12-07.md) et les dossiers actifs. Utiliser les identifiants et niveaux A–X, préserver contradictions ; 1130 attesté dans édition, 1156 faux de 1580 selon Bautier (ne pas utiliser comme preuve), H204 non visualisé, MNT Bellefontaine absent, rempart Fourasse non daté précisément, cinq étangs en 1350 non prouvés. Ne pas présenter de localisation archéologique fine non validée. Corpus initial `docs/recherche/` historique. Recherche ouverte.
+
+## Application (socle cartographique V1)
+Code : `shared/` (schéma Zod et logique), `server/` (Fastify), `src/` (React, MapLibre), `data/` (géométries vérifiées, corpus), `scripts/`, `tests/`. Lire [ARCHITECTURE.md](docs/ARCHITECTURE.md), [MODELE_DONNEES.md](docs/MODELE_DONNEES.md), [DECISIONS.md](docs/DECISIONS.md).
+- Commandes : `npm ci`, `npm run seed`, `npm run validate:data`, `npm run typecheck`, `npm run lint`, `npm test`, `npm run build`, `npm run test:e2e`, `npm run dev`.
+- Toute donnée éditoriale passe par `data/seed/curation.json` (puis `npm run seed`) ou par l'administration ; jamais de coordonnée, date, photo ni référence inventée. Géométries uniquement depuis une source citée (OSM, cadastre, BD TOPO, notice officielle) ou dessinées dans l'admin avec méthode et sources.
+- Le public ne reçoit que `toPublicCorpus` : ne jamais exposer `privateNotes`, notes de recherche, brouillons ou géométries masquées. Toute nouvelle référence entre entités doit être filtrée et testée.
+- Publication uniquement depuis « Validé » ; restitutions et médias IA restent « À vérifier » jusqu'à revue humaine.
+- Nouvelle couche cartographique : tester une tuile sur Champigneulles, renseigner crédit, licence, dates, précision, couverture et vérification dans `scripts/layers.ts`, ajouter l'origine à la CSP (`server/app.ts`). Pas de téléchargement massif, pas de données Google.
+- Captures Playwright dans `docs/captures/v1/` ; les tests externes sont hors ligne dans le conteneur de développement.

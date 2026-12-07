@@ -1,3 +1,5 @@
 # Exploitation cible
 Conteneur Docker multi-stage (Node build, serveur statique non-root), dépendances/images épinglées à la réalisation, healthcheck HTTP, compression et cache assets hachés, HTML sans cache long. Coolify et domaine chrono.techsentinel.fr seulement après autorisation. TLS, CSP et headers validés, origines cartographiques limitées. Pas de base, GPU serveur, API IA au runtime, secrets frontend ni accès LAN.
 CI locale d'abord ; runner self-hosted uniquement si configuré et autorisé. Pas de workflow Actions ajouté à ce stade. Sauvegarder corpus original, références, prompts, versions des illustrations, bibles, métadonnées et manifests. Git LFS/stockage d'objets autorisé pour gros fichiers avec checksum et récupération ; dérivés Web optimisés. Rollback par image identifiée au SHA, vérifier healthcheck et navigation après déploiement. Aucun déploiement effectué.
+
+Mise à jour 2026-12-07 : l'application comporte désormais un serveur Node (Fastify) non root, voir [DEPLOIEMENT.md](DEPLOIEMENT.md) et [ADMINISTRATION.md](ADMINISTRATION.md). Données persistantes dans le volume `/data` à sauvegarder.

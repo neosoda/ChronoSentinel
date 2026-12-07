@@ -1,0 +1,14 @@
+node_modules
+dist
+var
+docs
+prototype
+resources
+assets
+test-results
+playwright-report
+tests
+.git
+.env
+.env.*
+*.log

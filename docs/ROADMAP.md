@@ -45,7 +45,7 @@ Champigneulles devient le titre principal de l'accueil ; Saint-Barthélemy est u
 | CS-022 | V1.1 | Contrôle visuel des tuiles réelles dans un navigateur connecté (le conteneur de test bloque les services externes) | captures avec tuiles IGN | ouvert |
 | CS-023 | V1.1 | Contrôler visuellement le filtre de dates OpenHistoricalMap (propriétés vérifiées) et la licence Cassini BnF | contrôle documenté | ouvert |
 | CS-024 | V1.1 | Saisie guidée (formulaires) des dates, variantes et comparaisons sans passer par le JSON avancé | ergonomie admin | ouvert |
-| CS-025 | V2 | Géoréférencer H 204 et le cadastre napoléonien (Allmaps/IIIF ou QGIS) puis les intégrer comme couches | résidus mesurés, points d'appui documentés | ouvert (originaux à obtenir) |
+| CS-025 | V2 | Géoréférencer le cadastre napoléonien (10 numérisations AD54 2 Num 162 dans le dépôt) puis H 204, et les intégrer comme couches (tuiles générées localement) | résidus mesurés, points d'appui documentés, droits AD54 vérifiés | ouvert, prioritaire (scans disponibles) |
 | CS-026 | V2 | MNT LiDAR HD Bellefontaine (cf. CS-002) et profils | dalles acquises | ouvert |
 | CS-027 | V2 | Photos contemporaines propres (points de vue des comparaisons), Mapillary/Panoramax | photos datées, droits | ouvert |
 | CS-028 | V2 | Comptes multiples / rôles de relecture, sauvegarde automatique du volume | besoin confirmé | différé |

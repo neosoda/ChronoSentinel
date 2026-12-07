@@ -10,7 +10,7 @@ services:
       COOKIE_SECURE: ${COOKIE_SECURE:-true}
       TRUST_PROXY: ${TRUST_PROXY:-1}
     ports:
-      - "${PORT:-8080}:8080"
+      - "${PORT:-8080}:80"
     volumes:
       - chronosentinel-data:/data
 volumes:

@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-07T19:14:33.874Z",
+ "generatedAt": "2026-12-07T19:17:07.496Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -10250,7 +10250,7 @@
    "date": null,
    "url": "https://france-cadastre.fr/cadastre-ancien/54/champigneulles/",
    "holder": "Archives départementales de Meurthe-et-Moselle",
-   "reference": "7 feuilles (TA, A–F)",
+   "reference": "7 feuilles (TA, A–F) selon France Cadastre ; 10 numérisations AD54 cotées FRAD054 2 Num 162/01 à 10 importées dans le dépôt (docs/cartographie/cadastre-napoleonien), non géoréférencées",
    "availability": "en_ligne",
    "rights": "Documents publics (à confirmer)",
    "placeIds": [

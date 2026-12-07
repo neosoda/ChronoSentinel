@@ -1,5 +1,8 @@
 # syntax=docker/dockerfile:1
 # ChronoSentinel — image de production (Fastify + client Vite), utilisateur non root.
+# Port 80 (compatible avec l’application Coolify existante) : Docker autorise les ports < 1024
+# aux utilisateurs non root (net.ipv4.ip_unprivileged_port_start=0 par défaut).
+
 FROM node:22-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
@@ -18,7 +21,7 @@ COPY package.json package-lock.json ./
 RUN --mount=type=secret,id=ca,required=false NODE_EXTRA_CA_CERTS=/run/secrets/ca npm ci --omit=dev --no-audit --no-fund && npm cache clean --force
 
 FROM node:22-alpine
-ENV NODE_ENV=production PORT=8080 HOST=0.0.0.0 DATA_DIR=/data SEED_FILE=/app/data/seed/corpus.json WEB_DIR=/app/dist/web
+ENV NODE_ENV=production PORT=80 HOST=0.0.0.0 DATA_DIR=/data SEED_FILE=/app/data/seed/corpus.json WEB_DIR=/app/dist/web
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY --from=build /app/dist ./dist
@@ -27,7 +30,7 @@ COPY package.json ./
 RUN mkdir -p /data && chown node:node /data
 USER node
 VOLUME ["/data"]
-EXPOSE 8080
+EXPOSE 80
 HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
   CMD wget -qO- "http://127.0.0.1:${PORT}/api/health" >/dev/null || exit 1
 CMD ["node", "dist/server/index.mjs"]

@@ -32,7 +32,7 @@ const EXTERNAL = [
   {
     title: 'Archives départementales de Meurthe-et-Moselle',
     href: 'https://archives.meurthe-et-moselle.fr/',
-    note: 'Plan de 1741 (H 204, non encore vu), comptes des séries B, cadastre napoléonien (7 feuilles : tableau d’assemblage et sections A à F, dates à établir).',
+    note: 'Plan de 1741 (H 204, non encore vu), comptes des séries B, cadastre napoléonien (numérisations 2 Num 162 importées dans le dépôt, à géoréférencer ; dates à établir).',
     status: 'Originaux à consulter',
   },
 ];

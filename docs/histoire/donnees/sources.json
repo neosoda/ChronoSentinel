@@ -1,18 +1,19 @@
 {
-  "version": 1,
-  "provenance": "Recomposition du rapport deep-research-report.md transmis le 07/12/2026 ; identifiants locaux, pas une copie du ZIP de 16 fichiers mentionné dans le rapport.",
+  "version": 2,
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables.",
   "sources": [
     {
       "id": "R01",
-      "title": "Chartae Galliae / TELMA, acte d'Henri de Lorraine, vers 1130",
-      "url": "https://telma-chartes.irht.cnrs.fr/",
-      "access": "Édition diplomatique consultée selon le rapport ; permalien de la notice à retrouver ; original non consulté."
+      "title": "TELMA 118146, acte pour Lay-Saint-Christophe, octobre 1130 ; Calmet 1728, t. II, col. 291–292",
+      "url": "https://telma.irht.cnrs.fr/chartes/118146",
+      "access": "Transcription consultée selon le rapport ciblé ; non suspecté. Intitulé Hugues, texte Henri ; original non examiné. 9 octobre selon formule romaine, TELMA ca 1130/10."
     },
     {
       "id": "R02",
       "title": "Chartae Galliae / TELMA, Mathieu Ier pour Bouxières-aux-Dames, 21 mars 1156, notice 118203",
       "url": "https://telma-chartes.irht.cnrs.fr/en/118203",
-      "access": "Édition Calmet 1728, t. 2, col. 349 ; notice et transcription retrouvées le 07/12/2026."
+      "access": "Calmet 1728, t. II, col. 349 ; notice ancienne non suspectée, contredite par R09 (édition critique Bautier). Ne pas utiliser comme preuve de 1156.",
+      "status": "superseded_for_authenticity"
     },
     {
       "id": "A02",
@@ -34,15 +35,15 @@
     },
     {
       "id": "S07",
-      "title": "Marc Leroy et Paul Merluzzo, Ateliers de production du fer et savoir-faire techniques en Lorraine (13e–15e siècle), 2026, chapitre 3",
+      "title": "Leroy et Merluzzo, Ateliers de production du fer et savoir-faire techniques en Lorraine (13e–15e siècle), chapitre 3 (date éditoriale divergente 2026/2027)",
       "url": "https://editions.univ-lorraine.fr/edul/catalog/book/b9782384512263",
-      "access": "Sommaire et notice retrouvés le 07/12 ; chapitre consacré à Noirval-Bonnefontaine ; licence CC BY-NC-ND 4.0 indiquée pour l'ouvrage."
+      "access": "Sommaire et notice consultés selon rapport ; annonce 03/12/2026, fiche et citation recommandée 2027. Chapitre intégral non obtenu."
     },
     {
       "id": "R04",
-      "title": "Publication associée à la fouille 2013 de Noirval-Bonnefontaine, étude anthracologique",
-      "url": null,
-      "access": "Contenu résumé dans le rapport ; titre, auteurs et lien exacts à récupérer avant citation autonome."
+      "title": "Rémy Jeannot, Marc Leroy, Olivier Girardclos, Using dendro-anthracology to understand the links between iron production and forestry economy: the case of the Champigneulles medieval smelting site (54), communication Besançon, octobre 2025, HAL hal-05532640v1",
+      "url": "https://productionfer.sciencesconf.org/data/pages/book_productionfer_fr.pdf#page=66",
+      "access": "Résumé consulté selon rapport ; étude complète non obtenue. HAL : https://cv.hal.science/remy-jeannot"
     },
     {
       "id": "S05",
@@ -66,7 +67,7 @@
       "id": "R06",
       "title": "Les Pestiférés (lotissement de la Talinthe), catalogue Céramique Lorraine, site 25, APRAB",
       "url": "https://aprab.org/supplements/CeramiqueLorraine/catalogue/07-CHAMPIGNEULLES%20-%2025/07-CHAMPIGNEULLES%20-%2025.pdf",
-      "access": "Notice retrouvée le 07/12 ; fouille F. Boura, 1986 ; mobilier étudié par Ph. Mervelet et V. Blouet."
+      "access": "Notice APRAB, site 25, consultée selon rapport ciblé ; surfaces, ensemble E1, chiffres céramiques et divergence 214/217 documentés."
     },
     {
       "id": "R07",
@@ -109,6 +110,54 @@
       "title": "Mairie de Champigneulles, histoire",
       "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/histoire",
       "access": "Synthèse institutionnelle locale ; ne remplace pas les sources primaires."
+    },
+    {
+      "id": "R09",
+      "title": "Robert-Henri Bautier, Les origines de l'abbaye de Bouxières-aux-Dames au diocèse de Toul, 1987, n° 51, p. 143–144 ; TELMA 121147",
+      "url": "https://telma-chartes.irht.cnrs.fr/chartae-galliae.php/121147",
+      "access": "Édition critique : faux de François de Rosières, 1580 ; date fictive 21 mai 1156. Apparat imprimé à obtenir."
+    },
+    {
+      "id": "R10",
+      "title": "F. Boura et al., L'habitat protohistorique de Champigneulles, lotissement de la « Talinthe » : fouille de sauvetage d'urgence, Metz, 1986, 21 p.",
+      "url": null,
+      "access": "Référence identifiée ; rapport et planches non obtenus."
+    },
+    {
+      "id": "R11",
+      "title": "M. Dohr, M. Leroy et al., Un établissement sidérurgique médiéval : une forge de l'abbaye Saint-Arnould de Metz ?, Champigneulles Bonnefontaine, rapport de fouilles, Inrap, Metz, 2015, 353 p.",
+      "url": "https://live.unistra.fr/live/annuaire/gebhardt-anne/",
+      "access": "Référence institutionnelle ; rapport intégral non obtenu. Fouille 2013."
+    },
+    {
+      "id": "R12",
+      "title": "J. Wiethold, étude carpologique, dans Dohr-Leroy 2015, p. 204–224 ; bibliographie p. 234–242",
+      "url": "https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/799/1320/92403#page=33",
+      "access": "Référence bibliographique ; étude complète non obtenue."
+    },
+    {
+      "id": "R13",
+      "title": "TELMA Transscript 145859, acte de Ferry IV, 1320, AD54 G1029",
+      "url": "https://telma-chartes.irht.cnrs.fr/transscript.php/145859",
+      "access": "Notice signalée dans le rapport ciblé ; original non examiné ici."
+    },
+    {
+      "id": "R14",
+      "title": "CartulR, cartulaire de Bouxières-aux-Dames, BM Nancy MS 0595 (0662)",
+      "url": "https://telma-repertoires.irht.cnrs.fr/cartulr.php/7692",
+      "access": "Notice de manuscrit ; original non consulté."
+    },
+    {
+      "id": "R15",
+      "title": "CartulR, cartulaire de Saint-Arnould de Metz, BM Épinal fonds principal ms 58",
+      "url": "https://telma-repertoires.irht.cnrs.fr/8683",
+      "access": "Notice de manuscrit ; original non consulté."
+    },
+    {
+      "id": "R16",
+      "title": "Typo-chronologie de la céramique du Bronze final en Lorraine : premiers éléments de synthèse",
+      "url": "https://www.academia.edu/122911556/Typo_chronologie_de_la_c%C3%A9ramique_du_Bronze_final_en_Lorraine_premiers_%C3%A9l%C3%A9ments_de_synth%C3%A8se",
+      "access": "Comparaisons typologiques ; référence à compléter."
     }
   ]
 }

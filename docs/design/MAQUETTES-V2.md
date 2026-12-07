@@ -2,6 +2,9 @@
 
 **Statut : proposition pour validation humaine.** Aucun déploiement, développement définitif, ni validation scientifique. Ce lot ne remplace pas les références artistiques déjà approuvées (README.md). Il utilise les ressources du dépôt qui sont effectivement disponibles.
 
+## Évolution demandée le 2026-12-07
+Le comparateur passé/présent devient prioritaire dès V1. Pour la prochaine itération, intégrer carte aérienne et repères modernes, photo contemporaine réelle datée, bascule Aujourd'hui/époque et curseur uniquement si appariement vérifié. Sinon côte à côte ou état documentaire. Ces exigences ne signifient pas que les maquettes ou le prototype existants ont été modifiés. Voir [PRESENT_PASSE.md](../PRESENT_PASSE.md).
+
 ## Ouvrir le prototype
 
 - Version modifiable : `prototype-v2/index.html`, `style.css`, `app.js`, à ouvrir dans un navigateur depuis le clone. Les chemins relatifs réutilisent les illustrations et le relief existants. Si le navigateur interdit les ressources locales, servir la racine du dépôt (`python -m http.server 8000`) puis ouvrir `http://localhost:8000/docs/design/prototype-v2/index.html`.

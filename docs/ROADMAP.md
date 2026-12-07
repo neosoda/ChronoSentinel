@@ -13,10 +13,15 @@
 | CS-009 | V1/V2 | Déploiement autorisé | healthcheck, rollback, domaine vérifiés | ouvert |
 | CS-010 | Après MVP | Autres lieux de Champigneulles | bible, dossier et recette par lieu | en attente |
 | CS-011 | V3 | Panorama 360° et audio | prototype continu, mobile, transcription, budget acceptable | différé |
-| CS-012 | V4 | Passé/présent et évolution | vues appariables, dates/limites visibles | différé |
+| CS-012 | V1 | Comparateur passé/présent | photo réelle et restitution appariées si possible ; dates, repères et limites visibles ; alternative côte à côte | ouvert, prioritaire |
+| CS-014 | V1 | Corpus contemporain et points de vue | fonds aériens, repères modernes, photos datées, droits et poses documentés ou inconnus ; commencer par Bellefontaine | ouvert, prioritaire |
+| CS-015 | V4 | Évolution multi-époques enrichie | états documentés comparables, sans chronologie inventée | différé |
 | CS-013 | V5 | Exploration 3D facultative | prototype photoréaliste, coût et faisabilité validés, décision explicite | non engagé |
 
 CS-002 à 004 peuvent avancer en parallèle avec maquettes UX. Les prototypes conjecturaux ne sont pas des restitutions géoréférencées. V1 et V2 constituent un produit complet sans V3–V5. Pas de 3D ni production massive avant validation de la première collection. À chaque checkpoint : commit, preuves, captures, décisions et prochain ticket. Trois tentatives par blocage, isoler puis avancer ; arrêt lorsque critères démontrés ou blocage externe documenté. Aucun résultat applicatif n'est revendiqué à cette phase.
+
+## Décision produit — 2026-12-07
+Le présent devient le point d'entrée de chaque lieu. CS-014 précède la production des vues de CS-005 ; CS-012 rejoint le MVP V1 et conditionne sa recette. Adapter les maquettes existantes sans les présenter comme déjà modifiées. Premier pilote : Bellefontaine aujourd'hui, puis Saint-Barthélemy vers 1350 avec statut hypothétique explicite. Voir [PRESENT_PASSE.md](PRESENT_PASSE.md).
 
 ## Checkpoint design 2026-12-06
 Direction des trois maquettes approuvée. Un prototype autonome est livré séparément sous forme de ZIP ; import des médias et du code encore nécessaire. Voir [références, recette et limites](design/README.md). CS-004 à CS-008 restent ouverts : bible, angles distincts, carte réelle, implémentation React et recette complète non validés.
@@ -25,4 +30,4 @@ Direction des trois maquettes approuvée. Un prototype autonome est livré sépa
 Champigneulles devient le titre principal de l'accueil ; Saint-Barthélemy est un chapitre du musée. Prototype HTML révisé livré en ZIP séparé : sept périodes, catalogue général, carte contemporaine externe, archives communales et première visite. Les tests de navigation desktop/mobile sont passés ; l'atlas MapLibre et le produit React restent à réaliser. Import des médias et du code dans Git encore nécessaire.
 
 ## Checkpoint recherche historique — 2026-12-07
-[Rapport consolidé](histoire/RECHERCHE_2026-12-07.md), dossiers et données structurées intégrés. CS-003 avance mais reste ouvert : obtenir H204, H203, Lepage 1879, B7615/B7622/B7646/B7651, B11980/B11800 et rapports de fouille. CS-002 reste ouvert (MNT Bellefontaine non acquis). CS-004/005 : intégrer les corrections hydrologiques et chronologiques, documenter analogues et incertitudes ; revue humaine obligatoire. Deux passes sans découverte majeure non atteintes. Pas de validation de visite ni de changement de pile technique.
+[Première passe](histoire/RECHERCHE_2026-12-07.md) et [seconde passe](histoire/RECHERCHE_CIBLEE_2026-12-07.md) intégrées. CS-003 ouvert : priorité H203/H204, G1029, Bautier, Boura 1986 (21 p.), Dohr-Leroy 2015 (353 p.), Lepage, cartulaires et études environnementales. CS-002 ouvert (MNT Bellefontaine absent). CS-004/005 : intégrer le faux de 1156, l'hydrologie, les céramiques et les contraintes de réduction du fer ; revue humaine. CS-014/012 restent prioritaires dès V1. Recherche non close, aucune validation de visite.

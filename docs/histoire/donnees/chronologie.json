@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "provenance": "Recomposition du rapport deep-research-report.md transmis le 07/12/2026 ; identifiants locaux, pas une copie du ZIP de 16 fichiers mentionné dans le rapport.",
+  "version": 2,
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables.",
   "timeline": [
     {
       "id": "T01",
@@ -92,22 +92,25 @@
     },
     {
       "id": "T11",
-      "period": "Vers 1130",
+      "period": "Octobre 1130 (9 octobre selon formule romaine)",
       "site": "Champigneulles et Saint-Barthélemy",
       "claimIds": [
         "CH-02",
-        "SB-02"
+        "SB-02",
+        "CH-05"
       ],
       "confidence": "A"
     },
     {
       "id": "T12",
-      "period": "21 mars 1156",
+      "period": "1156 (date fictive ; document forgé en 1580)",
       "site": "Champigneulles",
       "claimIds": [
         "CH-03"
       ],
-      "confidence": "A"
+      "confidence": "X",
+      "eventType": "rejected_claim",
+      "showAsHistoricalEvent": false
     },
     {
       "id": "T13",
@@ -117,6 +120,25 @@
         "SB-03"
       ],
       "confidence": "A"
+    },
+    {
+      "id": "T14",
+      "period": "1320",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-06"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "T15",
+      "period": "1580",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-07"
+      ],
+      "confidence": "A",
+      "eventType": "document_forgery"
     }
   ]
 }

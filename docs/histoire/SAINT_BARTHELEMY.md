@@ -1,7 +1,7 @@
 # Saint-Barthélemy — dossier MVP
 ## Éléments documentaires
 La mairie identifie le vallon de Bellefontaine comme secteur de l'ancien village et berceau de Champigneulles (S01/S02). Le cadre actuel (prairies, ruisseau, zones boisées, étangs) ne démontre pas son état médiéval. La maison forestière est un repère moderne.
-- Vers 1130 (A, tradition diplomatique R01) : Henri de Lorraine confirme notamment Saint-Epvre à Champigneulles (Campaniolis) et une église Saint-Barthélemy dans la forêt de Haye. L'édition a été consultée selon le rapport ; original non examiné, lien exact à compléter. Ne pas confondre mention et fondation ni présence attestée en 1130 et état en 1350.
+- Vers 1130 (A, tradition diplomatique R01) : Henri de Lorraine confirme notamment Saint-Epvre à Champigneulles (Campaniolis) et une église Saint-Barthélemy dans la forêt de Haye. TELMA 118146 (R01), Calmet 1728 t. II col. 291–292 : Henri déclare avoir consacré l'église et l'avoir exonérée de certaines charges. Octobre 1130, 9 octobre selon formule romaine ; original non examiné. Voir [actes](ACTES_MEDIEVAUX.md). Ne pas confondre mention et fondation ni présence attestée en 1130 et état en 1350.
 - XIIIe–XIVe (A) : atelier de réduction du fer de Noirval-Bonnefontaine (S07, chapitre 3 ; R04 pour l'étude des charbons). Le lien avec le centre du hameau et la localisation fine ne sont pas établis. Voir [dossier Noirval](NOIRVAL_BONNEFONTAINE.md).
 - Parcellaires anciens du massif de Haye : S06 ; ne pas dater une parcelle ou la rattacher au village sans preuve.
 - Lepage 1862 (R03) : 1526 Vaulx de Saint-Bertremeu (B7615), 1560 Étang et ruisseau Saint-Bertheleme (B7622), 1590 Val Saint-Barthelemy (B7646), 1594 Saint-Bartholomey (B7651). Pièces originales à contrôler.
@@ -27,3 +27,6 @@ H 203/204, Lepage 1879, Geindre, plan de gestion 2006, rapports archéologiques,
 
 ## Niveaux de restitution
 Attesté localement : mention de l'église vers 1130, sidérurgie dans le secteur aux XIIIe–XIVe siècles. Analogie (C) : habitat rural, matériaux et techniques régionales à documenter. Inconnu (E) : nombre de maisons, population, tracé des rues, cimetière, élévation et position des bâtiments. Scénographie : saison, lumière et composition, explicitement séparées. H204 et le MNT de Bellefontaine sont prioritaires avant toute implantation définitive. Lepage 1879 p. 81–129 : référence vérifiée, texte intégral manquant.
+
+## Seconde passe
+1130 ne décrit pas un village structuré. L'acte de 1156 est classé faux de 1580 (R09), et ne constitue pas une attestation médiévale. R13 : droit au bois mort en 1320, pas lien économique direct avec l'atelier. Noirval : rapport de fouille Inrap 2015, 353 p., identifié, non obtenu ; activité en 1350 non vérifiée au niveau de l'année. Hêtre dominant dans les charbons (R04), sans extrapolation à tout le couvert forestier. H203 contient aussi un mémoire de Dom Calmet ; H204 reste prioritaire et non visualisé.

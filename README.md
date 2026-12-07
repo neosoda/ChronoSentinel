@@ -21,14 +21,18 @@ Premier voyage : **Saint-Barthélemy, vers 1350**, dans le vallon de Bellefontai
 | Époque moderne | Châteaux, transformations du vallon |
 | XIXe–XXIe siècles | Brasserie, canal, chemin de fer, évolution urbaine |
 
+## Le présent comme point d'ancrage
+
+**Le présent est notre point d'ancrage, le passé notre destination.** Chaque lieu historique doit permettre de reconnaître Champigneulles aujourd'hui : carte aérienne contemporaine, repères actuels, photographie réelle datée et restitution historique au même point de vue lorsque possible, avec comparateur avant/après et frise. Si le cadrage ou l'emplacement reste incertain, montrer les vues séparément et expliquer les limites. [Principe fondateur et méthode](docs/PRESENT_PASSE.md).
+
 ## Feuille de route
 
 | Version | Expérience |
 |---|---|
-| V1 | Musée illustré, carte contemporaine, chronologie et notices |
+| V1 | Musée illustré, carte contemporaine, chronologie, notices et comparateur passé/présent |
 | V2 | Visite de scène en scène, flèches, mini-carte et points d'intérêt |
 | V3 | Panoramas 360° et audio facultatifs, après prototype |
-| V4 | Comparaisons passé/présent et évolution des lieux |
+| V4 | Évolution multi-époques et comparaisons enrichies |
 | V5 | Exploration 3D facultative, uniquement si faisable sans travail manuel disproportionné |
 
 V1 et V2 sont autonomes et constituent le premier produit complet. Aucune dépendance à Blender, Three.js ou à un service IA au runtime. React, TypeScript, Vite, MapLibre, données versionnées et Docker/Coolify forment la pile initiale proposée.
@@ -44,8 +48,8 @@ Distinguer **attesté**, **hypothèse plausible**, **inconnu**. Une image géné
 - [Références visuelles approuvées et prototype](docs/design/README.md)
 - [Direction artistique](docs/DIRECTION_ARTISTIQUE.md) · [Bible de Saint-Barthélemy](docs/illustrations/BIBLE_SAINT_BARTHELEMY.md)
 - [Architecture](docs/ARCHITECTURE.md) · [Cartographie](docs/CARTOGRAPHIE.md)
-- [Recherche approfondie : bilan et données](docs/histoire/RECHERCHE_2026-12-07.md) · [Chronologie](docs/histoire/CHAMPIGNEULLES.md) · [Registre des preuves](docs/histoire/SOURCES.md)
-- [Saint-Barthélemy](docs/histoire/SAINT_BARTHELEMY.md) · [Fourasse](docs/histoire/FOURASSE.md) · [Pestiférés](docs/histoire/PESTIFERES.md) · [Au Sarrazin](docs/histoire/AU_SARRAZIN.md) · [Noirval-Bonnefontaine](docs/histoire/NOIRVAL_BONNEFONTAINE.md)
+- [Recherche ciblée : actes 1130/1156, Pestiférés, Noirval](docs/histoire/RECHERCHE_CIBLEE_2026-12-07.md) · [Première passe](docs/histoire/RECHERCHE_2026-12-07.md) · [Chronologie](docs/histoire/CHAMPIGNEULLES.md) · [Sources](docs/histoire/SOURCES.md)
+- [Saint-Barthélemy](docs/histoire/SAINT_BARTHELEMY.md) · [Actes médiévaux](docs/histoire/ACTES_MEDIEVAUX.md) · [Fourasse](docs/histoire/FOURASSE.md) · [Pestiférés](docs/histoire/PESTIFERES.md) · [Au Sarrazin](docs/histoire/AU_SARRAZIN.md) · [Noirval](docs/histoire/NOIRVAL_BONNEFONTAINE.md)
 - [Corpus initial et sources](resources/README.md) · [Illustrations](docs/illustrations/README.md)
 - [Roadmap](docs/ROADMAP.md) · [Recette](docs/RECETTE.md) · [Exploitation](docs/OPERATIONS.md)
 

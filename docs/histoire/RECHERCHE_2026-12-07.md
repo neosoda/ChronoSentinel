@@ -1,5 +1,7 @@
 # Recherche approfondie — intégration du 7 décembre 2026
 
+> Archive de la première passe : consulter impérativement la [seconde passe ciblée](RECHERCHE_CIBLEE_2026-12-07.md) pour l'état actif. L'acte de 1156 est désormais classé faux ; les décomptes de cette première livraison sont historiques.
+
 Source de cette consolidation : rapport Markdown « ChronoSentinel — Recherche historique et archéologique approfondie de Champigneulles jusqu’en 1500 » transmis par le porteur du projet. Les citations internes de session ne sont pas des URL pérennes ; les références retrouvées sont dans [SOURCES.md](SOURCES.md) et [sources.json](donnees/sources.json). Les références incomplètes restent signalées. Le ZIP de 16 fichiers annoncé dans le rapport n'a pas été fourni à cette intégration ; les données ci-dessous sont recomposées, pas présentées comme ses fichiers originaux.
 
 ## Résultats et limites
@@ -11,7 +13,7 @@ Source de cette consolidation : rapport Markdown « ChronoSentinel — Recherche
 ## Corrections majeures
 | Sujet | Conclusion et portée |
 |---|---|
-| 1130 / 1156 | Mentions médiévales dans les éditions diplomatiques ; la première mention au XIVe siècle est réfutée. |
+| 1130 / 1156 | 1130 attesté ; 1156 désormais rejeté comme preuve (faux de 1580 selon Bautier). La première mention au XIVe siècle est réfutée par 1130 seul. |
 | H203 | L'inventaire indique « 1430 » pour une confirmation attribuée à Henri de Lorraine, en contradiction avec 1130 ; ne pas corriger l'archive sans pièce. |
 | H204 | Plan de 1741 décrit dans l'inventaire avec vestiges des fondations de la chapelle ; scan non obtenu. |
 | Fourasse | Classement 16/09/1923 ; occupation Hallstatt final probable, La Tène ancienne possible, rempart non daté avec certitude. |

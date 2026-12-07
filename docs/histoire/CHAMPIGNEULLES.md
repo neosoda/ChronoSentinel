@@ -11,9 +11,11 @@ Les dates de visite sont des cibles, non des garanties de reconstitution. Source
 | Antiquité | Établissement rural Au Sarrazin | A, R07/S15 |
 | IIIe–IVe siècles | Monnaies de Gallien à Magnence | A pour le mobilier, S15 |
 | Haut Moyen Âge | Donation vers 940 attribuée à Albolfe | C, copie tardive H203 ; autres traditions à vérifier |
-| Vers 1130 | Saint-Epvre à Campaniolis et Saint-Barthélemy | A, R01, tradition éditée |
-| 1156 | Dîmes de Champegneulle et Froardo | A, R02 |
+| Octobre 1130 (9 selon formule romaine) | Saint-Epvre et église Saint-Barthélemy consacrée | A, R01/TELMA 118146, tradition éditée |
+| 1156 (date fictive) | Donation des dîmes dans un faux de 1580 | X, R02/R09 ; pas un événement attesté |
 | XIIIe–XIVe | Atelier de Noirval-Bonnefontaine | A, S07 ; plan du village en 1350 inconnu |
+| 1320 | Droit au bois mort des hommes dépendant de Saint-Arnoul | A, R13/G1029, lien avec atelier non prouvé |
+| 1580 | Fabrication du faux attribué à Mathieu Ier | A, R09 selon Bautier |
 | XVIIe | Disparition de Saint-Barthélemy | S01 ; chronologie exacte ouverte |
 | XVIIIe | Château de Bas ; Voltaire envisage un achat en 1758 selon la mairie ; Lorraine rattachée à la France en 1766 | S01/S18 ; plans à obtenir |
 | XIXe | Canal, rail, industrialisation, forêt, brasserie fondée en 1897 | S01/S08b ; photographies et plans |
@@ -22,4 +24,4 @@ Les dates de visite sont des cibles, non des garanties de reconstitution. Source
 
 Aucune extension hors commune. Les monuments actuels ne prouvent pas leur état passé. Pour chaque future scène, constituer un dossier dédié et établir les phases architecturales avant modélisation. Rechercher Limédia Galeries, Gallica, archives départementales, archives municipales, Musée lorrain et Inventaire Grand Est.
 
-La première mention du nom au début du XIVe siècle est réfutée par les actes de 1130 et 1156. Aucun continuum de peuplement n'est démontré. Pour 500–1000, le dossier archéologique reste insuffisant. Voir [Pestiférés](PESTIFERES.md), [Au Sarrazin](AU_SARRAZIN.md), [Noirval](NOIRVAL_BONNEFONTAINE.md) et [chronologie structurée](donnees/chronologie.json).
+La première mention au début du XIVe siècle est réfutée par l'acte de 1130 seul. La graphie Champegneulle du faux de 1580 ne prouve rien pour 1156. Voir [actes médiévaux](ACTES_MEDIEVAUX.md). Aucun continuum de peuplement n'est démontré. Pour 500–1000, le dossier archéologique reste insuffisant. Voir [Pestiférés](PESTIFERES.md), [Au Sarrazin](AU_SARRAZIN.md), [Noirval](NOIRVAL_BONNEFONTAINE.md) et [chronologie structurée](donnees/chronologie.json).

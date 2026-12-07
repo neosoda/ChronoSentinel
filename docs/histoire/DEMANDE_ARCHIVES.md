@@ -21,3 +21,6 @@ Cordialement
 Destinataires envisagés : Archives départementales de Meurthe-et-Moselle, mairie (monographie Geindre), SRA/DRAC pour références archéologiques. Adapter le message à chaque institution. Aucun contact envoyé.
 
 Pour le SRA : rapport des Pestiférés/Talinthe (F. Boura, 1986), rapports anciens et récents de Fourasse (mobilier, plans, fibule), plans Au Sarrazin et rapport de fouille/étude anthracologique Noirval-Bonnefontaine (2013). Ne pas demander la diffusion publique de coordonnées sensibles. Priorité absolue : H204. Aucun message envoyé.
+
+## Références précises — seconde passe (brouillon, non envoyé)
+AD54 : H203 intégral (copie «1430», mémoire de Calmet), H204 scan HD recto-verso et G1029 (1320). SRA/Inrap : F. Boura et al., L'habitat protohistorique de Champigneulles, lotissement de la « Talinthe », 1986, 21 p. et planches ; M. Dohr, M. Leroy et al., Un établissement sidérurgique médiéval : une forge de l'abbaye Saint-Arnould de Metz ?, Inrap, Metz, 2015, 353 p., plans et études p.204–224 et 234–242. Bibliothèques : Bautier 1987 n°51 p.143–144 et apparat ; BM Nancy MS 0595 (0662), BM Épinal ms 58 ; Lepage 1879 p.81–129. Demander conditions de consultation et reproduction, pas de diffusion de coordonnées sensibles. Aucun envoi.

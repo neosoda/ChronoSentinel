@@ -1,0 +1,319 @@
+{
+  "version": 2,
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables.",
+  "scale": {
+    "A": "attestation directe ou édition/notice documentée, selon la portée indiquée",
+    "B": "probable",
+    "C": "hypothèse plausible ou tradition à vérifier",
+    "D": "faiblement étayé (aucune entrée ici)",
+    "E": "inconnu / non documenté",
+    "X": "affirmation rejetée ou certitude non justifiée"
+  },
+  "claims": [
+    {
+      "id": "P-01",
+      "confidence": "A",
+      "site": "Pestiférés",
+      "statement": "Artefacts du Paléolithique supérieur",
+      "sourceIds": [
+        "R06"
+      ],
+      "limits": "Ne prouve pas une occupation continue."
+    },
+    {
+      "id": "P-02",
+      "confidence": "A",
+      "site": "Pestiférés",
+      "statement": "Artefacts du Néolithique moyen",
+      "sourceIds": [
+        "R06"
+      ],
+      "limits": "Morphologie de l'habitat non établie."
+    },
+    {
+      "id": "P-03",
+      "confidence": "A",
+      "site": "Pestiférés",
+      "statement": "Artefacts du Bronze moyen",
+      "sourceIds": [
+        "R06"
+      ],
+      "limits": "Phasage à reprendre dans le rapport de fouille."
+    },
+    {
+      "id": "P-04",
+      "confidence": "A",
+      "site": "Pestiférés",
+      "statement": "Bronze final I, phase 2 de la typo-chronologie lorraine ; 480 individus céramiques de l'ensemble E1",
+      "sourceIds": [
+        "R06",
+        "R16"
+      ],
+      "limits": "320 fins, 160 grossiers ; 204 et 70 formes identifiables ; 214/217 décorés selon texte/tableau. Zone de rejets."
+    },
+    {
+      "id": "F-01",
+      "confidence": "A",
+      "site": "Fourasse",
+      "statement": "Classement le 16 septembre 1923",
+      "sourceIds": [
+        "S11"
+      ],
+      "limits": "Date de protection, non date archéologique."
+    },
+    {
+      "id": "F-02",
+      "confidence": "B",
+      "site": "Fourasse",
+      "statement": "Indice d'occupation au premier âge du Fer, probablement Hallstatt final",
+      "sourceIds": [
+        "R05",
+        "S11"
+      ],
+      "limits": "Fibule signalée non publiée, fouilles anciennes."
+    },
+    {
+      "id": "F-03",
+      "confidence": "C",
+      "site": "Fourasse",
+      "statement": "Prolongement possible à La Tène ancienne",
+      "sourceIds": [
+        "R05"
+      ],
+      "limits": "Occupation structurée et fonction non démontrées."
+    },
+    {
+      "id": "F-04",
+      "confidence": "X",
+      "site": "Fourasse",
+      "statement": "Le rempart actuel est daté avec certitude du Hallstatt final",
+      "sourceIds": [
+        "R05"
+      ],
+      "limits": "Certitude rejetée ; la datation de l'ouvrage reste ouverte."
+    },
+    {
+      "id": "AR-01",
+      "confidence": "A",
+      "site": "Au Sarrazin",
+      "statement": "Établissement rural gallo-romain avec secteurs résidentiels et agricoles/artisanaux",
+      "sourceIds": [
+        "R07",
+        "S15"
+      ],
+      "limits": "Plans et phases à extraire des publications."
+    },
+    {
+      "id": "AR-02",
+      "confidence": "A",
+      "site": "Au Sarrazin",
+      "statement": "Monnaies de Gallien à Magnence dans le second bâtiment",
+      "sourceIds": [
+        "S15"
+      ],
+      "limits": "Mobilier jusqu'au IVe siècle ; pas de continuité démontrée."
+    },
+    {
+      "id": "CH-01",
+      "confidence": "C",
+      "site": "Champigneulles",
+      "statement": "Donation vers 940 attribuée au comte Albolfe",
+      "sourceIds": [
+        "A02"
+      ],
+      "limits": "Copie tardive ; original et chaîne diplomatique non examinés."
+    },
+    {
+      "id": "CH-02",
+      "confidence": "A",
+      "site": "Champigneulles",
+      "statement": "Saint-Epvre à Champigneulles attestée en octobre 1130 (Campaniolas dans le passage, Campaniolis ailleurs)",
+      "sourceIds": [
+        "R01"
+      ],
+      "limits": "TELMA 118146, non suspecté ; original non examiné ; 9 octobre selon formule romaine."
+    },
+    {
+      "id": "SB-02",
+      "confidence": "A",
+      "site": "Saint-Barthélemy",
+      "statement": "Église Saint-Barthélemy dans la forêt de Haye, déjà consacrée par Henri de Lorraine, attestée en octobre 1130",
+      "sourceIds": [
+        "R01"
+      ],
+      "limits": "Ne date ni fondation ni village structuré ni état en 1350."
+    },
+    {
+      "id": "CH-03",
+      "confidence": "X",
+      "site": "Champigneulles",
+      "statement": "Donation des dîmes de Champigneulles et Frouard par Mathieu Ier en 1156 présentée comme fait attesté",
+      "sourceIds": [
+        "R02",
+        "R09"
+      ],
+      "limits": "Faux de 1580 selon Bautier ; dates fictives divergentes 21 mars/21 mai 1156. Événement non prouvé."
+    },
+    {
+      "id": "CH-04",
+      "confidence": "X",
+      "site": "Champigneulles",
+      "statement": "Première mention du nom au début du XIVe siècle",
+      "sourceIds": [
+        "R01"
+      ],
+      "limits": "Réfuté par l'attestation de 1130 seule ; le faux de 1156 n'est pas une preuve linguistique médiévale."
+    },
+    {
+      "id": "SB-03",
+      "confidence": "A",
+      "site": "Noirval-Bonnefontaine",
+      "statement": "Atelier de réduction du fer aux XIIIe–XIVe siècles",
+      "sourceIds": [
+        "S07",
+        "R04",
+        "R11"
+      ],
+      "limits": "Phasage exact en 1350 à établir ; aucun emplacement fin ni rattachement institutionnel certain."
+    },
+    {
+      "id": "SB-04",
+      "confidence": "E",
+      "site": "Saint-Barthélemy",
+      "statement": "Plan, population et architecture du village en 1350 inconnus",
+      "sourceIds": [
+        "R01",
+        "A02",
+        "A01"
+      ],
+      "limits": "H204 non visualisé ; ne pas inventer de géométrie."
+    },
+    {
+      "id": "SB-07",
+      "confidence": "C",
+      "site": "Saint-Barthélemy",
+      "statement": "Habitat rural en matériaux mixtes par analogie régionale",
+      "sourceIds": [
+        "R01",
+        "S06"
+      ],
+      "limits": "Analogie de restitution, non preuve locale ; analogues architecturaux à acquérir."
+    },
+    {
+      "id": "SB-08",
+      "confidence": "X",
+      "site": "Saint-Barthélemy",
+      "statement": "Cinq étangs présents en 1350 comme fait établi",
+      "sourceIds": [
+        "S05",
+        "R03"
+      ],
+      "limits": "Affirmation non démontrée ; plusieurs aménagements sont postérieurs."
+    },
+    {
+      "id": "CH-05",
+      "confidence": "A",
+      "site": "Champigneulles",
+      "statement": "Organisation ecclésiastique en 1130 : dîmes, offrandes, service alterné de Pixérécourt avec le prêtre de Bouxières",
+      "sourceIds": [
+        "R01"
+      ],
+      "limits": "Pas description de l'habitat."
+    },
+    {
+      "id": "CH-06",
+      "confidence": "A",
+      "site": "Champigneulles",
+      "statement": "Acte de 1320 réautorisant les hommes de Champigneulles relevant de Saint-Arnoul à prendre du bois mort en forêt de Haye",
+      "sourceIds": [
+        "R13"
+      ],
+      "limits": "Ne prouve pas l'approvisionnement de l'atelier."
+    },
+    {
+      "id": "CH-07",
+      "confidence": "A",
+      "site": "Champigneulles",
+      "statement": "Faux attribué à Mathieu Ier, fabriqué en 1580 selon Bautier, mentionnant Champegneulle et Froardo",
+      "sourceIds": [
+        "R09",
+        "R02"
+      ],
+      "limits": "Attestation du texte falsifié, pas de l'événement ni de la graphie en 1156."
+    },
+    {
+      "id": "P-05",
+      "confidence": "A",
+      "site": "Pestiférés",
+      "statement": "Reconnaissance 1985 ; décapage 1 500 m² ; fouille 1986 de 1 200 m² et zone de rejets de 250 m² environ",
+      "sourceIds": [
+        "R06",
+        "R10"
+      ],
+      "limits": "Rapport original non obtenu."
+    },
+    {
+      "id": "P-06",
+      "confidence": "A",
+      "site": "Pestiférés",
+      "statement": "Couches 2 et 3 réunies en E1 ; mobilier du Bronze moyen exclu de l'analyse du Bronze final",
+      "sourceIds": [
+        "R06"
+      ],
+      "limits": "Deux couches ne démontrent pas deux phases d'habitat."
+    },
+    {
+      "id": "P-07",
+      "confidence": "E",
+      "site": "Pestiférés",
+      "statement": "Plan d'un village du Bronze final non établi",
+      "sourceIds": [
+        "R06"
+      ],
+      "limits": "Structures peu caractérisées, zone de rejets."
+    },
+    {
+      "id": "SB-09",
+      "confidence": "A",
+      "site": "Noirval-Bonnefontaine",
+      "statement": "Communication 2025 : près de mille charbons de plus de vingt contextes, presque exclusivement hêtre ; plusieurs phases d'utilisation",
+      "sourceIds": [
+        "R04"
+      ],
+      "limits": "Pas composition certaine de toute la forêt ; étude complète manquante."
+    },
+    {
+      "id": "SB-10",
+      "confidence": "C",
+      "site": "Noirval-Bonnefontaine",
+      "statement": "Attribution institutionnelle à Saint-Arnould et lien organisationnel direct avec le village",
+      "sourceIds": [
+        "R11",
+        "R13"
+      ],
+      "limits": "Hypothèses."
+    },
+    {
+      "id": "SB-11",
+      "confidence": "E",
+      "site": "Noirval-Bonnefontaine",
+      "statement": "Activité exactement en 1350 non vérifiée",
+      "sourceIds": [
+        "R04",
+        "R11",
+        "S07"
+      ],
+      "limits": "B seulement si le phasage couvre le milieu du XIVe siècle ; rapport non obtenu."
+    },
+    {
+      "id": "SB-12",
+      "confidence": "E",
+      "site": "Saint-Barthélemy",
+      "statement": "Village structuré autour de l'église en 1130 non documenté",
+      "sourceIds": [
+        "R01"
+      ],
+      "limits": "L'acte atteste le lieu de culte, non l'habitat."
+    }
+  ]
+}

@@ -1,4 +1,6 @@
-# Registre initial de sources et preuves
+# Registre de sources et preuves
+
+Mise à jour scientifique : 2026-12-07. Les références et niveaux ci-dessous sont consolidés d'après le rapport transmis ; les vérifications de liens de l'intégration sont distinguées des consultations du rapport. Voir [bilan](RECHERCHE_2026-12-07.md) et [données structurées](donnees/sources.json).
 Date de consolidation : 2026-12-06. Les liens non contrôlés pendant cette livraison sont repris du corpus, non des consultations nouvelles. La date de consultation originale, pagination, licence et cote restent à compléter lorsqu'inconnues. Aucun droit de reproduction n'est présumé. Les pages vérifiées ci-dessous ont été retrouvées sur le web le 06/12/2026 ; cela ne signifie pas consultation de tous les originaux.
 
 | ID | Institution / titre et lien | Nature et apport | État |
@@ -6,10 +8,10 @@ Date de consolidation : 2026-12-06. Les liens non contrôlés pendant cette livr
 | S01 | [Mairie, Histoire](https://www.champigneulles.fr/decouvrir-la-ville/tourisme/histoire) | histoire générale, hameau, Geindre | retrouvé 06/12 |
 | S02 | [Mairie, Vallon de Bellefontaine](https://www.champigneulles.fr/decouvrir-la-ville/tourisme/espaces-de-nature/vallon-de-bellefontaine) | secteur du village | retrouvé 06/12 |
 | S03 | [Mairie, Hôtel de Ville](https://www.champigneulles.fr/decouvrir-la-ville/tourisme/patrimoine/lhotel-de-ville) | Château de Haut | corpus |
-| S04 | [Bassin de Pompey, circuit historique](https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature) | contexte ; acte 1130 non acquis | retrouvé 06/12 |
-| S05 | [Plan de gestion Bellefontaine, p.22, 2006 à confirmer](https://cdi.eau-rhin-meuse.fr/GEIDEFile/fichier.pdf?Archive=235704605398#page=22) | étangs, paysage | PDF à obtenir |
+| S04 | [Bassin de Pompey, circuit historique](https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature) | contexte ; acte 1130 désormais documenté par R01 | retrouvé 06/12 |
+| S05 | [Plan de gestion Bellefontaine, p.22, 2006 à confirmer](https://cdi.eau-rhin-meuse.fr/GEIDEFile/fichier.pdf?Archive=235704605398#page=22) | étangs, paysage | contenu consulté selon le rapport ; date à confirmer |
 | S06 | [Georges-Leroy et al., massif de Haye, RGE 49, 2009](https://als.univ-lorraine.fr/wp-content/uploads/fichiers-seances-passees/2022/2022-04-14/Le_massif_forestier_objet_pertinent_pour.pdf) | parcellaires anciens, fig.7 à vérifier | corpus |
-| S07 | [Éditions Université Lorraine, Ateliers de production du fer et savoir-faire techniques en Lorraine (13e–15e)](https://editions.univ-lorraine.fr/edul/catalog/book/b9782384512263) | Noirval-Bonnefontaine | chapitre à lire |
+| S07 | [Éditions Université Lorraine, Ateliers de production du fer et savoir-faire techniques en Lorraine (13e–15e)](https://editions.univ-lorraine.fr/edul/catalog/book/b9782384512263) | Noirval-Bonnefontaine | chapitre 3 identifié ; texte complet à acquérir |
 | S08 | [OSM way 116579139](https://www.openstreetmap.org/way/116579139) | repère moderne | corpus |
 | S08b | [Tourisme Bassin de Pompey](https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature) | brasserie 1897 | retrouvé 06/12 |
 | S09 | [ASP Forêt de Haye, Bellefontaine](https://foretdehaye.org/points-remarquables/bellefontaine/) | repères actuels | corpus |
@@ -29,21 +31,54 @@ Date de consolidation : 2026-12-06. Les liens non contrôlés pendant cette livr
 | S23 | [Limédia Galeries](https://galeries.limedia.fr/) | archives iconographiques | recherche à faire |
 | S24 | [Est Républicain, 26/01/2023](https://www.estrepublicain.fr/societe/2023/01/26/savez-vous-ou-est-nee-champigneulles) | récit local, maison forestière 1863 | retrouvé 06/12, source secondaire |
 | A01 | Henri Lepage, Le Val Saint-Barthélemy, 1879, Mémoires vol.7 p.81–129 à confirmer ; [notice auteur](https://www.persee.fr/authority/84558) | étude historique | texte manquant |
-| A02 | [Archives 54, inventaire série H](https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/Inventaire_Serie_H_.pdf#page=58), H 203/204 | carte 1741 et dossiers | originaux manquants |
+| A02 | [Archives 54, inventaire série H](https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/Inventaire_Serie_H_.pdf#page=58), H 203/204 | carte 1741 et dossiers | inventaire consulté selon le rapport ; originaux manquants |
 | A03 | Lucien Geindre, Champigneulles et le Val Saint-Barthélémy, [mairie](https://www.champigneulles.fr/decouvrir-la-ville/tourisme/histoire) | monographie locale | livre manquant, éditions à confirmer |
-| A04 | [Archives départementales 54](https://archives.meurthe-et-moselle.fr/) | séries B 11980, 7615, 7622, 7646, 7651 | cotes à contrôler |
+| A04 | [Archives départementales 54](https://archives.meurthe-et-moselle.fr/) | séries B 11980, 7615, 7622, 7646, 7651 | cotes reprises de Lepage ; originaux à contrôler |
 
 ## Modèle de preuve
 Chaque source : ID, auteur, titre, publication, événement, page/cote, URL, licence, consultation, extrait factuel minimal, nature et limites. Chaque assertion/objet : ID, sources, période, emprise, statut attesté/probable/hypothétique/inconnu, justification, confiance qualitative et limites. Distinguer preuve primaire, recherche scientifique, récit institutionnel, tradition et concept IA.
 | Assertion | Statut | Limites |
 |---|---|---|
 | SB-01 secteur de Bellefontaine | documenté par S01/S02 | pas de plan précis |
-| SB-02 église mentionnée en 1130 | rapporté, original non contrôlé | date de fondation inconnue |
-| SB-03 présence d'activité métallurgique médiévale | piste scientifique S07 | chapitre, implantation et lien à vérifier |
+| SB-02 église mentionnée en 1130 | A, tradition éditée R01 ; original non contrôlé | date de fondation inconnue |
+| SB-03 présence d'activité métallurgique médiévale | A, S07/R04 | implantation et lien au hameau à vérifier |
 | SB-04 plan du hameau en 1350 | inconnu | géométrie hypothétique |
 | SB-05 abandon au XVIIe | récit institutionnel S01 | événements et dates à établir |
-| SB-06 carte H204 de 1741 | cote issue du corpus | original non acquis |
+| SB-06 carte H204 de 1741 | inventaire A02 consulté selon le rapport | original non acquis |
 | F-01 enceinte Fourasse protégée | attesté S11 | forme et phases à vérifier |
 | GEO-01 MNT Fourasse | corpus métadonnées | hors Bellefontaine |
 
 Ne pas inventer de pourcentage de confiance. Contradictions conservées. Aucune image IA ne reçoit un statut de preuve. Les fiches historiques doivent exposer la distinction entre faits et hypothèses de scène.
+
+## Références de consolidation — état après seconde passe
+
+| ID | Référence | Accès / limites |
+|---|---|---|
+| R01 | [TELMA 118146, acte pour Lay-Saint-Christophe, octobre 1130 ; Calmet 1728, t. II, col. 291–292](https://telma.irht.cnrs.fr/chartes/118146) | Transcription consultée selon le rapport ciblé ; non suspecté. Intitulé Hugues, texte Henri ; original non examiné. 9 octobre selon formule romaine, TELMA ca 1130/10. |
+| R02 | [Chartae Galliae / TELMA, Mathieu Ier pour Bouxières-aux-Dames, 21 mars 1156, notice 118203](https://telma-chartes.irht.cnrs.fr/en/118203) | Calmet 1728, t. II, col. 349 ; notice ancienne non suspectée, contredite par R09 (édition critique Bautier). Ne pas utiliser comme preuve de 1156. |
+| A02 | [AD54, inventaire série H, H203 et H204](https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/Inventaire_Serie_H_.pdf#page=58) | Inventaire textuel consulté selon le rapport ; pièces et plan originaux non vus. |
+| R03 | [Henri Lepage, Dictionnaire topographique du département de la Meurthe, 1862, entrée Saint-Barthélemy](https://books.google.com/books?id=3OwJAAAAIAAJ) | Entrée consultée selon le rapport ; pagination à relever ; notice du livre retrouvée. |
+| A01 | Henri Lepage, Le Val Saint-Barthélemy, son village, son église, ses usines, etc. Le Noirval et ses antiquités, Nancy, Lucien Wiener, 1879, p. 81–129 | Référence bibliographique vérifiée selon le rapport ; texte intégral non obtenu. |
+| S07 | [Leroy et Merluzzo, Ateliers de production du fer et savoir-faire techniques en Lorraine (13e–15e siècle), chapitre 3 (date éditoriale divergente 2026/2027)](https://editions.univ-lorraine.fr/edul/catalog/book/b9782384512263) | Sommaire et notice consultés selon rapport ; annonce 03/12/2026, fiche et citation recommandée 2027. Chapitre intégral non obtenu. |
+| R04 | [Rémy Jeannot, Marc Leroy, Olivier Girardclos, Using dendro-anthracology to understand the links between iron production and forestry economy: the case of the Champigneulles medieval smelting site (54), communication Besançon, octobre 2025, HAL hal-05532640v1](https://productionfer.sciencesconf.org/data/pages/book_productionfer_fr.pdf#page=66) | Résumé consulté selon rapport ; étude complète non obtenue. HAL : https://cv.hal.science/remy-jeannot |
+| S05 | [Plan de gestion de Bellefontaine, p. 22 (date à confirmer)](https://cdi.eau-rhin-meuse.fr/GEIDEFile/fichier.pdf?Archive=235704605398#page=22) | Contenu consulté selon le rapport ; trois autres étangs aménagés au XVIe siècle selon le document. |
+| S11 | [Ministère de la Culture, POP Mérimée PA00106007, enceinte de la Fourasse](https://pop.culture.gouv.fr/notice/merimee/PA00106007) | Notice officielle : classement 16/09/1923, site 54 115 1 AH, Préhistoire/âge du Fer. |
+| R05 | [Les fortifications du premier âge du Fer dans l'Est de la Gaule, fiche n° 8, p. 35–36](https://www.academia.edu/165208215/Les_fortifications_du_premier_%C3%A2ge_du_Fer_dans_lEst_de_la_Gaule) | Copie de synthèse universitaire retrouvée ; auteur, établissement et édition institutionnelle à préciser. |
+| R06 | [Les Pestiférés (lotissement de la Talinthe), catalogue Céramique Lorraine, site 25, APRAB](https://aprab.org/supplements/CeramiqueLorraine/catalogue/07-CHAMPIGNEULLES%20-%2025/07-CHAMPIGNEULLES%20-%2025.pdf) | Notice APRAB, site 25, consultée selon rapport ciblé ; surfaces, ensemble E1, chiffres céramiques et divergence 214/217 documentés. |
+| R07 | [Roger Billoret, Circonscriptions Lorraine, Gallia 28(2), 1970, p. 281](https://www.persee.fr/doc/galia_0016-4119_1970_num_28_2_2559) | Notice de fouille retrouvée le 07/12. |
+| S15 | [Gallia 30(2), 1972, circonscription de Lorraine, p. 349](https://www.persee.fr/doc/galia_0016-4119_1972_num_30_2_2615) | Notice de fouille consultée selon le rapport. |
+| S06 | [Georges-Leroy et al., étude du massif forestier de Haye, RGE 49, 2009](https://als.univ-lorraine.fr/wp-content/uploads/fichiers-seances-passees/2022/2022-04-14/Le_massif_forestier_objet_pertinent_pour.pdf) | Contexte paysager régional ; ne date pas automatiquement les parcelles du village. |
+| S22 | [IGN, MNT LiDAR HD](https://www.data.gouv.fr/datasets/mnt-lidar-hd) | Spécifications et données ; MNT à 50 cm, non interprétation archéologique. |
+| A04 | [AD54, séries B 7615, 7622, 7646, 7651, 11980, 11800](https://archives.meurthe-et-moselle.fr/) | Cotes signalées dans les sources ; originaux à obtenir. |
+| R08 | [AD54, règlement de la salle de lecture](https://archives.meurthe-et-moselle.fr/) | Modalités rapportées ; vérifier avant déplacement. |
+| S01 | [Mairie de Champigneulles, histoire](https://www.champigneulles.fr/decouvrir-la-ville/tourisme/histoire) | Synthèse institutionnelle locale ; ne remplace pas les sources primaires. |
+| R09 | [Robert-Henri Bautier, Les origines de l'abbaye de Bouxières-aux-Dames au diocèse de Toul, 1987, n° 51, p. 143–144 ; TELMA 121147](https://telma-chartes.irht.cnrs.fr/chartae-galliae.php/121147) | Édition critique : faux de François de Rosières, 1580 ; date fictive 21 mai 1156. Apparat imprimé à obtenir. |
+| R10 | F. Boura et al., L'habitat protohistorique de Champigneulles, lotissement de la « Talinthe » : fouille de sauvetage d'urgence, Metz, 1986, 21 p. | Référence identifiée ; rapport et planches non obtenus. |
+| R11 | [M. Dohr, M. Leroy et al., Un établissement sidérurgique médiéval : une forge de l'abbaye Saint-Arnould de Metz ?, Champigneulles Bonnefontaine, rapport de fouilles, Inrap, Metz, 2015, 353 p.](https://live.unistra.fr/live/annuaire/gebhardt-anne/) | Référence institutionnelle ; rapport intégral non obtenu. Fouille 2013. |
+| R12 | [J. Wiethold, étude carpologique, dans Dohr-Leroy 2015, p. 204–224 ; bibliographie p. 234–242](https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/799/1320/92403#page=33) | Référence bibliographique ; étude complète non obtenue. |
+| R13 | [TELMA Transscript 145859, acte de Ferry IV, 1320, AD54 G1029](https://telma-chartes.irht.cnrs.fr/transscript.php/145859) | Notice signalée dans le rapport ciblé ; original non examiné ici. |
+| R14 | [CartulR, cartulaire de Bouxières-aux-Dames, BM Nancy MS 0595 (0662)](https://telma-repertoires.irht.cnrs.fr/cartulr.php/7692) | Notice de manuscrit ; original non consulté. |
+| R15 | [CartulR, cartulaire de Saint-Arnould de Metz, BM Épinal fonds principal ms 58](https://telma-repertoires.irht.cnrs.fr/8683) | Notice de manuscrit ; original non consulté. |
+| R16 | [Typo-chronologie de la céramique du Bronze final en Lorraine : premiers éléments de synthèse](https://www.academia.edu/122911556/Typo_chronologie_de_la_c%C3%A9ramique_du_Bronze_final_en_Lorraine_premiers_%C3%A9l%C3%A9ments_de_synth%C3%A8se) | Comparaisons typologiques ; référence à compléter. |
+
+R02 conservée pour provenance mais remplacée par R09 pour l'authenticité de 1156. L'acte de 1130 seul réfute une première mention au XIVe siècle. Voir [rapport ciblé](RECHERCHE_CIBLEE_2026-12-07.md). Aucun droit de reproduction d'archive n'est présumé.

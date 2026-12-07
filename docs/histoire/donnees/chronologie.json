@@ -1,0 +1,144 @@
+{
+  "version": 2,
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables.",
+  "timeline": [
+    {
+      "id": "T01",
+      "period": "Paléolithique supérieur",
+      "site": "Pestiférés",
+      "claimIds": [
+        "P-01"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "T02",
+      "period": "Mésolithique",
+      "site": "Champigneulles",
+      "claimIds": [],
+      "confidence": "E"
+    },
+    {
+      "id": "T03",
+      "period": "Néolithique moyen",
+      "site": "Pestiférés",
+      "claimIds": [
+        "P-02"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "T04",
+      "period": "Bronze moyen",
+      "site": "Pestiférés",
+      "claimIds": [
+        "P-03"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "T05",
+      "period": "Bronze final I",
+      "site": "Pestiférés",
+      "claimIds": [
+        "P-04"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "T06",
+      "period": "Hallstatt final (probable)",
+      "site": "Fourasse",
+      "claimIds": [
+        "F-02"
+      ],
+      "confidence": "B"
+    },
+    {
+      "id": "T07",
+      "period": "La Tène ancienne (possible)",
+      "site": "Fourasse",
+      "claimIds": [
+        "F-03"
+      ],
+      "confidence": "C"
+    },
+    {
+      "id": "T08",
+      "period": "Antiquité gallo-romaine",
+      "site": "Au Sarrazin",
+      "claimIds": [
+        "AR-01"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "T09",
+      "period": "IIIe–IVe siècles (mobilier)",
+      "site": "Au Sarrazin",
+      "claimIds": [
+        "AR-02"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "T10",
+      "period": "Vers 940 (tradition)",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-01"
+      ],
+      "confidence": "C"
+    },
+    {
+      "id": "T11",
+      "period": "Octobre 1130 (9 octobre selon formule romaine)",
+      "site": "Champigneulles et Saint-Barthélemy",
+      "claimIds": [
+        "CH-02",
+        "SB-02",
+        "CH-05"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "T12",
+      "period": "1156 (date fictive ; document forgé en 1580)",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-03"
+      ],
+      "confidence": "X",
+      "eventType": "rejected_claim",
+      "showAsHistoricalEvent": false
+    },
+    {
+      "id": "T13",
+      "period": "XIIIe–XIVe siècles",
+      "site": "Noirval-Bonnefontaine",
+      "claimIds": [
+        "SB-03"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "T14",
+      "period": "1320",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-06"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "T15",
+      "period": "1580",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-07"
+      ],
+      "confidence": "A",
+      "eventType": "document_forgery"
+    }
+  ]
+}

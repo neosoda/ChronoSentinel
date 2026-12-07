@@ -17,3 +17,6 @@ Le lot ZIP fournit les fichiers à importer à la racine du clone. Vérifier `do
 
 ## Recentrage du portail
 Champigneulles est le sujet principal, de la Préhistoire à nos jours. Saint-Barthélemy est la première visite, distincte de l’accueil général. Le prototype présente sept périodes, un atlas provisoire sous forme de catalogue avec lien vers OpenStreetMap, et des archives à l’échelle de la commune. Le montage d’accueil associe un détail du concept Fourasse 04 et Bellefontaine : hypothétique et non cartographique. Recette de navigation Chromium 144, 1440 × 1000 et 390 × 844 : accueil, sept périodes, atlas, quatre étapes, POI, archives et retour navigateur réussis ; aucun débordement horizontal ou erreur JavaScript observés. Pas de test des sites externes, de recette historique ni de MapLibre.
+
+## Actualisation historique 2026-12-07
+Les textes du prototype V2 ont été actualisés d'après la [recherche approfondie](../histoire/RECHERCHE_2026-12-07.md). Les captures et `MANIFESTE-V2.sha256` restent le témoin immuable du lot de maquettes livré dans le commit `b9155e06b88aabbfa060a5e46d5280e9a3ca4bfc` ; le checksum de l'ancien app.js s'applique à cette révision, pas à la version actualisée. Aucune nouvelle recette navigateur ni capture n'est revendiquée.

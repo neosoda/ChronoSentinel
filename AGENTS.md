@@ -24,3 +24,6 @@ Lire docs/CAHIER_DES_CHARGES.md, docs/EXPERIENCE_VISITEUR.md, docs/DIRECTION_ART
 - Réaliser une tranche verticale illustrée avant d'élargir le catalogue. Revue humaine bloquante pour publication d'une restitution.
 - Tests locaux ou runner autorisé uniquement ; pas de quotas Actions par défaut. Pas de déploiement public sans autorisation. Pas de dépendance payante obligatoire ni d'API IA au runtime.
 - Mettre à jour documentation, preuves, hypothèses et roadmap à chaque checkpoint.
+
+## Référentiel historique actif
+Lire [seconde passe ciblée](docs/histoire/RECHERCHE_CIBLEE_2026-12-07.md), [première passe](docs/histoire/RECHERCHE_2026-12-07.md) et les dossiers actifs. Utiliser les identifiants et niveaux A–X, préserver contradictions ; 1130 attesté dans édition, 1156 faux de 1580 selon Bautier (ne pas utiliser comme preuve), H204 non visualisé, MNT Bellefontaine absent, rempart Fourasse non daté précisément, cinq étangs en 1350 non prouvés. Ne pas présenter de localisation archéologique fine non validée. Corpus initial `docs/recherche/` historique. Recherche ouverte.

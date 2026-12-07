@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!frontend/
+!frontend/index.html
+!frontend/public/
+!frontend/public/**

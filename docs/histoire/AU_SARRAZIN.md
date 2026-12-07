@@ -1,0 +1,4 @@
+# Au Sarrazin — établissement rural gallo-romain
+Sources R07 et S15 : Gallia 1970 p. 281 et 1972 p. 349, fouilles de sauvetage Geindre/Schneider. Le premier ensemble comprend dépendances agricoles ou artisanales et espaces résidentiels, hypocauste, piscine et cave avec dépôt de bronzes probablement destiné à la refonte, dont un Dionysos adolescent lampadophore (environ 60 cm, voir aussi S16). Le second bâtiment, plus petit, comporte des bains, une pièce souterraine, une statue de déesse-mère et des monnaies de Gallien à Magnence.
+
+A pour les structures et le mobilier décrits ; les monnaies attestent du mobilier jusqu'au IVe siècle, non une occupation continue. Les plans, phases, dimensions et élévations doivent être repris des rapports ; pas de villa générique présentée comme restitution. Aucune localisation fine ajoutée.

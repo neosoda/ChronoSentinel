@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pestiferes",
+      "geometry": null,
+      "properties": {
+        "site": "Pestiférés",
+        "claimIds": [
+          "P-01",
+          "P-02",
+          "P-03",
+          "P-04"
+        ],
+        "locationStatus": "Pas de géométrie historique publiée dans ce lot."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fourasse",
+      "geometry": null,
+      "properties": {
+        "site": "Fourasse",
+        "claimIds": [
+          "F-01",
+          "F-02",
+          "F-03",
+          "F-04"
+        ],
+        "locationStatus": "Repère général existant dans docs/cartographie/reperes.geojson ; aucun nouveau tracé."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "au-sarrazin",
+      "geometry": null,
+      "properties": {
+        "site": "Au Sarrazin",
+        "claimIds": [
+          "AR-01",
+          "AR-02"
+        ],
+        "locationStatus": "Pas de géométrie historique publiée dans ce lot."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saint-barthelemy",
+      "geometry": null,
+      "properties": {
+        "site": "Saint-Barthélemy",
+        "claimIds": [
+          "SB-02",
+          "SB-04",
+          "SB-07",
+          "SB-08"
+        ],
+        "locationStatus": "Pas de géométrie historique publiée dans ce lot."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "noirval-bonnefontaine",
+      "geometry": null,
+      "properties": {
+        "site": "Noirval-Bonnefontaine",
+        "claimIds": [
+          "SB-03"
+        ],
+        "locationStatus": "Pas de géométrie historique publiée dans ce lot."
+      }
+    }
+  ]
+}

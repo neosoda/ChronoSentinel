@@ -23,3 +23,6 @@ Direction des trois maquettes approuvée. Un prototype autonome est livré sépa
 
 ## Recentrage éditorial — 2026-12-06
 Champigneulles devient le titre principal de l'accueil ; Saint-Barthélemy est un chapitre du musée. Prototype HTML révisé livré en ZIP séparé : sept périodes, catalogue général, carte contemporaine externe, archives communales et première visite. Les tests de navigation desktop/mobile sont passés ; l'atlas MapLibre et le produit React restent à réaliser. Import des médias et du code dans Git encore nécessaire.
+
+## Checkpoint recherche historique — 2026-12-07
+[Rapport consolidé](histoire/RECHERCHE_2026-12-07.md), dossiers et données structurées intégrés. CS-003 avance mais reste ouvert : obtenir H204, H203, Lepage 1879, B7615/B7622/B7646/B7651, B11980/B11800 et rapports de fouille. CS-002 reste ouvert (MNT Bellefontaine non acquis). CS-004/005 : intégrer les corrections hydrologiques et chronologiques, documenter analogues et incertitudes ; revue humaine obligatoire. Deux passes sans découverte majeure non atteintes. Pas de validation de visite ni de changement de pile technique.

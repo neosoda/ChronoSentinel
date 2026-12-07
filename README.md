@@ -15,9 +15,9 @@ Premier voyage : **Saint-Barthélemy, vers 1350**, dans le vallon de Bellefontai
 
 | Période | Lieux et thèmes envisagés |
 |---|---|
-| Préhistoire et âge du Fer | Occupations anciennes et enceinte de la Fourasse |
+| Préhistoire et âge du Fer | Les Pestiférés (Paléolithique, Néolithique, Bronze) et enceinte de la Fourasse |
 | Antiquité | Villa gallo-romaine Au Sarrazin |
-| Moyen Âge | Saint-Barthélemy, Saint-Epvre, habitat rural |
+| Moyen Âge | Saint-Barthélemy, Saint-Epvre, atelier de Noirval-Bonnefontaine |
 | Époque moderne | Châteaux, transformations du vallon |
 | XIXe–XXIe siècles | Brasserie, canal, chemin de fer, évolution urbaine |
 
@@ -44,7 +44,8 @@ Distinguer **attesté**, **hypothèse plausible**, **inconnu**. Une image géné
 - [Références visuelles approuvées et prototype](docs/design/README.md)
 - [Direction artistique](docs/DIRECTION_ARTISTIQUE.md) · [Bible de Saint-Barthélemy](docs/illustrations/BIBLE_SAINT_BARTHELEMY.md)
 - [Architecture](docs/ARCHITECTURE.md) · [Cartographie](docs/CARTOGRAPHIE.md)
-- [Dossier Saint-Barthélemy](docs/histoire/SAINT_BARTHELEMY.md) · [Registre des preuves](docs/histoire/SOURCES.md)
+- [Recherche approfondie : bilan et données](docs/histoire/RECHERCHE_2026-12-07.md) · [Chronologie](docs/histoire/CHAMPIGNEULLES.md) · [Registre des preuves](docs/histoire/SOURCES.md)
+- [Saint-Barthélemy](docs/histoire/SAINT_BARTHELEMY.md) · [Fourasse](docs/histoire/FOURASSE.md) · [Pestiférés](docs/histoire/PESTIFERES.md) · [Au Sarrazin](docs/histoire/AU_SARRAZIN.md) · [Noirval-Bonnefontaine](docs/histoire/NOIRVAL_BONNEFONTAINE.md)
 - [Corpus initial et sources](resources/README.md) · [Illustrations](docs/illustrations/README.md)
 - [Roadmap](docs/ROADMAP.md) · [Recette](docs/RECETTE.md) · [Exploitation](docs/OPERATIONS.md)
 

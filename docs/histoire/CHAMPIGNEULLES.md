@@ -2,11 +2,18 @@
 Les dates de visite sont des cibles, non des garanties de reconstitution. Sources identifiées dans SOURCES.md.
 | Période | Sujet | État |
 |---|---|---|
-| Néolithique | Deux stations signalées par la mairie | S01, rapports à trouver |
-| Vers 500 av. J.-C. | Enceinte de la Fourasse | S11 : âge du Fer ; phase précise à vérifier |
-| Vers 200 | Villa Au Sarrazin, découverte en 1969 | S15/S16 : plans et phases à récupérer |
-| Haut Moyen Âge | Campigniola, donations vers 935/940 rapportées | actes originaux à retrouver |
-| XIIe–XVe | Saint-Epvre, maison forte, Saint-Barthélemy, métallurgie | S03/S04/S07/S17 ; dates et plans à qualifier |
+| Paléolithique supérieur | Artefacts aux Pestiférés | A, R06 |
+| Mésolithique | Aucune preuve locale identifiée | E, absence non démontrée |
+| Néolithique moyen | Artefacts aux Pestiférés | A, R06 |
+| Bronze moyen / Bronze final I | Mobilier des Pestiférés | A, R06 |
+| Hallstatt final | Fourasse, indice d'occupation | B, R05 ; rempart non daté |
+| La Tène ancienne | Fourasse, prolongement possible | C, R05 |
+| Antiquité | Établissement rural Au Sarrazin | A, R07/S15 |
+| IIIe–IVe siècles | Monnaies de Gallien à Magnence | A pour le mobilier, S15 |
+| Haut Moyen Âge | Donation vers 940 attribuée à Albolfe | C, copie tardive H203 ; autres traditions à vérifier |
+| Vers 1130 | Saint-Epvre à Campaniolis et Saint-Barthélemy | A, R01, tradition éditée |
+| 1156 | Dîmes de Champegneulle et Froardo | A, R02 |
+| XIIIe–XIVe | Atelier de Noirval-Bonnefontaine | A, S07 ; plan du village en 1350 inconnu |
 | XVIIe | Disparition de Saint-Barthélemy | S01 ; chronologie exacte ouverte |
 | XVIIIe | Château de Bas ; Voltaire envisage un achat en 1758 selon la mairie ; Lorraine rattachée à la France en 1766 | S01/S18 ; plans à obtenir |
 | XIXe | Canal, rail, industrialisation, forêt, brasserie fondée en 1897 | S01/S08b ; photographies et plans |
@@ -14,3 +21,5 @@ Les dates de visite sont des cibles, non des garanties de reconstitution. Source
 | XXIe | Paysage et patrimoine contemporain | cartes et photos légalement réutilisables |
 
 Aucune extension hors commune. Les monuments actuels ne prouvent pas leur état passé. Pour chaque future scène, constituer un dossier dédié et établir les phases architecturales avant modélisation. Rechercher Limédia Galeries, Gallica, archives départementales, archives municipales, Musée lorrain et Inventaire Grand Est.
+
+La première mention du nom au début du XIVe siècle est réfutée par les actes de 1130 et 1156. Aucun continuum de peuplement n'est démontré. Pour 500–1000, le dossier archéologique reste insuffisant. Voir [Pestiférés](PESTIFERES.md), [Au Sarrazin](AU_SARRAZIN.md), [Noirval](NOIRVAL_BONNEFONTAINE.md) et [chronologie structurée](donnees/chronologie.json).

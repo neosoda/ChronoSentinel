@@ -25,3 +25,6 @@ ID/version ; statut brouillon/candidate/validée/rejetée ; date et auteur/outil
 
 ## Validation
 Vérifier le plan conjectural et les mêmes bâtiments/chemins entre vues ; contrôler relief, échelle humaine, orientations, eau, époque, lumière et absence d'artefacts. Toute correction de plan déclenche une revue des vues déjà produites. Ne pas transformer une décision artistique en fait attesté. Revue humaine avant publication.
+
+## Contraintes historiques consolidées — 2026-12-07
+Mention de l'église vers 1130 attestée dans l'édition diplomatique, pas son état en 1350. Atelier de réduction du fer attesté dans le vallon aux XIIIe–XIVe siècles, pas au centre du village. Cinq étangs en 1350 comme fait établi : rejeté. H204 (1741) non visualisé ; aucune position de bâtiment validée. Chaque scène sépare les éléments attestés localement, les analogies régionales (matériaux et architecture) et les choix purement scénographiques. Les images existantes restent conceptuelles ; revoir leurs éléments d'eau et de relief avant validation. Voir [bilan](../histoire/RECHERCHE_2026-12-07.md).

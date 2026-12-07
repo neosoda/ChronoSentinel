@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "provenance": "Recomposition du rapport deep-research-report.md transmis le 07/12/2026 ; identifiants locaux, pas une copie du ZIP de 16 fichiers mentionné dans le rapport.",
+  "sources": [
+    {
+      "id": "R01",
+      "title": "Chartae Galliae / TELMA, acte d'Henri de Lorraine, vers 1130",
+      "url": "https://telma-chartes.irht.cnrs.fr/",
+      "access": "Édition diplomatique consultée selon le rapport ; permalien de la notice à retrouver ; original non consulté."
+    },
+    {
+      "id": "R02",
+      "title": "Chartae Galliae / TELMA, Mathieu Ier pour Bouxières-aux-Dames, 21 mars 1156, notice 118203",
+      "url": "https://telma-chartes.irht.cnrs.fr/en/118203",
+      "access": "Édition Calmet 1728, t. 2, col. 349 ; notice et transcription retrouvées le 07/12/2026."
+    },
+    {
+      "id": "A02",
+      "title": "AD54, inventaire série H, H203 et H204",
+      "url": "https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/Inventaire_Serie_H_.pdf#page=58",
+      "access": "Inventaire textuel consulté selon le rapport ; pièces et plan originaux non vus."
+    },
+    {
+      "id": "R03",
+      "title": "Henri Lepage, Dictionnaire topographique du département de la Meurthe, 1862, entrée Saint-Barthélemy",
+      "url": "https://books.google.com/books?id=3OwJAAAAIAAJ",
+      "access": "Entrée consultée selon le rapport ; pagination à relever ; notice du livre retrouvée."
+    },
+    {
+      "id": "A01",
+      "title": "Henri Lepage, Le Val Saint-Barthélemy, son village, son église, ses usines, etc. Le Noirval et ses antiquités, Nancy, Lucien Wiener, 1879, p. 81–129",
+      "url": null,
+      "access": "Référence bibliographique vérifiée selon le rapport ; texte intégral non obtenu."
+    },
+    {
+      "id": "S07",
+      "title": "Marc Leroy et Paul Merluzzo, Ateliers de production du fer et savoir-faire techniques en Lorraine (13e–15e siècle), 2026, chapitre 3",
+      "url": "https://editions.univ-lorraine.fr/edul/catalog/book/b9782384512263",
+      "access": "Sommaire et notice retrouvés le 07/12 ; chapitre consacré à Noirval-Bonnefontaine ; licence CC BY-NC-ND 4.0 indiquée pour l'ouvrage."
+    },
+    {
+      "id": "R04",
+      "title": "Publication associée à la fouille 2013 de Noirval-Bonnefontaine, étude anthracologique",
+      "url": null,
+      "access": "Contenu résumé dans le rapport ; titre, auteurs et lien exacts à récupérer avant citation autonome."
+    },
+    {
+      "id": "S05",
+      "title": "Plan de gestion de Bellefontaine, p. 22 (date à confirmer)",
+      "url": "https://cdi.eau-rhin-meuse.fr/GEIDEFile/fichier.pdf?Archive=235704605398#page=22",
+      "access": "Contenu consulté selon le rapport ; trois autres étangs aménagés au XVIe siècle selon le document."
+    },
+    {
+      "id": "S11",
+      "title": "Ministère de la Culture, POP Mérimée PA00106007, enceinte de la Fourasse",
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00106007",
+      "access": "Notice officielle : classement 16/09/1923, site 54 115 1 AH, Préhistoire/âge du Fer."
+    },
+    {
+      "id": "R05",
+      "title": "Les fortifications du premier âge du Fer dans l'Est de la Gaule, fiche n° 8, p. 35–36",
+      "url": "https://www.academia.edu/165208215/Les_fortifications_du_premier_%C3%A2ge_du_Fer_dans_lEst_de_la_Gaule",
+      "access": "Copie de synthèse universitaire retrouvée ; auteur, établissement et édition institutionnelle à préciser."
+    },
+    {
+      "id": "R06",
+      "title": "Les Pestiférés (lotissement de la Talinthe), catalogue Céramique Lorraine, site 25, APRAB",
+      "url": "https://aprab.org/supplements/CeramiqueLorraine/catalogue/07-CHAMPIGNEULLES%20-%2025/07-CHAMPIGNEULLES%20-%2025.pdf",
+      "access": "Notice retrouvée le 07/12 ; fouille F. Boura, 1986 ; mobilier étudié par Ph. Mervelet et V. Blouet."
+    },
+    {
+      "id": "R07",
+      "title": "Roger Billoret, Circonscriptions Lorraine, Gallia 28(2), 1970, p. 281",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1970_num_28_2_2559",
+      "access": "Notice de fouille retrouvée le 07/12."
+    },
+    {
+      "id": "S15",
+      "title": "Gallia 30(2), 1972, circonscription de Lorraine, p. 349",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1972_num_30_2_2615",
+      "access": "Notice de fouille consultée selon le rapport."
+    },
+    {
+      "id": "S06",
+      "title": "Georges-Leroy et al., étude du massif forestier de Haye, RGE 49, 2009",
+      "url": "https://als.univ-lorraine.fr/wp-content/uploads/fichiers-seances-passees/2022/2022-04-14/Le_massif_forestier_objet_pertinent_pour.pdf",
+      "access": "Contexte paysager régional ; ne date pas automatiquement les parcelles du village."
+    },
+    {
+      "id": "S22",
+      "title": "IGN, MNT LiDAR HD",
+      "url": "https://www.data.gouv.fr/datasets/mnt-lidar-hd",
+      "access": "Spécifications et données ; MNT à 50 cm, non interprétation archéologique."
+    },
+    {
+      "id": "A04",
+      "title": "AD54, séries B 7615, 7622, 7646, 7651, 11980, 11800",
+      "url": "https://archives.meurthe-et-moselle.fr/",
+      "access": "Cotes signalées dans les sources ; originaux à obtenir."
+    },
+    {
+      "id": "R08",
+      "title": "AD54, règlement de la salle de lecture",
+      "url": "https://archives.meurthe-et-moselle.fr/",
+      "access": "Modalités rapportées ; vérifier avant déplacement."
+    },
+    {
+      "id": "S01",
+      "title": "Mairie de Champigneulles, histoire",
+      "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/histoire",
+      "access": "Synthèse institutionnelle locale ; ne remplace pas les sources primaires."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Les Pestiférés / lotissement de la Talinthe
+Source R06 : notice archéologique, site 25 du catalogue Céramique Lorraine. Fouille de 1986 sous la responsabilité de F. Boura, 1 200 m² ; mobilier étudié par Ph. Mervelet et V. Blouet. Niveaux avec artefacts du Paléolithique supérieur, Néolithique moyen, Bronze moyen, Bronze final I, époque gallo-romaine et XVIIe–XVIIIe siècles. Le rapport indique 480 individus céramiques pour le Bronze final. A pour les attestations de mobilier, pas pour une continuité de peuplement. Mésolithique : aucune preuve locale identifiée dans la recherche, non une absence démontrée.
+
+À obtenir : rapport de fouille de 1986, stratigraphie, plans et inventaires ; vérifier le décompte et les droits. Aucune géométrie fine ajoutée. Pas de scène d'habitat définitive sur la seule base des artefacts.

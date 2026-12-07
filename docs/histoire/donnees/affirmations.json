@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "provenance": "Recomposition du rapport deep-research-report.md transmis le 07/12/2026 ; identifiants locaux, pas une copie du ZIP de 16 fichiers mentionné dans le rapport.",
+  "scale": {
+    "A": "attestation directe ou édition/notice documentée, selon la portée indiquée",
+    "B": "probable",
+    "C": "hypothèse plausible ou tradition à vérifier",
+    "D": "faiblement étayé (aucune entrée ici)",
+    "E": "inconnu / non documenté",
+    "X": "affirmation rejetée ou certitude non justifiée"
+  },
+  "claims": [
+    {
+      "id": "P-01",
+      "confidence": "A",
+      "site": "Pestiférés",
+      "statement": "Artefacts du Paléolithique supérieur",
+      "sourceIds": [
+        "R06"
+      ],
+      "limits": "Ne prouve pas une occupation continue."
+    },
+    {
+      "id": "P-02",
+      "confidence": "A",
+      "site": "Pestiférés",
+      "statement": "Artefacts du Néolithique moyen",
+      "sourceIds": [
+        "R06"
+      ],
+      "limits": "Morphologie de l'habitat non établie."
+    },
+    {
+      "id": "P-03",
+      "confidence": "A",
+      "site": "Pestiférés",
+      "statement": "Artefacts du Bronze moyen",
+      "sourceIds": [
+        "R06"
+      ],
+      "limits": "Phasage à reprendre dans le rapport de fouille."
+    },
+    {
+      "id": "P-04",
+      "confidence": "A",
+      "site": "Pestiférés",
+      "statement": "Bronze final I ; 480 individus céramiques selon le rapport",
+      "sourceIds": [
+        "R06"
+      ],
+      "limits": "Décompte à relire dans la publication complète."
+    },
+    {
+      "id": "F-01",
+      "confidence": "A",
+      "site": "Fourasse",
+      "statement": "Classement le 16 septembre 1923",
+      "sourceIds": [
+        "S11"
+      ],
+      "limits": "Date de protection, non date archéologique."
+    },
+    {
+      "id": "F-02",
+      "confidence": "B",
+      "site": "Fourasse",
+      "statement": "Indice d'occupation au premier âge du Fer, probablement Hallstatt final",
+      "sourceIds": [
+        "R05",
+        "S11"
+      ],
+      "limits": "Fibule signalée non publiée, fouilles anciennes."
+    },
+    {
+      "id": "F-03",
+      "confidence": "C",
+      "site": "Fourasse",
+      "statement": "Prolongement possible à La Tène ancienne",
+      "sourceIds": [
+        "R05"
+      ],
+      "limits": "Occupation structurée et fonction non démontrées."
+    },
+    {
+      "id": "F-04",
+      "confidence": "X",
+      "site": "Fourasse",
+      "statement": "Le rempart actuel est daté avec certitude du Hallstatt final",
+      "sourceIds": [
+        "R05"
+      ],
+      "limits": "Certitude rejetée ; la datation de l'ouvrage reste ouverte."
+    },
+    {
+      "id": "AR-01",
+      "confidence": "A",
+      "site": "Au Sarrazin",
+      "statement": "Établissement rural gallo-romain avec secteurs résidentiels et agricoles/artisanaux",
+      "sourceIds": [
+        "R07",
+        "S15"
+      ],
+      "limits": "Plans et phases à extraire des publications."
+    },
+    {
+      "id": "AR-02",
+      "confidence": "A",
+      "site": "Au Sarrazin",
+      "statement": "Monnaies de Gallien à Magnence dans le second bâtiment",
+      "sourceIds": [
+        "S15"
+      ],
+      "limits": "Mobilier jusqu'au IVe siècle ; pas de continuité démontrée."
+    },
+    {
+      "id": "CH-01",
+      "confidence": "C",
+      "site": "Champigneulles",
+      "statement": "Donation vers 940 attribuée au comte Albolfe",
+      "sourceIds": [
+        "A02"
+      ],
+      "limits": "Copie tardive ; original et chaîne diplomatique non examinés."
+    },
+    {
+      "id": "CH-02",
+      "confidence": "A",
+      "site": "Champigneulles",
+      "statement": "Saint-Epvre à Campaniolis mentionnée vers 1130",
+      "sourceIds": [
+        "R01"
+      ],
+      "limits": "Attestation dans la tradition éditée, non examen de l'original."
+    },
+    {
+      "id": "SB-02",
+      "confidence": "A",
+      "site": "Saint-Barthélemy",
+      "statement": "Église Saint-Barthélemy mentionnée vers 1130 dans la forêt de Haye",
+      "sourceIds": [
+        "R01"
+      ],
+      "limits": "Ni date de fondation, ni position, ni forme de 1350."
+    },
+    {
+      "id": "CH-03",
+      "confidence": "A",
+      "site": "Champigneulles",
+      "statement": "Dîmes à Champegneulle et Froardo le 21 mars 1156",
+      "sourceIds": [
+        "R02"
+      ],
+      "limits": "Édition ancienne ; original non consulté."
+    },
+    {
+      "id": "CH-04",
+      "confidence": "X",
+      "site": "Champigneulles",
+      "statement": "Première mention du nom au début du XIVe siècle",
+      "sourceIds": [
+        "R01",
+        "R02"
+      ],
+      "limits": "Réfuté par les attestations du XIIe siècle."
+    },
+    {
+      "id": "SB-03",
+      "confidence": "A",
+      "site": "Noirval-Bonnefontaine",
+      "statement": "Atelier de réduction du fer aux XIIIe–XIVe siècles",
+      "sourceIds": [
+        "S07",
+        "R04"
+      ],
+      "limits": "Pas de localisation fine ni de lien économique avec chaque habitant."
+    },
+    {
+      "id": "SB-04",
+      "confidence": "E",
+      "site": "Saint-Barthélemy",
+      "statement": "Plan, population et architecture du village en 1350 inconnus",
+      "sourceIds": [
+        "R01",
+        "A02",
+        "A01"
+      ],
+      "limits": "H204 non visualisé ; ne pas inventer de géométrie."
+    },
+    {
+      "id": "SB-07",
+      "confidence": "C",
+      "site": "Saint-Barthélemy",
+      "statement": "Habitat rural en matériaux mixtes par analogie régionale",
+      "sourceIds": [
+        "R01",
+        "S06"
+      ],
+      "limits": "Analogie de restitution, non preuve locale ; analogues architecturaux à acquérir."
+    },
+    {
+      "id": "SB-08",
+      "confidence": "X",
+      "site": "Saint-Barthélemy",
+      "statement": "Cinq étangs présents en 1350 comme fait établi",
+      "sourceIds": [
+        "S05",
+        "R03"
+      ],
+      "limits": "Affirmation non démontrée ; plusieurs aménagements sont postérieurs."
+    }
+  ]
+}

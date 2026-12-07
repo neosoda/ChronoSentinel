@@ -50,7 +50,7 @@ Distinguer **attesté**, **hypothèse plausible**, **inconnu**. Une image géné
 - [Architecture](docs/ARCHITECTURE.md) · [Cartographie](docs/CARTOGRAPHIE.md)
 - [Recherche ciblée : actes 1130/1156, Pestiférés, Noirval](docs/histoire/RECHERCHE_CIBLEE_2026-12-07.md) · [Première passe](docs/histoire/RECHERCHE_2026-12-07.md) · [Chronologie](docs/histoire/CHAMPIGNEULLES.md) · [Sources](docs/histoire/SOURCES.md)
 - [Saint-Barthélemy](docs/histoire/SAINT_BARTHELEMY.md) · [Actes médiévaux](docs/histoire/ACTES_MEDIEVAUX.md) · [Fourasse](docs/histoire/FOURASSE.md) · [Pestiférés](docs/histoire/PESTIFERES.md) · [Au Sarrazin](docs/histoire/AU_SARRAZIN.md) · [Noirval](docs/histoire/NOIRVAL_BONNEFONTAINE.md)
-- [Outils de recherche historique, IA et API](docs/histoire/OUTILS_RECHERCHE.md)
+- [Skill recherche historique](.agents/skills/recherche-historique/SKILL.md) · [Outils de recherche historique, IA et API](docs/histoire/OUTILS_RECHERCHE.md)
 - [Corpus initial et sources](resources/README.md) · [Illustrations](docs/illustrations/README.md)
 - [Roadmap](docs/ROADMAP.md) · [Recette](docs/RECETTE.md) · [Exploitation](docs/OPERATIONS.md)
 

@@ -11,6 +11,9 @@ Musée illustré et visite interactive 2D (V1–V2), réalisables en vibe coding
 ## Principe fondateur : du présent vers le passé
 Pour toute recherche, fiche ou illustration, chercher systématiquement où se trouve le lieu aujourd'hui, quels repères modernes permettent de le reconnaître et quelle vue réelle peut servir de référence. Commencer par la carte actuelle et les photographies datées, puis restituer le passé depuis le même point de vue si justifié. Ne jamais inventer une photographie contemporaine, une pose caméra ou une correspondance historique. Si l'emplacement reste incertain, afficher une zone et une comparaison documentaire sans curseur trompeur. Appliquer [PRESENT_PASSE.md](docs/PRESENT_PASSE.md).
 
+## Recherche historique : outils à mobiliser
+Consulter [le catalogue des outils de recherche](docs/histoire/OUTILS_RECHERCHE.md) au début de toute recherche historique. Exploiter en priorité les archives locales, publications et API accessibles directement ; tester les IA historiques uniquement lorsque leur accès est effectivement disponible. Documenter les sources originales et les blocages. Ne créer ni infrastructure, ni connecteur, ni service supplémentaire pour ce besoin sans accord explicite de Neo.
+
 ## Avant toute contribution
 Lire docs/CAHIER_DES_CHARGES.md, docs/EXPERIENCE_VISITEUR.md, docs/DIRECTION_ARTISTIQUE.md, docs/ARCHITECTURE.md, docs/RECETTE.md, docs/ROADMAP.md et la bible du lieu.
 - Réutiliser les données, sources et composants existants ; aucune duplication inutile.

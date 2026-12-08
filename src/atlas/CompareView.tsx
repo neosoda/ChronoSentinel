@@ -26,6 +26,17 @@ export function CompareView({ atlas, layers, state, onChange, onClose, commune }
   const [pos, setPos] = useState(0.5);
   const [cmp, setCmp] = useState<AtlasMap | null>(null);
   const title = (id: string) => layers.find((l) => l.id === id)?.title ?? id;
+  const rasters = layers.filter((l) => l.kind === 'raster');
+  const pick = (key: 'before' | 'after', label: string) => (
+    <label className="cmp-pick">
+      <span>{label}</span>
+      <select value={state[key]} onChange={(e) => onChange({ ...state, [key]: e.target.value })}>
+        {rasters.map((l) => (
+          <option key={l.id} value={l.id}>{l.title}{l.dateLabel ? ` (${l.dateLabel.slice(0, 24)})` : ''}</option>
+        ))}
+      </select>
+    </label>
+  );
 
   useEffect(() => {
     if (!el.current) return;
@@ -62,12 +73,14 @@ export function CompareView({ atlas, layers, state, onChange, onClose, commune }
     <div className="compare" data-testid="compare">
       <div ref={el} className="compare-map" style={style} aria-hidden="true" />
       {state.mode === 'swipe' && <div className="compare-handle" style={{ left: `${pos * 100}%` }} aria-hidden="true" />}
-      <div className="compare-labels">
-        <span className="tag">Avant : {title(state.before)}</span>
-        <span className="tag">Après : {title(state.after)}</span>
+      <div className="compare-labels" aria-hidden="true">
+        <span className="tag">{title(state.before)}</span>
+        <span className="tag">{title(state.after)}</span>
       </div>
       <div className="compare-bar">
-        <label>
+        {pick('before', 'Avant')}
+        {pick('after', 'Après')}
+        <label className="cmp-range">
           <span className="sr-only">Position du rideau</span>
           <input type="range" min={0} max={1} step={0.01} value={pos} onChange={(e) => setPos(Number(e.target.value))} aria-label="Position de la comparaison" />
         </label>
@@ -76,7 +89,7 @@ export function CompareView({ atlas, layers, state, onChange, onClose, commune }
           <button aria-pressed={state.mode === 'fade'} onClick={() => onChange({ ...state, mode: 'fade' })}>Fondu</button>
           <button onClick={() => onChange({ ...state, before: state.after, after: state.before })}>Inverser</button>
         </div>
-        <button onClick={onClose}>Fermer</button>
+        <button onClick={onClose} className="primary">Fermer</button>
       </div>
     </div>
   );

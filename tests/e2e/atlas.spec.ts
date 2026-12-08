@@ -3,7 +3,7 @@ import { expect, test, type Page } from '@playwright/test';
 const shot = (page: Page, name: string) =>
   page.screenshot({ path: `docs/captures/v1/${test.info().project.name}-${name}.png` });
 
-async function openAtlas(page: Page, url = '/') {
+async function openAtlas(page: Page, url = '/explorer') {
   await page.goto(url);
   await expect(page.getByTestId('map').locator('canvas')).toBeVisible();
   await page.waitForFunction(() => {
@@ -13,10 +13,31 @@ async function openAtlas(page: Page, url = '/') {
   await page.waitForTimeout(1500);
 }
 
-test('atlas : carte de la commune, frise et panneau', async ({ page, isMobile }) => {
+test('accueil : portes d’entrée vers la carte et les époques', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Champigneulles');
+  await expect(page.getByRole('heading', { name: 'Traverser les époques' })).toBeVisible();
+  await expect(page.locator('.period-grid li')).toHaveCount(11);
+  await shot(page, '00-accueil');
+  await page.getByRole('link', { name: /XIXe siècle/ }).click();
+  await expect(page).toHaveURL(/\/explorer\?periode=xixe/);
+  await expect(page.locator('.tl-head strong')).toHaveText('XIXe siècle');
+});
+
+test('anciens liens partagés « /?… » redirigés vers l’explorateur', async ({ page }) => {
+  await page.goto('/?lieu=champigneulles&periode=xixe');
+  await expect(page).toHaveURL(/\/explorer\?lieu=champigneulles&periode=xixe/);
+  await expect(page.getByTestId('place-sheet').getByRole('heading', { level: 1 })).toContainText('Champigneulles');
+});
+
+test('atlas : carte de la commune, frise et panneau', async ({ page }) => {
   await openAtlas(page);
-  if (isMobile) await expect(page.getByRole('button', { name: 'Couches et lieux' })).toBeVisible();
-  else await expect(page.getByRole('heading', { name: 'Carte actuelle (référence)' })).toBeVisible();
+  // Carte d'abord : panneau fermé, ouvert à la demande.
+  await expect(page.locator('#atlas-panel')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Cartes', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Fond de carte actuel' })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#atlas-panel')).toHaveCount(0);
   await expect(page.getByLabel('Frise chronologique')).toBeVisible();
   await expect(page.getByText('Toutes les époques')).toBeVisible();
   const periods = page.locator('.tl-periods li');
@@ -40,42 +61,41 @@ test('recherche et fiche historique avec sources et ancrage actuel', async ({ pa
 });
 
 test('la charte de 1156 est affichée comme rejetée', async ({ page }) => {
-  await openAtlas(page, '/?lieu=champigneulles');
+  await openAtlas(page, '/explorer?lieu=champigneulles');
   const sheet = page.getByTestId('place-sheet');
   await expect(sheet.getByRole('heading', { level: 1 })).toContainText('Champigneulles');
   await expect(sheet.locator('.events li.rejected').first()).toContainText('1156');
 });
 
-test('frise : période, suggestions de cartes et année', async ({ page, isMobile }) => {
+test('frise : période, suggestions de cartes et année', async ({ page }) => {
   await openAtlas(page);
   await page.getByRole('button', { name: /XIXe siècle/ }).click();
   await expect(page.locator('.tl-head strong')).toHaveText('XIXe siècle');
-  if (isMobile) await page.getByRole('button', { name: 'Couches et lieux' }).click();
+  await page.getByRole('button', { name: 'Cartes', exact: true }).click();
   const suggest = page.locator('.suggest');
   await expect(suggest).toContainText('état-major');
   await suggest.getByRole('button', { name: /état-major/ }).click();
   await expect(page.getByLabel(/Opacité de Carte de l'état-major/)).toBeVisible();
   await expect(page).toHaveURL(/couches=etat-major-40/);
   await shot(page, '03-xixe-etat-major');
-  if (isMobile) await page.getByRole('button', { name: 'Fermer le panneau' }).click();
+  await page.getByRole('button', { name: 'Fermer le panneau' }).click();
 
   await page.getByRole('button', { name: /Moyen Âge central/ }).click();
-  if (isMobile) await page.getByRole('button', { name: 'Couches et lieux' }).click();
+  await page.getByRole('button', { name: 'Cartes', exact: true }).click();
   await expect(page.locator('.suggest')).toContainText('Aucune carte d’époque');
-  if (isMobile) await page.getByRole('button', { name: 'Fermer le panneau' }).click();
+  await page.getByRole('button', { name: 'Fermer le panneau' }).click();
 
-  await page.getByRole('button', { name: 'Année', exact: true }).click();
+  await page.getByRole('button', { name: 'Date précise' }).click();
   await page.getByRole('spinbutton').fill('1850');
-  await page.getByRole('button', { name: /Afficher 1850/ }).click();
+  await page.getByRole('button', { name: 'Afficher', exact: true }).click();
   await expect(page.locator('.tl-head strong')).toHaveText('Année 1850');
-  await page.getByRole('button', { name: 'Aujourd’hui' }).click();
+  await page.getByRole('button', { name: 'Aujourd’hui', exact: true }).click();
   await expect(page.locator('.tl-head strong')).toHaveText('Année 2026');
 });
 
-test('liste accessible des lieux : aucun lieu masqué', async ({ page, isMobile }) => {
+test('liste accessible des lieux : aucun lieu masqué', async ({ page }) => {
   await openAtlas(page);
-  if (isMobile) await page.getByRole('button', { name: 'Couches et lieux' }).click();
-  await page.getByRole('tab', { name: /Lieux/ }).click();
+  await page.getByRole('button', { name: /^Lieux/ }).click();
   const list = page.locator('.place-list');
   await expect(list).toContainText('Saint-Barthélemy');
   await expect(list).not.toContainText('rempart');
@@ -87,12 +107,13 @@ test('liste accessible des lieux : aucun lieu masqué', async ({ page, isMobile 
 });
 
 test('comparaison avant/après depuis une fiche', async ({ page }) => {
-  await openAtlas(page, '/?lieu=centre-ancien');
+  await openAtlas(page, '/explorer?lieu=centre-ancien');
   const sheet = page.getByTestId('place-sheet');
   await sheet.getByRole('button', { name: /Comparer Carte d'état-major/ }).click();
   const cmp = page.getByTestId('compare');
   await expect(cmp).toBeVisible();
-  await expect(cmp).toContainText('Avant : Carte de l\'état-major');
+  await expect(cmp.getByLabel('Avant')).toHaveValue('etat-major-40');
+  await cmp.getByLabel('Après').selectOption('ortho-1950-1965');
   await cmp.getByLabel('Position de la comparaison').fill('0.3');
   await cmp.getByRole('button', { name: 'Fondu' }).click();
   await shot(page, '05-comparaison');
@@ -120,7 +141,7 @@ test('l’API publique ne divulgue rien de privé', async ({ request }) => {
 test('largeur intermédiaire : la carte reste lisible avec une fiche ouverte', async ({ page, isMobile }) => {
   test.skip(isMobile, 'Spécifique aux écrans de 861 à 1280 px');
   await page.setViewportSize({ width: 1000, height: 700 });
-  await openAtlas(page, '/?lieu=centre-ancien');
+  await openAtlas(page, '/explorer?lieu=centre-ancien');
   await expect(page.getByTestId('place-sheet')).toBeVisible();
   const map = (await page.getByTestId('map').boundingBox())!;
   expect(map.width).toBeGreaterThan(600);

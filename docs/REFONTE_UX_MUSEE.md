@@ -40,3 +40,16 @@ Exécuter sur environnement autorisé : npm ci, npm run seed (en environnement d
 ## État réel de ce checkpoint
 
 Branche dédiée créée à partir de main. Lecture à distance de AGENTS.md, README, manifests npm, App.tsx des deux applications, AtlasPage, Header, MapCatalogue, useAtlasData, styles (partiels), schéma, documentation d'architecture, expérience, design, cahier des charges, roadmap, recette et bible du lieu. Références fournies dans le chat consultées. Clonage Git impossible (DNS github.com indisponible dans le conteneur), accès web à la production en erreur, navigateur connecté inaccessible. Le ZIP joint est un corpus patrimonial, pas un clone de l'application. L'inventaire intégral, le contrôle visuel de production et les tests applicatifs restent donc non effectués. Aucune modification du code applicatif, aucune publication de contenu, aucun merge ni déploiement. Reprendre P0 depuis un environnement disposant du clone et du navigateur (par exemple Codex sur NEOSERVER). Ce document est un point de reprise, pas une recette ni une déclaration de livraison.
+
+## Checkpoint 1 — 2026-12-08 (Claude, branche claude/project-thread-fcpo88)
+
+Réalisé sur le socle racine, sans nouvelle dépendance ni changement d'API ou d'administration :
+
+- Accueil `/` (signature, silhouette réelle de la commune, entrée par époque avec le nombre de lieux, lieux à découvrir) ; explorateur `/explorer` ; redirection des anciens liens `/?…` ; alias `/atlas`.
+- En-tête commun (Accueil, Explorer la carte, Cartes anciennes), recherche au clavier (flèches, Entrée, Échap), menu repliable sur mobile.
+- Explorateur : carte plein écran, barre flottante Lieux / Cartes / Chronologie / Comparer, panneau flottant fermé par défaut (Échap pour fermer, tiroir bas sur mobile), outils carte en icônes sous le zoom, message hors ligne masquable.
+- Couches : fonds en trois tuiles, cartes de l'époque choisie en tête, groupes secondaires repliés.
+- Frise : périodes toujours visibles, raccourcis Toutes / Aujourd'hui, « Date précise » (année ou intervalle) repliée, frise réductible.
+- Comparaison : choix avant/après dans la barre de comparaison (retiré du panneau des couches).
+
+Non fait à ce stade : Visites, Archives et Recherche dédiées (P3–P4), fusion ou suppression de `frontend/`, contrôle visuel en production avec les tuiles réelles (bloquées dans le conteneur).

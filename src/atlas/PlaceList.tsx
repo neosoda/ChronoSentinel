@@ -2,13 +2,17 @@ import type { Place } from '../../shared/schema';
 import { CATEGORY_LABELS, CERTAINTY_LABELS, PRECISION_LABELS } from '../../shared/logic';
 
 /** Alternative accessible à la carte : liste des lieux visibles pour l'époque choisie. */
-export function PlaceList({ places, total, selected, onSelect, label }: {
+export function PlaceList({ places, total, selected, onSelect, label, showPresent, onShowPresent }: {
   places: Place[]; total: number; selected: string | null; onSelect: (id: string) => void; label: string;
+  showPresent: boolean; onShowPresent: (b: boolean) => void;
 }) {
   const sorted = [...places].sort((a, b) => a.name.localeCompare(b.name, 'fr'));
   return (
     <div className="place-list">
       <p className="muted">{places.length} lieu(x) sur {total} · {label}</p>
+      <label className="present">
+        <input type="checkbox" checked={showPresent} onChange={(e) => onShowPresent(e.target.checked)} /> Toujours montrer les repères actuels
+      </label>
       <ul>
         {sorted.map((p) => (
           <li key={p.id}>

@@ -50,7 +50,7 @@ function openOnAtlas(l: MapLayer) {
   const q = new URLSearchParams();
   if (l.basemap) q.set('fond', l.id);
   else q.set('couches', `${l.id}:${Math.round(l.defaultOpacity * 100)}`);
-  navigate(`/?${q}`);
+  navigate(`/explorer?${q}`);
 }
 
 export function MapCatalogue() {
@@ -59,7 +59,7 @@ export function MapCatalogue() {
   const sorted = [...layers].sort((a, b) => (a.yearStart ?? 9999) - (b.yearStart ?? 9999));
   return (
     <div className="page">
-      <Header corpus={data?.corpus ?? null} onSelect={(id) => navigate(`/?lieu=${encodeURIComponent(id)}`)} />
+      <Header corpus={data?.corpus ?? null} />
       <main className="catalogue">
         <h1>ChronoMap — cartes anciennes de Champigneulles</h1>
         <p className="lead">

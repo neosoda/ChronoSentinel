@@ -55,8 +55,9 @@ export function AtlasPage() {
   const [selected, setSelected] = useState<string | null>(initial.lieu);
   const [terrain, setTerrain] = useState(false);
   const [compare, setCompare] = useState<CompareState | null>(null);
-  const [tab, setTab] = useState<Tab>('couches');
-  const [drawer, setDrawer] = useState(false);
+  // Panneau fermé par défaut : la carte d'abord, les outils à la demande.
+  const [panel, setPanel] = useState<Tab | null>(null);
+  const [noticeHidden, setNoticeHidden] = useState(false);
   const [bm, setBm] = useState<{ state: BasemapState; active: string | null }>({ state: 'loading', active: null });
   const mapEl = useRef<HTMLDivElement>(null);
   const appEl = useRef<HTMLDivElement>(null);
@@ -119,13 +120,15 @@ export function AtlasPage() {
       q.set('a', String(time.to));
     }
     const s = q.toString();
-    window.history.replaceState(null, '', s ? `/?${s}` : '/');
+    if (!/^\/(explorer|atlas)/.test(window.location.pathname)) return;
+    window.history.replaceState(null, '', s ? `/explorer?${s}` : '/explorer');
   }, [selected, basemap, overlays, time]);
 
   const focusPlace = useCallback(
     (id: string) => {
       setSelected(id);
-      setDrawer(false);
+      // Sur petit écran, le panneau masquerait la fiche.
+      if (window.matchMedia('(max-width: 860px)').matches) setPanel(null);
       const p = corpus?.places.find((x) => x.id === id);
       if (p?.geometry && atlas) atlas.focus(geometryBounds(p.geometry), p.geometry.type === 'Point');
     },
@@ -140,6 +143,22 @@ export function AtlasPage() {
     atlas.whenReady().then(() => focusPlace(initial.lieu!));
   }, [atlas, initial.lieu, focusPlace]);
 
+  // La comparaison occupe le haut de la carte : le panneau se referme.
+  const startCompare = (c: CompareState | null) => {
+    setCompare(c);
+    if (c) setPanel(null);
+  };
+
+  // Échap ferme le panneau ouvert (la comparaison gère sa propre touche).
+  useEffect(() => {
+    if (!panel || compare) return;
+    const on = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setPanel(null);
+    };
+    window.addEventListener('keydown', on);
+    return () => window.removeEventListener('keydown', on);
+  }, [panel, compare]);
+
   const toggleFullscreen = () => {
     if (document.fullscreenElement) document.exitFullscreen();
     else appEl.current?.requestFullscreen?.();
@@ -147,68 +166,96 @@ export function AtlasPage() {
 
   if (error) return <div className="fatal" role="alert">Impossible de charger l’atlas : {error}</div>;
 
+  const tabLabel = (t: Tab) => (t === 'couches' ? 'Cartes' : t === 'lieux' ? `Lieux (${places.length})` : 'Chronologie');
+  const notice =
+    !compare && !noticeHidden && data && (bm.state === 'fallback' || bm.state === 'offline')
+      ? bm.state === 'fallback'
+        ? 'Fond IGN indisponible : fond OpenStreetMap de secours.'
+        : 'Fonds cartographiques injoignables : affichage hors ligne (limite communale et lieux).'
+      : null;
+
   return (
-    <div className={`atlas ${place ? 'has-sheet' : ''} ${drawer ? 'drawer-open' : ''} ${compare ? 'comparing' : ''}`} ref={appEl}>
+    <div className={`atlas ${place ? 'has-sheet' : ''} ${panel ? 'panel-open' : ''} ${compare ? 'comparing' : ''}`} ref={appEl}>
       <Header corpus={corpus ?? null} onSelect={focusPlace} />
-      <aside className="side" aria-label="Panneau de navigation">
-        <div className="tabs" role="tablist">
-          {(['couches', 'lieux', 'chronologie'] as Tab[]).map((t) => (
-            <button key={t} role="tab" aria-selected={tab === t} className={tab === t ? 'on' : ''} onClick={() => setTab(t)}>
-              {t === 'couches' ? 'Cartes et couches' : t === 'lieux' ? `Lieux (${places.length})` : 'Chronologie'}
-            </button>
-          ))}
-          <button className="drawer-close" aria-label="Fermer le panneau" onClick={() => setDrawer(false)}>×</button>
-        </div>
-        <div className="side-body">
-          {corpus && tab === 'couches' && (
-            <LayerPanel
-              layers={corpus.mapLayers}
-              periods={corpus.periods}
-              time={time}
-              basemap={basemap}
-              onBasemap={setBasemap}
-              overlays={overlays}
-              onOverlays={setOverlays}
-              terrain={terrain}
-              onTerrain={setTerrain}
-              onCompare={(c) => setCompare(c)}
-              basemapState={bm}
-            />
-          )}
-          {corpus && tab === 'lieux' && (
-            <PlaceList places={places} total={corpus.places.length} selected={selected} onSelect={focusPlace} label={timeLabel(time, corpus.periods)} />
-          )}
-          {corpus && tab === 'chronologie' && <ChronologyPanel corpus={corpus} time={time} onSelectPlace={focusPlace} />}
-        </div>
-      </aside>
 
       <main className="stage" aria-label="Carte de Champigneulles">
-        <div ref={mapEl} className="map" data-testid="map" role="application" aria-label="Carte interactive. Utilisez l’onglet Lieux pour une liste accessible." />
+        <div ref={mapEl} className="map" data-testid="map" role="application" aria-label="Carte interactive. Le bouton Lieux ouvre une liste accessible." />
         {!data && <p className="loading">Chargement de l’atlas…</p>}
-        <div className="map-tools">
-          <button className="mobile-only" onClick={() => setDrawer(true)}>Couches et lieux</button>
-          <button onClick={() => atlas?.fitCommune()} title="Revenir à la commune entière">Recentrer</button>
-          <button onClick={toggleFullscreen} title="Plein écran">Plein écran</button>
-          <button aria-pressed={terrain} onClick={() => setTerrain(!terrain)} title="Relief 3D">Relief 3D</button>
+
+        <div className="toolbar" role="toolbar" aria-label="Outils de la carte">
+          {(['lieux', 'couches', 'chronologie'] as Tab[]).map((t) => (
+            <button key={t} aria-pressed={panel === t} aria-controls="atlas-panel" onClick={() => setPanel(panel === t ? null : t)}>
+              {tabLabel(t)}
+            </button>
+          ))}
           <button
+            className="accent"
             aria-pressed={Boolean(compare)}
-            onClick={() => setCompare(compare ? null : { before: 'etat-major-40', after: 'ortho-ign', mode: 'swipe', label: 'Comparer deux époques' })}
+            onClick={() => startCompare(compare ? null : { before: 'etat-major-40', after: 'ortho-ign', mode: 'swipe', label: 'Comparer deux époques' })}
           >
-            {compare ? 'Quitter la comparaison' : 'Comparer'}
+            {compare ? 'Quitter la comparaison' : <>Comparer<span className="wide-only"> deux époques</span></>}
           </button>
-          {!compare && bm.state === 'fallback' && (
-            <p className="notice" role="status">Fond IGN indisponible : fond OpenStreetMap de secours.</p>
-          )}
-          {!compare && bm.state === 'offline' && data && (
-            <p className="notice" role="status">Fonds cartographiques injoignables : affichage hors ligne (limite communale et lieux).</p>
-          )}
         </div>
+
+        <div className="map-actions">
+          <button onClick={() => atlas?.fitCommune()} title="Revenir à la commune entière" aria-label="Recentrer sur la commune">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v4M12 18v4M2 12h4M18 12h4" /></svg>
+          </button>
+          <button aria-pressed={terrain} onClick={() => setTerrain(!terrain)} title="Relief 3D" aria-label="Relief 3D">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 8l4 6 3-4 6 10z" /></svg>
+          </button>
+          <button onClick={toggleFullscreen} title="Plein écran" aria-label="Plein écran">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /></svg>
+          </button>
+        </div>
+
+        {panel && corpus && (
+          <aside id="atlas-panel" className="side" aria-label={tabLabel(panel)}>
+            <div className="side-head">
+              <h2>{panel === 'couches' ? 'Cartes et couches' : tabLabel(panel)}</h2>
+              <button className="drawer-close" aria-label="Fermer le panneau" onClick={() => setPanel(null)}>×</button>
+            </div>
+            <div className="side-body">
+              {panel === 'couches' && (
+                <LayerPanel
+                  layers={corpus.mapLayers}
+                  periods={corpus.periods}
+                  time={time}
+                  basemap={basemap}
+                  onBasemap={setBasemap}
+                  overlays={overlays}
+                  onOverlays={setOverlays}
+                  terrain={terrain}
+                  onTerrain={setTerrain}
+                  basemapState={bm}
+                />
+              )}
+              {panel === 'lieux' && (
+                <PlaceList
+                  places={places}
+                  total={corpus.places.length}
+                  selected={selected}
+                  onSelect={focusPlace}
+                  label={timeLabel(time, corpus.periods)}
+                  showPresent={showPresent}
+                  onShowPresent={setShowPresent}
+                />
+              )}
+              {panel === 'chronologie' && <ChronologyPanel corpus={corpus} time={time} onSelectPlace={focusPlace} />}
+            </div>
+          </aside>
+        )}
+
+        {notice && (
+          <p className="notice" role="status">
+            {notice}
+            <button aria-label="Masquer ce message" onClick={() => setNoticeHidden(true)}>×</button>
+          </p>
+        )}
         {compare && atlas && corpus && (
           <CompareView atlas={atlas} layers={corpus.mapLayers} commune={data?.commune} state={compare} onChange={setCompare} onClose={() => setCompare(null)} />
         )}
-        {corpus && (
-          <Timeline periods={corpus.periods} time={time} onTime={setTime} showPresent={showPresent} onShowPresent={setShowPresent} />
-        )}
+        {corpus && <Timeline periods={corpus.periods} time={time} onTime={setTime} />}
       </main>
 
       {place && corpus && (
@@ -217,7 +264,7 @@ export function AtlasPage() {
           corpus={corpus}
           onClose={() => setSelected(null)}
           onSelectPlace={focusPlace}
-          onCompare={(c) => setCompare(c)}
+          onCompare={startCompare}
           onShowLayer={(id) => {
             const l = corpus.mapLayers.find((x) => x.id === id);
             if (l?.basemap) setBasemap(id);

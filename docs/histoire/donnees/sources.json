@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026.",
   "sources": [
     {
       "id": "R01",
@@ -176,6 +176,12 @@
       "title": "Journal de la Société d'archéologie et du Comité du Musée lorrain, 1856–1857, Nancy, A. Lepage, année 1857 p. 103–104, 127, 242–243",
       "url": null,
       "access": "PDF transmis, 493 pages physiques, consulté le 08/12/2026. Six occurrences ; mémoire de la bataille, proposition de nom de rue à Nancy, don de M. Marcel d'un objet trouvé à Maxéville. Voir SOURCES.md, JSA-01 à JSA-03. Fac-similé non redistribué."
+    },
+    {
+      "id": "R20",
+      "title": "Panorama du bassin de Nancy, n° 5, Groupe métallurgique, V. Kremer, école lorraine, Bibliothèques de Nancy M-FG-ES-00148",
+      "url": "https://galeries.limedia.fr/ark:/31124/db93dxkcfxp6v1bz/",
+      "access": "Notice Limédia et reproduction WebP consultées le 08/12/2026. Phototypie, date catalogue 1850–1950, domaine public, licence ouverte Etalab. Repère 16 : Brasseries de Champigneulles ; autres légendes à vérifier en haute définition. Voir SOURCES.md PAN-01. Image non copiée dans le dépôt."
     }
   ]
 }

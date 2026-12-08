@@ -89,3 +89,20 @@ R02 conservée pour provenance mais remplacée par R09 pour l'authenticité de 1
 - Références à exploiter en priorité : [rapport Inrap 2015, HAL hal-02535153](https://hal.science/hal-02535153) (R11), [Disser, 2024](https://dumas.ccsd.cnrs.fr/CEA-UPSAY/hal-04627723v1), [thèse Disser, 2014](https://theses.hal.science/tel-01499512v1), [Ferraresso, architecture rurale](https://doaj.org/article/070a5b767c7b495aa416ea343b34b07e), [pouillé de Toul](https://gallica.bnf.fr/ark:/12148/bpt6k86139c), [notice Geindre](https://ccfr.bnf.fr/portailccfr/ark:/16871/00111632307), [notice Saint-Épvre](https://pop.culture.gouv.fr/notice/merimee/IA00121147). Métadonnées, accès intégral, pages et pertinence à vérifier ; aucun PDF acquis lors de cet import.
 - **Contradiction majeure :** le rapport présente la donation des dîmes de 1156 comme attestée ; le registre existant R09 (Bautier, édition critique) identifie l'acte comme un faux de 1580. Maintenir le classement X comme preuve de 1156 ; voir [actes médiévaux](ACTES_MEDIEVAUX.md).
 - Ne pas promouvoir en faits locaux : hameau occupé en 1350, forme et localisation des édifices, nombre de maisons, étang/bief, type de roue et marteau hydraulique, activité simultanée des ateliers, attribution à Saint-Arnould, paysage et costumes. Le moulin daté vers 1350 relève d'une tradition locale à recouper ; les scènes et les chiffres restent illustratifs. Respecter les dossiers [Saint-Barthélemy](SAINT_BARTHELEMY.md) et [Noirval](NOIRVAL_BONNEFONTAINE.md) ainsi que la priorité au plan H204 de 1741 et au MNT de Bellefontaine avant géoréférencement. Ne pas utiliser les rendus comme preuves.
+
+## Sources cartographiques et données géographiques (socle V1, 2026-12-07)
+
+Identifiants du corpus (`data/seed/corpus.json`). Données consultées le 2026-12-07 ; aucune copie massive de tuiles.
+
+| ID | Source | Usage | Licence |
+|---|---|---|---|
+| src-ign-adminexpress | IGN, ADMIN EXPRESS COG, commune 54115 | limite communale officielle | Licence Ouverte 2.0 |
+| src-cadastre-lieux-dits | cadastre.data.gouv.fr, lieux-dits 54115 | zones publiques des sites sensibles, toponymie | Licence Ouverte 2.0 |
+| src-ign-bdtopo | IGN BD TOPO, zones d'habitation (WFS) | Vieux Champigneulles, les Talintes | Licence Ouverte 2.0 |
+| src-osm | OpenStreetMap, objets cités par identifiant | bâtiments, cours d'eau, itinéraires actuels | ODbL |
+| src-pop-coordonnees | POP Mérimée PA00106007, coordonnées de la notice | point approximatif de la Fourasse | Ministère de la Culture |
+| src-ign-geoplateforme | IGN Géoplateforme (WMTS) | fonds actuels et cartes anciennes | Licence Ouverte 2.0 (Cassini : à confirmer) |
+| src-ohm | OpenHistoricalMap | objets datés (canal, voies ferrées) | CC0 |
+| src-commons | Wikimedia Commons | photographies datées, cartes postales | licences par fichier (CC BY-SA, domaine public) |
+| src-wikidata-gare | Wikidata, gare de Champigneulles | coordonnée de la gare | CC0 |
+| src-france-cadastre | france-cadastre.fr (site tiers) | repérage des 7 feuilles du cadastre napoléonien | à vérifier ; originaux aux AD54 |

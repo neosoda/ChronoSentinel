@@ -23,3 +23,14 @@ Constituer une bible historique, artistique et géographique par lieu : preuves,
 
 ## Livrables
 Sources et licences, registre des preuves, bible, images originales et dérivés Web, données de scènes/POI et liens, application statique, tests, captures, recette. React/TypeScript/Vite, MapLibre et Docker/Coolify envisagés ; aucun GPU serveur, backend ou IA au runtime au MVP. Domaine cible chrono.techsentinel.fr, déploiement non vérifié. Voir EXPERIENCE_VISITEUR.md et RECETTE.md.
+
+## Socle cartographique historique interactif — v2.3 (2026-12-07)
+Demande de Neo : une carte réellement interactive de toute la commune, de la Préhistoire à nos jours, fondée sur des sources vérifiables. Exigences retenues pour la V1 et livrées :
+- limite communale officielle, territoire voisin atténué ; trois fonds actuels vérifiés et un repli hors ligne ;
+- couches historiques (Cassini, état-major, carte 1950, orthophotos 1950–2022), relief et LiDAR, relief 3D, cadastre et lieux-dits, OpenHistoricalMap ; opacité, comparaison avant/après ; métadonnées (crédit, date, licence, précision, vérification) pour chaque couche ;
+- objets ponctuels, linéaires et surfaciques, zones d'incertitude ; frise de 11 périodes, année ou plage, carte contemporaine toujours disponible ;
+- fiches : noms et variantes, dates, sources, statut attesté/plausible/hypothétique/inconnu, précision de localisation, ancrage actuel avec photos réelles datées et liens Géoportail, Remonter le temps, Street View, OpenStreetMap ;
+- administration privée : création, déplacement et dessin, médias et PDF, sources, notes privées, dossiers de recherche, statuts éditoriaux avec validation avant publication, historique ; import/export JSON et GeoJSON validés ;
+- fondations pour la 3D (métadonnées de placement GLB), sans moteur 3D ;
+- interface éditoriale patrimoniale, recherche, plein écran, recentrage, responsive, accessibilité ; Docker/Coolify.
+L'ajout d'un serveur minimal (administration) remplace l'hypothèse « aucun backend » : voir [DECISIONS.md](DECISIONS.md). Les éléments secondaires sont dans la [roadmap](ROADMAP.md) (CS-022 à CS-029).

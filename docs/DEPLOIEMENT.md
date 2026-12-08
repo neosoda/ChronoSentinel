@@ -1,10 +1,51 @@
-# Déploiement
+# Déploiement (Docker / Coolify)
 
-Le frontend initial est dans `frontend/`. Le Dockerfile sert uniquement `frontend/index.html` et `frontend/public/` avec nginx sur le port 80. Les documents et données du dépôt ne sont pas copiés dans l'image. Le futur build React/TypeScript pourra remplacer ces fichiers dans la même image et la même application Coolify.
+**Attention : `main` est déployée automatiquement en production par Coolify** (voir « Production sur NEOSERVER »). Fusionner sur `main` = mettre en ligne. La page d'attente historique reste dans `frontend/` mais n'est plus utilisée par le Dockerfile.
 
-Configuration cible : dépôt GitHub ChronoSentinel, branche `main`, build Dockerfile à la racine, port 80, domaine `https://chrono.techsentinel.fr`, déploiement automatique via l'intégration GitHub Coolify. Le retour arrière consiste à rétablir un commit connu sur `main` avec `git revert` puis à laisser Coolify reconstruire ; vérifier la santé avant et après.
+Avant la première mise en ligne de l'application, dans Coolify :
+1. ajouter la variable secrète `ADMIN_PASSWORD_HASH` (sinon l'administration reste désactivée, le site public fonctionne) ;
+2. ajouter un stockage persistant monté sur `/data` (sinon corpus modifié, historique et téléversements sont perdus à chaque redéploiement) ;
+3. vérifier que le health check Coolify vise le port 80 et `/api/health`.
 
-L'identité graphique affichée est une illustration conceptuelle, pas une restitution historique. Les autres illustrations et leurs droits exigent une validation humaine avant publication. La configuration de production et le webhook doivent être vérifiés après création ; ce document ne constitue pas une preuve de déploiement.
+## Image
+
+`Dockerfile` multi-étapes : build (Vite + esbuild), dépendances de production seules, image finale `node:22-alpine` exécutée en utilisateur `node` (non root), volume `/data`, port 80 (identique à la page d'attente, donc aux étiquettes Traefik existantes), `HEALTHCHECK` sur `/api/health`. Taille mesurée : environ 370 Mo.
+
+```bash
+docker build -t chronosentinel .
+docker run -d --name chronosentinel -p 8080:80 \
+  -e ADMIN_PASSWORD_HASH='scrypt$…' -v chronosentinel-data:/data chronosentinel
+```
+
+Dans un environnement à proxy HTTPS avec autorité de certification interne, le build accepte un secret optionnel :
+`docker build --secret id=ca,src=/chemin/ca.crt --build-arg HTTPS_PROXY=… .` (inutile sur Coolify standard).
+
+## Variables
+
+| Variable | Défaut | Rôle |
+|---|---|---|
+| `ADMIN_PASSWORD_HASH` | (vide = administration désactivée) | Empreinte scrypt (`npm run hash-password`). |
+| `COOKIE_SECURE` | `true` en production | `false` seulement en local sans HTTPS. |
+| `TRUST_PROXY` | `1` | Nombre de mandataires inverses (Traefik de Coolify = 1) ; sert à la limitation des connexions par IP. |
+| `PORT` / `HOST` | `80` dans l'image (`8080` hors Docker) / `0.0.0.0` | Écoute. |
+| `DATA_DIR` | `/data` | Corpus, journal, téléversements. |
+| `LOG` | activé | `false` pour couper les journaux HTTP. |
+
+## Coolify
+
+1. Application existante (Dockerfile à la racine, branche `main`, port 80).
+2. Domaine `https://chrono.techsentinel.fr`.
+3. Variable secrète `ADMIN_PASSWORD_HASH` ; volume persistant monté sur `/data`.
+4. Vérifier après déploiement : `/api/health`, page d'accueil, `/admin` (connexion), affichage des tuiles IGN, en-têtes CSP.
+5. Retour arrière : redéployer l'image du commit précédent (SHA) ; les données du volume sont conservées.
+
+## Sécurité en production
+
+- HTTPS obligatoire (cookie `Secure`).
+- CSP : scripts uniquement depuis le site ; images et connexions limitées à data.geopf.fr, tile.openstreetmap.org, vtiles/www.openhistoricalmap.org, s3.amazonaws.com, cadastre.data.gouv.fr, upload.wikimedia.org.
+- Aucun secret dans le dépôt ni dans le client ; `.env` ignoré par Git (`.env.example` fourni).
+- `npm audit` : 0 vulnérabilité au 2026-12-07.
+- Sauvegarde régulière du volume `/data`.
 
 ## Production sur NEOSERVER
 

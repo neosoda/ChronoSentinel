@@ -30,3 +30,8 @@ Attesté localement : mention de l'église vers 1130, sidérurgie dans le secteu
 
 ## Seconde passe
 1130 ne décrit pas un village structuré. L'acte de 1156 est classé faux de 1580 (R09), et ne constitue pas une attestation médiévale. R13 : droit au bois mort en 1320, pas lien économique direct avec l'atelier. Noirval : rapport de fouille Inrap 2015, 353 p., identifié, non obtenu ; activité en 1350 non vérifiée au niveau de l'année. Hêtre dominant dans les charbons (R04), sans extrapolation à tout le couvert forestier. H203 contient aussi un mémoire de Dom Calmet ; H204 reste prioritaire et non visualisé.
+
+## Phase 2
+- 1225 : B, étude S06, don d'un secteur de Haye à l'église de Toul incluant le vallon dans sa délimitation ; original non lu.
+- 1320 : A, R13, mention Saint Berthremeu dans la transcription indexée ; aucun lien économique direct avec la forge.
+- Moulin de 1188 : E pour l'attribution locale (R27/R28) ; moulin vers 1350 et maison forte pré-1500 non établis. H204 et Lepage 1879 restent prioritaires. Voir [phase 2](ARCHIVES_OUBLIEES_PHASE2_2026-12-08.md).

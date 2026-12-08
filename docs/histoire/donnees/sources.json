@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026.",
   "sources": [
     {
       "id": "R01",
@@ -158,6 +158,12 @@
       "title": "Typo-chronologie de la céramique du Bronze final en Lorraine : premiers éléments de synthèse",
       "url": "https://www.academia.edu/122911556/Typo_chronologie_de_la_c%C3%A9ramique_du_Bronze_final_en_Lorraine_premiers_%C3%A9l%C3%A9ments_de_synth%C3%A8se",
       "access": "Comparaisons typologiques ; référence à compléter."
+    },
+    {
+      "id": "R17",
+      "title": "J. J. Lionnois, Histoire des villes vieille et neuve de Nancy, tome II, Nancy, Vincenot, 1811, p. 197–198, 258–261, 509–511",
+      "url": "https://galeries.limedia.fr/ark:/31124/dh14gxpc4s0twdht/p540.item.r=champigneulles",
+      "access": "PDF Google Livres transmis, 630 pages, OCR interrogé le 08/12/2026. Trois mentions directes, dont la variante Champigneulle. Patentes originales, élégie de Heraudel et dessins des jardins non acquis. Voir SOURCES.md, R17 et LIO-01 à LIO-03. PDF non redistribué."
     }
   ]
 }

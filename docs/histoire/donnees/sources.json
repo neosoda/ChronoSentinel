@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026.",
   "sources": [
     {
       "id": "R01",
@@ -170,6 +170,12 @@
       "title": "Henri Lepage, Histoire de Nancy, ville-vieille et ville-neuve, Nancy, M. Gonet, 1838, p. 9, 55, 60, 380–382",
       "url": null,
       "access": "PDF transmis et consulté le 08/12/2026, 397 pages physiques. Quatre mentions directes, deux événements : bataille de 1407 selon Lepage ; secours à Désilles par M. Hæner le 31 août 1790. Sources originales à retrouver. Voir SOURCES.md, LEP38-01 et LEP38-02. Fac-similé non redistribué."
+    },
+    {
+      "id": "R19",
+      "title": "Journal de la Société d'archéologie et du Comité du Musée lorrain, 1856–1857, Nancy, A. Lepage, année 1857 p. 103–104, 127, 242–243",
+      "url": null,
+      "access": "PDF transmis, 493 pages physiques, consulté le 08/12/2026. Six occurrences ; mémoire de la bataille, proposition de nom de rue à Nancy, don de M. Marcel d'un objet trouvé à Maxéville. Voir SOURCES.md, JSA-01 à JSA-03. Fac-similé non redistribué."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026. Ajout R21–R24 : recherche de sources anciennes du 08/12/2026.",
   "sources": [
     {
       "id": "R01",
@@ -182,6 +182,30 @@
       "title": "Panorama du bassin de Nancy, n° 5, Groupe métallurgique, V. Kremer, école lorraine, Bibliothèques de Nancy M-FG-ES-00148",
       "url": "https://galeries.limedia.fr/ark:/31124/db93dxkcfxp6v1bz/",
       "access": "Notice Limédia et reproduction WebP consultées le 08/12/2026. Phototypie, date catalogue 1850–1950, domaine public, licence ouverte Etalab. Repère 16 : Brasseries de Champigneulles ; autres légendes à vérifier en haute définition. Voir SOURCES.md PAN-01. JPG archivé dans docs/illustrations/panoramas/B543956101_M-FG-ES-00148.jpg ; présence vérifiée sur main le 08/12/2026. Dimensions et SHA-256 du JPG non vérifiés."
+    },
+    {
+      "id": "R21",
+      "title": "P. Fliche, Note sur une substitution ancienne d'essences forestières aux environs de Nancy, Bulletin de la Société des sciences de Nancy, série II, t. VIII, fasc. XIX, 1886, p. 31 et suivantes",
+      "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1886_8_19.pdf",
+      "access": "Texte indexé consulté le 08/12/2026, p. 32–36 : Fourasse, charbons identifiés comme hêtre, mention d'une donation de 940 (cartulaire de Lay, p. 266, ancienne cote 186) et rappel du droit de bois mort de 1320. Images PDF non accessibles via l'outil ; original du cartulaire et interprétation archéologique moderne à contrôler."
+    },
+    {
+      "id": "R22",
+      "title": "TELMA Chartae Galliae 121140, Pibon pour Bouxières-aux-Dames ; Bautier 1987, n° 42, p. 127–128",
+      "url": "https://telma-chartes.irht.cnrs.fr/chartae-galliae.php/121140",
+      "access": "Transcription indexée retrouvée le 08/12/2026 : Amalwinus de Campeniulis, fils Warnerius, Rodulfus, Tielladus dit Paganus (formes fléchies dans le latin). Datation vers 1070 signalée dans les répertoires ; notice complète inaccessible à l'ouverture, authenticité et identification locale à contrôler."
+    },
+    {
+      "id": "R23",
+      "title": "Coppey, Essai sur la vie préhistorique d'après l'étude de quelques camps anciens de la Lorraine, Bulletin des séances de la Société des sciences de Nancy, 1912, p. 66",
+      "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1912_13.pdf#page=36",
+      "access": "Compte rendu textuel indexé de la séance du 15 juin 1912, consulté le 08/12/2026 : observations sur le rempart de la Fourasse. Fac-similé non visualisé ; mémoire complet et interprétation actuelle à rechercher."
+    },
+    {
+      "id": "R24",
+      "title": "L. Geindre et P. Schneider, La villa romaine du Sarrazin à Champigneulles, Le Pays lorrain, 1972, n° 1, p. 43–49",
+      "url": null,
+      "access": "Référence bibliographique identifiée dans une étude des décors peints et stuqués des cités des Médiomatriques et des Leuques. Rapport de fouille 1969–1971, Metz 1972, également cité dans la thèse Freyssinet 2007. Documents non acquis."
     }
   ]
 }

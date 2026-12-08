@@ -106,6 +106,10 @@ export function toPublicCorpus(corpus: Corpus): Corpus {
     place: 'places', event: 'events', person: 'people', period: 'periods', story: 'stories', source: 'sources',
     claim: 'claims', document: 'documents', media: 'media', reconstruction: 'reconstructions', mapLayer: 'mapLayers',
   };
+  // Lieux dont l'emplacement exact ne doit pas être déduit d'une entité liée
+  // (point de vue d'un média, emprise ou implantation d'une reconstitution).
+  const sensitive = new Set(corpus.places.filter((p) => p.sensitivity !== 'public').map((p) => p.id));
+  const touchesSensitive = (ids: string[] | undefined) => (ids ?? []).some((id) => sensitive.has(id));
   const sideOk = (s: { layerId?: string; mediaId?: string }) =>
     (!s.layerId || ok.mapLayers.has(s.layerId)) && (!s.mediaId || ok.media.has(s.mediaId));
 
@@ -115,6 +119,7 @@ export function toPublicCorpus(corpus: Corpus): Corpus {
     places: lists.places.map((p) => ({
       ...p,
       relatedPlaceIds: P(p.relatedPlaceIds),
+      altNames: p.altNames.map((n) => ({ ...n, sourceIds: S(n.sourceIds) })),
       sourceIds: S(p.sourceIds),
       claimIds: C(p.claimIds),
       mediaIds: M(p.mediaIds),
@@ -134,13 +139,28 @@ export function toPublicCorpus(corpus: Corpus): Corpus {
     sources: lists.sources,
     claims: lists.claims.map((c) => ({ ...c, placeIds: P(c.placeIds), sourceIds: S(c.sourceIds) })),
     documents: lists.documents.map((x) => ({ ...x, placeIds: P(x.placeIds), sourceIds: S(x.sourceIds) })),
-    media: lists.media.map((x) => ({ ...x, placeIds: P(x.placeIds), sourceIds: S(x.sourceIds) })),
-    reconstructions: lists.reconstructions.map((x) => ({ ...x, placeIds: P(x.placeIds), mediaIds: M(x.mediaIds), sourceIds: S(x.sourceIds) })),
+    media: lists.media.map((x) => ({
+      ...x,
+      viewpoint: touchesSensitive(x.placeIds) ? null : x.viewpoint,
+      placeIds: P(x.placeIds),
+      sourceIds: S(x.sourceIds),
+    })),
+    reconstructions: lists.reconstructions.map((x) => {
+      const hide = touchesSensitive(x.placeIds);
+      return {
+        ...x,
+        placement: hide ? null : x.placement,
+        footprint: hide ? null : x.footprint,
+        placeIds: P(x.placeIds),
+        mediaIds: M(x.mediaIds),
+        sourceIds: S(x.sourceIds),
+      };
+    }),
     mapLayers: lists.mapLayers,
     researchNotes: [],
-    relationships: lists.relationships.filter(
-      (r) => ok[singular[r.from.type]]?.has(r.from.id) && ok[singular[r.to.type]]?.has(r.to.id),
-    ),
+    relationships: lists.relationships
+      .filter((r) => ok[singular[r.from.type]]?.has(r.from.id) && ok[singular[r.to.type]]?.has(r.to.id))
+      .map((r) => ({ ...r, sourceIds: S(r.sourceIds) })),
   };
 }
 
@@ -181,6 +201,7 @@ export function checkIntegrity(corpus: Corpus): IntegrityIssue[] {
     ref(o, 'reconstructions', p.reconstructionIds);
     ref(o, 'places', p.relatedPlaceIds);
     ref(o, 'periods', p.periodIds);
+    for (const n of p.altNames) ref(o, 'sources', n.sourceIds);
     for (const c of p.comparisons) {
       for (const side of [c.before, c.after]) {
         if (side.layerId) ref(o, 'mapLayers', [side.layerId]);
@@ -208,13 +229,28 @@ export function checkIntegrity(corpus: Corpus): IntegrityIssue[] {
     ref(`events/${e.id}`, 'claims', e.claimIds);
     ref(`events/${e.id}`, 'sources', e.sourceIds);
     ref(`events/${e.id}`, 'places', e.placeIds);
+    ref(`events/${e.id}`, 'people', e.personIds);
+  }
+  for (const x of corpus.people) {
+    ref(`people/${x.id}`, 'places', x.placeIds);
+    ref(`people/${x.id}`, 'sources', x.sourceIds);
+  }
+  for (const x of corpus.documents) {
+    ref(`documents/${x.id}`, 'places', x.placeIds);
+    ref(`documents/${x.id}`, 'sources', x.sourceIds);
+  }
+  for (const x of corpus.researchNotes) {
+    ref(`researchNotes/${x.id}`, 'places', x.placeIds);
+    ref(`researchNotes/${x.id}`, 'sources', x.sourceIds);
   }
   for (const s of corpus.stories) {
     ref(`stories/${s.id}`, 'sources', s.sourceIds);
     ref(`stories/${s.id}`, 'places', s.placeIds);
+    ref(`stories/${s.id}`, 'periods', s.periodIds);
   }
   for (const m of corpus.media) {
     ref(`media/${m.id}`, 'places', m.placeIds);
+    ref(`media/${m.id}`, 'sources', m.sourceIds);
     if (m.kind === 'reconstitution_ia' && !m.aiGenerated) {
       issues.push({ level: 'error', entity: `media/${m.id}`, message: 'reconstitution IA non marquée aiGenerated' });
     }
@@ -222,7 +258,11 @@ export function checkIntegrity(corpus: Corpus): IntegrityIssue[] {
       issues.push({ level: 'error', entity: `media/${m.id}`, message: 'une image IA ne peut pas être une photo contemporaine' });
     }
   }
-  for (const r of corpus.reconstructions) ref(`reconstructions/${r.id}`, 'media', r.mediaIds);
+  for (const r of corpus.reconstructions) {
+    ref(`reconstructions/${r.id}`, 'media', r.mediaIds);
+    ref(`reconstructions/${r.id}`, 'places', r.placeIds);
+    ref(`reconstructions/${r.id}`, 'sources', r.sourceIds);
+  }
   for (const rel of corpus.relationships) {
     const map: Record<string, EntityType> = {
       place: 'places', event: 'events', person: 'people', period: 'periods', story: 'stories', source: 'sources',
@@ -230,9 +270,12 @@ export function checkIntegrity(corpus: Corpus): IntegrityIssue[] {
     };
     ref(`relationships/${rel.id}`, map[rel.from.type], [rel.from.id]);
     ref(`relationships/${rel.id}`, map[rel.to.type], [rel.to.id]);
+    ref(`relationships/${rel.id}`, 'sources', rel.sourceIds);
   }
   return issues;
 }
+
+const finiteOrNull = (n: number) => (Number.isFinite(n) ? n : null);
 
 /** Export GeoJSON des lieux (propriétés aplaties, compatibles QGIS). */
 export function placesToGeoJSON(corpus: Corpus) {
@@ -255,8 +298,8 @@ export function placesToGeoJSON(corpus: Corpus) {
           location_certainty: p.location.certainty,
           status: p.status,
           dates: p.dates.map((d) => d.label).join(' ; '),
-          start: Math.min(...p.dates.map((d) => d.start ?? Infinity)),
-          end: Math.max(...p.dates.map((d) => d.end ?? -Infinity)),
+          start: finiteOrNull(Math.min(...p.dates.map((d) => d.start ?? Infinity))),
+          end: finiteOrNull(Math.max(...p.dates.map((d) => d.end ?? -Infinity))),
           sources: p.sourceIds.join(','),
           summary: p.summary,
         },

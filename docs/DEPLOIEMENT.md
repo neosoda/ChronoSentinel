@@ -26,7 +26,7 @@ Dans un environnement à proxy HTTPS avec autorité de certification interne, le
 |---|---|---|
 | `ADMIN_PASSWORD_HASH` | (vide = administration désactivée) | Empreinte scrypt (`npm run hash-password`). |
 | `COOKIE_SECURE` | `true` en production | `false` seulement en local sans HTTPS. |
-| `TRUST_PROXY` | `1` | Nombre de mandataires inverses (Traefik de Coolify = 1) ; sert à la limitation des connexions par IP. |
+| `TRUST_PROXY` | réseaux privés (`loopback,linklocal,uniquelocal`) | Mandataires inverses de confiance (adresses, CIDR ou mots-clés séparés par des virgules ; `false` pour aucun). Sert à retrouver l'IP réelle du visiteur (limitation des connexions, journaux). Fastify 5 ignore un nombre de sauts : l'ancienne valeur `1` est traitée comme le défaut. Ne pas publier le port du conteneur directement sur Internet (sinon l'en-tête `X-Forwarded-For` pourrait être falsifié). |
 | `PORT` / `HOST` | `80` dans l'image (`8080` hors Docker) / `0.0.0.0` | Écoute. |
 | `DATA_DIR` | `/data` | Corpus, journal, téléversements. |
 | `LOG` | activé | `false` pour couper les journaux HTTP. |
@@ -44,7 +44,13 @@ Dans un environnement à proxy HTTPS avec autorité de certification interne, le
 - HTTPS obligatoire (cookie `Secure`).
 - CSP : scripts uniquement depuis le site ; images et connexions limitées à data.geopf.fr, tile.openstreetmap.org, vtiles/www.openhistoricalmap.org, s3.amazonaws.com, cadastre.data.gouv.fr, upload.wikimedia.org.
 - Aucun secret dans le dépôt ni dans le client ; `.env` ignoré par Git (`.env.example` fourni).
-- `npm audit` : 0 vulnérabilité au 2026-12-07.
+- Fichiers téléversés servis avec `nosniff` et une CSP `sandbox` (un PDF ou une image piégée ne peut pas exécuter de script dans l'origine du site).
+- `npm audit` : 0 vulnérabilité au 2026-12-08 (racine et `frontend/`).
+
+## Performances
+
+- Client : fichiers `.br` et `.gz` produits au build (`vite.config.ts`) et servis selon `Accept-Encoding` ; fichiers fingerprintés de `/assets/` en cache `immutable` d'un an, `index.html` et géodonnées revalidés (`no-cache`).
+- `/api/atlas` : corpus public calculé et compressé une seule fois par version du corpus, avec `ETag` (réponse `304` si inchangé).
 - Sauvegarde régulière du volume `/data`.
 
 ## Production sur NEOSERVER
@@ -60,5 +66,5 @@ Pour revenir en arrière, créer un commit `git revert` des changements concern�
 L'application muséale modulaire de `frontend/` (voir [APPLICATION.md](APPLICATION.md)) se construit
 et se teste indépendamment (`cd frontend && npm ci && npm run build`). Elle n'est **pas** servie par
 l'image de production ci-dessus : une image statique dédiée est fournie via `frontend/Dockerfile`
-(`docker build -f frontend/Dockerfile .`, port 80, nginx + CSP), à n'utiliser que si l'on choisit de
+(`docker build -f frontend/Dockerfile .`, port 80, nginx + CSP ; le contexte est filtré par `frontend/Dockerfile.dockerignore`), à n'utiliser que si l'on choisit de
 déployer le musée statique sans le serveur d'administration.

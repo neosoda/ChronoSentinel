@@ -13,22 +13,35 @@ import { useAtlasData } from './useAtlasData';
 
 type Tab = 'lieux' | 'couches' | 'chronologie';
 
-function readUrl() {
-  const q = new URLSearchParams(window.location.search);
+/** Année lue dans l'URL : entier borné, sinon null (lien partagé altéré). */
+function yearParam(v: string | null): number | null {
+  if (v === null || v.trim() === '') return null;
+  const n = Number(v);
+  return Number.isInteger(n) && n >= -1_000_000 && n <= 2100 ? n : null;
+}
+
+function readUrl(search = window.location.search) {
+  const q = new URLSearchParams(search);
+  const annee = yearParam(q.get('annee'));
+  const de = yearParam(q.get('de'));
+  const a = yearParam(q.get('a'));
   const time: TimeState = q.get('periode')
     ? { mode: 'periode', periodId: q.get('periode')! }
-    : q.get('annee')
-      ? { mode: 'annee', year: Number(q.get('annee')) }
-      : q.get('de') && q.get('a')
-        ? { mode: 'plage', from: Number(q.get('de')), to: Number(q.get('a')) }
+    : annee !== null
+      ? { mode: 'annee', year: annee }
+      : de !== null && a !== null
+        ? { mode: 'plage', from: de, to: a }
         : { mode: 'tout' };
+  const seen = new Set<string>();
   const overlays: OverlayState[] = (q.get('couches') ?? '')
     .split(',')
     .filter(Boolean)
     .map((s) => {
       const [id, op] = s.split(':');
-      return { id, opacity: op ? Math.min(1, Math.max(0, Number(op) / 100)) : 0.8 };
-    });
+      const n = Number(op);
+      return { id, opacity: op && Number.isFinite(n) ? Math.min(1, Math.max(0, n / 100)) : 0.8 };
+    })
+    .filter((o) => o.id && !seen.has(o.id) && Boolean(seen.add(o.id)));
   return { lieu: q.get('lieu'), fond: q.get('fond') ?? 'plan-ign', overlays, time };
 }
 

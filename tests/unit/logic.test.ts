@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { Corpus, letterToCertainty, Place } from '../../shared/schema';
+import { Corpus, letterToCertainty, Media, Place, Reconstruction, Relationship, Source } from '../../shared/schema';
 import { checkIntegrity, overlaps, placeInWindow, placesToGeoJSON, toPublicCorpus } from '../../shared/logic';
 
 const seed = Corpus.parse(JSON.parse(readFileSync('data/seed/corpus.json', 'utf8')));
@@ -78,6 +78,36 @@ describe('toPublicCorpus', () => {
     }
     expect(checkIntegrity(pub).filter((i) => i.level === 'error')).toEqual([]);
   });
+  it('filtre les sources non publiées des noms anciens et des relations', () => {
+    const hidden = Source.parse({ id: 'src-cachee', title: 'Source interne', status: 'brouillon' });
+    const base = seed.places.find((p) => p.status === 'publie')!;
+    const place = { ...base, altNames: [{ name: 'Ancien nom', date: '', sourceIds: ['src-cachee'] }] };
+    const rel = Relationship.parse({
+      id: 'rel-test', status: 'publie', kind: 'lie_a', sourceIds: ['src-cachee'],
+      from: { type: 'place', id: base.id }, to: { type: 'place', id: base.id },
+    });
+    const out = toPublicCorpus({
+      ...seed,
+      sources: [...seed.sources, hidden],
+      places: seed.places.map((p) => (p.id === base.id ? place : p)),
+      relationships: [...seed.relationships, rel],
+    });
+    expect(JSON.stringify(out)).not.toContain('src-cachee');
+  });
+  it('ne révèle pas un lieu sensible par le point de vue d’un média ou l’emprise d’une reconstitution', () => {
+    const masked = Place.parse({ id: 'secret', name: 'Secret', category: 'site_archeologique', status: 'publie', sensitivity: 'masque', geometry: { type: 'Point', coordinates: [6.1234, 48.7654] } });
+    const media = Media.parse({
+      id: 'photo-secret', status: 'publie', kind: 'photo_contemporaine', title: 'Vue', url: 'https://example.org/a.jpg', alt: 'vue', licence: 'CC BY',
+      viewpoint: { lon: 6.1234, lat: 48.7654, source: 'GPS' }, placeIds: ['secret'],
+    });
+    const rec = Reconstruction.parse({
+      id: 'rec-secret', status: 'publie', title: 'Restitution', kind: 'illustration', periodLabel: 'XIVe', placeIds: ['secret'],
+      placement: { lon: 6.1234, lat: 48.7654 }, footprint: { type: 'Point', coordinates: [6.1234, 48.7654] },
+    });
+    const out = toPublicCorpus({ ...seed, places: [...seed.places, masked], media: [...seed.media, media], reconstructions: [...seed.reconstructions, rec] });
+    expect(JSON.stringify(out)).not.toContain('6.1234');
+    expect(out.media.find((m) => m.id === 'photo-secret')!.viewpoint).toBeNull();
+  });
 });
 
 describe('logique temporelle et intégrité', () => {
@@ -90,6 +120,16 @@ describe('logique temporelle et intégrité', () => {
     const p = Place.parse({ id: 'x1', name: 'X', category: 'lieu_dit' });
     expect(placeInWindow(p, 0, 10, true)).toBe(true);
     expect(placeInWindow(p, 0, 10, false)).toBe(false);
+  });
+  it('contrôle les références des personnages, documents, relations et noms anciens', () => {
+    const c = structuredClone(seed);
+    c.people.push({ ...c.people[0] ?? { id: 'x', status: 'brouillon', name: 'X', roles: [], dates: null, summary: '', certainty: 'inconnu', placeIds: [], sourceIds: [] }, id: 'personne-test', placeIds: ['lieu-absent'] });
+    c.relationships.push(Relationship.parse({ id: 'rel-orph', kind: 'lie_a', sourceIds: ['src-absente'], from: { type: 'place', id: c.places[0].id }, to: { type: 'place', id: c.places[0].id } }));
+    c.places[0] = { ...c.places[0], altNames: [{ name: 'n', date: '', sourceIds: ['src-absente-2'] }] };
+    const msgs = checkIntegrity(c).filter((i) => i.level === 'error').map((i) => i.message);
+    expect(msgs).toContain('référence places/lieu-absent introuvable');
+    expect(msgs).toContain('référence sources/src-absente introuvable');
+    expect(msgs).toContain('référence sources/src-absente-2 introuvable');
   });
   it('détecte une référence orpheline et une image IA mal déclarée', () => {
     const bad = structuredClone(seed);

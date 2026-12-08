@@ -1,7 +1,8 @@
-import { randomUUID } from 'node:crypto';
+import { randomBytes, randomUUID } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
+import { brotliCompressSync, gzipSync, constants as zlibConstants } from 'node:zlib';
 import Fastify, { type FastifyReply, type FastifyRequest } from 'fastify';
 import cookie from '@fastify/cookie';
 import helmet from '@fastify/helmet';
@@ -27,9 +28,15 @@ export interface AppOptions {
   adminPasswordHash?: string;
   cookieSecure?: boolean;
   logger?: boolean;
-  /** Nombre de mandataires inverses de confiance (Traefik/Coolify : 1). */
-  trustProxy?: number;
+  /**
+   * Mandataires inverses de confiance (adresses, CIDR ou mots-clés proxy-addr séparés
+   * par des virgules), ou false. Fastify 5 refuse désormais le comptage de sauts.
+   */
+  trustProxy?: string | false;
 }
+
+/** Traefik (Coolify) joint le conteneur depuis le réseau Docker privé. */
+export const DEFAULT_TRUSTED_PROXIES = 'loopback,linklocal,uniquelocal';
 
 const COOKIE = 'cs_session';
 const CSRF_HEADER = 'x-chronosentinel';
@@ -45,6 +52,29 @@ class HttpError extends Error {
   constructor(readonly statusCode: number, message: string, readonly details?: unknown) {
     super(message);
   }
+}
+
+/** Vrai si l'en-tête Origin est absent ou désigne exactement l'hôte servi (« null » ou URL invalide : refus). */
+export function sameOrigin(origin: string | undefined, host: string | undefined): boolean {
+  if (origin === undefined) return true;
+  try {
+    return new URL(origin).host === host;
+  } catch {
+    return false;
+  }
+}
+
+/** Choisit l'encodage de compression accepté par le client (br, puis gzip). */
+export function pickEncoding(accept: string | undefined): 'br' | 'gzip' | null {
+  const accepted = new Set<string>();
+  for (const part of (accept ?? '').toLowerCase().split(',')) {
+    const [name, ...params] = part.split(';').map((x) => x.trim());
+    const q = params.find((x) => x.startsWith('q='));
+    if (name && !(q && Number(q.slice(2)) === 0)) accepted.add(name);
+  }
+  if (accepted.has('br')) return 'br';
+  if (accepted.has('gzip')) return 'gzip';
+  return null;
 }
 
 const slug = (s: string) =>
@@ -71,8 +101,17 @@ export async function buildApp(opts: AppOptions) {
   const app = Fastify({
     logger: opts.logger ? { level: 'info', redact: ['req.headers.cookie', 'body.password'] } : false,
     bodyLimit: 15 * 1024 * 1024,
-    trustProxy: (opts.trustProxy ?? 1) as unknown as boolean,
+    trustProxy: opts.trustProxy ?? DEFAULT_TRUSTED_PROXIES,
   });
+  // Corps JSON vide accepté (DELETE/POST sans contenu) ; protection __proto__ conservée.
+  const defaultJson = app.getDefaultJsonParser('error', 'error');
+  app.removeContentTypeParser('application/json');
+  app.addContentTypeParser('application/json', { parseAs: 'string' }, (req, body, done) => {
+    const text = String(body);
+    if (text.trim() === '') return done(null, undefined);
+    return defaultJson(req, text, done);
+  });
+
   const store = new Store(opts.dataDir, opts.seedFile);
   await store.init();
   const sessions = new Sessions();
@@ -128,10 +167,33 @@ export async function buildApp(opts: AppOptions) {
   // ------------------------------------------------------------------ public
   app.get('/api/health', async () => ({ ok: true, version: store.version, places: store.corpus.places.length }));
 
-  app.get('/api/atlas', async (_req, reply) => {
-    const body = store.cachedPublic(() => JSON.stringify(toPublicCorpus(store.corpus)));
-    reply.header('cache-control', 'no-cache').type('application/json; charset=utf-8');
-    return body;
+  // Corpus public : calculé et compressé une fois par version, revalidé par ETag.
+  const bootId = randomBytes(4).toString('hex');
+  let packed: { version: number; etag: string; raw: Buffer; br: Buffer; gzip: Buffer } | null = null;
+  const publicPack = () => {
+    if (!packed || packed.version !== store.version) {
+      const raw = Buffer.from(store.cachedPublic(() => JSON.stringify(toPublicCorpus(store.corpus))));
+      packed = {
+        version: store.version,
+        etag: `"atlas-${bootId}-${store.version}"`,
+        raw,
+        br: brotliCompressSync(raw, { params: { [zlibConstants.BROTLI_PARAM_QUALITY]: 9 } }),
+        gzip: gzipSync(raw, { level: 9 }),
+      };
+    }
+    return packed;
+  };
+  app.get('/api/atlas', async (req, reply) => {
+    const p = publicPack();
+    reply
+      .header('cache-control', 'no-cache')
+      .header('etag', p.etag)
+      .header('vary', 'accept-encoding')
+      .type('application/json; charset=utf-8');
+    if (req.headers['if-none-match'] === p.etag) return reply.code(304).send();
+    const enc = pickEncoding(req.headers['accept-encoding']);
+    if (enc) return reply.header('content-encoding', enc).send(p[enc]);
+    return reply.send(p.raw);
   });
 
   app.get('/api/atlas/places.geojson', async (_req, reply) => {
@@ -149,8 +211,7 @@ export async function buildApp(opts: AppOptions) {
     if (req.method !== 'GET' && req.method !== 'HEAD') {
       // Protection CSRF : en-tête personnalisé (impossible en formulaire inter-sites) + origine identique.
       if (req.headers[CSRF_HEADER] !== '1') return reply.code(403).send({ error: 'En-tête de sécurité manquant' });
-      const origin = req.headers.origin;
-      if (origin && new URL(origin).host !== req.headers.host) {
+      if (!sameOrigin(req.headers.origin, req.headers.host)) {
         return reply.code(403).send({ error: 'Origine refusée' });
       }
     }
@@ -162,6 +223,7 @@ export async function buildApp(opts: AppOptions) {
     async (req, reply) => {
       if (!opts.adminPasswordHash) throw new HttpError(503, 'Administration désactivée (ADMIN_PASSWORD_HASH absent)');
       if (req.headers[CSRF_HEADER] !== '1') throw new HttpError(403, 'En-tête de sécurité manquant');
+      if (!sameOrigin(req.headers.origin, req.headers.host)) throw new HttpError(403, 'Origine refusée');
       const { password } = z.object({ password: z.string().min(1).max(1024) }).parse(req.body);
       if (!(await verifyPassword(password, opts.adminPasswordHash))) {
         await store.log({ action: 'status', summary: 'échec de connexion administrateur' });
@@ -177,6 +239,7 @@ export async function buildApp(opts: AppOptions) {
   );
 
   app.post('/api/admin/logout', async (req, reply) => {
+    if (req.headers[CSRF_HEADER] !== '1') throw new HttpError(403, 'En-tête de sécurité manquant');
     sessions.destroy(req.cookies[COOKIE]);
     reply.clearCookie(COOKIE, { path: '/' });
     return { ok: true };
@@ -382,14 +445,30 @@ export async function buildApp(opts: AppOptions) {
     prefix: '/media/uploads/',
     decorateReply: false,
     index: false,
-    setHeaders: (reply) => { reply.header('x-content-type-options', 'nosniff'); },
+    // Fichiers téléversés : jamais interprétés comme document actif (PDF, HTML déguisé…).
+    setHeaders: (reply) => {
+      reply.header('x-content-type-options', 'nosniff');
+      reply.header('content-security-policy', "default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; sandbox");
+      reply.header('cache-control', 'public, max-age=86400');
+    },
   });
   const webDir = opts.webDir ? resolve(opts.webDir) : null;
   if (webDir && existsSync(webDir)) {
-    await app.register(fastifyStatic, { root: webDir, prefix: '/', wildcard: false });
+    await app.register(fastifyStatic, {
+      root: webDir,
+      prefix: '/',
+      wildcard: false,
+      // Fichiers .br/.gz produits au build (vite.config.ts) servis selon Accept-Encoding.
+      preCompressed: true,
+      cacheControl: false,
+      setHeaders: (res, path) => {
+        // Fichiers fingerprintés par Vite : cache long ; le reste (index.html, géodonnées) revalidé.
+        res.header('cache-control', /[\\/]assets[\\/]/.test(path) ? 'public, max-age=31536000, immutable' : 'no-cache');
+      },
+    });
     app.setNotFoundHandler((req, reply) => {
       if (req.method === 'GET' && !req.url.startsWith('/api/') && !req.url.startsWith('/media/uploads/')) {
-        return reply.type('text/html').sendFile('index.html', webDir);
+        return reply.type('text/html').header('cache-control', 'no-cache').sendFile('index.html', webDir);
       }
       return reply.code(404).send({ error: 'Introuvable' });
     });

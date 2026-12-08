@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-07T19:17:07.496Z",
+ "generatedAt": "2026-12-08T17:10:42.687Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -15,8 +15,8 @@
   {
    "id": "champigneulles",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Champigneulles",
    "altNames": [
     {
@@ -3064,7 +3064,13 @@
     "claim-ch-04",
     "claim-ch-05",
     "claim-ch-06",
-    "claim-ch-07"
+    "claim-ch-07",
+    "claim-ch-08",
+    "claim-ch-09",
+    "claim-ch-10",
+    "claim-ch-11",
+    "claim-ch-12",
+    "claim-ch-13"
    ],
    "sourceIds": [
     "src-r01",
@@ -3078,16 +3084,22 @@
     "doc-cadastre-napoleonien"
    ],
    "storyIds": [
-    "recit-faux-1580"
+    "recit-faux-1580",
+    "accueil-marie-louise-1810"
    ],
    "eventIds": [
     "evt-liberation-1944",
     "evt-rattachement-1766",
     "evt-t02",
+    "evt-t17",
     "evt-t10",
+    "evt-t18",
+    "evt-t19",
     "evt-t11",
     "evt-t12",
+    "evt-t20",
     "evt-t14",
+    "evt-t22",
     "evt-t15"
    ],
    "personIds": [
@@ -3109,8 +3121,8 @@
   {
    "id": "centre-ancien",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Centre ancien (Vieux Champigneulles)",
    "altNames": [
     {
@@ -3390,8 +3402,8 @@
   {
    "id": "eglise-saint-epvre",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Église Saint-Epvre",
    "altNames": [
     {
@@ -3403,8 +3415,8 @@
     }
    ],
    "category": "patrimoine_religieux",
-   "summary": "Église paroissiale actuelle. Un lieu de culte Saint-Epvre à Champigneulles est attesté dès octobre 1130.",
-   "history": "L'acte d'octobre 1130 (TELMA 118146, édition Calmet) confirme notamment Saint-Epvre à Champigneulles, avec dîmes et offrandes, et un service alterné entre le prêtre de Pixérécourt et celui de Bouxières. L'acte ne décrit pas l'édifice. La date de construction de l'église actuelle n'est pas documentée dans le corpus et la continuité de site avec le sanctuaire de 1130 n'est pas démontrée.",
+   "summary": "Église paroissiale au cœur du vieux bourg. Un lieu de culte Saint-Epvre y est attesté dès 1130 ; l'édifice actuel associe un chœur de 1618 et une nef de 1774, et abrite une Pietà du XVIe siècle classée.",
+   "history": "**Le sanctuaire médiéval.** L'acte d'octobre 1130 (TELMA 118146, édition Calmet) confirme notamment Saint-Epvre à Champigneulles, avec dîmes et offrandes, et un service alterné entre le prêtre de Pixérécourt et celui de Bouxières. L'acte ne décrit pas l'édifice et la continuité de site avec l'église actuelle n'est pas démontrée.\n\n**L'église actuelle.** Selon l'office de tourisme, la première travée du chœur date de 1618 et la nef de 1774 : dès 1772, l'église s'avérant trop petite, on décide de l'agrandir en conservant le chœur voûté. En 1888, l'instituteur la décrit longue d'environ 28 m pour 13 m de large, sans crypte, avec une voûte surbaissée en bois, des fenêtres ogivales à vitraux modernes, une porte en plein cintre sous la tour, des pierres tombales et trois cloches de 1835 (lectures à confirmer). L'orgue de tribune est attribué au facteur Joseph Géant (1850) d'après l'inventaire des orgues cité par Wikipédia. En 1989, le chœur est simplifié et le chemin de croix en pierre débarrassé de ses encadrements néogothiques de 1898.\n\n**La Pietà et les apôtres.** Trois statues de pierre polychrome du XVIe siècle, classées monuments historiques, viennent de la chapelle Notre-Dame-de-Pitié, aujourd'hui disparue : une Vierge de Pitié (classée en 1908) et les apôtres saint Pierre et saint Paul (classé en 1996), rapprochés de l'école de Ligier Richier sans attribution au maître. Déposées au Musée lorrain lors de la démolition de la chapelle (1936 ou 1937 selon les notices), elles ont regagné l'église en 1989 selon l'office de tourisme, en 1992 selon la notice Palissy de saint Paul.",
    "dates": [
     {
      "start": 1130,
@@ -3413,10 +3425,16 @@
      "certainty": "atteste"
     },
     {
-     "start": null,
+     "start": 1618,
+     "end": 1618,
+     "label": "1618 : première travée du chœur",
+     "certainty": "plausible"
+    },
+    {
+     "start": 1774,
      "end": 2026,
-     "label": "Édifice actuel : date de construction à documenter",
-     "certainty": "inconnu"
+     "label": "1774 : nef actuelle",
+     "certainty": "plausible"
     }
    ],
    "periodIds": [],
@@ -3515,16 +3533,18 @@
    },
    "sensitivity": "public",
    "present": {
-    "description": "Église catholique au centre ancien, rue de l'Église.",
+    "description": "Église catholique au centre ancien, voisine du Château de Haut (mairie). La Pietà est exposée entre les statues de saint Pierre et saint Paul, contre le mur est du bas-côté sud.",
     "landmarks": [
      "Centre ancien",
-     "Château de Haut (mairie) à proximité"
+     "Château de Haut (mairie) à proximité",
+     "Pietà et statues classées à l’intérieur"
     ],
     "observedAt": "2012-04-24 (photographie)",
     "sourceIds": [
      "src-osm",
      "src-commons",
-     "src-s17"
+     "src-s17",
+     "src-pop-pm54001120"
     ]
    },
    "comparisons": [],
@@ -3535,28 +3555,44 @@
    "sourceIds": [
     "src-r01",
     "src-s17",
-    "src-osm"
+    "src-osm",
+    "src-ot-eglise",
+    "src-pop-pm54001119",
+    "src-pop-pm54001120",
+    "src-pop-pm54001121",
+    "src-a05",
+    "src-wp-champigneulles"
    ],
    "mediaIds": [
     "photo-eglise-2012"
    ],
    "documentIds": [],
-   "storyIds": [],
-   "eventIds": [],
+   "storyIds": [
+    "crane-adam-pieta"
+   ],
+   "eventIds": [
+    "evt-choeur-1618",
+    "evt-nef-1774",
+    "evt-pieta-classement-1908",
+    "evt-statues-retour",
+    "evt-classement-saint-paul-1996"
+   ],
    "personIds": [
     "henri-de-lorraine"
    ],
    "reconstructionIds": [],
    "relatedPlaceIds": [
     "centre-ancien",
-    "saint-barthelemy"
+    "saint-barthelemy",
+    "chapelle-notre-dame-de-pitie",
+    "chateau-de-haut"
    ]
   },
   {
    "id": "saint-barthelemy",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Saint-Barthélemy, village disparu",
    "altNames": [
     {
@@ -3874,14 +3910,15 @@
     "maison-forestiere",
     "ruisseau-saint-barthelemy",
     "circuit-val-saint-barthelemy",
-    "eglise-saint-epvre"
+    "eglise-saint-epvre",
+    "pisciculture-bellefontaine"
    ]
   },
   {
    "id": "vallon-de-bellefontaine",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Vallon de Bellefontaine",
    "altNames": [],
    "category": "patrimoine_naturel",
@@ -4197,7 +4234,9 @@
    },
    "comparisons": [],
    "claimIds": [
-    "claim-sb-08"
+    "claim-sb-08",
+    "claim-sb-13",
+    "claim-sb-15"
    ],
    "sourceIds": [
     "src-s02",
@@ -4214,7 +4253,10 @@
    ],
    "documentIds": [],
    "storyIds": [],
-   "eventIds": [],
+   "eventIds": [
+    "evt-t16",
+    "evt-t21"
+   ],
    "personIds": [],
    "reconstructionIds": [],
    "relatedPlaceIds": [
@@ -4228,13 +4270,13 @@
   {
    "id": "maison-forestiere",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Maison forestière de Bellefontaine",
    "altNames": [],
    "category": "repere_contemporain",
    "summary": "Repère moderne du vallon. Ce n'est pas l'emplacement de la chapelle ni du village de Saint-Barthélemy.",
-   "history": "Sa construction en 1863 est rapportée par la presse locale (Est Républicain, 2023), source secondaire ; la source primaire reste à obtenir. La description OpenStreetMap évoque le siège de la première école forestière, une pisciculture et une pépinière : information à vérifier.",
+   "history": "La maison a été construite en 1863 pour la pépinière qui servait aux travaux pratiques de l'École forestière de Nancy (Association Forêt de Haye ; AgroParisTech date aussi la pépinière de Bellefontaine de 1863). Elle est postérieure de plusieurs siècles au village de Saint-Barthélemy, dont elle ne marque pas l'emplacement.",
    "dates": [
     {
      "start": 1863,
@@ -4315,26 +4357,31 @@
    "sourceIds": [
     "src-s24",
     "src-s08",
-    "src-osm"
+    "src-osm",
+    "src-s09",
+    "src-agroparistech-bellefontaine"
    ],
    "mediaIds": [],
    "documentIds": [],
    "storyIds": [],
    "eventIds": [
-    "evt-maison-forestiere-1863"
+    "evt-maison-forestiere-1863",
+    "evt-pepiniere-1863"
    ],
    "personIds": [],
    "reconstructionIds": [],
    "relatedPlaceIds": [
     "vallon-de-bellefontaine",
-    "saint-barthelemy"
+    "saint-barthelemy",
+    "pisciculture-bellefontaine",
+    "stele-lorentz"
    ]
   },
   {
    "id": "fourasse",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Enceinte de la Fourasse",
    "altNames": [
     {
@@ -4461,8 +4508,8 @@
   {
    "id": "fourasse-rempart-hypothese",
    "status": "a_verifier",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "privateNotes": "Ne pas publier : localisation archéologique fine non validée (AGENTS.md).",
    "name": "Fourasse : ligne de rempart présumée (hypothèse LiDAR)",
    "altNames": [],
@@ -4523,8 +4570,8 @@
   {
    "id": "pestiferes",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Les Pestiférés (lotissement de la Talinthe)",
    "altNames": [],
    "category": "site_archeologique",
@@ -4970,8 +5017,8 @@
   {
    "id": "au-sarrazin",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Établissement gallo-romain « Au Sarrazin »",
    "altNames": [],
    "category": "site_archeologique",
@@ -5205,7 +5252,8 @@
    "comparisons": [],
    "claimIds": [
     "claim-ar-01",
-    "claim-ar-02"
+    "claim-ar-02",
+    "claim-ar-03"
    ],
    "sourceIds": [
     "src-r07",
@@ -5229,8 +5277,8 @@
   {
    "id": "noirval-bonnefontaine",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Atelier sidérurgique de Noirval-Bonnefontaine",
    "altNames": [
     {
@@ -5831,7 +5879,8 @@
     "claim-sb-09",
     "claim-sb-10",
     "claim-sb-11",
-    "claim-ch-06"
+    "claim-ch-06",
+    "claim-sb-14"
    ],
    "sourceIds": [
     "src-s07",
@@ -5862,8 +5911,8 @@
   {
    "id": "chateau-de-bas",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Château de Bas",
    "altNames": [
     {
@@ -5875,18 +5924,30 @@
     }
    ],
    "category": "batiment_ancien",
-   "summary": "Château du XVIIIe siècle selon la mairie, aujourd'hui école, dans un parc traversé par le ruisseau de Bellefontaine.",
-   "history": "La mairie rattache le Château de Bas au XVIIIe siècle et rapporte que Voltaire envisagea un achat en 1758 ; les plans et actes restent à obtenir. Le parc conserve un étang de retenue sur le ruisseau de Bellefontaine et les restes d'un moulin (photographie de 2014).",
+   "summary": "Château construit en 1711 pour le comte de Fontenoy, au cœur d'un vaste domaine. Voltaire voulut l'acheter en 1758. Le château et son parc sont un site classé depuis 1955.",
+   "history": "**Un domaine seigneurial.** Selon Lepage (cité par Wikipédia), la famille de Mengin possédait déjà en 1525 à Champigneulles le domaine de la Grande Maison, hérité de la famille de Rémerville, seigneurs du lieu au XVe siècle. Leur héritier, François Christophe Le Prud'homme, comte de Fontenoy, fait bâtir le château en 1711 (date donnée par la DREAL et l'office de tourisme).\n\n**Le temps du faste.** L'office de tourisme décrit des jardins à la française avec bassins, jets d'eau, statues, bosquets et orangerie, un duc Léopold venant y goûter le vin du comte (un cépage champenois dit « Plante de Reims »), et un domaine presque autonome avec papeterie, tuilerie, briqueterie, faïencerie, moulin, potager et bergerie. À l'intérieur, un double escalier monumental est coiffé d'un plafond peint en trompe-l'œil attribué à Giacomo Barilli, proche de celui de l'hôtel Ferraris à Nancy (attribution non sourcée ici). La notice communale de 1888 mentionne une chapelle édifiée en 1715 et bénie en 1716, un parc clos d'environ 11 ha traversé par le ruisseau, puis la succession du comte de Verdun (vers 1780) et de la comtesse de Sommariva ; le rattachement exact de ces mentions au Château de Bas reste à vérifier.\n\n**Voltaire éconduit.** En 1758, Voltaire demande au duc Stanislas l'autorisation d'acheter le château ; Louis XV, gendre de Stanislas, l'en dissuade selon l'office de tourisme. La mairie rapporte le même projet ; aucune lettre n'est encore citée dans le corpus.\n\n**Aujourd'hui.** Le château, son parc et l'ancien moulin forment un site classé depuis le 5 mai 1955 (11,6 ha). Le château abrite une école.",
    "dates": [
     {
-     "start": 1700,
-     "end": 1799,
-     "label": "XVIIIe siècle selon la mairie",
+     "start": 1525,
+     "end": 1525,
+     "label": "1525 : domaine de la Grande Maison (famille de Mengin)",
      "certainty": "plausible"
+    },
+    {
+     "start": 1711,
+     "end": 2026,
+     "label": "1711 : construction du château",
+     "certainty": "plausible"
+    },
+    {
+     "start": 1955,
+     "end": 2026,
+     "label": "5 mai 1955 : site classé",
+     "certainty": "atteste"
     }
    ],
    "periodIds": [],
-   "certainty": "plausible",
+   "certainty": "atteste",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -5994,17 +6055,16 @@
    },
    "sensitivity": "public",
    "present": {
-    "description": "École et parc public (parc du Château).",
+    "description": "Château du XVIIIe siècle occupé par une école, au bord du parc public (site classé). Façade sur la rue, double escalier d'honneur intérieur.",
     "landmarks": [
-     "Parc du Château",
-     "Ruisseau de Bellefontaine",
-     "Étang du parc"
+     "Parc du château",
+     "Moulin des Générations",
+     "Église Saint-Epvre à 250 m"
     ],
-    "observedAt": "2014-01-03 (photographies)",
+    "observedAt": "2014-01 (photographies)",
     "sourceIds": [
-     "src-osm",
      "src-commons",
-     "src-s10"
+     "src-dreal-chateau-bas"
     ]
    },
    "comparisons": [
@@ -6028,46 +6088,72 @@
    "sourceIds": [
     "src-s01",
     "src-s10",
-    "src-s18"
+    "src-s18",
+    "src-dreal-chateau-bas",
+    "src-ot-chateau-bas",
+    "src-a05",
+    "src-wp-champigneulles"
    ],
    "mediaIds": [
     "photo-chateau-bas-2014",
     "photo-moulin-parc-2014",
+    "photo-chateau-bas-rue-2014",
+    "photo-escalier-chateau-bas-2014",
     "photo-parc-bellefontaine-2014"
    ],
    "documentIds": [],
    "storyIds": [
-    "anecdote-voltaire-1758"
+    "anecdote-voltaire-1758",
+    "tete-apollon-2008"
    ],
    "eventIds": [
-    "evt-voltaire-1758"
+    "evt-voltaire-1758",
+    "evt-chateau-bas-1711",
+    "evt-site-classe-1955"
    ],
    "personIds": [
-    "voltaire"
+    "voltaire",
+    "comte-de-fontenoy"
    ],
    "reconstructionIds": [],
    "relatedPlaceIds": [
     "centre-ancien",
     "chateau-de-haut",
-    "vallon-de-bellefontaine"
+    "vallon-de-bellefontaine",
+    "parc-chateau-de-bas",
+    "moulin-des-generations",
+    "faiencerie",
+    "papeterie"
    ]
   },
   {
    "id": "chateau-de-haut",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Château de Haut (hôtel de ville)",
    "altNames": [],
    "category": "batiment_ancien",
-   "summary": "Château abritant aujourd'hui l'hôtel de ville.",
-   "history": "La mairie indique que l'hôtel de ville est installé au Château de Haut. La date de construction et l'histoire du bâtiment ne sont pas encore documentées dans le corpus.",
+   "summary": "Ancienne maison forte médiévale devenue demeure au XVIIIe siècle, puis hôtel de ville depuis 1931.",
+   "history": "**Une maison forte.** Au Moyen Âge, le village est dominé par l'église et par une maison forte voisine, demeure seigneuriale fortifiée (office de tourisme). Au XVIIe siècle, c'est encore un logis rectangulaire aux murs épais flanqué d'une tourelle, accessible par une porte en anse de panier. Wikipédia, d'après la mairie, date les deux tourelles du XVIe siècle ; la date du bâtiment actuel n'est pas connue.\n\n**Une demeure.** En 1628, Georges Collignon, conseiller d'État, achète au duc de Lorraine les rentes et revenus de Champigneulles (Lepage, cité par Wikipédia). Au début du XVIIIe siècle, Claude-Charles de Malvoisin, époux d'une petite-fille de Collignon, transforme la maison forte et son grand jardin en résidence.\n\n**La mairie.** En 1924, le propriétaire, M. Hinzelin, vend l'immense parc, loti ensuite. En février 1930, l'ancienne mairie étant devenue trop petite, le conseil municipal vote l'achat du château, rénové et ouvert comme hôtel de ville en 1931. La notice de 1888 évoque déjà un « hôtel de ville » : il s'agit d'un autre bâtiment (lecture de la date à vérifier).",
    "dates": [
     {
-     "start": null,
+     "start": 1500,
+     "end": 1599,
+     "label": "XVIe siècle : tourelles",
+     "certainty": "plausible"
+    },
+    {
+     "start": 1628,
+     "end": 1628,
+     "label": "1628 : achat des revenus par Georges Collignon",
+     "certainty": "plausible"
+    },
+    {
+     "start": 1931,
      "end": 2026,
-     "label": "Date de construction à documenter",
-     "certainty": "inconnu"
+     "label": "1931 : hôtel de ville",
+     "certainty": "atteste"
     }
    ],
    "periodIds": [],
@@ -6202,53 +6288,66 @@
    },
    "sensitivity": "public",
    "present": {
-    "description": "Hôtel de ville de Champigneulles.",
+    "description": "Hôtel de ville de Champigneulles, à côté de l'église Saint-Epvre. Le monument aux résistants se dresse devant.",
     "landmarks": [
      "Église Saint-Epvre",
      "Monument aux résistants"
     ],
-    "observedAt": "2012-06 (photographie)",
+    "observedAt": "2012 (photographies)",
     "sourceIds": [
-     "src-osm",
-     "src-s03",
-     "src-commons"
+     "src-commons",
+     "src-s03"
     ]
    },
    "comparisons": [],
    "claimIds": [],
    "sourceIds": [
     "src-s03",
-    "src-s01"
+    "src-s01",
+    "src-ot-chateau-haut",
+    "src-wp-champigneulles",
+    "src-a05"
    ],
    "mediaIds": [
-    "photo-mairie-2012"
+    "photo-mairie-2012",
+    "photo-mairie-arriere-2010"
    ],
    "documentIds": [],
    "storyIds": [],
-   "eventIds": [],
+   "eventIds": [
+    "evt-lotissement-1924",
+    "evt-mairie-1931"
+   ],
    "personIds": [],
    "reconstructionIds": [],
    "relatedPlaceIds": [
     "centre-ancien",
     "chateau-de-bas",
-    "eglise-saint-epvre"
+    "eglise-saint-epvre",
+    "monument-resistance"
    ]
   },
   {
    "id": "brasserie",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Brasserie de Champigneulles",
    "altNames": [],
    "category": "patrimoine_industriel",
-   "summary": "Grande brasserie fondée en 1897 selon les sources locales, toujours en activité.",
-   "history": "La fondation de la brasserie en 1897 est rapportée par la mairie et l'office de tourisme. Les « Grands Bureaux », ornés d'une tête de Gambrinus sculptée par Alfred Finot, ont été détruits en 2009 selon la légende d'une photographie de 2007. Les cartes postales anciennes de « Grandes Brasseries de Champigneulles » montrent un entrepôt situé à Épinal, pas l'usine.",
+   "summary": "Brasserie fondée en 1897 par Antoine Trampitsch et Victor Hinzelin, présentée comme la plus ancienne brasserie française encore en activité. La légende de saint Arnoul y situe un miracle de la bière.",
+   "history": "**Fondation.** Le 20 juin 1897, Antoine Trampitsch et son associé Victor Hinzelin posent la première pierre d'une brasserie conçue d'emblée comme une usine, desservie par le chemin de fer (office de tourisme, Wikipédia). Dès 1924, une cité ouvrière est construite pour loger les ouvriers.\n\n**L'essor.** En 1950 sort la bière en bouteille « Grande Blonde ». Dans les années 1950–1960, la marque sponsorise le Tour de France et les Jeux olympiques de 1968 (office de tourisme). Selon Wikipédia, la brasserie appartient aux Brasseries Kronenbourg de 1986 à 2006, puis à un groupe allemand.\n\n**Patrimoine perdu.** Les « Grands Bureaux », ornés d'une tête de Gambrinus sculptée par Alfred Finot, ont été rasés fin 2009. Les cartes postales anciennes des « Grandes Brasseries de Champigneulles » montrent un entrepôt situé à Épinal, pas l'usine.",
    "dates": [
     {
      "start": 1897,
      "end": 2026,
-     "label": "Fondée en 1897 selon la mairie",
+     "label": "20 juin 1897 : première pierre",
+     "certainty": "plausible"
+    },
+    {
+     "start": 1924,
+     "end": 1924,
+     "label": "1924 : cité ouvrière",
      "certainty": "plausible"
     }
    ],
@@ -6397,7 +6496,7 @@
    },
    "sensitivity": "public",
    "present": {
-    "description": "Site industriel en activité près de la gare et du canal.",
+    "description": "Site industriel en activité entre la gare et le canal ; selon l'office de tourisme, 3,7 millions d'hectolitres par an.",
     "landmarks": [
      "Gare de Champigneulles",
      "Lieu-dit Les Brasseries"
@@ -6427,30 +6526,41 @@
    "claimIds": [],
    "sourceIds": [
     "src-s01",
-    "src-s08b"
+    "src-s08b",
+    "src-ot-brasseries",
+    "src-wp-champigneulles"
    ],
    "mediaIds": [
     "photo-gambrinus-2007",
-    "photo-cpa-entrepot-brasseries"
+    "photo-cpa-entrepot-brasseries",
+    "photo-brasserie-2022"
    ],
    "documentIds": [],
-   "storyIds": [],
-   "eventIds": [
-    "evt-brasserie-1897"
+   "storyIds": [
+    "legende-saint-arnoul"
    ],
-   "personIds": [],
+   "eventIds": [
+    "evt-brasserie-1897",
+    "evt-cite-brasserie-1924"
+   ],
+   "personIds": [
+    "antoine-trampitsch",
+    "victor-hinzelin",
+    "saint-arnoul"
+   ],
    "reconstructionIds": [],
    "relatedPlaceIds": [
     "gare",
     "centre-ancien",
-    "etang-des-brasseries"
+    "etang-des-brasseries",
+    "canal-marne-au-rhin"
    ]
   },
   {
    "id": "gare",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Gare de Champigneulles",
    "altNames": [],
    "category": "patrimoine_industriel",
@@ -6535,14 +6645,27 @@
   {
    "id": "fort-de-frouard",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Fort de Frouard",
    "altNames": [],
    "category": "monument",
-   "summary": "Ouvrage fortifié situé sur le territoire communal, en forêt de Haye. Accès réglementé.",
-   "history": "Histoire à documenter : aucune source du corpus ne date encore l'ouvrage. Ne pas confondre avec la Fourasse.",
-   "dates": [],
+   "summary": "Fort Séré de Rivières construit de 1879 à 1883 sur le plateau de Haye, au nord-ouest de la commune. Brièvement rebaptisé fort Drouot en 1887. Site militaire, accès réglementé.",
+   "history": "**Un fort d'arrêt.** Après l'annexion de l'Alsace-Moselle en 1871, la France fortifie sa nouvelle frontière (système Séré de Rivières). Entre les places de Toul et d'Épinal, la « trouée de Charmes » est laissée ouverte mais verrouillée par cinq forts isolés, dont celui de Frouard, bâti de 1879 à 1883 à environ 368 m d'altitude, au-dessus de la confluence Meurthe-Moselle. Il est complété par sept batteries annexes, dont la batterie de l'Éperon (Wikipédia, d'après fortiffsere.fr).\n\n**Fort Drouot.** Le décret Boulanger du 21 janvier 1887 donne à chaque fort le nom d'un chef militaire : celui-ci devient « fort Drouot », du nom du général nancéien. Le décret est abrogé dès le 13 octobre 1887. La notice communale de 1888 parle encore de la « garnison du fort Drouot ».\n\n**Guerres.** En 1915, les canons de rempart partent pour le front. En septembre 1944, le fort est bombardé par l'aviation américaine. Dans les années 1980, il sert à l'entraînement des commandos.",
+   "dates": [
+    {
+     "start": 1879,
+     "end": 2026,
+     "label": "1879–1883 : construction",
+     "certainty": "plausible"
+    },
+    {
+     "start": 1887,
+     "end": 1887,
+     "label": "1887 : nom de fort Drouot (quelques mois)",
+     "certainty": "plausible"
+    }
+   ],
    "periodIds": [],
    "certainty": "atteste",
    "geometry": {
@@ -6709,9 +6832,12 @@
    },
    "sensitivity": "public",
    "present": {
-    "description": "Fort en forêt, accès sur autorisation selon OSM.",
-    "landmarks": [],
-    "observedAt": "2026-12-07",
+    "description": "Ouvrage militaire en forêt de Haye, au nord-ouest du territoire. La batterie de l'Éperon, voisine, se visite certains jours.",
+    "landmarks": [
+     "Forêt de Haye",
+     "Batterie de l’Éperon (Frouard)"
+    ],
+    "observedAt": "2026-12-08 (OSM)",
     "sourceIds": [
      "src-osm"
     ]
@@ -6719,12 +6845,16 @@
    "comparisons": [],
    "claimIds": [],
    "sourceIds": [
-    "src-osm"
+    "src-osm",
+    "src-wp-fort-frouard",
+    "src-a05"
    ],
    "mediaIds": [],
    "documentIds": [],
    "storyIds": [],
-   "eventIds": [],
+   "eventIds": [
+    "evt-fort-1879"
+   ],
    "personIds": [],
    "reconstructionIds": [],
    "relatedPlaceIds": []
@@ -6732,8 +6862,8 @@
   {
    "id": "anciens-moulins",
    "status": "a_verifier",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "privateNotes": "Vérifier sur place et dans Lepage 1879 avant de publier.",
    "name": "Ruines du moulin du Bel'Étang",
    "altNames": [],
@@ -6799,14 +6929,16 @@
    "personIds": [],
    "reconstructionIds": [],
    "relatedPlaceIds": [
-    "vallon-de-bellefontaine"
+    "vallon-de-bellefontaine",
+    "bel-etang",
+    "moulin-des-generations"
    ]
   },
   {
    "id": "etang-des-brasseries",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Étang des Brasseries",
    "altNames": [],
    "category": "patrimoine_naturel",
@@ -6995,8 +7127,8 @@
   {
    "id": "ruisseau-saint-barthelemy",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Ruisseau de Saint-Barthélemy",
    "altNames": [],
    "category": "patrimoine_naturel",
@@ -7206,8 +7338,8 @@
   {
    "id": "circuit-val-saint-barthelemy",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Circuit du Val Saint-Barthélémy",
    "altNames": [],
    "category": "itineraire",
@@ -7815,8 +7947,8 @@
   {
    "id": "circuit-fourasse",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Circuit du Vallum de la Fourasse",
    "altNames": [],
    "category": "itineraire",
@@ -8025,15 +8157,24 @@
   {
    "id": "monument-malepierre",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Monument des Fusillés de la Malepierre",
    "altNames": [],
    "category": "monument",
-   "summary": "Monument commémoratif en forêt, au sud-ouest de la commune.",
-   "history": "Histoire à documenter à partir de sources primaires : le corpus ne contient pas encore les dates ni les noms des victimes.",
-   "dates": [],
-   "periodIds": [],
+   "summary": "Clairière de la forêt de Haye où l'occupant allemand fusilla au moins 62 résistants ; une stèle y rappelle leur mémoire.",
+   "history": "Pendant l'Occupation, l'armée allemande utilise ce lieu isolé de la forêt, près d'un champ de tir, pour exécuter des résistants. Meurthe-et-Moselle Tourisme en compte « au moins 62 » ; Wikipédia avance 63, dont 11 cheminots du groupe Buffard-Gambetta, d'après C. Favre (La Malpierre, des héros anonymes, 2012) et J.-C. Magrinelli (2018). Une stèle est érigée après la guerre et une cérémonie a lieu chaque année. Les noms, les dates d'exécution et la date de la stèle restent à relever dans les sources primaires.",
+   "dates": [
+    {
+     "start": 1940,
+     "end": 1944,
+     "label": "Exécutions pendant l’Occupation",
+     "certainty": "atteste"
+    }
+   ],
+   "periodIds": [
+    "xxe"
+   ],
    "certainty": "atteste",
    "geometry": {
     "type": "Point",
@@ -8067,7 +8208,9 @@
    "claimIds": [],
    "sourceIds": [
     "src-osm",
-    "src-commons"
+    "src-commons",
+    "src-tourisme54-malpierre",
+    "src-wp-champigneulles"
    ],
    "mediaIds": [
     "photo-malepierre-2023"
@@ -8078,14 +8221,1833 @@
    "personIds": [],
    "reconstructionIds": [],
    "relatedPlaceIds": []
+  },
+  {
+   "id": "parc-chateau-de-bas",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Parc du Château de Bas",
+   "altNames": [],
+   "category": "patrimoine_naturel",
+   "summary": "Parc paysager traversé par le ruisseau, avec étang, ancien moulin et fleurs rares. Site classé depuis 1955.",
+   "history": "**Du jardin à la française au parc à l'anglaise.** Au XVIIIe siècle, le château est entouré de jardins à la française ; il en subsiste aujourd'hui un parc paysager « à l'anglaise » de grandes clairières bordées de bosquets (DREAL, office de tourisme). Le ruisseau venu de Bellefontaine le traverse et alimente l'étang qui servait de réserve d'eau au moulin.\n\n**Un site classé.** Le château et une partie du parc sont classés au titre des sites depuis le 5 mai 1955 pour leur caractère pittoresque (11,6 ha selon la DREAL ; l'office de tourisme donne 13 ha pour le parc).\n\n**Nature.** L'office de tourisme y signale vingt-six essences d'arbres, la tulipe sauvage (Tulipa sylvestris) et la gagée des champs, espèce strictement protégée, ainsi que hérons, martins-pêcheurs, cincles plongeurs et une colonie de perruches à collier acclimatées. On y voit encore d'anciens bassins de pisciculture.",
+   "dates": [
+    {
+     "start": 1711,
+     "end": 2026,
+     "label": "Jardins du château dès le XVIIIe siècle",
+     "certainty": "plausible"
+    },
+    {
+     "start": 1955,
+     "end": 2026,
+     "label": "5 mai 1955 : site classé",
+     "certainty": "atteste"
+    }
+   ],
+   "periodIds": [
+    "epoque-moderne",
+    "xixe",
+    "xxe",
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.16526,
+       48.72863
+      ],
+      [
+       6.16367,
+       48.72913
+      ],
+      [
+       6.16253,
+       48.72952
+      ],
+      [
+       6.1612,
+       48.73013
+      ],
+      [
+       6.16135,
+       48.7303
+      ],
+      [
+       6.16144,
+       48.73032
+      ],
+      [
+       6.16148,
+       48.73049
+      ],
+      [
+       6.16176,
+       48.73075
+      ],
+      [
+       6.16239,
+       48.73111
+      ],
+      [
+       6.1624,
+       48.73112
+      ],
+      [
+       6.16299,
+       48.73125
+      ],
+      [
+       6.16411,
+       48.73135
+      ],
+      [
+       6.16413,
+       48.73125
+      ],
+      [
+       6.16426,
+       48.73127
+      ],
+      [
+       6.16434,
+       48.73128
+      ],
+      [
+       6.16448,
+       48.73101
+      ],
+      [
+       6.16482,
+       48.73111
+      ],
+      [
+       6.16499,
+       48.73116
+      ],
+      [
+       6.16509,
+       48.7312
+      ],
+      [
+       6.16507,
+       48.73123
+      ],
+      [
+       6.16513,
+       48.73124
+      ],
+      [
+       6.16525,
+       48.73107
+      ],
+      [
+       6.16538,
+       48.7311
+      ],
+      [
+       6.16538,
+       48.73111
+      ],
+      [
+       6.16577,
+       48.73122
+      ],
+      [
+       6.16578,
+       48.73121
+      ],
+      [
+       6.16591,
+       48.73125
+      ],
+      [
+       6.16559,
+       48.73172
+      ],
+      [
+       6.1662,
+       48.73197
+      ],
+      [
+       6.16627,
+       48.732
+      ],
+      [
+       6.16639,
+       48.73178
+      ],
+      [
+       6.16665,
+       48.73186
+      ],
+      [
+       6.16816,
+       48.73207
+      ],
+      [
+       6.16822,
+       48.73193
+      ],
+      [
+       6.16869,
+       48.73188
+      ],
+      [
+       6.16856,
+       48.73179
+      ],
+      [
+       6.1685,
+       48.73174
+      ],
+      [
+       6.16802,
+       48.73163
+      ],
+      [
+       6.16797,
+       48.73161
+      ],
+      [
+       6.16797,
+       48.73157
+      ],
+      [
+       6.16799,
+       48.73152
+      ],
+      [
+       6.168,
+       48.73148
+      ],
+      [
+       6.16802,
+       48.73146
+      ],
+      [
+       6.1681,
+       48.73141
+      ],
+      [
+       6.16819,
+       48.73139
+      ],
+      [
+       6.16851,
+       48.73145
+      ],
+      [
+       6.16863,
+       48.73147
+      ],
+      [
+       6.16863,
+       48.73148
+      ],
+      [
+       6.16868,
+       48.73149
+      ],
+      [
+       6.16869,
+       48.73146
+      ],
+      [
+       6.16872,
+       48.73154
+      ],
+      [
+       6.16876,
+       48.73153
+      ],
+      [
+       6.16885,
+       48.73132
+      ],
+      [
+       6.1689,
+       48.73116
+      ],
+      [
+       6.16902,
+       48.73089
+      ],
+      [
+       6.16936,
+       48.73018
+      ],
+      [
+       6.16923,
+       48.73016
+      ],
+      [
+       6.16922,
+       48.73016
+      ],
+      [
+       6.16905,
+       48.73013
+      ],
+      [
+       6.16708,
+       48.72984
+      ],
+      [
+       6.1673,
+       48.72926
+      ],
+      [
+       6.16924,
+       48.72887
+      ],
+      [
+       6.16948,
+       48.72847
+      ],
+      [
+       6.16963,
+       48.7283
+      ],
+      [
+       6.16886,
+       48.72776
+      ],
+      [
+       6.16848,
+       48.72788
+      ],
+      [
+       6.16803,
+       48.72798
+      ],
+      [
+       6.16746,
+       48.72805
+      ],
+      [
+       6.16666,
+       48.72807
+      ],
+      [
+       6.16593,
+       48.72841
+      ],
+      [
+       6.16526,
+       48.72863
+      ]
+     ]
+    ]
+   },
+   "publicGeometry": null,
+   "location": {
+    "precision": "exacte",
+    "certainty": "atteste",
+    "method": "Emprise du parc municipal (OSM) ; le périmètre classé (11,6 ha) n'est pas redessiné.",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Parc public ouvert, entrée côté Moulin des Générations (34 rue de Nancy). Boîte à livres, étang, cascade.",
+    "landmarks": [
+     "Château de Bas",
+     "Moulin des Générations",
+     "Étang du Moulin"
+    ],
+    "observedAt": "2022-07-26 (photographie)",
+    "sourceIds": [
+     "src-commons",
+     "src-osm"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-dreal-chateau-bas",
+    "src-ot-parc",
+    "src-s10"
+   ],
+   "mediaIds": [
+    "photo-cascade-parc-2014",
+    "photo-parc-chateau-2022",
+    "photo-parc-bellefontaine-2014"
+   ],
+   "documentIds": [],
+   "storyIds": [
+    "tete-apollon-2008"
+   ],
+   "eventIds": [
+    "evt-site-classe-1955",
+    "evt-tete-apollon-2008"
+   ],
+   "personIds": [],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "chateau-de-bas",
+    "moulin-des-generations",
+    "ruisseau-saint-barthelemy"
+   ]
+  },
+  {
+   "id": "moulin-des-generations",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Moulin des Générations (ancien moulin du château)",
+   "altNames": [],
+   "category": "patrimoine_industriel",
+   "summary": "Ancien moulin à blé du bourg, intégré au domaine du château vers 1710, reconstruit en 1862 et devenu maison intergénérationnelle en 2008.",
+   "history": "**Un moulin très ancien.** L'office de tourisme et la DREAL le disent construit « aux environs de 1350 » sur le ruisseau, à la sortie du village. Aucune de ces deux sources ne cite de document : la date reste à prouver. La notice de 1888 évoque un moulin au centre du bourg sur le ruisseau et la « banalité du moulin » parmi les anciens droits seigneuriaux.\n\n**Le moulin du château.** Vers 1710, il entre dans le parc du château de Bas, propriété du comte de Fontenoy ; les propriétaires successifs en confient l'exploitation à des fermiers. Démoli et reconstruit à neuf en 1862, il tourne jusqu'au début du XXe siècle, puis est racheté en 1905 et sert d'habitation et d'atelier.\n\n**Le moulin des Générations.** Racheté par la commune et rénové en 2007–2008, il abrite aujourd'hui une maison intergénérationnelle. Juste à côté, les femmes lavaient le linge dans le ruisseau, au lieu surnommé le « lavoir des petites nouvelles ».",
+   "dates": [
+    {
+     "start": 1350,
+     "end": 1350,
+     "label": "Vers 1350 selon l’office de tourisme (non documenté)",
+     "certainty": "hypothetique"
+    },
+    {
+     "start": 1710,
+     "end": 1862,
+     "label": "Vers 1710 : moulin du domaine du château",
+     "certainty": "plausible"
+    },
+    {
+     "start": 1862,
+     "end": 2026,
+     "label": "1862 : reconstruit à neuf",
+     "certainty": "plausible"
+    }
+   ],
+   "periodIds": [
+    "epoque-moderne",
+    "xixe",
+    "xxe",
+    "contemporain"
+   ],
+   "certainty": "plausible",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.16831,
+       48.73147
+      ],
+      [
+       6.16862,
+       48.73153
+      ],
+      [
+       6.16865,
+       48.73154
+      ],
+      [
+       6.16867,
+       48.73156
+      ],
+      [
+       6.1687,
+       48.73166
+      ],
+      [
+       6.1687,
+       48.73169
+      ],
+      [
+       6.16853,
+       48.73165
+      ],
+      [
+       6.16854,
+       48.73163
+      ],
+      [
+       6.16802,
+       48.73154
+      ],
+      [
+       6.16805,
+       48.73147
+      ],
+      [
+       6.16821,
+       48.7315
+      ],
+      [
+       6.16822,
+       48.73147
+      ],
+      [
+       6.1683,
+       48.73149
+      ],
+      [
+       6.16831,
+       48.73147
+      ]
+     ]
+    ]
+   },
+   "publicGeometry": null,
+   "location": {
+    "precision": "batiment",
+    "certainty": "atteste",
+    "method": "Emprise du bâtiment actuel (OSM).",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Maison intergénérationnelle, 34 rue de Nancy, au bord de l'étang du Moulin, dans le parc du château.",
+    "landmarks": [
+     "Parc du château",
+     "Étang du Moulin",
+     "Château de Bas"
+    ],
+    "observedAt": "2014-01-03 (photographie)",
+    "sourceIds": [
+     "src-osm",
+     "src-commons"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-moulin",
+    "src-dreal-chateau-bas",
+    "src-a05"
+   ],
+   "mediaIds": [
+    "photo-moulin-parc-2014"
+   ],
+   "documentIds": [],
+   "storyIds": [
+    "lavoir-petites-nouvelles"
+   ],
+   "eventIds": [
+    "evt-moulin-1862",
+    "evt-moulin-2008"
+   ],
+   "personIds": [
+    "comte-de-fontenoy"
+   ],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "parc-chateau-de-bas",
+    "chateau-de-bas",
+    "anciens-moulins"
+   ]
+  },
+  {
+   "id": "chapelle-notre-dame-de-pitie",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Chapelle Notre-Dame-de-Pitié (disparue)",
+   "altNames": [],
+   "category": "patrimoine_religieux",
+   "summary": "Chapelle du XVIe siècle, démolie en 1936 ou 1937. Sa Pietà et ses statues de saint Pierre et saint Paul sont aujourd'hui dans l'église.",
+   "history": "Une chapelle Notre-Dame-de-Pitié existait à Champigneulles au XVIe siècle : l'office de tourisme la dit bâtie en 1539, et les notices Palissy rattachent ses statues à la « chapelle primitive du XVIe siècle ». Une « nouvelle chapelle » lui a succédé ; elle a été détruite en 1937 selon la notice de saint Paul, en 1936 selon celle de la Vierge de Pitié.\n\nSes trois statues de pierre polychrome sont alors déposées au Musée lorrain de Nancy, puis rendues à l'église Saint-Epvre. La Vierge de Pitié, autrefois décrite comme en marbre blanc et datée du XVe siècle, est classée monument historique dès le 5 décembre 1908.\n\nL'emplacement de la chapelle n'est pas établi. La notice de 1888 décrit une chapelle rectangulaire « près de la gare », à baies en plein cintre ; son identification avec Notre-Dame-de-Pitié reste une hypothèse.",
+   "dates": [
+    {
+     "start": 1539,
+     "end": 1937,
+     "label": "1539 selon l’office de tourisme ; détruite en 1936/1937",
+     "certainty": "plausible"
+    }
+   ],
+   "periodIds": [
+    "renaissance",
+    "epoque-moderne",
+    "xixe",
+    "xxe"
+   ],
+   "certainty": "atteste",
+   "geometry": null,
+   "publicGeometry": null,
+   "location": {
+    "precision": "inconnue",
+    "certainty": "inconnu",
+    "method": "Emplacement non établi ; aucun point n’est placé.",
+    "sourceIds": []
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Chapelle disparue. Ses statues sont visibles dans l'église Saint-Epvre.",
+    "landmarks": [
+     "Église Saint-Epvre (statues)"
+    ],
+    "observedAt": "",
+    "sourceIds": [
+     "src-pop-pm54001120"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pop-pm54001119",
+    "src-pop-pm54001120",
+    "src-pop-pm54001121",
+    "src-ot-eglise",
+    "src-a05"
+   ],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [
+    "crane-adam-pieta"
+   ],
+   "eventIds": [
+    "evt-chapelle-pitie-1539",
+    "evt-pieta-classement-1908",
+    "evt-chapelle-demolie-1937"
+   ],
+   "personIds": [],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "eglise-saint-epvre",
+    "gare"
+   ]
+  },
+  {
+   "id": "monument-aux-morts",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Monument aux morts",
+   "altNames": [],
+   "category": "monument",
+   "summary": "Monument « À nos morts » érigé en 1922–1923 par le sculpteur nancéien Jules Cayette, déplacé en 1938.",
+   "history": "Selon Wikipédia, qui s'appuie sur la monographie d'Étienne Martin consacrée à Jules Cayette (2011), le monument est érigé en 1922–1923 par le sculpteur Jules Cayette (1882–1953) et l'entrepreneur Georgeot, puis déplacé en 1938. Saint-Just Péquart, industriel et préhistorien habitant la commune, compte parmi ses principaux mécènes.\n\nIl porte l'inscription « À nos morts » et rappelle les morts de 1914–1918, de 1939–1945, d'Indochine et d'Algérie (relevé OpenStreetMap). Les noms gravés restent à transcrire.",
+   "dates": [
+    {
+     "start": 1922,
+     "end": 2026,
+     "label": "1922–1923 : érection ; 1938 : déplacement",
+     "certainty": "plausible"
+    }
+   ],
+   "periodIds": [
+    "xxe",
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.16789,
+       48.73466
+      ],
+      [
+       6.16788,
+       48.73466
+      ],
+      [
+       6.16789,
+       48.73467
+      ],
+      [
+       6.16792,
+       48.73469
+      ],
+      [
+       6.16806,
+       48.73467
+      ],
+      [
+       6.16806,
+       48.73464
+      ],
+      [
+       6.16805,
+       48.73463
+      ],
+      [
+       6.16803,
+       48.73463
+      ],
+      [
+       6.16799,
+       48.73463
+      ],
+      [
+       6.16795,
+       48.73464
+      ],
+      [
+       6.16792,
+       48.73464
+      ],
+      [
+       6.16789,
+       48.73466
+      ]
+     ]
+    ]
+   },
+   "publicGeometry": null,
+   "location": {
+    "precision": "exacte",
+    "certainty": "atteste",
+    "method": "Emprise relevée dans OSM ; photographie géolocalisée de 2012.",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Monument aux morts du centre-ville, près de la gare et du canal.",
+    "landmarks": [
+     "Gare de Champigneulles",
+     "Brasserie"
+    ],
+    "observedAt": "2012-06 (photographie)",
+    "sourceIds": [
+     "src-commons"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-wp-champigneulles",
+    "src-osm"
+   ],
+   "mediaIds": [
+    "photo-monument-morts-2012"
+   ],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [
+    "evt-monument-morts-1922"
+   ],
+   "personIds": [
+    "jules-cayette"
+   ],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "monument-resistance",
+    "monument-malepierre",
+    "ancien-cimetiere"
+   ]
+  },
+  {
+   "id": "monument-resistance",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Monument aux résistants",
+   "altNames": [],
+   "category": "monument",
+   "summary": "Monument dédié aux morts de la Résistance, devant l'hôtel de ville.",
+   "history": "OpenStreetMap le décrit comme « monument aux morts de la Résistance » et une photographie de 2012 le légende « monument aux résistants ». Sa date, son auteur et les noms qu'il porte ne sont pas encore documentés : à relever sur place et dans les délibérations municipales. Il prolonge la mémoire de la Malpierre, où au moins 62 résistants furent fusillés.",
+   "dates": [
+    {
+     "start": 1945,
+     "end": 2026,
+     "label": "Après 1944 (date exacte inconnue)",
+     "certainty": "plausible"
+    }
+   ],
+   "periodIds": [
+    "xxe",
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.16352,
+     48.73348
+    ]
+   },
+   "publicGeometry": null,
+   "location": {
+    "precision": "exacte",
+    "certainty": "atteste",
+    "method": "Point OSM concordant avec la photographie géolocalisée de 2012.",
+    "sourceIds": [
+     "src-osm",
+     "src-commons"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Devant le Château de Haut (mairie).",
+    "landmarks": [
+     "Château de Haut",
+     "Église Saint-Epvre"
+    ],
+    "observedAt": "2012-06 (photographie)",
+    "sourceIds": [
+     "src-commons"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-osm",
+    "src-commons"
+   ],
+   "mediaIds": [
+    "photo-monument-resistance-2012"
+   ],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [],
+   "personIds": [],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "chateau-de-haut",
+    "monument-malepierre",
+    "monument-aux-morts"
+   ]
+  },
+  {
+   "id": "ancien-cimetiere",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Ancien cimetière",
+   "altNames": [],
+   "category": "patrimoine_religieux",
+   "summary": "Cimetière communal du XIXe siècle, avec chapelle funéraire, tombeaux de notables et ossuaire militaire.",
+   "history": "En 1888, l'instituteur décrit le cimetière comme récent et y signale la chapelle funéraire de la famille de Bridieu et le tombeau de la famille de Sommariva (notice communale, à relire sur l'original). Un ossuaire y rassemble des morts des deux guerres mondiales et de la guerre d'Algérie (OSM, référence MémorialGenWeb 156829). L'identification du cimetière de 1888 avec ce site est probable mais à confirmer sur le plan de 1888.",
+   "dates": [
+    {
+     "start": 1850,
+     "end": 2026,
+     "label": "Cimetière « récent » en 1888",
+     "certainty": "plausible"
+    }
+   ],
+   "periodIds": [
+    "xixe",
+    "xxe",
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.15934,
+       48.73454
+      ],
+      [
+       6.15848,
+       48.73433
+      ],
+      [
+       6.15846,
+       48.73436
+      ],
+      [
+       6.15821,
+       48.73429
+      ],
+      [
+       6.15815,
+       48.73427
+      ],
+      [
+       6.15785,
+       48.73476
+      ],
+      [
+       6.15778,
+       48.73475
+      ],
+      [
+       6.15771,
+       48.73494
+      ],
+      [
+       6.15765,
+       48.73519
+      ],
+      [
+       6.1576,
+       48.7354
+      ],
+      [
+       6.15759,
+       48.73546
+      ],
+      [
+       6.15775,
+       48.73545
+      ],
+      [
+       6.15779,
+       48.73545
+      ],
+      [
+       6.15779,
+       48.73542
+      ],
+      [
+       6.15776,
+       48.73534
+      ],
+      [
+       6.1578,
+       48.73529
+      ],
+      [
+       6.15792,
+       48.73519
+      ],
+      [
+       6.15798,
+       48.73514
+      ],
+      [
+       6.15803,
+       48.73517
+      ],
+      [
+       6.15827,
+       48.73533
+      ],
+      [
+       6.15836,
+       48.73539
+      ],
+      [
+       6.15863,
+       48.73528
+      ],
+      [
+       6.1587,
+       48.73525
+      ],
+      [
+       6.15875,
+       48.73522
+      ],
+      [
+       6.15881,
+       48.73517
+      ],
+      [
+       6.15897,
+       48.73501
+      ],
+      [
+       6.15936,
+       48.73458
+      ],
+      [
+       6.15939,
+       48.73455
+      ],
+      [
+       6.15934,
+       48.73454
+      ]
+     ]
+    ]
+   },
+   "publicGeometry": null,
+   "location": {
+    "precision": "exacte",
+    "certainty": "atteste",
+    "method": "Emprise du cimetière (OSM).",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Cimetière communal, rue de Brest / rue Jean-Jaurès.",
+    "landmarks": [
+     "Ossuaire militaire"
+    ],
+    "observedAt": "2026-12-08 (OSM)",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05",
+    "src-osm"
+   ],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [],
+   "personIds": [],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "monument-aux-morts",
+    "chateau-de-bas"
+   ]
+  },
+  {
+   "id": "paves-memoire-dago",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Pavés de mémoire de la famille Dago",
+   "altNames": [],
+   "category": "monument",
+   "summary": "Quatre Stolpersteine posés le 30 avril 2023 pour Tranquillo, Florian, Mario et Virgilio Dago, arrêtés en 1942 et 1944 et déportés.",
+   "history": "Les pavés de mémoire (Stolpersteine) de l'artiste Gunter Demnig rappellent les victimes du nazisme devant leur dernier domicile. À Champigneulles, quatre pavés ont été posés le 30 avril 2023 pour la famille Dago (inscriptions relevées dans OpenStreetMap) :\n\n- **Tranquillo Dago**, né en 1881, arrêté le 14 juillet 1942, interné à la Santé à Paris, déporté (Hinzert, Dietz), assassiné en 1944 à Brieg ;\n- **Florian Dago**, né en 1909, arrêté le 14 juillet 1942, interné à la Santé, déporté à Hinzert, assassiné le 24 octobre 1943 à Schweidnitz ;\n- **Mario Dago**, né en 1918, arrêté le 14 juillet 1942, interné à la Santé, déporté en 1944 (Hinzert, Dietz, Brieg, Breslau), libéré à Dachau ;\n- **Virgilio Dago**, né en 1920, arrêté le 18 août 1944, déporté à Buchenwald, assassiné le 6 janvier 1945 à Dora-Ellrich.\n\nLes circonstances des arrestations restent à documenter (archives, presse de 2023).",
+   "dates": [
+    {
+     "start": 1942,
+     "end": 1945,
+     "label": "Arrestations 1942–1944 et déportations",
+     "certainty": "atteste"
+    },
+    {
+     "start": 2023,
+     "end": 2026,
+     "label": "30 avril 2023 : pose des pavés",
+     "certainty": "atteste"
+    }
+   ],
+   "periodIds": [
+    "xxe",
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.16798,
+     48.73465
+    ]
+   },
+   "publicGeometry": null,
+   "location": {
+    "precision": "approximative",
+    "certainty": "plausible",
+    "method": "Point OSM signalé « position à vérifier » par son contributeur.",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Quatre pavés de laiton insérés dans le trottoir, près du monument aux morts.",
+    "landmarks": [
+     "Monument aux morts"
+    ],
+    "observedAt": "2026-12-08 (OSM)",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-osm"
+   ],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [
+    "evt-arrestations-dago-1942",
+    "evt-paves-2023"
+   ],
+   "personIds": [],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "monument-aux-morts",
+    "monument-malepierre"
+   ]
+  },
+  {
+   "id": "canal-marne-au-rhin",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Canal de la Marne au Rhin",
+   "altNames": [],
+   "category": "patrimoine_industriel",
+   "summary": "Canal ouvert vers 1851–1853 entre la Marne et le Rhin, qui traverse la commune par un pont-canal et dessert un port de plaisance.",
+   "history": "Commencé en 1838 et mis en service entre 1851 (Vitry–Nancy) et 1853 (Nancy–Strasbourg) selon Wikipédia, le canal de la Marne au Rhin devient l'épine dorsale de l'industrie lorraine. En 1888, l'instituteur cite le canal avec la route nationale et les chemins de fer de l'Est parmi les voies qui desservent la commune ; il favorise les usines qui s'installent près de la gare.\n\nÀ Champigneulles, le canal franchit le ruisseau par un pont-canal (nommé « Pont Canal de Champigneulles » dans OpenStreetMap) et accueille aujourd'hui un port fluvial.",
+   "dates": [
+    {
+     "start": 1853,
+     "end": 2026,
+     "label": "Mise en service 1851–1853",
+     "certainty": "plausible"
+    }
+   ],
+   "periodIds": [
+    "xixe",
+    "xxe",
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      6.17341,
+      48.72347
+     ],
+     [
+      6.17324,
+      48.72468
+     ],
+     [
+      6.17274,
+      48.72661
+     ],
+     [
+      6.17241,
+      48.7271
+     ],
+     [
+      6.17215,
+      48.72746
+     ],
+     [
+      6.17194,
+      48.7277
+     ],
+     [
+      6.1718,
+      48.72782
+     ],
+     [
+      6.17159,
+      48.72805
+     ],
+     [
+      6.17145,
+      48.72823
+     ],
+     [
+      6.17136,
+      48.72838
+     ],
+     [
+      6.17128,
+      48.72854
+     ],
+     [
+      6.17117,
+      48.7289
+     ],
+     [
+      6.17054,
+      48.73144
+     ],
+     [
+      6.17049,
+      48.73164
+     ],
+     [
+      6.17009,
+      48.7332
+     ],
+     [
+      6.16999,
+      48.73351
+     ],
+     [
+      6.1699,
+      48.73372
+     ],
+     [
+      6.16976,
+      48.73394
+     ],
+     [
+      6.16957,
+      48.73413
+     ],
+     [
+      6.16927,
+      48.73438
+     ],
+     [
+      6.16909,
+      48.73451
+     ],
+     [
+      6.16832,
+      48.73493
+     ],
+     [
+      6.15843,
+      48.74036
+     ],
+     [
+      6.1575,
+      48.74102
+     ],
+     [
+      6.15675,
+      48.74175
+     ]
+    ]
+   },
+   "publicGeometry": null,
+   "location": {
+    "precision": "exacte",
+    "certainty": "atteste",
+    "method": "Axe du canal (OSM) découpé à la limite communale.",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Canal navigable longé par la Voie Bleue (véloroute), port de plaisance près de la gare.",
+    "landmarks": [
+     "Port fluvial",
+     "Brasserie",
+     "Gare"
+    ],
+    "observedAt": "2022-02-24 (photographie)",
+    "sourceIds": [
+     "src-commons",
+     "src-osm"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-wp-canal",
+    "src-wp-champigneulles",
+    "src-a05",
+    "src-osm"
+   ],
+   "mediaIds": [
+    "photo-port-fluvial-2022"
+   ],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [
+    "evt-canal-1853"
+   ],
+   "personIds": [],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "brasserie",
+    "gare",
+    "forges-hauts-fourneaux"
+   ]
+  },
+  {
+   "id": "bel-etang",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Bel'Étang",
+   "altNames": [],
+   "category": "patrimoine_naturel",
+   "summary": "Étang du vallon de Bellefontaine, au cœur d'un espace naturel sensible ; un sentier de 2,2 km en fait le tour.",
+   "history": "Le Bel'Étang appartient au chapelet d'étangs et de zones humides du vallon de Bellefontaine, classé espace naturel sensible ; l'office de tourisme y recense environ 1 500 espèces végétales et animales. Les ruines voisines sont décrites dans OpenStreetMap comme celles du « moulin du Bel'Étang ». Le plan de gestion du site signale des étangs aménagés au XVIe siècle, sans les identifier un par un : l'âge du Bel'Étang reste à établir.",
+   "dates": [
+    {
+     "start": null,
+     "end": 2026,
+     "label": "Date d'aménagement inconnue",
+     "certainty": "inconnu"
+    }
+   ],
+   "periodIds": [
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.14836,
+       48.72264
+      ],
+      [
+       6.1485,
+       48.72287
+      ],
+      [
+       6.14896,
+       48.72308
+      ],
+      [
+       6.14891,
+       48.7233
+      ],
+      [
+       6.14882,
+       48.72338
+      ],
+      [
+       6.14877,
+       48.72342
+      ],
+      [
+       6.14871,
+       48.72351
+      ],
+      [
+       6.14851,
+       48.72375
+      ],
+      [
+       6.14848,
+       48.72378
+      ],
+      [
+       6.14823,
+       48.72399
+      ],
+      [
+       6.14795,
+       48.72407
+      ],
+      [
+       6.14767,
+       48.72398
+      ],
+      [
+       6.14748,
+       48.72384
+      ],
+      [
+       6.14687,
+       48.7234
+      ],
+      [
+       6.14671,
+       48.72326
+      ],
+      [
+       6.14653,
+       48.72317
+      ],
+      [
+       6.14622,
+       48.72294
+      ],
+      [
+       6.14588,
+       48.72269
+      ],
+      [
+       6.14527,
+       48.7223
+      ],
+      [
+       6.14516,
+       48.72214
+      ],
+      [
+       6.14508,
+       48.72195
+      ],
+      [
+       6.14502,
+       48.72182
+      ],
+      [
+       6.14503,
+       48.72166
+      ],
+      [
+       6.1452,
+       48.72152
+      ],
+      [
+       6.14514,
+       48.72144
+      ],
+      [
+       6.14509,
+       48.72136
+      ],
+      [
+       6.14513,
+       48.72124
+      ],
+      [
+       6.14522,
+       48.72134
+      ],
+      [
+       6.14544,
+       48.72144
+      ],
+      [
+       6.14562,
+       48.72147
+      ],
+      [
+       6.14564,
+       48.72142
+      ],
+      [
+       6.1457,
+       48.72132
+      ],
+      [
+       6.14569,
+       48.72123
+      ],
+      [
+       6.14562,
+       48.7212
+      ],
+      [
+       6.14554,
+       48.72118
+      ],
+      [
+       6.14535,
+       48.72107
+      ],
+      [
+       6.14531,
+       48.72093
+      ],
+      [
+       6.14523,
+       48.72083
+      ],
+      [
+       6.14525,
+       48.72075
+      ],
+      [
+       6.1454,
+       48.72071
+      ],
+      [
+       6.14556,
+       48.72073
+      ],
+      [
+       6.14596,
+       48.72092
+      ],
+      [
+       6.14694,
+       48.72153
+      ],
+      [
+       6.14773,
+       48.72199
+      ],
+      [
+       6.14796,
+       48.72218
+      ],
+      [
+       6.14802,
+       48.72236
+      ],
+      [
+       6.14836,
+       48.72264
+      ]
+     ]
+    ]
+   },
+   "publicGeometry": null,
+   "location": {
+    "precision": "exacte",
+    "certainty": "atteste",
+    "method": "Emprise de l'étang (OSM).",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Étang et sentier de découverte de 2,2 km, accès libre depuis la rue de Bellefontaine.",
+    "landmarks": [
+     "Espace paysager de Bellefontaine",
+     "Anciens moulins"
+    ],
+    "observedAt": "2026-12-08 (OSM)",
+    "sourceIds": [
+     "src-osm",
+     "src-ot-moulin"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-moulin",
+    "src-s05",
+    "src-osm"
+   ],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [],
+   "personIds": [],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "anciens-moulins",
+    "vallon-de-bellefontaine",
+    "etang-des-brasseries"
+   ]
+  },
+  {
+   "id": "stele-lorentz",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Obélisque de Bernard Lorentz",
+   "altNames": [],
+   "category": "monument",
+   "summary": "Obélisque élevé à Bernard Lorentz, premier directeur de l'École forestière de Nancy, près de la source de Bellefontaine.",
+   "history": "Bernard Lorentz dirige l'École royale forestière créée à Nancy par ordonnance du 26 août 1824 (Association Forêt de Haye). Un obélisque lui est dédié dans le vallon de Bellefontaine, où l'école installe sa pépinière en 1863. La notice communale de 1888 situe déjà « la source de Belle-Fontaine au pied du monument de Lorentz, fondateur de l'École forestière » : le monument existait donc en 1888. Sa date d'érection reste à trouver.",
+   "dates": [
+    {
+     "start": 1888,
+     "end": 2026,
+     "label": "Existant en 1888 (date d’érection inconnue)",
+     "certainty": "atteste"
+    }
+   ],
+   "periodIds": [
+    "xixe",
+    "xxe",
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.12845,
+     48.72292
+    ]
+   },
+   "publicGeometry": null,
+   "location": {
+    "precision": "exacte",
+    "certainty": "atteste",
+    "method": "Point OSM.",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Obélisque dans le vallon, près de la maison forestière et de la pisciculture.",
+    "landmarks": [
+     "Maison forestière",
+     "Source de Bellefontaine"
+    ],
+    "observedAt": "2026-12-08 (OSM)",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-s09",
+    "src-a05",
+    "src-osm"
+   ],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [],
+   "personIds": [
+    "bernard-lorentz"
+   ],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "maison-forestiere",
+    "pisciculture-bellefontaine",
+    "vallon-de-bellefontaine"
+   ]
+  },
+  {
+   "id": "pisciculture-bellefontaine",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Pépinière, arboretum et pisciculture de Bellefontaine",
+   "altNames": [],
+   "category": "patrimoine_naturel",
+   "summary": "Ancienne pépinière de l'École forestière de Nancy (1863), devenue arboretum ; bassins de pisciculture installés en 1902.",
+   "history": "**La pépinière des forestiers.** En 1863, l'École forestière de Nancy installe à Bellefontaine, en lisière de la forêt de Haye, une pépinière pour les travaux pratiques des élèves et les recherches météorologiques d'Auguste Mathieu (AgroParisTech). La maison forestière est bâtie la même année. En 1888, l'instituteur note que Belle-Fontaine est « une dépendance de l'École forestière ».\n\n**L'arboretum.** Les plantations qui suivent forment un arboretum : on y trouve notamment un ginkgo, des hêtres tortillards, des ifs et des cormiers (Association Forêt de Haye). Wikipédia lui attribue 13 ha.\n\n**Les bassins.** En 1902, quatorze bassins de pisciculture sont aménagés pour élever poissons et écrevisses et produire des alevins destinés aux rivières. Fleuris de nénuphars en été, ils font aujourd'hui l'objet d'un projet d'aménagement (CAUE 54).",
+   "dates": [
+    {
+     "start": 1863,
+     "end": 2026,
+     "label": "1863 : pépinière de l’École forestière",
+     "certainty": "atteste"
+    },
+    {
+     "start": 1902,
+     "end": 2026,
+     "label": "1902 : 14 bassins de pisciculture",
+     "certainty": "plausible"
+    }
+   ],
+   "periodIds": [
+    "xixe",
+    "xxe",
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.136,
+     48.72156
+    ]
+   },
+   "publicGeometry": null,
+   "location": {
+    "precision": "approximative",
+    "certainty": "plausible",
+    "method": "Portail d'accès (OSM) ; l'emprise de l'arboretum n'est pas dessinée.",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Site en partie fermé au public (portail privé) près de la maison forestière.",
+    "landmarks": [
+     "Maison forestière",
+     "Obélisque Lorentz"
+    ],
+    "observedAt": "2026-12-08 (OSM)",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-agroparistech-bellefontaine",
+    "src-s09",
+    "src-s20",
+    "src-a05"
+   ],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [
+    "evt-pepiniere-1863",
+    "evt-pisciculture-1902"
+   ],
+   "personIds": [],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "maison-forestiere",
+    "stele-lorentz",
+    "vallon-de-bellefontaine"
+   ]
+  },
+  {
+   "id": "faiencerie",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Faïencerie de Champigneulles (disparue)",
+   "altNames": [],
+   "category": "patrimoine_industriel",
+   "summary": "Faïencerie du début du XVIIIe siècle, dont des pots à pharmacie sont conservés dans des musées lorrains. Emplacement non localisé.",
+   "history": "La notice communale de 1888 mentionne l'ancienne faïencerie de Bonfils au « château Guignon », vers 1700 sur une page et vers 1711 sur une autre (divergence conservée). L'office de tourisme compte une faïencerie parmi les activités du domaine du comte de Fontenoy.\n\nDes pièces subsistent : selon la légende d'une photographie prise au musée Henri-Mathieu de Bruyères, des pots à pharmacie de la faïencerie de Champigneulles y ont été achetés en 1730 pour l'hôpital Saint-Jean ; d'autres pièces sont photographiées au Musée lorrain et au musée de Commercy. Le château Guignon et l'atelier ne sont pas localisés.",
+   "dates": [
+    {
+     "start": 1700,
+     "end": 1730,
+     "label": "Vers 1700–1711 ; production attestée vers 1730",
+     "certainty": "plausible"
+    }
+   ],
+   "periodIds": [
+    "epoque-moderne"
+   ],
+   "certainty": "plausible",
+   "geometry": null,
+   "publicGeometry": null,
+   "location": {
+    "precision": "inconnue",
+    "certainty": "inconnu",
+    "method": "Château Guignon non localisé.",
+    "sourceIds": []
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Disparue. Des faïences sont exposées au Musée lorrain (Nancy) et dans des musées vosgiens et meusiens.",
+    "landmarks": [],
+    "observedAt": "",
+    "sourceIds": [
+     "src-commons-faience"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05",
+    "src-ot-chateau-bas",
+    "src-commons-faience"
+   ],
+   "mediaIds": [
+    "photo-pots-pharmacie-bruyeres"
+   ],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [],
+   "personIds": [],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "chateau-de-bas",
+    "papeterie"
+   ]
+  },
+  {
+   "id": "papeterie",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Papeterie de Champigneulles (disparue)",
+   "altNames": [],
+   "category": "patrimoine_industriel",
+   "summary": "Moulin à papier actif vers 1700, florissant vers 1830, ruiné par un incendie en 1840. La rue de la Papeterie en garde le nom.",
+   "history": "Selon la notice communale de 1888, la croissance du village au XVIIIe siècle doit beaucoup à une papeterie installée vers 1700. L'instituteur rapporte ses débouchés importants vers 1830, un brevet (Gentil) pour fabriquer du papier avec de la paille, des écorces ou des tiges de pommes de terre, puis l'incendie de 1840 : l'usine n'est pas reconstruite et ses ruines sont encore visibles en 1888, au bord du ruisseau, à environ 1 km du centre. Le plan de 1888 la porte en « ruines ». Le lieu-dit « La Papeterie » apparaît dans deux sections du cadastre.\n\nLa rue de la Papeterie et l'arrêt de bus « Papeterie » conservent le nom ; ils ne localisent pas à eux seuls l'usine.",
+   "dates": [
+    {
+     "start": 1700,
+     "end": 1840,
+     "label": "Vers 1700 – incendie de 1840",
+     "certainty": "plausible"
+    }
+   ],
+   "periodIds": [
+    "epoque-moderne",
+    "xixe"
+   ],
+   "certainty": "plausible",
+   "geometry": null,
+   "publicGeometry": null,
+   "location": {
+    "precision": "inconnue",
+    "certainty": "inconnu",
+    "method": "Non localisée tant que le plan de 1888 n’est pas géoréférencé.",
+    "sourceIds": []
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Disparue. Le nom survit dans la rue de la Papeterie, entre la rue de Bellefontaine et le bourg.",
+    "landmarks": [
+     "Rue de la Papeterie"
+    ],
+    "observedAt": "2026-12-08 (OSM)",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05",
+    "src-ot-chateau-bas"
+   ],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [
+    "evt-papeterie-1840"
+   ],
+   "personIds": [],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "chateau-de-bas",
+    "faiencerie",
+    "vallon-de-bellefontaine"
+   ]
+  },
+  {
+   "id": "forges-hauts-fourneaux",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Hauts-fourneaux, fonderie et forges (XIXe siècle)",
+   "altNames": [],
+   "category": "patrimoine_industriel",
+   "summary": "Usines sidérurgiques qui employaient plus de 700 ouvriers vers 1880 et firent de Champigneulles une commune industrielle.",
+   "history": "La notice communale de 1888 décrit une commune transformée par la métallurgie : hauts-fourneaux et fonderies (300 ouvriers en 1880, 150 en 1887, en faillite au moment où l'instituteur écrit), forges et laminoirs (plus de 400 ouvriers) produisant des bandes de fer pour roues et essieux. On extrait alors du minerai de fer dans une mine encore exploitée, de la castine et du sable. Le plan du bourg de 1888 localise hauts-fourneaux, fonderie, forges et laminoirs et cités ouvrières entre la gare et le canal.\n\nLa population passe de 1 528 habitants en 1872 à 2 573 en 1886 (recensements). Les chiffres d'ouvriers sont ceux de l'instituteur et restent à recouper avec les archives industrielles.",
+   "dates": [
+    {
+     "start": 1870,
+     "end": 1888,
+     "label": "Vers 1880 ; crise en 1887",
+     "certainty": "plausible"
+    }
+   ],
+   "periodIds": [
+    "xixe"
+   ],
+   "certainty": "plausible",
+   "geometry": null,
+   "publicGeometry": null,
+   "location": {
+    "precision": "inconnue",
+    "certainty": "inconnu",
+    "method": "Portées sur le plan de 1888, non encore géoréférencé.",
+    "sourceIds": []
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Disparues. La rue des Forges, au nord du canal, en garde le nom.",
+    "landmarks": [
+     "Rue des Forges",
+     "Canal de la Marne au Rhin"
+    ],
+    "observedAt": "2026-12-08 (OSM)",
+    "sourceIds": [
+     "src-osm"
+    ]
+   },
+   "comparisons": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05",
+    "src-wp-champigneulles"
+   ],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [
+    "evt-crise-forges-1887"
+   ],
+   "personIds": [],
+   "reconstructionIds": [],
+   "relatedPlaceIds": [
+    "canal-marne-au-rhin",
+    "gare",
+    "brasserie"
+   ]
   }
  ],
  "events": [
   {
    "id": "evt-liberation-1944",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Libération de Champigneulles",
    "date": {
     "start": 1944,
@@ -8108,8 +10070,8 @@
   {
    "id": "evt-rattachement-1766",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Rattachement de la Lorraine à la France",
    "date": {
     "start": 1766,
@@ -8132,8 +10094,8 @@
   {
    "id": "evt-voltaire-1758",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Voltaire envisage d'acheter le Château de Bas",
    "date": {
     "start": 1758,
@@ -8158,8 +10120,8 @@
   {
    "id": "evt-plan-h204-1741",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Plan topographique des héritages du Val Saint-Barthélemy",
    "date": {
     "start": 1741,
@@ -8182,8 +10144,8 @@
   {
    "id": "evt-classement-fourasse",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Classement de l'enceinte de la Fourasse",
    "date": {
     "start": 1923,
@@ -8208,8 +10170,8 @@
   {
    "id": "evt-fouille-pestiferes",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Fouille de sauvetage des Pestiférés",
    "date": {
     "start": 1985,
@@ -8235,8 +10197,8 @@
   {
    "id": "evt-fouille-noirval",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Fouille de l'atelier de Bonnefontaine",
    "date": {
     "start": 2013,
@@ -8259,8 +10221,8 @@
   {
    "id": "evt-brasserie-1897",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Fondation de la brasserie",
    "date": {
     "start": 1897,
@@ -8284,8 +10246,8 @@
   {
    "id": "evt-maison-forestiere-1863",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Construction de la maison forestière de Bellefontaine",
    "date": {
     "start": 1863,
@@ -8306,10 +10268,595 @@
    ]
   },
   {
+   "id": "evt-chapelle-pitie-1539",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Construction de la chapelle Notre-Dame-de-Pitié",
+   "date": {
+    "start": 1539,
+    "end": 1539,
+    "label": "1539 selon l’office de tourisme",
+    "certainty": "plausible"
+   },
+   "summary": "Date de médiation, sans référence ; les notices Palissy parlent d'une chapelle « primitive » du XVIe siècle.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "chapelle-notre-dame-de-pitie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-eglise",
+    "src-pop-pm54001120"
+   ]
+  },
+  {
+   "id": "evt-choeur-1618",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Première travée du chœur de Saint-Epvre",
+   "date": {
+    "start": 1618,
+    "end": 1618,
+    "label": "1618",
+    "certainty": "plausible"
+   },
+   "summary": "Selon l’office de tourisme.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "eglise-saint-epvre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-eglise"
+   ]
+  },
+  {
+   "id": "evt-chateau-bas-1711",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Construction du Château de Bas",
+   "date": {
+    "start": 1711,
+    "end": 1711,
+    "label": "1711",
+    "certainty": "plausible"
+   },
+   "summary": "Pour François Christophe Le Prud'homme, comte de Fontenoy (DREAL, office de tourisme).",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "chateau-de-bas"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-dreal-chateau-bas",
+    "src-ot-chateau-bas"
+   ]
+  },
+  {
+   "id": "evt-nef-1774",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Nouvelle nef de Saint-Epvre",
+   "date": {
+    "start": 1774,
+    "end": 1774,
+    "label": "1774 (décision d’agrandir en 1772)",
+    "certainty": "plausible"
+   },
+   "summary": "Selon l’office de tourisme.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "eglise-saint-epvre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-eglise"
+   ]
+  },
+  {
+   "id": "evt-papeterie-1840",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Incendie de la papeterie",
+   "date": {
+    "start": 1840,
+    "end": 1840,
+    "label": "1840",
+    "certainty": "plausible"
+   },
+   "summary": "Rapporté par la notice communale de 1888 ; l'usine n'est pas reconstruite.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "papeterie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-canal-1853",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Mise en service du canal de la Marne au Rhin",
+   "date": {
+    "start": 1851,
+    "end": 1853,
+    "label": "1851–1853",
+    "certainty": "plausible"
+   },
+   "summary": "Chronologie générale (Wikipédia).",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "canal-marne-au-rhin"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-wp-canal"
+   ]
+  },
+  {
+   "id": "evt-moulin-1862",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Reconstruction du moulin du château",
+   "date": {
+    "start": 1862,
+    "end": 1862,
+    "label": "1862",
+    "certainty": "plausible"
+   },
+   "summary": "Moulin démoli et reconstruit à neuf (office de tourisme).",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "moulin-des-generations"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-moulin"
+   ]
+  },
+  {
+   "id": "evt-pepiniere-1863",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Pépinière de l'École forestière à Bellefontaine",
+   "date": {
+    "start": 1863,
+    "end": 1863,
+    "label": "1863",
+    "certainty": "atteste"
+   },
+   "summary": "Pour les travaux pratiques des élèves (AgroParisTech).",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "pisciculture-bellefontaine",
+    "maison-forestiere"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-agroparistech-bellefontaine",
+    "src-s09"
+   ]
+  },
+  {
+   "id": "evt-fort-1879",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Construction du fort de Frouard",
+   "date": {
+    "start": 1879,
+    "end": 1883,
+    "label": "1879–1883",
+    "certainty": "plausible"
+   },
+   "summary": "Fort d’arrêt du système Séré de Rivières.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "fort-de-frouard"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-wp-fort-frouard"
+   ]
+  },
+  {
+   "id": "evt-crise-forges-1887",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Crise des hauts-fourneaux",
+   "date": {
+    "start": 1880,
+    "end": 1887,
+    "label": "300 ouvriers en 1880, 150 en 1887",
+    "certainty": "plausible"
+   },
+   "summary": "Chiffres de la notice communale de 1888 ; faillite en cours au moment de la rédaction.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "forges-hauts-fourneaux"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-pisciculture-1902",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Bassins de pisciculture de Bellefontaine",
+   "date": {
+    "start": 1902,
+    "end": 1902,
+    "label": "1902",
+    "certainty": "plausible"
+   },
+   "summary": "Quatorze bassins (Association Forêt de Haye).",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "pisciculture-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-s09"
+   ]
+  },
+  {
+   "id": "evt-pieta-classement-1908",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Classement de la Vierge de Pitié",
+   "date": {
+    "start": 1908,
+    "end": 1908,
+    "label": "5 décembre 1908",
+    "certainty": "atteste"
+   },
+   "summary": "Classée au titre objet.",
+   "kind": "protection",
+   "certainty": "atteste",
+   "placeIds": [
+    "chapelle-notre-dame-de-pitie",
+    "eglise-saint-epvre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pop-pm54001119"
+   ]
+  },
+  {
+   "id": "evt-monument-morts-1922",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Érection du monument aux morts",
+   "date": {
+    "start": 1922,
+    "end": 1923,
+    "label": "1922–1923",
+    "certainty": "plausible"
+   },
+   "summary": "Œuvre de Jules Cayette ; déplacé en 1938.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "monument-aux-morts"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-wp-champigneulles"
+   ]
+  },
+  {
+   "id": "evt-cite-brasserie-1924",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Cité ouvrière de la brasserie",
+   "date": {
+    "start": 1924,
+    "end": 1924,
+    "label": "1924",
+    "certainty": "plausible"
+   },
+   "summary": "Selon l’office de tourisme.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "brasserie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-brasseries"
+   ]
+  },
+  {
+   "id": "evt-lotissement-1924",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Vente du parc du Château de Haut",
+   "date": {
+    "start": 1924,
+    "end": 1924,
+    "label": "1924",
+    "certainty": "plausible"
+   },
+   "summary": "Le parc est loti.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "chateau-de-haut"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-chateau-haut"
+   ]
+  },
+  {
+   "id": "evt-mairie-1931",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Le Château de Haut devient hôtel de ville",
+   "date": {
+    "start": 1930,
+    "end": 1931,
+    "label": "Vote en février 1930, ouverture en 1931",
+    "certainty": "atteste"
+   },
+   "summary": "",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "chateau-de-haut"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-chateau-haut",
+    "src-s03"
+   ]
+  },
+  {
+   "id": "evt-chapelle-demolie-1937",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Démolition de la chapelle Notre-Dame-de-Pitié",
+   "date": {
+    "start": 1936,
+    "end": 1937,
+    "label": "1936 ou 1937 selon les notices",
+    "certainty": "atteste"
+   },
+   "summary": "Les statues sont déposées au Musée lorrain.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "chapelle-notre-dame-de-pitie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pop-pm54001119",
+    "src-pop-pm54001120"
+   ]
+  },
+  {
+   "id": "evt-arrestations-dago-1942",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Arrestation de la famille Dago",
+   "date": {
+    "start": 1942,
+    "end": 1942,
+    "label": "14 juillet 1942",
+    "certainty": "atteste"
+   },
+   "summary": "Tranquillo, Florian et Mario Dago sont arrêtés ; Virgilio le sera le 18 août 1944.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "paves-memoire-dago"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-osm"
+   ]
+  },
+  {
+   "id": "evt-site-classe-1955",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Classement du Château de Bas et de son parc",
+   "date": {
+    "start": 1955,
+    "end": 1955,
+    "label": "5 mai 1955",
+    "certainty": "atteste"
+   },
+   "summary": "Site classé (11,6 ha).",
+   "kind": "protection",
+   "certainty": "atteste",
+   "placeIds": [
+    "chateau-de-bas",
+    "parc-chateau-de-bas"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-dreal-chateau-bas"
+   ]
+  },
+  {
+   "id": "evt-statues-retour",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Retour des statues dans l'église",
+   "date": {
+    "start": 1989,
+    "end": 1992,
+    "label": "1989 ou 1992 selon les sources",
+    "certainty": "plausible"
+   },
+   "summary": "",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "eglise-saint-epvre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-eglise",
+    "src-pop-pm54001120"
+   ]
+  },
+  {
+   "id": "evt-classement-saint-paul-1996",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Classement des statues de saint Paul",
+   "date": {
+    "start": 1996,
+    "end": 1996,
+    "label": "22 octobre 1996",
+    "certainty": "atteste"
+   },
+   "summary": "Classée au titre objet.",
+   "kind": "protection",
+   "certainty": "atteste",
+   "placeIds": [
+    "eglise-saint-epvre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pop-pm54001120"
+   ]
+  },
+  {
+   "id": "evt-moulin-2008",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Le moulin devient Moulin des Générations",
+   "date": {
+    "start": 2007,
+    "end": 2008,
+    "label": "2007–2008",
+    "certainty": "plausible"
+   },
+   "summary": "Rénovation communale.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "moulin-des-generations"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-moulin"
+   ]
+  },
+  {
+   "id": "evt-tete-apollon-2008",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Découverte d'une tête d'Apollon dans le parc",
+   "date": {
+    "start": 2008,
+    "end": 2008,
+    "label": "2008",
+    "certainty": "plausible"
+   },
+   "summary": "Selon l’office de tourisme.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "parc-chateau-de-bas"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-parc"
+   ]
+  },
+  {
+   "id": "evt-paves-2023",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Pose des pavés de mémoire Dago",
+   "date": {
+    "start": 2023,
+    "end": 2023,
+    "label": "30 avril 2023",
+    "certainty": "atteste"
+   },
+   "summary": "",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "paves-memoire-dago"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-osm"
+   ]
+  },
+  {
    "id": "evt-t01",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Paléolithique supérieur — Pestiférés",
    "date": {
     "start": -40000,
@@ -8334,8 +10881,8 @@
   {
    "id": "evt-t02",
    "status": "recherche",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Mésolithique — Champigneulles",
    "date": {
     "start": -9600,
@@ -8356,8 +10903,8 @@
   {
    "id": "evt-t03",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Néolithique moyen — Pestiférés",
    "date": {
     "start": -4700,
@@ -8382,8 +10929,8 @@
   {
    "id": "evt-t04",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Bronze moyen — Pestiférés",
    "date": {
     "start": -1600,
@@ -8408,8 +10955,8 @@
   {
    "id": "evt-t05",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Bronze final I — Pestiférés",
    "date": {
     "start": -1350,
@@ -8435,8 +10982,8 @@
   {
    "id": "evt-t06",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Hallstatt final (probable) — Fourasse",
    "date": {
     "start": -620,
@@ -8462,8 +11009,8 @@
   {
    "id": "evt-t07",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "La Tène ancienne (possible) — Fourasse",
    "date": {
     "start": -450,
@@ -8488,8 +11035,8 @@
   {
    "id": "evt-t08",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Antiquité gallo-romaine — Au Sarrazin",
    "date": {
     "start": -50,
@@ -8515,8 +11062,8 @@
   {
    "id": "evt-t09",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "IIIe–IVe siècles (mobilier) — Au Sarrazin",
    "date": {
     "start": 201,
@@ -8539,10 +11086,63 @@
    ]
   },
   {
+   "id": "evt-t16",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Ve–VIIe siècles — Bellefontaine",
+   "date": {
+    "start": 401,
+    "end": 700,
+    "label": "Ve–VIIe siècles",
+    "certainty": "plausible"
+   },
+   "summary": "Sépultures mérovingiennes signalées dans le vallon",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [
+    "claim-sb-13"
+   ],
+   "sourceIds": [
+    "src-r27",
+    "src-r29"
+   ]
+  },
+  {
+   "id": "evt-t17",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "935 (date revendiquée, contestée) — Champigneulles",
+   "date": {
+    "start": 935,
+    "end": 935,
+    "label": "935 (date revendiquée, contestée)",
+    "certainty": "rejete"
+   },
+   "summary": "Acte de 935 contesté comme preuve authentique de Campineola",
+   "kind": "jalon_rejete",
+   "certainty": "rejete",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [
+    "claim-ch-08"
+   ],
+   "sourceIds": [
+    "src-r25"
+   ]
+  },
+  {
    "id": "evt-t10",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Vers 940 (tradition) — Champigneulles",
    "date": {
     "start": 930,
@@ -8565,10 +11165,63 @@
    ]
   },
   {
+   "id": "evt-t18",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Vers 1070 — Champigneulles",
+   "date": {
+    "start": 1060,
+    "end": 1080,
+    "label": "Vers 1070",
+    "certainty": "plausible"
+   },
+   "summary": "Amalwinus de Campeniulis mentionné vers 1070",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [
+    "claim-ch-09"
+   ],
+   "sourceIds": [
+    "src-r30"
+   ]
+  },
+  {
+   "id": "evt-t19",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "1116 (date portée par un faux) — Champigneulles",
+   "date": {
+    "start": 1116,
+    "end": 1116,
+    "label": "1116 (date portée par un faux)",
+    "certainty": "rejete"
+   },
+   "summary": "Le diplôme daté de 1116 est classé faux par MGH ; Pont et pêcherie mentionnés dans le faux daté de 1116",
+   "kind": "jalon_rejete",
+   "certainty": "rejete",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [
+    "claim-ch-10",
+    "claim-ch-11"
+   ],
+   "sourceIds": [
+    "src-r26"
+   ]
+  },
+  {
    "id": "evt-t11",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Octobre 1130 (9 octobre selon formule romaine) — Champigneulles et Saint-Barthélemy",
    "date": {
     "start": 1130,
@@ -8596,8 +11249,8 @@
   {
    "id": "evt-t12",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "1156 (date fictive ; document forgé en 1580) — Champigneulles",
    "date": {
     "start": 1156,
@@ -8621,10 +11274,36 @@
    ]
   },
   {
+   "id": "evt-t20",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "1188 (attribution douteuse) — Champigneulles",
+   "date": {
+    "start": 1188,
+    "end": 1188,
+    "label": "1188 (attribution douteuse)",
+    "certainty": "hypothetique"
+   },
+   "summary": "Attribution du moulin de Campagneio de 1188",
+   "kind": "jalon",
+   "certainty": "hypothetique",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [
+    "claim-ch-12"
+   ],
+   "sourceIds": [
+    "src-r32"
+   ]
+  },
+  {
    "id": "evt-t13",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "XIIIe–XIVe siècles — Noirval-Bonnefontaine",
    "date": {
     "start": 1201,
@@ -8651,8 +11330,8 @@
   {
    "id": "evt-t14",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "1320 — Champigneulles",
    "date": {
     "start": 1320,
@@ -8675,10 +11354,62 @@
    ]
   },
   {
+   "id": "evt-t21",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "1391 (bail signalé) — Bellefontaine",
+   "date": {
+    "start": 1391,
+    "end": 1391,
+    "label": "1391 (bail signalé)",
+    "certainty": "plausible"
+   },
+   "summary": "Bail de 1391 signalant de nouveaux usages hydrauliques sidérurgiques",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [
+    "claim-sb-15"
+   ],
+   "sourceIds": [
+    "src-r27"
+   ]
+  },
+  {
+   "id": "evt-t22",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "1407 — Champigneulles",
+   "date": {
+    "start": 1407,
+    "end": 1407,
+    "label": "1407",
+    "certainty": "plausible"
+   },
+   "summary": "Bataille de 1407 rapportée par le corpus",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [
+    "claim-ch-13"
+   ],
+   "sourceIds": [
+    "src-r31"
+   ]
+  },
+  {
    "id": "evt-t15",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "1580 — Champigneulles",
    "date": {
     "start": 1580,
@@ -8706,8 +11437,8 @@
   {
    "id": "henri-de-lorraine",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Henri de Lorraine",
    "roles": [
     "évêque de Toul"
@@ -8726,8 +11457,8 @@
   {
    "id": "albolfe",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Comte Albolfe",
    "roles": [
     "donateur selon une tradition"
@@ -8750,8 +11481,8 @@
   {
    "id": "francois-de-rosieres",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "François de Rosières",
    "roles": [
     "faussaire selon Bautier"
@@ -8774,8 +11505,8 @@
   {
    "id": "ferry-iv",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Ferry IV, duc de Lorraine",
    "roles": [
     "duc de Lorraine"
@@ -8799,8 +11530,8 @@
   {
    "id": "voltaire",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "name": "Voltaire",
    "roles": [
     "écrivain"
@@ -8818,6 +11549,156 @@
    ],
    "sourceIds": [
     "src-s01"
+   ]
+  },
+  {
+   "id": "comte-de-fontenoy",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "François Christophe Le Prud'homme, comte de Fontenoy",
+   "roles": [
+    "seigneur de Champigneulles en partie"
+   ],
+   "dates": {
+    "start": 1711,
+    "end": 1711,
+    "label": "fait bâtir le château en 1711",
+    "certainty": "plausible"
+   },
+   "summary": "Commanditaire du Château de Bas en 1711, héritier de la famille de Mengin.",
+   "certainty": "plausible",
+   "placeIds": [
+    "chateau-de-bas",
+    "moulin-des-generations"
+   ],
+   "sourceIds": [
+    "src-dreal-chateau-bas",
+    "src-ot-chateau-bas",
+    "src-wp-champigneulles"
+   ]
+  },
+  {
+   "id": "antoine-trampitsch",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Antoine Trampitsch",
+   "roles": [
+    "brasseur",
+    "fondateur de la brasserie"
+   ],
+   "dates": {
+    "start": 1897,
+    "end": 1897,
+    "label": "fondation de la brasserie, 20 juin 1897",
+    "certainty": "plausible"
+   },
+   "summary": "Fondateur de la brasserie de Champigneulles avec Victor Hinzelin ; une place porte son nom.",
+   "certainty": "plausible",
+   "placeIds": [
+    "brasserie"
+   ],
+   "sourceIds": [
+    "src-ot-brasseries",
+    "src-wp-champigneulles"
+   ]
+  },
+  {
+   "id": "victor-hinzelin",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Victor Hinzelin",
+   "roles": [
+    "industriel",
+    "cofondateur de la brasserie"
+   ],
+   "dates": {
+    "start": 1897,
+    "end": 1897,
+    "label": "fondation de la brasserie",
+    "certainty": "plausible"
+   },
+   "summary": "Associé d'Antoine Trampitsch. Un M. Hinzelin, propriétaire du Château de Haut, vend son parc en 1924 ; le lien de parenté n'est pas établi.",
+   "certainty": "plausible",
+   "placeIds": [
+    "brasserie"
+   ],
+   "sourceIds": [
+    "src-ot-brasseries",
+    "src-wp-champigneulles"
+   ]
+  },
+  {
+   "id": "jules-cayette",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Jules Cayette",
+   "roles": [
+    "sculpteur",
+    "créateur d’art nancéien"
+   ],
+   "dates": {
+    "start": 1882,
+    "end": 1953,
+    "label": "1882–1953",
+    "certainty": "plausible"
+   },
+   "summary": "Auteur du monument aux morts de Champigneulles (1922–1923) selon É. Martin (2011), cité par Wikipédia.",
+   "certainty": "plausible",
+   "placeIds": [
+    "monument-aux-morts"
+   ],
+   "sourceIds": [
+    "src-wp-champigneulles"
+   ]
+  },
+  {
+   "id": "bernard-lorentz",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Bernard Lorentz",
+   "roles": [
+    "premier directeur de l’École royale forestière de Nancy"
+   ],
+   "dates": null,
+   "summary": "Honoré par un obélisque dans le vallon de Bellefontaine, mentionné dès 1888.",
+   "certainty": "atteste",
+   "placeIds": [
+    "stele-lorentz"
+   ],
+   "sourceIds": [
+    "src-s09",
+    "src-a05"
+   ]
+  },
+  {
+   "id": "saint-arnoul",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "name": "Saint Arnoul de Metz",
+   "roles": [
+    "évêque de Metz",
+    "patron des brasseurs"
+   ],
+   "dates": {
+    "start": 580,
+    "end": 640,
+    "label": "vers 580 – 640",
+    "certainty": "plausible"
+   },
+   "summary": "Figure d'une légende qui situe à Champigneulles un miracle de la cervoise lors de la translation de ses reliques. Une donation de Champigneulles à l'abbaye messine Saint-Arnould vers 940 n'est connue que par une copie tardive.",
+   "certainty": "plausible",
+   "placeIds": [
+    "brasserie"
+   ],
+   "sourceIds": [
+    "src-ot-brasseries",
+    "src-wp-champigneulles"
    ]
   }
  ],
@@ -8926,11 +11807,11 @@
   {
    "id": "anecdote-voltaire-1758",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Voltaire et le Château de Bas",
    "kind": "anecdote",
-   "body": "Selon la mairie, Voltaire envisagea en 1758 d'acheter le Château de Bas. L'anecdote reste à confirmer par la correspondance ou des actes.",
+   "body": "Selon la mairie et l'office de tourisme, Voltaire, séduit par les lieux, demanda en 1758 au duc Stanislas l'autorisation d'acheter le Château de Bas pour s'établir hors du royaume. Louis XV, gendre de Stanislas, l'aurait sommé de refuser. L'anecdote reste à confirmer par la correspondance de Voltaire ou des actes.",
    "dates": {
     "start": 1758,
     "end": 1758,
@@ -8945,14 +11826,15 @@
     "epoque-moderne"
    ],
    "sourceIds": [
-    "src-s01"
+    "src-s01",
+    "src-ot-chateau-bas"
    ]
   },
   {
    "id": "recit-faux-1580",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "La fausse donation de 1156",
    "kind": "recit",
    "body": "Longtemps, une donation des dîmes de Champigneulles et de Frouard par le duc Mathieu Ier, datée de 1156, a servi de « première mention » de la commune. L'édition critique de Robert-Henri Bautier (1987) établit qu'il s'agit d'un faux fabriqué en 1580 par François de Rosières ; les deux éditions anciennes ne s'accordent d'ailleurs pas sur le jour (21 mars ou 21 mai). La graphie « Champegneulle » qu'il contient date donc du XVIe siècle. La plus ancienne mention sûre reste l'acte d'octobre 1130.",
@@ -8978,8 +11860,8 @@
   {
    "id": "memoire-toponymique-saint-barthelemy",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Le nom de Saint-Barthélemy dans la ville d'aujourd'hui",
    "kind": "recit",
    "body": "Le hameau a disparu, mais son nom survit : ruisseau de Saint-Barthélemy, allée Saint-Barthélémy, circuit du Val Saint-Barthélémy. Ces noms actuels témoignent d'une mémoire locale ; ils ne localisent pas le village.",
@@ -8995,14 +11877,138 @@
    "sourceIds": [
     "src-osm"
    ]
+  },
+  {
+   "id": "legende-saint-arnoul",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Le miracle de la bière de saint Arnoul",
+   "kind": "recit",
+   "body": "La légende raconte qu'en 641, les pèlerins qui ramenaient de Remiremont à Metz les reliques de saint Arnoul firent halte à Champigneulles, épuisés et à court de cervoise. L'un d'eux implora le saint : la cervoise se mit à couler d'un seul pichet, assez pour désaltérer tout le cortège. La tradition place ce miracle sur le site de l'actuelle brasserie, et saint Arnoul est devenu le patron des brasseurs. C'est un récit hagiographique : il ne prouve ni un village ni une brasserie au VIIe siècle.",
+   "dates": {
+    "start": 641,
+    "end": 641,
+    "label": "641 selon la légende",
+    "certainty": "inconnu"
+   },
+   "certainty": "inconnu",
+   "placeIds": [
+    "brasserie"
+   ],
+   "periodIds": [
+    "haut-moyen-age"
+   ],
+   "sourceIds": [
+    "src-wp-champigneulles",
+    "src-ot-brasseries"
+   ]
+  },
+  {
+   "id": "tete-apollon-2008",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "La tête d'Apollon sortie de terre",
+   "kind": "anecdote",
+   "body": "En 2008, deux employés municipaux qui travaillaient dans le parc du château voient apparaître une tête de statue en marbre d'un peu plus de 30 cm. Boucles et coiffure à ruban la rapprochent de l'Apollon du Belvédère. Elle ornait sans doute le jardin à la française du XVIIIe siècle (office de tourisme ; lieu de conservation non indiqué).",
+   "dates": {
+    "start": 2008,
+    "end": 2008,
+    "label": "2008",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "parc-chateau-de-bas",
+    "chateau-de-bas"
+   ],
+   "periodIds": [
+    "contemporain",
+    "epoque-moderne"
+   ],
+   "sourceIds": [
+    "src-ot-parc"
+   ]
+  },
+  {
+   "id": "lavoir-petites-nouvelles",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Le « lavoir des petites nouvelles »",
+   "kind": "anecdote",
+   "body": "Près du moulin, les femmes venaient laver le linge dans le ruisseau. On y échangeait les nouvelles et les potins du village, d'où le surnom de « lavoir des petites nouvelles » rapporté par l'office de tourisme, qui publie une photographie du lavoir au début du XXe siècle.",
+   "dates": {
+    "start": 1900,
+    "end": 1930,
+    "label": "Début du XXe siècle",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "moulin-des-generations"
+   ],
+   "periodIds": [
+    "xxe"
+   ],
+   "sourceIds": [
+    "src-ot-moulin"
+   ]
+  },
+  {
+   "id": "crane-adam-pieta",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Le crâne caché dans la Pietà",
+   "kind": "anecdote",
+   "body": "Au pied de la Vierge de Pitié de Saint-Epvre, parmi les rochers, on distingue un crâne humain : celui d'Adam, que la tradition chrétienne disait enterré au Golgotha, le « lieu du crâne » où le Christ fut crucifié.",
+   "dates": null,
+   "certainty": "atteste",
+   "placeIds": [
+    "eglise-saint-epvre",
+    "chapelle-notre-dame-de-pitie"
+   ],
+   "periodIds": [
+    "renaissance"
+   ],
+   "sourceIds": [
+    "src-ot-eglise"
+   ]
+  },
+  {
+   "id": "accueil-marie-louise-1810",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Le bal préparé pour l'impératrice Marie-Louise",
+   "kind": "recit",
+   "body": "Le 18 mars 1810, le conseil municipal prépare l'accueil de l'impératrice Marie-Louise aux Fonds de Toul : délégation d'habitants, couronne suspendue au-dessus de la route, musique (deux violons, deux clarinettes, une basse), collation puis bal jusqu'à 23 heures, avec police et amendes (délibération recopiée dans la notice communale de 1888). Le programme écrit ne prouve pas que la fête ait eu lieu ainsi.",
+   "dates": {
+    "start": 1810,
+    "end": 1810,
+    "label": "18 mars 1810",
+    "certainty": "atteste"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "periodIds": [
+    "xixe"
+   ],
+   "sourceIds": [
+    "src-a05"
+   ]
   }
  ],
  "sources": [
   {
    "id": "src-r01",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "TELMA 118146, acte pour Lay-Saint-Christophe, octobre 1130 ; Calmet 1728, t. II, col. 291–292",
    "url": "https://telma.irht.cnrs.fr/chartes/118146",
    "kind": "edition",
@@ -9014,8 +12020,8 @@
   {
    "id": "src-r02",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Chartae Galliae / TELMA, Mathieu Ier pour Bouxières-aux-Dames, 21 mars 1156, notice 118203",
    "url": "https://telma-chartes.irht.cnrs.fr/en/118203",
    "kind": "edition",
@@ -9027,8 +12033,8 @@
   {
    "id": "src-a02",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "AD54, inventaire série H, H203 et H204",
    "url": "https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/Inventaire_Serie_H_.pdf#page=58",
    "kind": "archive",
@@ -9040,8 +12046,8 @@
   {
    "id": "src-r03",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Henri Lepage, Dictionnaire topographique du département de la Meurthe, 1862, entrée Saint-Barthélemy",
    "url": "https://books.google.com/books?id=3OwJAAAAIAAJ",
    "kind": "site_web",
@@ -9053,8 +12059,8 @@
   {
    "id": "src-a01",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Henri Lepage, Le Val Saint-Barthélemy, son village, son église, ses usines, etc. Le Noirval et ses antiquités, Nancy, Lucien Wiener, 1879, p. 81–129",
    "url": null,
    "kind": "archive",
@@ -9066,8 +12072,8 @@
   {
    "id": "src-s07",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Leroy et Merluzzo, Ateliers de production du fer et savoir-faire techniques en Lorraine (13e–15e siècle), chapitre 3 (date éditoriale divergente 2026/2027)",
    "url": "https://editions.univ-lorraine.fr/edul/catalog/book/b9782384512263",
    "kind": "site_web",
@@ -9079,8 +12085,8 @@
   {
    "id": "src-r04",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Rémy Jeannot, Marc Leroy, Olivier Girardclos, Using dendro-anthracology to understand the links between iron production and forestry economy: the case of the Champigneulles medieval smelting site (54), communication Besançon, octobre 2025, HAL hal-05532640v1",
    "url": "https://productionfer.sciencesconf.org/data/pages/book_productionfer_fr.pdf#page=66",
    "kind": "edition",
@@ -9092,8 +12098,8 @@
   {
    "id": "src-s05",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Plan de gestion de Bellefontaine, p. 22 (date à confirmer)",
    "url": "https://cdi.eau-rhin-meuse.fr/GEIDEFile/fichier.pdf?Archive=235704605398#page=22",
    "kind": "rapport",
@@ -9105,8 +12111,8 @@
   {
    "id": "src-s11",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Ministère de la Culture, POP Mérimée PA00106007, enceinte de la Fourasse",
    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00106007",
    "kind": "notice",
@@ -9118,8 +12124,8 @@
   {
    "id": "src-r05",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Les fortifications du premier âge du Fer dans l'Est de la Gaule, fiche n° 8, p. 35–36",
    "url": "https://www.academia.edu/165208215/Les_fortifications_du_premier_%C3%A2ge_du_Fer_dans_lEst_de_la_Gaule",
    "kind": "edition",
@@ -9131,8 +12137,8 @@
   {
    "id": "src-r06",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Les Pestiférés (lotissement de la Talinthe), catalogue Céramique Lorraine, site 25, APRAB",
    "url": "https://aprab.org/supplements/CeramiqueLorraine/catalogue/07-CHAMPIGNEULLES%20-%2025/07-CHAMPIGNEULLES%20-%2025.pdf",
    "kind": "edition",
@@ -9144,8 +12150,8 @@
   {
    "id": "src-r07",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Roger Billoret, Circonscriptions Lorraine, Gallia 28(2), 1970, p. 281",
    "url": "https://www.persee.fr/doc/galia_0016-4119_1970_num_28_2_2559",
    "kind": "edition",
@@ -9157,8 +12163,8 @@
   {
    "id": "src-s15",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Gallia 30(2), 1972, circonscription de Lorraine, p. 349",
    "url": "https://www.persee.fr/doc/galia_0016-4119_1972_num_30_2_2615",
    "kind": "edition",
@@ -9170,8 +12176,8 @@
   {
    "id": "src-s06",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Georges-Leroy et al., étude du massif forestier de Haye, RGE 49, 2009",
    "url": "https://als.univ-lorraine.fr/wp-content/uploads/fichiers-seances-passees/2022/2022-04-14/Le_massif_forestier_objet_pertinent_pour.pdf",
    "kind": "site_web",
@@ -9183,8 +12189,8 @@
   {
    "id": "src-s22",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "IGN, MNT LiDAR HD",
    "url": "https://www.data.gouv.fr/datasets/mnt-lidar-hd",
    "kind": "base_de_donnees",
@@ -9196,8 +12202,8 @@
   {
    "id": "src-a04",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "AD54, séries B 7615, 7622, 7646, 7651, 11980, 11800",
    "url": "https://archives.meurthe-et-moselle.fr/",
    "kind": "archive",
@@ -9209,8 +12215,8 @@
   {
    "id": "src-r08",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "AD54, règlement de la salle de lecture",
    "url": "https://archives.meurthe-et-moselle.fr/",
    "kind": "site_web",
@@ -9222,8 +12228,8 @@
   {
    "id": "src-s01",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Mairie de Champigneulles, histoire",
    "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/histoire",
    "kind": "site_web",
@@ -9235,8 +12241,8 @@
   {
    "id": "src-r09",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Robert-Henri Bautier, Les origines de l'abbaye de Bouxières-aux-Dames au diocèse de Toul, 1987, n° 51, p. 143–144 ; TELMA 121147",
    "url": "https://telma-chartes.irht.cnrs.fr/chartae-galliae.php/121147",
    "kind": "edition",
@@ -9248,8 +12254,8 @@
   {
    "id": "src-r10",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "F. Boura et al., L'habitat protohistorique de Champigneulles, lotissement de la « Talinthe » : fouille de sauvetage d'urgence, Metz, 1986, 21 p.",
    "url": null,
    "kind": "autre",
@@ -9261,8 +12267,8 @@
   {
    "id": "src-r11",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "M. Dohr, M. Leroy et al., Un établissement sidérurgique médiéval : une forge de l'abbaye Saint-Arnould de Metz ?, Champigneulles Bonnefontaine, rapport de fouilles, Inrap, Metz, 2015, 353 p.",
    "url": "https://live.unistra.fr/live/annuaire/gebhardt-anne/",
    "kind": "rapport",
@@ -9274,8 +12280,8 @@
   {
    "id": "src-r12",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "J. Wiethold, étude carpologique, dans Dohr-Leroy 2015, p. 204–224 ; bibliographie p. 234–242",
    "url": "https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/799/1320/92403#page=33",
    "kind": "edition",
@@ -9287,8 +12293,8 @@
   {
    "id": "src-r13",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "TELMA Transscript 145859, acte de Ferry IV, 1320, AD54 G1029",
    "url": "https://telma-chartes.irht.cnrs.fr/transscript.php/145859",
    "kind": "edition",
@@ -9300,8 +12306,8 @@
   {
    "id": "src-r14",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "CartulR, cartulaire de Bouxières-aux-Dames, BM Nancy MS 0595 (0662)",
    "url": "https://telma-repertoires.irht.cnrs.fr/cartulr.php/7692",
    "kind": "edition",
@@ -9313,8 +12319,8 @@
   {
    "id": "src-r15",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "CartulR, cartulaire de Saint-Arnould de Metz, BM Épinal fonds principal ms 58",
    "url": "https://telma-repertoires.irht.cnrs.fr/8683",
    "kind": "edition",
@@ -9326,8 +12332,8 @@
   {
    "id": "src-r16",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Typo-chronologie de la céramique du Bronze final en Lorraine : premiers éléments de synthèse",
    "url": "https://www.academia.edu/122911556/Typo_chronologie_de_la_c%C3%A9ramique_du_Bronze_final_en_Lorraine_premiers_%C3%A9l%C3%A9ments_de_synth%C3%A8se",
    "kind": "edition",
@@ -9337,10 +12343,231 @@
    "rights": ""
   },
   {
+   "id": "src-r17",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "J. J. Lionnois, Histoire des villes vieille et neuve de Nancy, tome II, Nancy, Vincenot, 1811, p. 197–198, 258–261, 509–511",
+   "url": "https://galeries.limedia.fr/ark:/31124/dh14gxpc4s0twdht/p540.item.r=champigneulles",
+   "kind": "site_web",
+   "access": "PDF Google Livres transmis, 630 pages, OCR interrogé le 08/12/2026. Trois mentions directes, dont la variante Champigneulle. Patentes originales, élégie de Heraudel et dessins des jardins non acquis. Voir SOURCES.md, R17 et LIO-01 à LIO-03. PDF non redistribué.",
+   "legacyId": "R17",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r18",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Henri Lepage, Histoire de Nancy, ville-vieille et ville-neuve, Nancy, M. Gonet, 1838, p. 9, 55, 60, 380–382",
+   "url": null,
+   "kind": "autre",
+   "access": "PDF transmis et consulté le 08/12/2026, 397 pages physiques. Quatre mentions directes, deux événements : bataille de 1407 selon Lepage ; secours à Désilles par M. Hæner le 31 août 1790. Sources originales à retrouver. Voir SOURCES.md, LEP38-01 et LEP38-02. Fac-similé non redistribué.",
+   "legacyId": "R18",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r19",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Journal de la Société d'archéologie et du Comité du Musée lorrain, 1856–1857, Nancy, A. Lepage, année 1857 p. 103–104, 127, 242–243",
+   "url": null,
+   "kind": "autre",
+   "access": "PDF transmis, 493 pages physiques, consulté le 08/12/2026. Six occurrences ; mémoire de la bataille, proposition de nom de rue à Nancy, don de M. Marcel d'un objet trouvé à Maxéville. Voir SOURCES.md, JSA-01 à JSA-03. Fac-similé non redistribué.",
+   "legacyId": "R19",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r20",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Panorama du bassin de Nancy, n° 5, Groupe métallurgique, V. Kremer, école lorraine, Bibliothèques de Nancy M-FG-ES-00148",
+   "url": "https://galeries.limedia.fr/ark:/31124/db93dxkcfxp6v1bz/",
+   "kind": "site_web",
+   "access": "Notice Limédia et reproduction WebP consultées le 08/12/2026. Phototypie, date catalogue 1850–1950, domaine public, licence ouverte Etalab. Repère 16 : Brasseries de Champigneulles ; autres légendes à vérifier en haute définition. Voir SOURCES.md PAN-01. JPG archivé dans docs/illustrations/panoramas/B543956101_M-FG-ES-00148.jpg ; présence vérifiée sur main le 08/12/2026. Dimensions et SHA-256 du JPG non vérifiés.",
+   "legacyId": "R20",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r21",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "P. Fliche, Note sur une substitution ancienne d'essences forestières aux environs de Nancy, Bulletin de la Société des sciences de Nancy, série II, t. VIII, fasc. XIX, 1886, p. 31 et suivantes",
+   "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1886_8_19.pdf",
+   "kind": "site_web",
+   "access": "Texte indexé consulté le 08/12/2026, p. 32–36 : Fourasse, charbons identifiés comme hêtre, mention d'une donation de 940 (cartulaire de Lay, p. 266, ancienne cote 186) et rappel du droit de bois mort de 1320. Images PDF non accessibles via l'outil ; original du cartulaire et interprétation archéologique moderne à contrôler.",
+   "legacyId": "R21",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r22",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "TELMA Chartae Galliae 121140, Pibon pour Bouxières-aux-Dames ; Bautier 1987, n° 42, p. 127–128",
+   "url": "https://telma-chartes.irht.cnrs.fr/chartae-galliae.php/121140",
+   "kind": "edition",
+   "access": "Transcription indexée retrouvée le 08/12/2026 : Amalwinus de Campeniulis, fils Warnerius, Rodulfus, Tielladus dit Paganus (formes fléchies dans le latin). Datation vers 1070 signalée dans les répertoires ; notice complète inaccessible à l'ouverture, authenticité et identification locale à contrôler.",
+   "legacyId": "R22",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r23",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Coppey, Essai sur la vie préhistorique d'après l'étude de quelques camps anciens de la Lorraine, Bulletin des séances de la Société des sciences de Nancy, 1912, p. 66",
+   "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1912_13.pdf#page=36",
+   "kind": "site_web",
+   "access": "Compte rendu textuel indexé de la séance du 15 juin 1912, consulté le 08/12/2026 : observations sur le rempart de la Fourasse. Fac-similé non visualisé ; mémoire complet et interprétation actuelle à rechercher.",
+   "legacyId": "R23",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r24",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "L. Geindre et P. Schneider, La villa romaine du Sarrazin à Champigneulles, Le Pays lorrain, 1972, n° 1, p. 43–49",
+   "url": null,
+   "kind": "autre",
+   "access": "Référence bibliographique identifiée dans une étude des décors peints et stuqués des cités des Médiomatriques et des Leuques. Rapport de fouille 1969–1971, Metz 1972, également cité dans la thèse Freyssinet 2007. Documents non acquis.",
+   "legacyId": "R24",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-a05",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Bibliothèque municipale de Nancy, Ms. 820 (113), Notice sur la commune de Champigneulles, septembre 1888, plans 1832 et 1888",
+   "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D42140463",
+   "kind": "archive",
+   "access": "25 JPEG transmis et consultés visuellement le 08/12/2026. Dépouillement : docs/histoire/MONOGRAPHIE_CHAMPIGNEULLES_1888.md. Vue 0014 G–D : fouilles du Génie militaire en 1887 et objets au musée de Nancy rapportés ; rapports et inventaires manquants. Date 1350 probablement confondue avec R01 (1130), disparition XVe/XVIe divergente. Droits des reproductions non vérifiés.",
+   "legacyId": "A05",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r25",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Parisse, Gauzelin de Toul ; Bautier, critique de 935",
+   "url": "https://books.openedition.org/pum/7464",
+   "kind": "site_web",
+   "access": "Gemini S09 ; accès anti-robots le 08/12 ; édition à relire",
+   "legacyId": "R25",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r26",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "MGH, DH V †295, préambule Thiel et texte, AD57 H3 n°4",
+   "url": "https://data.mgh.de/databases/ddhv/dhv_295.htm",
+   "kind": "site_web",
+   "access": "Consulté 08/12 ; faux attribué à Berengoz, après 1117/18 et avant 02/04/1123",
+   "legacyId": "R26",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r27",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Dohr/Leroy, Station de Bellefontaine, Archéologie médiévale 44, 2014 p.318–319",
+   "url": "https://doi.org/10.4000/archeomed.9460",
+   "kind": "site_web",
+   "access": "Texte consulté 08/12, opération 139692 ; bail et sépultures signalés, original du bail non lu",
+   "legacyId": "R27",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r28",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Kaufmann-Heinimann, Artistry in Bronze, chapitre 18",
+   "url": "https://www.getty.edu/publications/artistryinbronze/statuettes/18-kaufmann/",
+   "kind": "site_web",
+   "access": "Passage Champigneulles consulté 08/12",
+   "legacyId": "R28",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r29",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Beaupré 1897 p.41 et Leroy 1984, sépultures",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9618384r/f62.texteImage",
+   "kind": "site_web",
+   "access": "Gemini S08, original à lire",
+   "legacyId": "R29",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r30",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "BnF Moreau t.30 f.78 via Lepage 1862",
+   "url": "https://archive.org/stream/dictionnairetopo00lepa/dictionnairetopo00lepa_djvu.txt",
+   "kind": "site_web",
+   "access": "Gemini S11, folio non lu",
+   "legacyId": "R30",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r31",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Rivière, Une principauté d'Empire face au Royaume ; Hypothèses 2000",
+   "url": "https://shs.cairn.info/revue-hypotheses-2000-1-page-151?tab=texte-integral",
+   "kind": "site_web",
+   "access": "Gemini S23, à recouper",
+   "legacyId": "R31",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r32",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Acta Sanctorum, acte de 1188, Campagneio",
+   "url": "https://www.heiligenlexikon.de/ActaSanctorum/27.Oktober.html",
+   "kind": "site_web",
+   "access": "Gemini S15 ; attribution à vérifier",
+   "legacyId": "R32",
+   "superseded": false,
+   "rights": ""
+  },
+  {
    "id": "src-s02",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Mairie, Vallon de Bellefontaine",
    "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/espaces-de-nature/vallon-de-bellefontaine",
    "kind": "site_web",
@@ -9352,8 +12579,8 @@
   {
    "id": "src-s03",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Mairie, Hôtel de Ville",
    "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/patrimoine/lhotel-de-ville",
    "kind": "site_web",
@@ -9365,8 +12592,8 @@
   {
    "id": "src-s04",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Bassin de Pompey, circuit historique",
    "url": "https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature",
    "kind": "site_web",
@@ -9378,8 +12605,8 @@
   {
    "id": "src-s08",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "OSM way 116579139",
    "url": "https://www.openstreetmap.org/way/116579139",
    "kind": "base_de_donnees",
@@ -9391,8 +12618,8 @@
   {
    "id": "src-s08b",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Tourisme Bassin de Pompey",
    "url": "https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature",
    "kind": "site_web",
@@ -9404,8 +12631,8 @@
   {
    "id": "src-s09",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "ASP Forêt de Haye, Bellefontaine",
    "url": "https://foretdehaye.org/points-remarquables/bellefontaine/",
    "kind": "site_web",
@@ -9417,8 +12644,8 @@
   {
    "id": "src-s10",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Tourisme 54, parc Château de Bas",
    "url": "https://tourisme-meurtheetmoselle.fr/accueil/lessentiel/patrimoine/musees/751000345-parc-du-chateau-de-bas",
    "kind": "site_web",
@@ -9430,8 +12657,8 @@
   {
    "id": "src-s12",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Inventaire Grand Est, habitats fortifiés celtiques",
    "url": "https://sri.grandest.fr/publications/habitats-fortifies-celtiques-autour-de-nancy/",
    "kind": "site_web",
@@ -9443,8 +12670,8 @@
   {
    "id": "src-s13",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Texte local reproduit, Archéologie de Mithra",
    "url": "https://zodiaque-nancy.blogspot.com/2007/04/archologie-de-mithra.html",
    "kind": "site_web",
@@ -9456,8 +12683,8 @@
   {
    "id": "src-s14",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Préfecture Grand Est, RAA 19/11/2021, p.85 à confirmer",
    "url": "https://www.prefectures-regions.gouv.fr/grand-est/content/download/88652/569649/file/RAA%2Bdu%2B19%2Bnovembre%2B2021.pdf#page=85",
    "kind": "site_web",
@@ -9469,8 +12696,8 @@
   {
    "id": "src-s16",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Musée lorrain, statuette dite de Dionysos",
    "url": "https://musee-lorrain.nancy.fr/les-collections/les-oeuvres-majeures/oeuvre-majeure/statuette-dite-de-dionysos",
    "kind": "site_web",
@@ -9482,8 +12709,8 @@
   {
    "id": "src-s17",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Mairie, Saint-Epvre",
    "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/patrimoine/leglise-st-epvre",
    "kind": "site_web",
@@ -9495,8 +12722,8 @@
   {
    "id": "src-s18",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Mairie, patrimoine",
    "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/patrimoine",
    "kind": "site_web",
@@ -9508,8 +12735,8 @@
   {
    "id": "src-s19",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "PLUi, patrimoine protégé p.5",
    "url": "https://plui.bassinpompey.fr/fileadmin/medias/SITE_PLUi/Elements_PLUI/7_Divers/Identification_des_elements_du_patrimoine_proteges.pdf#page=5",
    "kind": "site_web",
@@ -9521,8 +12748,8 @@
   {
    "id": "src-s20",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "CAUE 54, arboretum-pisciculture",
    "url": "https://www.caue54.fr/action/227-Demarche-participative-pour-l-amenagement-de-l-arboretum-pisciculture-de-Bellefontaine",
    "kind": "site_web",
@@ -9534,8 +12761,8 @@
   {
    "id": "src-s21",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "CAUE 54, carte p.3",
    "url": "https://www.caue54.fr/upload/fiche/6151-Demarche-participative-pour-l-amenagement-de-.pdf#page=3",
    "kind": "site_web",
@@ -9547,8 +12774,8 @@
   {
    "id": "src-s23",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Limédia Galeries",
    "url": "https://galeries.limedia.fr/",
    "kind": "site_web",
@@ -9560,8 +12787,8 @@
   {
    "id": "src-s24",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Est Républicain, 26/01/2023",
    "url": "https://www.estrepublicain.fr/societe/2023/01/26/savez-vous-ou-est-nee-champigneulles",
    "kind": "site_web",
@@ -9573,8 +12800,8 @@
   {
    "id": "src-a03",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Lucien Geindre, Champigneulles et le Val Saint-Barthélémy, mairie",
    "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/histoire",
    "kind": "archive",
@@ -9586,8 +12813,8 @@
   {
    "id": "src-ign-adminexpress",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "IGN, ADMIN EXPRESS COG, commune 54115 (WFS Géoplateforme)",
    "url": "https://geoservices.ign.fr/adminexpress",
    "kind": "base_de_donnees",
@@ -9598,8 +12825,8 @@
   {
    "id": "src-cadastre-lieux-dits",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Cadastre Etalab, lieux-dits de Champigneulles (cadastre.data.gouv.fr)",
    "url": "https://cadastre.data.gouv.fr/datasets/cadastre-etalab",
    "kind": "base_de_donnees",
@@ -9610,8 +12837,8 @@
   {
    "id": "src-ign-bdtopo",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "IGN, BD TOPO V3 (zones d'habitation, lieux-dits non habités, détails orographiques)",
    "url": "https://geoservices.ign.fr/bdtopo",
    "kind": "base_de_donnees",
@@ -9622,8 +12849,8 @@
   {
    "id": "src-osm",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "OpenStreetMap, objets cités par identifiant (API 0.6)",
    "url": "https://www.openstreetmap.org/",
    "kind": "base_de_donnees",
@@ -9634,8 +12861,8 @@
   {
    "id": "src-pop-coordonnees",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "POP, notice Mérimée PA00106007 : coordonnées publiées (champ COOR 6.16490 ; 48.72314)",
    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00106007",
    "kind": "notice",
@@ -9646,8 +12873,8 @@
   {
    "id": "src-ign-geoplateforme",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "IGN Géoplateforme, service WMTS data.geopf.fr (GetCapabilities)",
    "url": "https://geoservices.ign.fr/services-geoplateforme-diffusion",
    "kind": "base_de_donnees",
@@ -9658,8 +12885,8 @@
   {
    "id": "src-ohm",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "OpenHistoricalMap, données datées (tuiles vectorielles vtiles.openhistoricalmap.org)",
    "url": "https://www.openhistoricalmap.org/",
    "kind": "base_de_donnees",
@@ -9670,8 +12897,8 @@
   {
    "id": "src-commons",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Wikimedia Commons, catégorie Champigneulles et sous-catégories",
    "url": "https://commons.wikimedia.org/wiki/Category:Champigneulles",
    "kind": "base_de_donnees",
@@ -9682,8 +12909,8 @@
   {
    "id": "src-wikidata-gare",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Wikidata Q2779510, gare de Champigneulles (date d'ouverture 1850, sans référence)",
    "url": "https://www.wikidata.org/wiki/Q2779510",
    "kind": "base_de_donnees",
@@ -9694,22 +12921,214 @@
   {
    "id": "src-france-cadastre",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "France Cadastre, cadastre napoléonien de Champigneulles (7 feuilles : TA, A–F), d'après les Archives départementales 54",
    "url": "https://france-cadastre.fr/cadastre-ancien/54/champigneulles/",
    "kind": "site_web",
    "access": "Agrégateur tiers consulté le 07/12/2026 ; dates des feuilles non indiquées ; originaux à vérifier sur le site des AD54.",
    "superseded": false,
    "rights": "Documents publics selon le site ; à vérifier"
+  },
+  {
+   "id": "src-pop-pm54001119",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "POP Palissy PM54001119, statue : Vierge de Pitié (classée MH objet le 5 décembre 1908)",
+   "url": "https://pop.culture.gouv.fr/notice/palissy/PM54001119",
+   "kind": "notice",
+   "access": "Notice officielle consultée le 08/12/2026.",
+   "superseded": false,
+   "rights": "Ministère de la Culture"
+  },
+  {
+   "id": "src-pop-pm54001120",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "POP Palissy PM54001120, statue : Saint Paul (classée MH objet le 22 octobre 1996)",
+   "url": "https://pop.culture.gouv.fr/notice/palissy/PM54001120",
+   "kind": "notice",
+   "access": "Notice officielle consultée le 08/12/2026.",
+   "superseded": false,
+   "rights": "Ministère de la Culture"
+  },
+  {
+   "id": "src-pop-pm54001121",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "POP Palissy PM54001121, statue : Saint Pierre",
+   "url": "https://pop.culture.gouv.fr/notice/palissy/PM54001121",
+   "kind": "notice",
+   "access": "Notice officielle consultée le 08/12/2026.",
+   "superseded": false,
+   "rights": "Ministère de la Culture"
+  },
+  {
+   "id": "src-dreal-chateau-bas",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "DREAL Grand Est, fiche du site classé « Château du Bas et son parc » (Champigneulles)",
+   "url": "https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/54_drealgrandest_chateau_du_bas_web.pdf",
+   "kind": "notice",
+   "access": "Fiche officielle consultée le 08/12/2026 ; les dates historiques n'y sont pas sourcées.",
+   "superseded": false,
+   "rights": "DREAL Grand Est"
+  },
+  {
+   "id": "src-ot-eglise",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Office de tourisme du Bassin de Pompey, « L'église Saint-Epvre et sa Pietà »",
+   "url": "https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature/leglise-saint-epvre-et-sa-pieta",
+   "kind": "site_web",
+   "access": "Texte de médiation consulté le 08/12/2026 ; synthèse sans références.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-ot-chateau-bas",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Office de tourisme du Bassin de Pompey, « Le château de Bas »",
+   "url": "https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature/le-chateau-de-bas",
+   "kind": "site_web",
+   "access": "Texte de médiation consulté le 08/12/2026 ; synthèse sans références.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-ot-parc",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Office de tourisme du Bassin de Pompey, « Le parc du château »",
+   "url": "https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature/le-parc-du-chateau",
+   "kind": "site_web",
+   "access": "Texte de médiation consulté le 08/12/2026 ; synthèse sans références.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-ot-chateau-haut",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Office de tourisme du Bassin de Pompey, « Le château de Haut »",
+   "url": "https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature/le-chateau-de-haut",
+   "kind": "site_web",
+   "access": "Texte de médiation consulté le 08/12/2026 ; synthèse sans références.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-ot-brasseries",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Office de tourisme du Bassin de Pompey, « Les brasseries »",
+   "url": "https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature/les-brasseries",
+   "kind": "site_web",
+   "access": "Texte de médiation consulté le 08/12/2026 ; synthèse sans références.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-ot-moulin",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Office de tourisme du Bassin de Pompey, « Le moulin des Générations »",
+   "url": "https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature/le-moulin-des-generations",
+   "kind": "site_web",
+   "access": "Texte de médiation consulté le 08/12/2026 ; synthèse sans références.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-wp-champigneulles",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Wikipédia, article « Champigneulles » (version consultée le 08/12/2026)",
+   "url": "https://fr.wikipedia.org/wiki/Champigneulles",
+   "kind": "site_web",
+   "access": "Source tertiaire : utilisée pour repérer les références citées (Lepage, Martin 2011, Favre 2012, inventaire des orgues) ; à recouper.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-fort-frouard",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Wikipédia, article « Fort de Frouard » (version consultée le 08/12/2026)",
+   "url": "https://fr.wikipedia.org/wiki/Fort_de_Frouard",
+   "kind": "site_web",
+   "access": "Source tertiaire ; renvoie notamment à fortiffsere.fr (C. et J. Vaubourg). À recouper avec le SHD.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-canal",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Wikipédia, article « Canal de la Marne au Rhin » (version consultée le 08/12/2026)",
+   "url": "https://fr.wikipedia.org/wiki/Canal_de_la_Marne_au_Rhin",
+   "kind": "site_web",
+   "access": "Source tertiaire ; chronologie générale du canal.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-tourisme54-malpierre",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Meurthe-et-Moselle Tourisme, fiche « La Malpierre »",
+   "url": "https://tourisme-meurtheetmoselle.fr/en/accueil/lessentiel/patrimoine/sites-monuments/751001312-la-malpierre",
+   "kind": "site_web",
+   "access": "Fiche consultée le 08/12/2026 ; pas de date ni de liste nominative.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-agroparistech-bellefontaine",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "AgroParisTech, « 200 ans de l’École forestière de Nancy » : Training ground",
+   "url": "https://200ans.agroparistech.fr/en/history-and-legacy/training-ground",
+   "kind": "site_web",
+   "access": "Page institutionnelle consultée le 08/12/2026 (pépinière de Bellefontaine en 1863).",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-commons-faience",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "title": "Wikimedia Commons, catégorie « Céramique de Champigneulles » (légendes des photographies de musée)",
+   "url": "https://commons.wikimedia.org/wiki/Category:C%C3%A9ramique_de_Champigneulles",
+   "kind": "base_de_donnees",
+   "access": "Légendes rédigées par les photographes d'après les cartels ; à vérifier auprès des musées.",
+   "superseded": false,
+   "rights": "CC BY-SA"
   }
  ],
  "claims": [
   {
    "id": "claim-p-01",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "P-01",
    "statement": "Artefacts du Paléolithique supérieur",
    "confidence": "A",
@@ -9725,8 +13144,8 @@
   {
    "id": "claim-p-02",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "P-02",
    "statement": "Artefacts du Néolithique moyen",
    "confidence": "A",
@@ -9742,8 +13161,8 @@
   {
    "id": "claim-p-03",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "P-03",
    "statement": "Artefacts du Bronze moyen",
    "confidence": "A",
@@ -9759,8 +13178,8 @@
   {
    "id": "claim-p-04",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "P-04",
    "statement": "Bronze final I, phase 2 de la typo-chronologie lorraine ; 480 individus céramiques de l'ensemble E1",
    "confidence": "A",
@@ -9777,8 +13196,8 @@
   {
    "id": "claim-f-01",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "F-01",
    "statement": "Classement le 16 septembre 1923",
    "confidence": "A",
@@ -9794,8 +13213,8 @@
   {
    "id": "claim-f-02",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "F-02",
    "statement": "Indice d'occupation au premier âge du Fer, probablement Hallstatt final",
    "confidence": "B",
@@ -9812,8 +13231,8 @@
   {
    "id": "claim-f-03",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "F-03",
    "statement": "Prolongement possible à La Tène ancienne",
    "confidence": "C",
@@ -9829,8 +13248,8 @@
   {
    "id": "claim-f-04",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "F-04",
    "statement": "Le rempart actuel est daté avec certitude du Hallstatt final",
    "confidence": "X",
@@ -9846,8 +13265,8 @@
   {
    "id": "claim-ar-01",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "AR-01",
    "statement": "Établissement rural gallo-romain avec secteurs résidentiels et agricoles/artisanaux",
    "confidence": "A",
@@ -9864,8 +13283,8 @@
   {
    "id": "claim-ar-02",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "AR-02",
    "statement": "Monnaies de Gallien à Magnence dans le second bâtiment",
    "confidence": "A",
@@ -9881,8 +13300,8 @@
   {
    "id": "claim-ch-01",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "CH-01",
    "statement": "Donation vers 940 attribuée au comte Albolfe",
    "confidence": "C",
@@ -9898,8 +13317,8 @@
   {
    "id": "claim-ch-02",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "CH-02",
    "statement": "Saint-Epvre à Champigneulles attestée en octobre 1130 (Campaniolas dans le passage, Campaniolis ailleurs)",
    "confidence": "A",
@@ -9915,8 +13334,8 @@
   {
    "id": "claim-sb-02",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "SB-02",
    "statement": "Église Saint-Barthélemy dans la forêt de Haye, déjà consacrée par Henri de Lorraine, attestée en octobre 1130",
    "confidence": "A",
@@ -9932,8 +13351,8 @@
   {
    "id": "claim-ch-03",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "CH-03",
    "statement": "Donation des dîmes de Champigneulles et Frouard par Mathieu Ier en 1156 présentée comme fait attesté",
    "confidence": "X",
@@ -9950,8 +13369,8 @@
   {
    "id": "claim-ch-04",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "CH-04",
    "statement": "Première mention du nom au début du XIVe siècle",
    "confidence": "X",
@@ -9967,8 +13386,8 @@
   {
    "id": "claim-sb-03",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "SB-03",
    "statement": "Atelier de réduction du fer aux XIIIe–XIVe siècles",
    "confidence": "A",
@@ -9986,8 +13405,8 @@
   {
    "id": "claim-sb-04",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "SB-04",
    "statement": "Plan, population et architecture du village en 1350 inconnus",
    "confidence": "E",
@@ -10005,8 +13424,8 @@
   {
    "id": "claim-sb-07",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "SB-07",
    "statement": "Habitat rural en matériaux mixtes par analogie régionale",
    "confidence": "C",
@@ -10023,8 +13442,8 @@
   {
    "id": "claim-sb-08",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "SB-08",
    "statement": "Cinq étangs présents en 1350 comme fait établi",
    "confidence": "X",
@@ -10041,8 +13460,8 @@
   {
    "id": "claim-ch-05",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "CH-05",
    "statement": "Organisation ecclésiastique en 1130 : dîmes, offrandes, service alterné de Pixérécourt avec le prêtre de Bouxières",
    "confidence": "A",
@@ -10058,8 +13477,8 @@
   {
    "id": "claim-ch-06",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "CH-06",
    "statement": "Acte de 1320 réautorisant les hommes de Champigneulles relevant de Saint-Arnoul à prendre du bois mort en forêt de Haye",
    "confidence": "A",
@@ -10075,8 +13494,8 @@
   {
    "id": "claim-ch-07",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "CH-07",
    "statement": "Faux attribué à Mathieu Ier, fabriqué en 1580 selon Bautier, mentionnant Champegneulle et Froardo",
    "confidence": "A",
@@ -10093,8 +13512,8 @@
   {
    "id": "claim-p-05",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "P-05",
    "statement": "Reconnaissance 1985 ; décapage 1 500 m² ; fouille 1986 de 1 200 m² et zone de rejets de 250 m² environ",
    "confidence": "A",
@@ -10111,8 +13530,8 @@
   {
    "id": "claim-p-06",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "P-06",
    "statement": "Couches 2 et 3 réunies en E1 ; mobilier du Bronze moyen exclu de l'analyse du Bronze final",
    "confidence": "A",
@@ -10128,8 +13547,8 @@
   {
    "id": "claim-p-07",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "P-07",
    "statement": "Plan d'un village du Bronze final non établi",
    "confidence": "E",
@@ -10145,8 +13564,8 @@
   {
    "id": "claim-sb-09",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "SB-09",
    "statement": "Communication 2025 : près de mille charbons de plus de vingt contextes, presque exclusivement hêtre ; plusieurs phases d'utilisation",
    "confidence": "A",
@@ -10162,8 +13581,8 @@
   {
    "id": "claim-sb-10",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "SB-10",
    "statement": "Attribution institutionnelle à Saint-Arnould et lien organisationnel direct avec le village",
    "confidence": "C",
@@ -10180,8 +13599,8 @@
   {
    "id": "claim-sb-11",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "SB-11",
    "statement": "Activité exactement en 1350 non vérifiée",
    "confidence": "E",
@@ -10199,8 +13618,8 @@
   {
    "id": "claim-sb-12",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "legacyId": "SB-12",
    "statement": "Village structuré autour de l'église en 1130 non documenté",
    "confidence": "E",
@@ -10212,14 +13631,185 @@
     "src-r01"
    ],
    "limits": "L'acte atteste le lieu de culte, non l'habitat."
+  },
+  {
+   "id": "claim-ch-08",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "legacyId": "CH-08",
+   "statement": "Acte de 935 contesté comme preuve authentique de Campineola",
+   "confidence": "X",
+   "certainty": "rejete",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r25"
+   ],
+   "limits": "Rapport Gemini ; critique originale à lire, ne pas publier comme première mention."
+  },
+  {
+   "id": "claim-ch-09",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "legacyId": "CH-09",
+   "statement": "Amalwinus de Campeniulis mentionné vers 1070",
+   "confidence": "B",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r30"
+   ],
+   "limits": "Transmission indirecte, folio non consulté ; trois fils non établis."
+  },
+  {
+   "id": "claim-ch-10",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "legacyId": "CH-10",
+   "statement": "Le diplôme daté de 1116 est classé faux par MGH",
+   "confidence": "X",
+   "certainty": "rejete",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r26"
+   ],
+   "limits": "X pour confirmation impériale ; document médiéval, fabrication après 1117/18 et avant avril 1123."
+  },
+  {
+   "id": "claim-ch-11",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "legacyId": "CH-11",
+   "statement": "Pont et pêcherie mentionnés dans le faux daté de 1116",
+   "confidence": "C",
+   "certainty": "hypothetique",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r26"
+   ],
+   "limits": "Mention textuelle vérifiée ; existence, date, architecture et localisation à corroborer ; aucune géométrie."
+  },
+  {
+   "id": "claim-ch-12",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "legacyId": "CH-12",
+   "statement": "Attribution du moulin de Campagneio de 1188",
+   "confidence": "C",
+   "certainty": "hypothetique",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r32"
+   ],
+   "limits": "Attribution douteuse ; ne pas modéliser."
+  },
+  {
+   "id": "claim-ch-13",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "legacyId": "CH-13",
+   "statement": "Bataille de 1407 rapportée par le corpus",
+   "confidence": "B",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r31"
+   ],
+   "limits": "Chroniques/actes et date exacte à recouper."
+  },
+  {
+   "id": "claim-sb-13",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "legacyId": "SB-13",
+   "statement": "Sépultures mérovingiennes signalées dans le vallon",
+   "confidence": "B",
+   "certainty": "plausible",
+   "placeIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-r27",
+    "src-r29"
+   ],
+   "limits": "Pas d'emprise, de datation fine ni de continuité démontrées."
+  },
+  {
+   "id": "claim-sb-14",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "legacyId": "SB-14",
+   "statement": "Fouille 2013 : crassier de plus d'un mètre, fourneaux superposés, foyers plats",
+   "confidence": "A",
+   "certainty": "atteste",
+   "placeIds": [
+    "noirval-bonnefontaine"
+   ],
+   "sourceIds": [
+    "src-r27"
+   ],
+   "limits": "Notice consultée ; 50 cm = observation de 1973 ; interprétation et phasage ouverts."
+  },
+  {
+   "id": "claim-sb-15",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "legacyId": "SB-15",
+   "statement": "Bail de 1391 signalant de nouveaux usages hydrauliques sidérurgiques",
+   "confidence": "B",
+   "certainty": "plausible",
+   "placeIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-r27"
+   ],
+   "limits": "Original non consulté ; lien aux structures fouillées possible seulement ; pas d'extrapolation à 1350."
+  },
+  {
+   "id": "claim-ar-03",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "legacyId": "AR-03",
+   "statement": "Dépôt métallique en cave incluant une statuette de Bacchus ; destruction vers milieu IVe siècle",
+   "confidence": "A",
+   "certainty": "atteste",
+   "placeIds": [
+    "au-sarrazin"
+   ],
+   "sourceIds": [
+    "src-r28"
+   ],
+   "limits": "Fonction initiale de la statuette et scénario du dépôt incertains."
   }
  ],
  "documents": [
   {
    "id": "doc-h204",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Plan topographique des héritages du Val Saint-Barthélemy (1741)",
    "kind": "plan",
    "date": {
@@ -10243,8 +13833,8 @@
   {
    "id": "doc-cadastre-napoleonien",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Cadastre napoléonien de Champigneulles : tableau d'assemblage et sections A à F",
    "kind": "plan",
    "date": null,
@@ -10264,8 +13854,8 @@
   {
    "id": "doc-lepage-1879",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "H. Lepage, Le Val Saint-Barthélemy, son village, son église, ses usines (1879), p. 81–129",
    "kind": "autre",
    "date": {
@@ -10289,8 +13879,8 @@
   {
    "id": "doc-boura-1986",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "F. Boura et al., L'habitat protohistorique de Champigneulles, lotissement de la « Talinthe » (1986), 21 p.",
    "kind": "rapport",
    "date": {
@@ -10314,8 +13904,8 @@
   {
    "id": "doc-dohr-leroy-2015",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "M. Dohr, M. Leroy et al., Un établissement sidérurgique médiéval : une forge de l'abbaye Saint-Arnould de Metz ? (Inrap, 2015), 353 p.",
    "kind": "rapport",
    "date": {
@@ -10341,8 +13931,8 @@
   {
    "id": "photo-eglise-2012",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_contemporaine",
    "title": "Église Saint-Epvre",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Eglise_Champigneulles.JPG/1280px-Eglise_Champigneulles.JPG",
@@ -10372,8 +13962,8 @@
   {
    "id": "photo-mairie-2012",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_contemporaine",
    "title": "Hôtel de ville (Château de Haut)",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Champigneulles_mairie_156.JPG/1280px-Champigneulles_mairie_156.JPG",
@@ -10403,8 +13993,8 @@
   {
    "id": "photo-chateau-bas-2014",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_contemporaine",
    "title": "Château de Bas",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Ch%C3%A2teau_du_bas_06782.JPG/1280px-Ch%C3%A2teau_du_bas_06782.JPG",
@@ -10429,8 +14019,8 @@
   {
    "id": "photo-moulin-parc-2014",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_contemporaine",
    "title": "Restes d'un moulin dans le parc du Château de Bas",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Moulin_06780.JPG/1280px-Moulin_06780.JPG",
@@ -10456,8 +14046,8 @@
   {
    "id": "photo-parc-bellefontaine-2014",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_contemporaine",
    "title": "Le ruisseau de Bellefontaine dans le parc du château",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Parc_06776.JPG/1280px-Parc_06776.JPG",
@@ -10483,8 +14073,8 @@
   {
    "id": "photo-boite-livres-bellefontaine",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_contemporaine",
    "title": "Espace paysager de Bellefontaine",
    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Champigneulles_-_espace_paysager_de_bellefontaine_-_bo%C3%AEte_%C3%A0_livres.jpg",
@@ -10514,8 +14104,8 @@
   {
    "id": "photo-fourasse-2012",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_contemporaine",
    "title": "Sous-bois de l'éperon de la Fourasse",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Vestige_pr%C3%A9historique_d%27une_cabane_%C3%A0_l%27%C3%A9peron_de_la_Fourasse_%C3%A0_Champigneulles_%2854%29.jpg/1280px-Vestige_pr%C3%A9historique_d%27une_cabane_%C3%A0_l%27%C3%A9peron_de_la_Fourasse_%C3%A0_Champigneulles_%2854%29.jpg",
@@ -10540,8 +14130,8 @@
   {
    "id": "photo-gare-2022",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_contemporaine",
    "title": "Gare de Champigneulles",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Gare_Champigneulles_1307333.jpg/1280px-Gare_Champigneulles_1307333.jpg",
@@ -10566,8 +14156,8 @@
   {
    "id": "photo-gare-2009",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_contemporaine",
    "title": "Gare de Champigneulles en 2009",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Gare_de_Champigneulles.jpg/1280px-Gare_de_Champigneulles.jpg",
@@ -10592,8 +14182,8 @@
   {
    "id": "photo-gambrinus-2007",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_contemporaine",
    "title": "Tête de Gambrinus par Alfred Finot",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Alfred_Finot_Champigneulles.JPG/1280px-Alfred_Finot_Champigneulles.JPG",
@@ -10618,8 +14208,8 @@
   {
    "id": "photo-malepierre-2023",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_contemporaine",
    "title": "Monument des Fusillés de la Malepierre",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Le_monument_des_Fusill%C3%A9s_de_la_Malepierre%2C_Champigneulles.jpg/1280px-Le_monument_des_Fusill%C3%A9s_de_la_Malepierre%2C_Champigneulles.jpg",
@@ -10649,8 +14239,8 @@
   {
    "id": "photo-cpa-champigneulles-1904",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "carte_postale",
    "title": "Vue ancienne de Champigneulles (carte postale)",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Carte_postale_ancienne_de_Champigneulles.jpg/1280px-Carte_postale_ancienne_de_Champigneulles.jpg",
@@ -10675,8 +14265,8 @@
   {
    "id": "photo-cpa-rue-charlemagne",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "carte_postale",
    "title": "La rue Charlemagne (carte postale)",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Carte_postale_ancienne_Champigneulles%2C_rue_Charlemagne.jpg/1280px-Carte_postale_ancienne_Champigneulles%2C_rue_Charlemagne.jpg",
@@ -10701,8 +14291,8 @@
   {
    "id": "photo-cpa-rue-bellefontaine",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "carte_postale",
    "title": "La rue de Bellefontaine (carte postale)",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Carte_postale_ancienne%2C_Champigneulles%2C_rue_de_Bellefontaine.jpg/1280px-Carte_postale_ancienne%2C_Champigneulles%2C_rue_de_Bellefontaine.jpg",
@@ -10728,8 +14318,8 @@
   {
    "id": "photo-cpa-entrepot-brasseries",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "carte_postale",
    "title": "Entrepôt des Grandes Brasseries de Champigneulles à Épinal",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Carte_postale%2C_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg/1280px-Carte_postale%2C_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg",
@@ -10754,8 +14344,8 @@
   {
    "id": "photo-dorf-champigneulle-1914",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "photo_ancienne",
    "title": "« Dorf Champigneulle » (carte allemande, 1914–1918)",
    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dorf_Champigneulle%2C_B.S._Eisenbahn-Betriebs-Komp._Nr._78.jpg",
@@ -10779,8 +14369,8 @@
   {
    "id": "ia-bellefontaine-1350",
    "status": "a_verifier",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "reconstitution_ia",
    "title": "Le vallon vers 1350 : concept de restitution",
    "url": "/media/illustrations/bellefontaine-1350.webp",
@@ -10801,8 +14391,8 @@
   {
    "id": "ia-fourasse",
    "status": "a_verifier",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "kind": "reconstitution_ia",
    "title": "La Fourasse : concept de restitution",
    "url": "/media/illustrations/fourasse.webp",
@@ -10819,14 +14409,284 @@
     "fourasse"
    ],
    "sourceIds": []
+  },
+  {
+   "id": "photo-monument-morts-2012",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "kind": "photo_contemporaine",
+   "title": "Le monument aux morts",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Champigneulles_monument_aux_morts_172.JPG/1280px-Champigneulles_monument_aux_morts_172.JPG",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Champigneulles_monument_aux_morts_172.JPG",
+   "alt": "Monument aux morts de Champigneulles, sculpture sur socle de pierre",
+   "caption": "Photographie de juin 2012.",
+   "dateLabel": "juin 2012",
+   "year": 2012,
+   "author": "Garitan",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": {
+    "lon": 6.16795,
+    "lat": 48.734567,
+    "bearing": null,
+    "source": "EXIF GPS (Commons)"
+   },
+   "placeIds": [
+    "monument-aux-morts"
+   ],
+   "sourceIds": [
+    "src-commons"
+   ]
+  },
+  {
+   "id": "photo-monument-resistance-2012",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "kind": "photo_contemporaine",
+   "title": "Le monument aux résistants",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Champigneulles_monument_170.JPG/1280px-Champigneulles_monument_170.JPG",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Champigneulles_monument_170.JPG",
+   "alt": "Monument aux résistants près de la mairie de Champigneulles",
+   "caption": "Photographie de juin 2012.",
+   "dateLabel": "juin 2012",
+   "year": 2012,
+   "author": "Garitan",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": {
+    "lon": 6.163636,
+    "lat": 48.733467,
+    "bearing": null,
+    "source": "EXIF GPS (Commons)"
+   },
+   "placeIds": [
+    "monument-resistance"
+   ],
+   "sourceIds": [
+    "src-commons"
+   ]
+  },
+  {
+   "id": "photo-port-fluvial-2022",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "kind": "photo_contemporaine",
+   "title": "Le port fluvial sur le canal",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Port_fluvial_Champigneulles_1307335.jpg/1280px-Port_fluvial_Champigneulles_1307335.jpg",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Port_fluvial_Champigneulles_1307335.jpg",
+   "alt": "Port de plaisance de Champigneulles sur le canal de la Marne au Rhin",
+   "caption": "Photographie du 24 février 2022.",
+   "dateLabel": "24 février 2022",
+   "year": 2022,
+   "author": "G.Garitan",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "canal-marne-au-rhin"
+   ],
+   "sourceIds": [
+    "src-commons"
+   ]
+  },
+  {
+   "id": "photo-escalier-chateau-bas-2014",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "kind": "photo_contemporaine",
+   "title": "L'escalier d'honneur du Château de Bas",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Escalier_d%27honneur_08640.JPG/1280px-Escalier_d%27honneur_08640.JPG",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Escalier_d%27honneur_08640.JPG",
+   "alt": "Double escalier monumental à l'intérieur du Château de Bas",
+   "caption": "Photographie de janvier 2014.",
+   "dateLabel": "janvier 2014",
+   "year": 2014,
+   "author": "G.Garitan",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "chateau-de-bas"
+   ],
+   "sourceIds": [
+    "src-commons"
+   ]
+  },
+  {
+   "id": "photo-chateau-bas-rue-2014",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "kind": "photo_contemporaine",
+   "title": "Le Château de Bas depuis la rue",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Ch%C3%A2teau_08635.JPG/1280px-Ch%C3%A2teau_08635.JPG",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_08635.JPG",
+   "alt": "Façade du Château de Bas vue depuis la rue",
+   "caption": "Photographie de janvier 2014.",
+   "dateLabel": "janvier 2014",
+   "year": 2014,
+   "author": "G.Garitan",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "chateau-de-bas"
+   ],
+   "sourceIds": [
+    "src-commons"
+   ]
+  },
+  {
+   "id": "photo-cascade-parc-2014",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "kind": "photo_contemporaine",
+   "title": "Cascade dans le parc du château",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Cascade_08645.JPG/1280px-Cascade_08645.JPG",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Cascade_08645.JPG",
+   "alt": "Petite cascade du ruisseau dans le parc du Château de Bas",
+   "caption": "Photographie de janvier 2014.",
+   "dateLabel": "janvier 2014",
+   "year": 2014,
+   "author": "G.Garitan",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "parc-chateau-de-bas"
+   ],
+   "sourceIds": [
+    "src-commons"
+   ]
+  },
+  {
+   "id": "photo-parc-chateau-2022",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "kind": "photo_contemporaine",
+   "title": "Dans le parc du Château de Bas",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Champigneulles_parc_1150347.jpg/1280px-Champigneulles_parc_1150347.jpg",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Champigneulles_parc_1150347.jpg",
+   "alt": "Allée arborée du parc du Château de Bas",
+   "caption": "Photographie du 26 juillet 2022.",
+   "dateLabel": "26 juillet 2022",
+   "year": 2022,
+   "author": "G.Garitan",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "parc-chateau-de-bas"
+   ],
+   "sourceIds": [
+    "src-commons"
+   ]
+  },
+  {
+   "id": "photo-mairie-arriere-2010",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "kind": "photo_contemporaine",
+   "title": "Le Château de Haut vu de l'arrière",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Champigneulles_mairie_157.JPG/1280px-Champigneulles_mairie_157.JPG",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Champigneulles_mairie_157.JPG",
+   "alt": "Façade arrière du Château de Haut, aujourd'hui hôtel de ville",
+   "caption": "Photographie du 15 novembre 2010.",
+   "dateLabel": "15 novembre 2010",
+   "year": 2010,
+   "author": "G.Garitan",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "chateau-de-haut"
+   ],
+   "sourceIds": [
+    "src-commons"
+   ]
+  },
+  {
+   "id": "photo-brasserie-2022",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "kind": "photo_contemporaine",
+   "title": "La brasserie en 2022",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Brasserie_Champigneulles_1307323.jpg/1280px-Brasserie_Champigneulles_1307323.jpg",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307323.jpg",
+   "alt": "Bâtiments industriels de la brasserie de Champigneulles",
+   "caption": "Photographie du 24 février 2022.",
+   "dateLabel": "24 février 2022",
+   "year": 2022,
+   "author": "G.Garitan",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "brasserie"
+   ],
+   "sourceIds": [
+    "src-commons"
+   ]
+  },
+  {
+   "id": "photo-pots-pharmacie-bruyeres",
+   "status": "publie",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
+   "kind": "document",
+   "title": "Pots à pharmacie de la faïencerie de Champigneulles",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Pots_%C3%A0_pharmacie-Mus%C3%A9e_Henri-Mathieu_de_Bruy%C3%A8res_%281%29.jpg/1280px-Pots_%C3%A0_pharmacie-Mus%C3%A9e_Henri-Mathieu_de_Bruy%C3%A8res_%281%29.jpg",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Pots_%C3%A0_pharmacie-Mus%C3%A9e_Henri-Mathieu_de_Bruy%C3%A8res_%281%29.jpg",
+   "alt": "Pots à pharmacie en faïence exposés au musée Henri-Mathieu de Bruyères",
+   "caption": "Selon la légende Commons (d'après le musée) : pots achetés en 1730 pour l'hôpital Saint-Jean de Bruyères. Photographie de 2014.",
+   "dateLabel": "20 septembre 2014",
+   "year": 2014,
+   "author": "Ji-Elle",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "faiencerie"
+   ],
+   "sourceIds": [
+    "src-commons"
+   ]
   }
  ],
  "reconstructions": [
   {
    "id": "rec-saint-barthelemy-1350",
    "status": "a_verifier",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Saint-Barthélemy vers 1350",
    "kind": "illustration",
    "periodLabel": "Vers 1350 (cadre de restitution)",
@@ -10861,8 +14721,8 @@
   {
    "id": "rec-fourasse-age-du-fer",
    "status": "a_verifier",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "La Fourasse à l'âge du Fer",
    "kind": "illustration",
    "periodLabel": "Vers 500 av. J.-C. (cible de restitution)",
@@ -10898,8 +14758,8 @@
   {
    "id": "plan-ign",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Plan IGN",
    "group": "fond",
    "kind": "raster",
@@ -10927,8 +14787,8 @@
   {
    "id": "ortho-ign",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Photographies aériennes actuelles",
    "group": "fond",
    "kind": "raster",
@@ -10956,8 +14816,8 @@
   {
    "id": "osm",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "OpenStreetMap (secours)",
    "group": "fond",
    "kind": "raster",
@@ -10985,8 +14845,8 @@
   {
    "id": "cassini-bnf",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Carte de Cassini (exemplaire BnF)",
    "group": "historique",
    "kind": "raster",
@@ -11013,8 +14873,8 @@
   {
    "id": "cassini-an",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Carte de Cassini (exemplaire Archives nationales)",
    "group": "historique",
    "kind": "raster",
@@ -11041,8 +14901,8 @@
   {
    "id": "etat-major-40",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Carte de l'état-major (1:40 000)",
    "group": "historique",
    "kind": "raster",
@@ -11070,8 +14930,8 @@
   {
    "id": "scan50-1950",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Carte topographique « type 1950 » (1:50 000)",
    "group": "historique",
    "kind": "raster",
@@ -11099,8 +14959,8 @@
   {
    "id": "ortho-1950-1965",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Photographies aériennes 1950–1965",
    "group": "historique",
    "kind": "raster",
@@ -11128,8 +14988,8 @@
   {
    "id": "ortho-1965-1980",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Photographies aériennes 1965–1980",
    "group": "historique",
    "kind": "raster",
@@ -11157,8 +15017,8 @@
   {
    "id": "ortho-2009",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Photographies aériennes 2009",
    "group": "historique",
    "kind": "raster",
@@ -11186,8 +15046,8 @@
   {
    "id": "ortho-2012",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Photographies aériennes 2012",
    "group": "historique",
    "kind": "raster",
@@ -11215,8 +15075,8 @@
   {
    "id": "ortho-2015",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Photographies aériennes 2015",
    "group": "historique",
    "kind": "raster",
@@ -11244,8 +15104,8 @@
   {
    "id": "ortho-2018",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Photographies aériennes 2018",
    "group": "historique",
    "kind": "raster",
@@ -11273,8 +15133,8 @@
   {
    "id": "ortho-2022",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Photographies aériennes 2022",
    "group": "historique",
    "kind": "raster",
@@ -11302,8 +15162,8 @@
   {
    "id": "ohm",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "OpenHistoricalMap (données datées)",
    "group": "historique",
    "kind": "vector-ohm",
@@ -11330,8 +15190,8 @@
   {
    "id": "lidar-hd-ombrage",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Ombrage LiDAR HD (MNT)",
    "group": "relief",
    "kind": "raster",
@@ -11359,8 +15219,8 @@
   {
    "id": "estompage",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Estompage du relief (RGE ALTI)",
    "group": "relief",
    "kind": "raster",
@@ -11388,8 +15248,8 @@
   {
    "id": "courbes",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Courbes de niveau",
    "group": "relief",
    "kind": "raster",
@@ -11417,8 +15277,8 @@
   {
    "id": "pentes",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Carte des pentes",
    "group": "relief",
    "kind": "raster",
@@ -11446,8 +15306,8 @@
   {
    "id": "terrain-3d",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Relief 3D (terrain)",
    "group": "relief",
    "kind": "raster-dem",
@@ -11475,8 +15335,8 @@
   {
    "id": "cadastre-parcellaire",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Parcelles cadastrales actuelles",
    "group": "cadastre",
    "kind": "raster",
@@ -11504,8 +15364,8 @@
   {
    "id": "lieux-dits",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Lieux-dits cadastraux",
    "group": "cadastre",
    "kind": "geojson",
@@ -11534,8 +15394,8 @@
   {
    "id": "note-priorites-archives",
    "status": "recherche",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "Priorités d'accès aux archives",
    "folder": "Saint-Barthélemy",
    "body": "H 203/H 204 (scan HD), G 1029, Bautier 1987 p. 143–144, BM Nancy MS 0595, BM Épinal ms 58, Boura 1986, Dohr-Leroy 2015, chapitre 3 Leroy/Merluzzo, Lepage 1879 p. 81–129. Voir docs/histoire/DEMANDE_ARCHIVES.md.",
@@ -11549,8 +15409,8 @@
   {
    "id": "note-mnt-bellefontaine",
    "status": "recherche",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "title": "MNT LiDAR du vallon",
    "folder": "Cartographie",
    "body": "La dalle du dépôt (LHD_FXX_0932_6852) couvre la Fourasse, pas Bellefontaine. Le service d'ombrage LiDAR HD de l'IGN couvre bien le vallon pour la visualisation ; acquérir les dalles MNT correspondantes pour les mesures (CS-002).",
@@ -11567,8 +15427,8 @@
   {
    "id": "rel-sb-noirval",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "from": {
     "type": "place",
     "id": "saint-barthelemy"
@@ -11588,8 +15448,8 @@
   {
    "id": "rel-sb-ruisseau",
    "status": "publie",
-   "updatedAt": "2026-12-07",
-   "createdAt": "2026-12-07",
+   "updatedAt": "2026-12-08",
+   "createdAt": "2026-12-08",
    "from": {
     "type": "place",
     "id": "ruisseau-saint-barthelemy"

@@ -103,6 +103,7 @@ const SITE_TO_PLACE: Record<string, string[]> = {
   Champigneulles: ['champigneulles'],
   'Noirval-Bonnefontaine': ['noirval-bonnefontaine'],
   'Saint-Barthélemy': ['saint-barthelemy'],
+  Bellefontaine: ['vallon-de-bellefontaine'],
   'Champigneulles et Saint-Barthélemy': ['champigneulles', 'saint-barthelemy'],
 };
 const claimId = (legacy: string) => `claim-${legacy.toLowerCase()}`;
@@ -141,10 +142,19 @@ const TIMELINE_YEARS: Record<string, [number, number]> = {
   T13: [1201, 1400],
   T14: [1320, 1320],
   T15: [1580, 1580],
+  T16: [401, 700], // Ve–VIIe siècles
+  T17: [935, 935], // date revendiquée, contestée
+  T18: [1060, 1080], // vers 1070
+  T19: [1116, 1116], // date portée par un faux
+  T20: [1188, 1188],
+  T21: [1391, 1391],
+  T22: [1407, 1407],
 };
 const claimById = new Map(legacyClaims.map((c) => [c.id, c]));
 const timelineEvents = timeline.map((t) => {
-  const [start, end] = TIMELINE_YEARS[t.id];
+  const years = TIMELINE_YEARS[t.id];
+  if (!years) throw new Error(`chronologie : bornes manquantes pour ${t.id} dans TIMELINE_YEARS`);
+  const [start, end] = years;
   const certainty = letterToCertainty[t.confidence];
   const kind = t.eventType === 'rejected_claim' ? 'jalon_rejete' : t.eventType === 'document_forgery' ? 'document' : 'jalon';
   const statements = t.claimIds.map((c) => claimById.get(c)?.statement).filter(Boolean);

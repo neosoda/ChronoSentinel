@@ -459,3 +459,30 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 420; font-optical-sizing: a
   .has-sheet .tl-periods li, .panel-open .tl-periods li { flex: 0 0 96px; }
   .has-sheet .tl-periods::before, .panel-open .tl-periods::before { left: 0; right: 0; }
 }
+
+/* ---- Liste des lieux : recherche, thèmes, résumés ---- */
+.pl-search input { width: 100%; box-sizing: border-box; background: #ffffff0f; border: 1px solid var(--line-strong); color: var(--paper); border-radius: 999px; padding: 9px 14px; font: inherit; }
+.pl-search input::placeholder { color: var(--muted); }
+.pl-search input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.pl-themes { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 10px; }
+.place-list .pl-themes button { width: auto; display: inline-flex; gap: 6px; align-items: center; border: 1px solid var(--line-strong); border-radius: 999px; padding: 5px 11px; font-size: 13px; color: var(--paper); }
+.place-list .pl-themes button span { color: var(--muted); font-variant-numeric: tabular-nums; }
+.place-list .pl-themes button[aria-pressed='true'] { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.place-list .pl-themes button[aria-pressed='true'] span { color: var(--ink); }
+.pl-group { font-family: var(--serif); font-weight: 450; font-size: 16px; color: var(--gold); margin: 18px 8px 4px; }
+.place-list .pl-sum { grid-column: 2; color: #d9d6c9; font-size: 13px; line-height: 1.4; margin: 2px 0 3px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* ---- Fiche : récit mis en forme, « Le saviez-vous ? », lieux liés ---- */
+.history p, .dyk-card p { line-height: 1.65; }
+.history strong { font-family: var(--serif); font-weight: 600; color: #16201a; }
+.rich-list { padding-left: 20px; margin: 8px 0 12px; line-height: 1.55; }
+.rich-list li { margin: 4px 0; }
+.dyk { margin-top: 22px; }
+.dyk h2 { margin-top: 0; }
+.dyk-card { background: #efe4cc; border: 1px solid #dccca9; border-left: 4px solid #b8893f; border-radius: 12px; padding: 12px 16px 6px; margin: 10px 0; }
+.dyk-card h3 { font-family: var(--serif); font-size: 17px; font-weight: 500; margin: 2px 0 6px; color: #16201a; }
+.dyk-card .badge { font-family: var(--sans); font-size: 11px; vertical-align: middle; }
+.related { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; }
+.sheet .related button { width: 100%; text-align: left; border-radius: 12px; padding: 10px 12px; display: grid; gap: 2px; }
+.related button span { font-weight: 600; }
+.related button small { color: #5d665e; }

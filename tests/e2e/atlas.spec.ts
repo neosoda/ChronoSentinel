@@ -64,7 +64,7 @@ test('la charte de 1156 est affichée comme rejetée', async ({ page }) => {
   await openAtlas(page, '/explorer?lieu=champigneulles');
   const sheet = page.getByTestId('place-sheet');
   await expect(sheet.getByRole('heading', { level: 1 })).toContainText('Champigneulles');
-  await expect(sheet.locator('.events li.rejected').first()).toContainText('1156');
+  await expect(sheet.locator('.events li.rejected').filter({ hasText: '1156' })).toHaveCount(1);
 });
 
 test('frise : période, suggestions de cartes et année', async ({ page }) => {
@@ -98,7 +98,7 @@ test('liste accessible des lieux : aucun lieu masqué', async ({ page }) => {
   await page.getByRole('button', { name: /^Lieux/ }).click();
   const list = page.locator('.place-list');
   await expect(list).toContainText('Saint-Barthélemy');
-  await expect(list).not.toContainText('rempart');
+  await expect(list).not.toContainText('ligne de rempart présumée');
   await list.getByRole('button', { name: /Église Saint-Epvre/ }).click();
   await expect(page.getByTestId('place-sheet').getByRole('heading', { level: 1 })).toContainText('Saint-Epvre');
   await expect(page.getByTestId('place-sheet').locator('figure img').first()).toHaveAttribute('src', /wikimedia/);

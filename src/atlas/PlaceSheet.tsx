@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import type { Corpus, Media, Place } from '../../shared/schema';
 import { CATEGORY_LABELS, CERTAINTY_LABELS, PRECISION_LABELS, geometryCenter } from '../../shared/logic';
 import type { CompareState } from './CompareView';
+import { RichText } from './RichText';
 
 const LETTER_LABEL: Record<string, string> = {
   A: 'A — attesté', B: 'B — probable', C: 'C — hypothèse', D: 'D — faible', E: 'E — inconnu', X: 'X — rejeté',
@@ -101,6 +102,22 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
 
       {p.summary && <p className="lead">{p.summary}</p>}
 
+      {stories.length > 0 && (
+        <section className="dyk" aria-label="Le saviez-vous ?">
+          <h2>Le saviez-vous ?</h2>
+          {stories.map((s) => (
+            <article key={s.id} className="dyk-card">
+              <h3>
+                {s.title}{' '}
+                <span className={`badge cert-${s.certainty}`}>{s.kind === 'recit' ? 'Récit, légende' : CERTAINTY_LABELS[s.certainty]}</span>
+              </h3>
+              <RichText text={s.body} />
+              <p className="small muted">{s.dates?.label && `${s.dates.label} · `}<SourceRefs ids={s.sourceIds} corpus={corpus} /></p>
+            </article>
+          ))}
+        </section>
+      )}
+
       <section className="present-block">
         <h2>Aujourd’hui</h2>
         {p.present.description ? <p>{p.present.description}</p> : <p className="muted">État actuel à documenter.</p>}
@@ -155,7 +172,8 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
       {p.history && (
         <section>
           <h2>Histoire</h2>
-          {p.history.split(/\n\n+/).map((para, i) => <p key={i}>{para}</p>)}
+          <div className="history"><RichText text={p.history} /></div>
+          {p.sourceIds.length > 0 && <p className="small muted">Sources de ce récit : <SourceRefs ids={p.sourceIds} corpus={corpus} /></p>}
         </section>
       )}
 
@@ -231,19 +249,6 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      {stories.length > 0 && (
-        <section>
-          <h2>Récits</h2>
-          {stories.map((s) => (
-            <details key={s.id}>
-              <summary>{s.title} <span className={`badge cert-${s.certainty}`}>{CERTAINTY_LABELS[s.certainty]}</span></summary>
-              {s.body.split(/\n\n+/).map((para, i) => <p key={i}>{para}</p>)}
-              <SourceRefs ids={s.sourceIds} corpus={corpus} />
-            </details>
-          ))}
-        </section>
-      )}
-
       {people.length > 0 && (
         <section>
           <h2>Personnages</h2>
@@ -272,8 +277,17 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
 
       {related.length > 0 && (
         <section>
-          <h2>Lieux liés</h2>
-          <p className="links">{related.map((r) => <button key={r.id} className="link" onClick={() => onSelectPlace(r.id)}>{r.name}</button>)}</p>
+          <h2>À découvrir aussi</h2>
+          <ul className="related">
+            {related.map((r) => (
+              <li key={r.id}>
+                <button onClick={() => onSelectPlace(r.id)}>
+                  <span>{r.name}</span>
+                  <small>{CATEGORY_LABELS[r.category]}</small>
+                </button>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 

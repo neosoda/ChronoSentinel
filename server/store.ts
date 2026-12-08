@@ -38,10 +38,29 @@ export class Store {
 
   async init() {
     await mkdir(this.uploadDir, { recursive: true });
-    const file = existsSync(this.corpusFile) ? this.corpusFile : this.seedFile;
+    let file = existsSync(this.corpusFile) ? this.corpusFile : this.seedFile;
+    if (file === this.corpusFile && (await this.seedSupersedes())) file = this.seedFile;
     const raw = JSON.parse(await readFile(file, 'utf8'));
     this.corpus = Corpus.parse(raw);
     if (file === this.seedFile) await this.persist();
+  }
+
+  /**
+   * Un volume persistant conserve le corpus d'un déploiement précédent. Le corpus
+   * initial livré avec une nouvelle version le remplace seulement s'il est plus
+   * récent et si aucune modification n'a été faite dans l'administration
+   * (journal vide) : les éditions humaines ne sont jamais écrasées.
+   */
+  private async seedSupersedes(): Promise<boolean> {
+    if (!existsSync(this.seedFile)) return false;
+    if (existsSync(this.historyFile) && (await readFile(this.historyFile, 'utf8')).trim()) return false;
+    try {
+      const stored = JSON.parse(await readFile(this.corpusFile, 'utf8')) as { generatedAt?: string };
+      const seed = JSON.parse(await readFile(this.seedFile, 'utf8')) as { generatedAt?: string };
+      return Boolean(seed.generatedAt && (!stored.generatedAt || seed.generatedAt > stored.generatedAt));
+    } catch {
+      return false;
+    }
   }
 
   private async persist() {

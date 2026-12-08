@@ -28,7 +28,7 @@ Dans un environnement à proxy HTTPS avec autorité de certification interne, le
 | `COOKIE_SECURE` | `true` en production | `false` seulement en local sans HTTPS. |
 | `TRUST_PROXY` | réseaux privés (`loopback,linklocal,uniquelocal`) | Mandataires inverses de confiance (adresses, CIDR ou mots-clés séparés par des virgules ; `false` pour aucun). Sert à retrouver l'IP réelle du visiteur (limitation des connexions, journaux). Fastify 5 ignore un nombre de sauts : l'ancienne valeur `1` est traitée comme le défaut. Ne pas publier le port du conteneur directement sur Internet (sinon l'en-tête `X-Forwarded-For` pourrait être falsifié). |
 | `PORT` / `HOST` | `80` dans l'image (`8080` hors Docker) / `0.0.0.0` | Écoute. |
-| `DATA_DIR` | `/data` | Corpus, journal, téléversements. |
+| `DATA_DIR` | `/data` | Corpus, journal, téléversements. Un corpus initial plus récent remplace le corpus stocké tant que le journal est vide (D-22). |
 | `LOG` | activé | `false` pour couper les journaux HTTP. |
 
 ## Coolify

@@ -1,0 +1,83 @@
+import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { Store } from '../../server/store';
+import { markerPoints } from '../../src/map/markers';
+
+const SEED = 'data/seed/corpus.json';
+const square = (lon: number, lat: number, d: number): GeoJSON.Polygon => ({
+  type: 'Polygon',
+  coordinates: [[[lon, lat], [lon + d, lat], [lon + d, lat + d], [lon, lat + d], [lon, lat]]],
+});
+const feat = (id: string, geometry: GeoJSON.Geometry): GeoJSON.Feature => ({ type: 'Feature', properties: { id }, geometry });
+
+describe('repères ponctuels de la carte', () => {
+  it('garde les points, pose un repère sur les petits polygones, ignore lignes et grandes zones', () => {
+    const out = markerPoints({
+      type: 'FeatureCollection',
+      features: [
+        feat('point', { type: 'Point', coordinates: [6.18, 48.73] }),
+        feat('batiment', square(6.18, 48.73, 0.0003)),
+        feat('foret', square(6.1, 48.7, 0.05)),
+        feat('canal', { type: 'LineString', coordinates: [[6.18, 48.73], [6.19, 48.74]] }),
+      ],
+    });
+    expect(out.features.map((f) => f.properties?.id)).toEqual(['point', 'batiment']);
+    const c = (out.features[1].geometry as GeoJSON.Point).coordinates;
+    expect(c[0]).toBeCloseTo(6.18012, 4);
+    expect(c[1]).toBeCloseTo(48.73012, 4);
+  });
+});
+
+describe('rafraîchissement du corpus initial', () => {
+  const seedAt = JSON.parse(readFileSync(SEED, 'utf8')).generatedAt as string;
+  const oldCorpus = () => {
+    const c = JSON.parse(readFileSync(SEED, 'utf8'));
+    c.generatedAt = '2000-01-01T00:00:00.000Z';
+    c.places = c.places.slice(0, 3);
+    return JSON.stringify(c);
+  };
+
+  it('remplace un corpus plus ancien si aucune modification n’a été journalisée', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'cs-seed-'));
+    writeFileSync(join(dir, 'corpus.json'), oldCorpus());
+    const s = new Store(dir, SEED);
+    await s.init();
+    expect(s.corpus.generatedAt).toBe(seedAt);
+    expect(JSON.parse(readFileSync(join(dir, 'corpus.json'), 'utf8')).generatedAt).toBe(seedAt);
+  });
+
+  it('conserve le corpus si l’administration l’a modifié', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'cs-seed-'));
+    writeFileSync(join(dir, 'corpus.json'), oldCorpus());
+    writeFileSync(join(dir, 'history.jsonl'), '{"action":"update"}\n');
+    const s = new Store(dir, SEED);
+    await s.init();
+    expect(s.corpus.places).toHaveLength(3);
+  });
+});
+
+describe('nouveaux lieux du corpus', () => {
+  const c = JSON.parse(readFileSync(SEED, 'utf8'));
+  const sourceIds = new Set(c.sources.map((s: { id: string }) => s.id));
+  it.each(['monument-aux-morts', 'parc-chateau-de-bas', 'canal-marne-au-rhin', 'paves-memoire-dago', 'faiencerie'])(
+    '%s est publié et ses sources existent',
+    (id) => {
+      const p = c.places.find((x: { id: string }) => x.id === id);
+      expect(p).toBeTruthy();
+      expect(p.status).toBe('publie');
+      expect(p.sourceIds.length).toBeGreaterThan(0);
+      for (const s of p.sourceIds) expect(sourceIds.has(s)).toBe(true);
+    },
+  );
+});
+
+describe('étiquettes de la carte', () => {
+  it('raccourcit les noms longs à un mot et retire les parenthèses', async () => {
+    const { shortLabel } = await import('../../src/map/labels');
+    expect(shortLabel('Château de Haut (hôtel de ville)')).toBe('Château de Haut');
+    expect(shortLabel('Pépinière, arboretum et pisciculture de Bellefontaine')).toBe('Pépinière, arboretum et…');
+    expect(shortLabel('Bel\'Étang')).toBe('Bel\'Étang');
+  });
+});

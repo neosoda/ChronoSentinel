@@ -1,6 +1,6 @@
 # Déploiement (Docker / Coolify)
 
-**Attention : `main` est déployée automatiquement en production par Coolify** (voir « Production sur NEOSERVER »). Fusionner sur `main` = mettre en ligne. La page d'attente historique reste dans `frontend/` mais n'est plus utilisée par le Dockerfile.
+**En production depuis le 2026-12-08** (fusion autorisée par Neo). **`main` est déployée automatiquement par Coolify** (voir « Production sur NEOSERVER »). Fusionner sur `main` = mettre en ligne. La page d'attente historique reste dans `frontend/` mais n'est plus utilisée par le Dockerfile.
 
 Avant la première mise en ligne de l'application, dans Coolify :
 1. ajouter la variable secrète `ADMIN_PASSWORD_HASH` (sinon l'administration reste désactivée, le site public fonctionne) ;

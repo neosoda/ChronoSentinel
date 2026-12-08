@@ -33,3 +33,7 @@ Environnement : conteneur Linux, Node 22, Chromium Playwright 1.63 (rendu WebGL 
 | Docker | `docker build` puis `docker run` | image construite, serveur non root, `/api/health` 200, `/admin` 200, API admin 401 sans session |
 
 Captures desktop (1440×900) et mobile (Pixel 7) : [`docs/captures/v1/`](captures/v1/). Elles montrent le mode hors ligne (fond papier) faute d'accès aux tuiles depuis l'environnement de test.
+
+### Contrôle en production — 2026-12-08
+Après fusion (PR 4 et 5), sur https://chrono.techsentinel.fr : `/api/health` répond `{"ok":true}`, en-tête CSP présent, administration désactivée (aucune empreinte définie). Dans un navigateur connecté, les tuiles Plan IGN et état-major se chargent (HTTP 200), aucune bascule de secours, masque communal et 22 objets de lieux rendus. Défaut constaté puis corrigé (PR 5) : entre 861 et 1280 px, la fiche réduisait la carte à environ 140 px ; elle se superpose désormais à la carte (largeur de carte mesurée : 604 px à 904 px de fenêtre).
+

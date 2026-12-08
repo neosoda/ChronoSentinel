@@ -41,8 +41,8 @@ Champigneulles devient le titre principal de l'accueil ; Saint-Barthélemy est u
 | CS-018 | V1 | Frise 11 périodes, année, plage, « Aujourd'hui », suggestions de cartes par époque | e2e desktop/mobile | **livré** |
 | CS-019 | V1 | Fiches historiques : variantes, dates, sources, certitude, précision, ancrage actuel, photos datées, liens externes | e2e | **livré** |
 | CS-020 | V1 | Administration privée : édition, dessin, statuts, validation, historique, médias, import/export JSON/GeoJSON | tests sécurité + e2e | **livré** |
-| CS-021 | V1 | Docker non root, healthcheck, guide Coolify | image construite et lancée localement | **livré** (déploiement non autorisé à ce stade) |
-| CS-022 | V1.1 | Contrôle visuel des tuiles réelles dans un navigateur connecté (le conteneur de test bloque les services externes) | captures avec tuiles IGN | ouvert |
+| CS-021 | V1 | Docker non root, healthcheck, guide Coolify | image construite et lancée localement | **livré**, en production depuis le 2026-12-08 |
+| CS-022 | V1.1 | Contrôle visuel des tuiles réelles dans un navigateur connecté | captures avec tuiles IGN | fait le 2026-12-08 en production (Plan IGN + état-major) ; reste à parcourir chaque couche |
 | CS-023 | V1.1 | Contrôler visuellement le filtre de dates OpenHistoricalMap (propriétés vérifiées) et la licence Cassini BnF | contrôle documenté | ouvert |
 | CS-024 | V1.1 | Saisie guidée (formulaires) des dates, variantes et comparaisons sans passer par le JSON avancé | ergonomie admin | ouvert |
 | CS-025 | V2 | Géoréférencer le cadastre napoléonien (10 numérisations AD54 2 Num 162 dans le dépôt) puis H 204, et les intégrer comme couches (tuiles générées localement) | résidus mesurés, points d'appui documentés, droits AD54 vérifiés | ouvert, prioritaire (scans disponibles) |

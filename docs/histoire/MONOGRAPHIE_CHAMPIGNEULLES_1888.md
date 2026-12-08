@@ -1,5 +1,7 @@
 # Notice sur la commune de Champigneulles (1888) — dépouillement documentaire
 
+**Texte source :** [Transcription de lecture des 23 vues du manuscrit et relevé des deux planches](transcriptions/A05_NOTICE_1888.md). Première passe manuelle ; les lectures incertaines restent à collationner.
+
 ## Identification et provenance
 
 - ID proposé au registre : A05.

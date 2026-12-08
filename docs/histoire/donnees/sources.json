@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026.",
   "sources": [
     {
       "id": "R01",
@@ -164,6 +164,12 @@
       "title": "J. J. Lionnois, Histoire des villes vieille et neuve de Nancy, tome II, Nancy, Vincenot, 1811, p. 197–198, 258–261, 509–511",
       "url": "https://galeries.limedia.fr/ark:/31124/dh14gxpc4s0twdht/p540.item.r=champigneulles",
       "access": "PDF Google Livres transmis, 630 pages, OCR interrogé le 08/12/2026. Trois mentions directes, dont la variante Champigneulle. Patentes originales, élégie de Heraudel et dessins des jardins non acquis. Voir SOURCES.md, R17 et LIO-01 à LIO-03. PDF non redistribué."
+    },
+    {
+      "id": "R18",
+      "title": "Henri Lepage, Histoire de Nancy, ville-vieille et ville-neuve, Nancy, M. Gonet, 1838, p. 9, 55, 60, 380–382",
+      "url": null,
+      "access": "PDF transmis et consulté le 08/12/2026, 397 pages physiques. Quatre mentions directes, deux événements : bataille de 1407 selon Lepage ; secours à Désilles par M. Hæner le 31 août 1790. Sources originales à retrouver. Voir SOURCES.md, LEP38-01 et LEP38-02. Fac-similé non redistribué."
     }
   ]
 }

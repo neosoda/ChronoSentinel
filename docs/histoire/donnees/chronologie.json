@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Phase 2 du 08/12/2026.",
   "timeline": [
     {
       "id": "T01",
@@ -91,6 +91,27 @@
       "confidence": "C"
     },
     {
+      "id": "T16",
+      "period": "1101–1107 (charte éditée)",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-08"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "T17",
+      "period": "1116 (date portée par un faux)",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-09",
+        "CH-10"
+      ],
+      "confidence": "X",
+      "eventType": "rejected_claim",
+      "showAsHistoricalEvent": false
+    },
+    {
       "id": "T11",
       "period": "Octobre 1130 (9 octobre selon formule romaine)",
       "site": "Champigneulles et Saint-Barthélemy",
@@ -111,6 +132,15 @@
       "confidence": "X",
       "eventType": "rejected_claim",
       "showAsHistoricalEvent": false
+    },
+    {
+      "id": "T18",
+      "period": "1225 (source secondaire)",
+      "site": "Saint-Barthélemy",
+      "claimIds": [
+        "SB-13"
+      ],
+      "confidence": "B"
     },
     {
       "id": "T13",

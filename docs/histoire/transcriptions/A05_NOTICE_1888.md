@@ -154,7 +154,155 @@ Les variations de la température dans la vallée de Belle Fontaine sont extrêm
 
 Le chiffre de la population a considérablement varié depuis quelques siècles. Le tableau suivant des naissances décennales pourra en donner une idée.
 
-[Les vues 0008 à 0012 restent à transcrire.]
+## Vue 0008 — feuillet 125
+
+### G
+
+| années | naissances | années | naissances | années | naissances | années | naissances |
+|---|---:|---|---:|---|---:|---|---:|
+| 1650 | 2 | 1750 | 15 | 1850 | 26 | 1880 | 78 |
+| 51 | 7 | 51 | 17 | 51 | 32 | 81 | 79 |
+| 52 | 7 | 52 | 19 | 52 | 39 | 82 | 80 |
+| 53 | 9 | 53 | 31 | 53 | 26 | 83 | 67 |
+| 54 | 9 | 54 | 19 | 54 | 26 | 84 | 83 |
+| 55 | 11 | 55 | 26 | 55 | 28 | 85 | 73 |
+| 56 | 9 | 56 | 26 | 56 | 29 | 86 | 80 |
+| 57 | 11 | 57 | 22 | 57 | 29 | 87 | 68 |
+| 58 | 9 | 58 | 26 | 58 | 30 | | |
+| 59 | 9 | 59 | 23 | 59 | 26 | | |
+| Moyenne | 9 | | 23 | | 29 | | 75 |
+
+La moyenne des naissances de 1650 à 1659 est de 9, population correspondante 300 hab.
+
+De 1750 à 1759 elle est de 23 ; population 750 hab.
+
+De 1850 à 1859 la moyenne des naissances est de 29 pour une population de 1000 hab.
+
+L'augmentation de population dans l'espace d'un siècle (1650 à 1750) s'explique facilement elle a pour origine l'installation de la papeterie en 1700.
+
+### D
+
+Si la papeterie a disparu, des usines métallurgiques se sont créées et ont porté la population à 1530 habitants en 1875 ; elle est actuellement de 2573 et même de 3000, la garnison du fort de Frouard comprise.
+
+L'augmentation de population a pour cause les nouvelles usines, la proximité de la ville de Nancy et les facilités de communication.
+
+La moyenne des mariages est de 18, celle des naissances 75 et celle des décès 65.
+
+Sur le versant des collines le sol est argilo-calcaire. Dans la plaine il est mi-partie argilo-calcaire et mi partie sablonneuse.
+
+## Vue 0009 — feuillet 126
+
+### G
+
+La vallée de la Belle Fontaine offre quelques échantillons de tourbe non exploitée.
+
+A l'exception de quelques rares parcelles dont l'évaluation ne dépasse pas 50 hectares le territoire appartient à trois grands propriétaires.
+
+Le mode de culture est celui adopté dans la région ; assolement triennal tempéré par la culture des plantes fourragères (pommes de terre, betteraves) et par les prairies artificielles (luzerne, trèfle, sainfoin).
+
+Les prairies naturelles qui comprennent 84 hectares sont généralement médiocres. Dans la vallée de la Meurthe le sol en est trop sablonneux ; le fourrage est de bonne qualité mais peu abondant.
+
+Dans la vallée de Belle Fontaine le sol est marécageux, et partant l'herbe âcre et peu recherchée du bétail.
+
+### D
+
+Les terrains en nature de vignes occupent environ quarante hectares.
+
+La vigne est mal soignée, sans doute à cause de la période de stérilité qui vient de s'écouler ; bon nombre de propriétaires l'arrachent et la remplacent par des arbres fruitiers, des fraisiers, des framboisiers, des groseillers dont les fruits trouvent un écoulement facile sur Nancy.
+
+Les bois occupent plus de 1800 hectares et font partie de la forêt de Haye.
+
+Les essences principales sont : le chêne le hêtre, le charme et le cornouiller.
+
+Les animaux domestiques sont le cheval et la vache (race lorraine croisée) et le cheval de camion ; on nourrit des porcs dans quelques maisons seulement.
+
+La basse cour ne compte que des poules ; toutefois les lapins sont élevés en grand nombre.
+
+## Vue 0010 — feuillet 127
+
+### G
+
+#### Sous Sol
+
+De riches mines de fer gisent dans les collines environnantes ; une seule est livrée à l'exploitation ; la crise métallurgique leur a porté une atteinte sensible.
+
+On rencontre en outre de nombreuses carrières de pierres à bâtir et de castine, de la grouine, terre argilo-calcaire servant à préparer les aires, et enfin de riches carrières de sable.
+
+La couche exploitée atteint près de 10 m de profondeur ; le terrain où elles existent se loue jusqu'à 200 francs l'are.
+
+### D
+
+#### Industrie.
+
+L'industrie métallurgique occupe près des 2/3 de la population de Champigneulles, elle est la base de la fortune des habitants.
+
+Les maisons qui, il y a 40 ans, avaient une valeur de 2000 f sont vendues couramment de 8000 à 10 000 f. Le terrain à bâtir se vend jusqu'à 12 f le mètre carré, tandis que les terres de culture ne vont pas à plus de 2000 f l'hectare. Les jardins et chenevières à proximité du village sont également d'un grand revenu, et se louent de 2 f 50 à 5 f l'are.
+
+Usines. Les hauts-fourneaux et fonderies ont la spécialité des colonnes en première fusion, des tuyaux d'écoulement et de conduites souterraines. En 1880, ils occupaient 300 ouvriers ; en 1887, le nombre en était réduit à 150, actuellement ces usines sont fermées et la société mise en faillite à la suite d'un dissentiment qui a éclaté parmi les membres du conseil d'administration, on espère que sous peu le différend sera vidé et que les fourneaux seront mis à feu.
+
+Les forges et laminoirs donnent du travail à plus de 400 ouvriers, leur spécialité est la fabrication de bandes de fer pour roues, d'essieux de voitures, etc.
+
+D'autres usines contribuent encore à la fortune publique.
+
+## Vue 0011 — feuillet 128
+
+### G
+
+La savonnerie, dont le chiffre d'affaires est relativement considérable,
+
+La cartonnerie, qui semble vouloir entrer dans la voie des innovations en fabricant des tableaux noirs pour écoles et des sabots,
+
+La scierie, qui a une certaine importance,
+
+Un moulin assez bien alimenté pour moudre la farine de commerce,
+
+Enfin la tuilerie mécanique, poterie et briqueterie occupe plus de 30 ouvriers et envoie ses produits au loin.
+
+Le surplus de la population ouvrière qui ne trouve pas de travail à Champigneulles se rend chaque jour à Nancy ou dans les environs.
+
+Un grand nombre de femmes et de jeunes filles travaillent dans les magasins de cette ville et à la manufacture de tabac. Les jeunes personnes acquièrent de trop bonne heure des habitudes, un langage et des manières qui n'ont rien à voir avec la bienséance, et les relations, les fréquentations des plus jeunes avec les plus âgés corrompent généralement leurs mœurs. Le nombre des enfants naturels est relativement peu élevé, ce qui dénote une corruption profonde.
+
+### D
+
+#### Instruction.
+
+L'Instruction est donnée :
+
+1° Dans les écoles publiques ;
+
+2° Dans les écoles libres.
+
+Les écoles publiques nouvellement construites forment un groupe.
+
+1° l'Ecole de Garçons, 4 classes, 4 maîtres, 200 élèves ;
+
+2° l'école de Filles, 3 classes, 3 maîtresses laïques, 150 élèves.
+
+3° l'école maternelle, 2 classes, 2 maîtresses laïques, 180 élèves.
+
+Les écoles libres sont :
+
+L'orphelinat fondé par Mme de Toustaint [lecture incertaine], 80 élèves.
+
+L'Ecole libre tenue par des Sœurs de la Doctrine chrétienne, fondée en 1887, lors de la laïcisation des Ecoles publiques, sous le patronage du Curé, compte 80 élèves environ.
+
+Un hospice de vieilles femmes existe également où l'on admet de 18 à 20 pensionnaires (même fondation que l'orphelinat).
+
+L'instruction est en honneur à Champigneulles et de temps immémorial des suppléments de traitement ont été accordés aux Maîtres comme témoignage de sympathie. Déjà vers 1789 nous constatons le même fait.
+
+A titre de document historique nous insérons in extenso
+
+## Vue 0012 — feuillet 129
+
+### G
+
+un traité de nomination d'un des anciens instituteurs de Champigneulles ; la lecture de ce document nous dispense de toute réflexion ; si nos pères d'il y a 80 ans nous revenaient aujourd'hui, ils seraient sans doute émerveillés des progrès accomplis. Et on se plaint encore !
+
+Cejourd'hui vingt cinq floréal an Onze de la république française, le conseil Municipal de la Commune de Champigneulle assemblé en séance extraordinaire par authorisation du préfet du Département de la Meurthe en datte du vingt deux du courant, a délibéré qu'il était urgent de traiter avec le citoyen Mervelet pour remplir les fonctions d'instituteur dans la ditte commune. Et d'après une mûre délibération il a été convenû qu'il lui serait fait un fixe de trois cent francs. Sur lequel le Maire lui paiera 1° une somme de quarante cinq francs pour l'entretien journallier de l'horloge, 2° une somme de cinquante cinq francs pour le sonnage journallier et desserte de l'église, cette dernière somme à prendre sur le revenue des chemins vicinaux et dixième des patantes, formant les deux dittes sommes celle de cent francs, les autres deux cent francs restant seront répartie et levé sur les partages des Biens communaux partagé aux habitants, conformément à la loi du 10 juin 1793 et seront payable au quinze prairial prochain, ce qui donnera par chaque individu
+
+### D
+
+ayant un partage six sols six deniers, y compris les frais de répartition formation du rôle et perception lesquels seront levé par l'adjoint au Maire, chargé de la répartition et formation du rôle, toutes ses sommes seront payé au dit Mervelet de six mois en six mois, à compter du trois floréal dernier, sous l'obligation de la part dudit Mervelet de remplir les conditions cy après. 1° de chanter les Messes et Vespres les jours de fêtes et dimanches et jours d'obligation 2° de la desserte du [blanc dans le manuscrit] en ce qui concerne le culte 3° de Balleyer L'église toutes et quant fois il sera nécessaire, pour la tenir dans la propreté, Et d'ôter les Neiges qui pourroit se trouver sur Le Lambry de l'Eglise, en temps d'hiver, 4° de remonter L'horloge tous les jours, et à un heures fixe, et en cas d'Evènement Extraordinaire sur l'horloge d'en prévenir le Maire pour y faire remédier à l'instant, 5° de sonner l'angelus trois fois Le jour avec un trait après les neuf coups et de sonner les offices à l'ordinaire ainsi que les Naissances et Décès ; 6° Ledit Mervelet sera chargé de se fournir un logement ainsi qu'une sale D'Ecole dans le cas d'y recevoir les enfants qui seront dans le cas de fréquenter l'Ecole, 7° convenû en outre que chaque enfant qui fréquentera l'Ecole payera au dit Mervelet ou ses pères et mères, Deux francs par
 
 ## Vue 0013 — feuillet 130
 

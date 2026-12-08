@@ -97,7 +97,7 @@ function Login({ enabled, onDone }: { enabled: boolean; onDone: () => void }) {
         <button className="primary" type="submit" disabled={!enabled}>Se connecter</button>
         {err && <p role="alert" className="error">{err}</p>}
         <p className="muted small">Espace privé. Cinq tentatives par minute au maximum.</p>
-        <p><a href="/" onClick={(e) => { e.preventDefault(); navigate('/'); }}>Retour à l’atlas</a></p>
+        <p><a href="/explorer" onClick={(e) => { e.preventDefault(); navigate('/explorer'); }}>Retour à l’atlas</a></p>
       </form>
     </main>
   );
@@ -131,7 +131,7 @@ function Admin({ onLogout }: { onLogout: () => void }) {
         <strong>ChronoSentinel · Administration</strong>
         <span className="muted small">Espace privé : brouillons, notes et données sensibles ne sont jamais diffusés au public.</span>
         <nav>
-          <a href="/" onClick={(e) => { e.preventDefault(); navigate('/'); }}>Voir l’atlas public</a>
+          <a href="/explorer" onClick={(e) => { e.preventDefault(); navigate('/explorer'); }}>Voir l’atlas public</a>
           <button onClick={async () => { await api.logout(); onLogout(); }}>Se déconnecter</button>
         </nav>
       </header>

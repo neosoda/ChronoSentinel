@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026. Ajout R21–R24 : recherche de sources anciennes du 08/12/2026.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026. Ajout R21–R24 : recherche de sources anciennes du 08/12/2026. Ajout A05 : monographie de 1888 et deux plans transmis, consultés le 08/12/2026.",
   "sources": [
     {
       "id": "R01",
@@ -206,6 +206,12 @@
       "title": "L. Geindre et P. Schneider, La villa romaine du Sarrazin à Champigneulles, Le Pays lorrain, 1972, n° 1, p. 43–49",
       "url": null,
       "access": "Référence bibliographique identifiée dans une étude des décors peints et stuqués des cités des Médiomatriques et des Leuques. Rapport de fouille 1969–1971, Metz 1972, également cité dans la thèse Freyssinet 2007. Documents non acquis."
+    },
+    {
+      "id": "A05",
+      "title": "Bibliothèque municipale de Nancy, Ms. 820 (113), Notice sur la commune de Champigneulles, septembre 1888, plans 1832 et 1888",
+      "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D42140463",
+      "access": "25 JPEG transmis et consultés visuellement le 08/12/2026. Dépouillement : docs/histoire/MONOGRAPHIE_CHAMPIGNEULLES_1888.md. Vue 0014 G–D : fouilles du Génie militaire en 1887 et objets au musée de Nancy rapportés ; rapports et inventaires manquants. Date 1350 probablement confondue avec R01 (1130), disparition XVe/XVIe divergente. Droits des reproductions non vérifiés."
     }
   ]
 }

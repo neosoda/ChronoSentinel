@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026. Ajout R21–R24 : recherche de sources anciennes du 08/12/2026. Ajout A05 : monographie de 1888 et deux plans transmis, consultés le 08/12/2026.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026. Ajout R21–R24 : recherche de sources anciennes du 08/12/2026. Ajout A05 : monographie de 1888 et deux plans transmis, consultés le 08/12/2026. Phase 2 du 08/12/2026 : R22 actualisée, R26–R33 ajoutées ; accès détaillés dans le rapport.",
   "sources": [
     {
       "id": "R01",
@@ -37,7 +37,7 @@
       "id": "S07",
       "title": "Leroy et Merluzzo, Ateliers de production du fer et savoir-faire techniques en Lorraine (13e–15e siècle), chapitre 3 (date éditoriale divergente 2026/2027)",
       "url": "https://editions.univ-lorraine.fr/edul/catalog/book/b9782384512263",
-      "access": "Sommaire et notice consultés selon rapport ; annonce 03/12/2026, fiche et citation recommandée 2027. Chapitre intégral non obtenu."
+      "access": "Sommaire et notice consultés selon rapport ; annonce 03/12/2026, fiche et citation recommandée 2027. Chapitre intégral non obtenu. Nouvelle consultation 08/12/2026 : date et citation recommandée affichées 2026 ; texte intégral toujours non obtenu."
     },
     {
       "id": "R04",
@@ -139,7 +139,7 @@
       "id": "R13",
       "title": "TELMA Transscript 145859, acte de Ferry IV, 1320, AD54 G1029",
       "url": "https://telma-chartes.irht.cnrs.fr/transscript.php/145859",
-      "access": "Notice signalée dans le rapport ciblé ; original non examiné ici."
+      "access": "Notice signalée dans le rapport ciblé ; original non examiné ici. Index lu le 08/12/2026 : Champeigneulles et Saint Berthremeu."
     },
     {
       "id": "R14",
@@ -193,7 +193,7 @@
       "id": "R22",
       "title": "TELMA Chartae Galliae 121140, Pibon pour Bouxières-aux-Dames ; Bautier 1987, n° 42, p. 127–128",
       "url": "https://telma-chartes.irht.cnrs.fr/chartae-galliae.php/121140",
-      "access": "Transcription indexée retrouvée le 08/12/2026 : Amalwinus de Campeniulis, fils Warnerius, Rodulfus, Tielladus dit Paganus (formes fléchies dans le latin). Datation vers 1070 signalée dans les répertoires ; notice complète inaccessible à l'ouverture, authenticité et identification locale à contrôler."
+      "access": "Transcription et métadonnées indexées : charte non suspectée, après 1101 avant 1107 ; Amalwinus de Campeniulis et trois fils. Original non examiné ; Moreau t.30 f.78 et date vers 1070 distincte non vérifiés."
     },
     {
       "id": "R23",
@@ -212,6 +212,54 @@
       "title": "Bibliothèque municipale de Nancy, Ms. 820 (113), Notice sur la commune de Champigneulles, septembre 1888, plans 1832 et 1888",
       "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D42140463",
       "access": "25 JPEG transmis et consultés visuellement le 08/12/2026. Dépouillement : docs/histoire/MONOGRAPHIE_CHAMPIGNEULLES_1888.md. Vue 0014 G–D : fouilles du Génie militaire en 1887 et objets au musée de Nancy rapportés ; rapports et inventaires manquants. Date 1350 probablement confondue avec R01 (1130), disparition XVe/XVIe divergente. Droits des reproductions non vérifiés."
+    },
+    {
+      "id": "R26",
+      "title": "MGH, Die Urkunden Heinrichs V., †295, notice critique Thiel",
+      "url": "https://data.mgh.de/databases/ddhv/dhv_295.htm",
+      "access": "Notice HTML lue : diplôme daté 3/12/1116 faux, fabrication attribuée à Berengoz avant 2/04/1123. Pont et pêcherie mentionnés dans le faux ; existence à cette date non démontrée."
+    },
+    {
+      "id": "R27",
+      "title": "TELMA 118256, Pierre de Brixey, Saint-Eucaire de Liverdun",
+      "url": "https://telma-chartes.irht.cnrs.fr/chartae-galliae.php/118256",
+      "access": "Texte indexé : moulin de Campagneio ; identification à Champigneulles non démontrée."
+    },
+    {
+      "id": "R28",
+      "title": "Acta Sanctorum, octobre XII, index géographique, p.232a",
+      "url": "https://www.heiligenlexikon.de/ActaSanctorum/Anhang_Oktober_XII.html",
+      "access": "Index HTML lu : Campagneio (Molendinum de) prope Tullum. Contre-indice géographique, non localisation certaine."
+    },
+    {
+      "id": "R29",
+      "title": "AD54, fonds Lucien Geindre, 227 J, répertoire 2022",
+      "url": "https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/227_J.pdf",
+      "access": "Inventaire p.3 visualisé : six articles industriels ; plans du Sarrazin non identifiés."
+    },
+    {
+      "id": "R30",
+      "title": "BnF, Mémoires de la Société d’archéologie lorraine, catalogue",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb32813273q",
+      "access": "Catalogue repéré, Lepage 1879 vol.7 p.81–129 non obtenu."
+    },
+    {
+      "id": "R31",
+      "title": "Grand Est, portail des cartes Naudin",
+      "url": "https://carte-naudin.grandest.fr/naudin/",
+      "access": "Portail repéré ; levés 1728–1739, aucun recalage effectué."
+    },
+    {
+      "id": "R32",
+      "title": "Mémoires de la Société des sciences de Nancy 1929, p.32",
+      "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1929_1.pdf#page=31",
+      "access": "Texte indexé sur les itinéraires après abandon des ponts de Scarponne ; tracé romain précis non établi."
+    },
+    {
+      "id": "R33",
+      "title": "Vézelise, livret du cinquième centenaire, 2022, p.25",
+      "url": "https://vezelise.com/wp-content/uploads/2022/07/Livret-souvenir-5-centenaire-eglise-V9-Version-Web.pdf#page=25",
+      "access": "Texte indexé, attribution au conditionnel d’un vitrail à François-Louis dit Bertin ; aucun lien seigneurial pré-1500 démontré."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Phase 2 du 08/12/2026 : mentions éditées et limites précisées.",
   "scale": {
     "A": "attestation directe ou édition/notice documentée, selon la portée indiquée",
     "B": "probable",
@@ -228,7 +228,7 @@
       "sourceIds": [
         "R13"
       ],
-      "limits": "Ne prouve pas l'approvisionnement de l'atelier."
+      "limits": "Ne prouve pas l'approvisionnement de l'atelier. Formes Champeigneulles et Saint Berthremeu dans le texte indexé."
     },
     {
       "id": "CH-07",
@@ -314,6 +314,79 @@
         "R01"
       ],
       "limits": "L'acte atteste le lieu de culte, non l'habitat."
+    },
+    {
+      "id": "CH-08",
+      "confidence": "A",
+      "site": "Champigneulles",
+      "statement": "Amalwinus de Campeniulis et ses trois fils cités comme témoins dans une charte éditée datée après 1101 avant 1107",
+      "sourceIds": [
+        "R22"
+      ],
+      "limits": "Grade A pour la mention éditée ; identification locale à conforter, date vers 1070 et original Moreau non vérifiés, aucun titre seigneurial établi."
+    },
+    {
+      "id": "CH-09",
+      "confidence": "X",
+      "site": "Champigneulles",
+      "statement": "Authenticité du diplôme attribué à Henri V daté du 3 décembre 1116",
+      "sourceIds": [
+        "R26"
+      ],
+      "limits": "Faux attribué à Berengoz avant avril 1123 selon MGH."
+    },
+    {
+      "id": "CH-10",
+      "confidence": "E",
+      "site": "Champigneulles",
+      "statement": "Existence effective du pont et de la pêcherie en 1116",
+      "sourceIds": [
+        "R26"
+      ],
+      "limits": "Mention dans un faux ; preuve indépendante à obtenir."
+    },
+    {
+      "id": "CH-11",
+      "confidence": "E",
+      "site": "Champigneulles",
+      "statement": "Attribution du moulin de Campagneio (1188) à Champigneulles",
+      "sourceIds": [
+        "R27",
+        "R28"
+      ],
+      "limits": "Index géographique près de Toul ; identification précise non établie."
+    },
+    {
+      "id": "SB-13",
+      "confidence": "B",
+      "site": "Saint-Barthélemy",
+      "statement": "Don d’un secteur forestier en 1225 incluant le vallon dans sa délimitation selon une étude",
+      "sourceIds": [
+        "S06"
+      ],
+      "limits": "Source secondaire ; charte intégrale non lue."
+    },
+    {
+      "id": "SB-14",
+      "confidence": "E",
+      "site": "Saint-Barthélemy",
+      "statement": "Moulin attesté vers 1350",
+      "sourceIds": [
+        "R03",
+        "R27",
+        "R28"
+      ],
+      "limits": "Aucune preuve acquise de ce moulin à cette date."
+    },
+    {
+      "id": "F-05",
+      "confidence": "C",
+      "site": "Fourasse",
+      "statement": "Fonction défensive de la terrasse inférieure décrite en 1912",
+      "sourceIds": [
+        "R23"
+      ],
+      "limits": "Goury propose une terrasse de soutien ; fac-similé et dimensions non contrôlés."
     }
   ]
 }

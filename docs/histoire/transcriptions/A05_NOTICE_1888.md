@@ -682,3 +682,156 @@ se reporter au
 
 Classement par numéro de commune
 
+
+## Planche PL_1 — plan de 1888
+
+[Relevé des inscriptions lisibles, groupées par secteur visuel et sans restitution des lacunes. Les déchirures et réparations empêchent une lecture exhaustive. La casse est parfois harmonisée pour faciliter la recherche.]
+
+**Cartouche**
+
+COMMUNE DE CHAMPIGNEULLES
+
+1888
+
+Echelle de [suite illisible sous les réparations]
+
+**Partie supérieure et ouest**
+
+- Chemin de la Belle Fontaine
+- Ruisseau de Champigneulles
+- Ruines de la Papeterie
+- Le […]ard [inscription interrompue]
+- Grande Ruelle
+- Chemin de Charlemagne
+- Cités ouvrières
+- Château Bas
+- Château Haut
+- Cimetière [près du Château Haut, lecture à vérifier]
+- Chemin de la Rochotte et du Fort
+- Cimetière [en haut à droite]
+- Tuilerie
+- Méridienne 3 cc [lecture incertaine]
+
+**Centre et secteur industriel**
+
+- Rue Belle Fontaine
+- Rue Charlemagne
+- Hôtel de Ville
+- Groupe scolaire
+- Rue des Ecoles
+- Presbytère
+- Ruelle du petit Trou [fin éventuelle incertaine]
+- Hauts Fourneaux et Fonderie
+- Moulin [inscription partiellement déchirée]
+- Les Manières [lecture incertaine]
+- Quai
+- Bassin
+- Rue des Forges
+- Forges & Laminoirs
+- Cités Ouvrières
+- Gare aux Marchandises
+- Route de Bouxières aux Dames [lecture partiellement interrompue]
+- Chemin du Grand Pré
+
+**Partie inférieure**
+
+- Route de Nancy à Metz
+- Le Faubourg
+- Scierie
+- Canal de la Marne au Rhin [inscription interrompue]
+- Ruisseau de la Cartonnerie
+- Chemin de fer de l'Est
+- Gare aux Voyageurs
+- Rivière de Meurthe
+- Rue de la Haute Rive
+- Savonnerie
+- Cités Ouvrières
+
+[Numéro de planche 140/141 à contrôler ; identifiant de reproduction B543956101-M00820-0113-PL-01.]
+
+## Planche PL_2 — territoire en 1832
+
+[Relevé des inscriptions lisibles, groupées par secteur visuel. Les noms ou lettres incertains sont signalés ; les numéros isolés et marques cadastrales ne sont pas inventoriés systématiquement.]
+
+**Cartouche et orientation**
+
+COMMUNE DE CHAMPIGNEULLES
+
+en 1832.
+
+Nord
+
+Echelles d'un à 10.000e.
+
+**Communes voisines et cours d'eau**
+
+- Territoire de la Commune de Frouard
+- Bouxières aux Dames
+- Cne de Lay St Xphe [Saint-Christophe]
+- Pixerecourt
+- Malzéville
+- Territoire de la Commune de Maxéville
+- Commune de Laxou
+- Commune de Velaine en Haie [nom fragmentaire]
+- Cne de Liverdun
+- Rivière de Meurthe
+- Cribanale [lecture incertaine, plusieurs mentions]
+
+**Sections, bois et lieux**
+
+- Section A vers Bouxières
+- Section A du Village
+- Section B de Malnoy
+- Section C des Bois
+- Section D des Etangs
+- Son E des Vignes [abréviation de Section]
+- Forêt Nationale de Haies
+- Bois Particulier dit le Parc
+- Bois Particulier dit la Côte St Epvre
+- Bois Particulier dit la grande haie [lecture de la fin à confirmer]
+- Bois Communal dit la Fourasse
+- Bois Particulier
+- Belle Fontaine
+- Le Bel Etang
+- Etang des Roches [lecture à confirmer]
+- Papeterie
+- Sucrerie
+- Château haut
+- St Jacques
+- Cartonnerie
+- Tuilerie
+- Les Baraques
+- Maison Forestière [abréviation sur le plan]
+- Chanois
+
+**Voies et autres repères**
+
+- Route de la Valtrière [lecture incertaine]
+- Route de Liverdun
+- Route de Frouard
+- Route du Chanois
+- Route de Champigneulle [inscription interrompue]
+- Route Maly… [lecture incomplète]
+- Chemin de la Garenne [lecture à confirmer]
+- Chemin de Charlemagne
+- Chemin du Pont des Vaches
+- Chemin de la Rochotte
+- Chemin du Président
+- Route de Metz à Nancy
+- Route de Nancy à Metz
+- Pont Cribanale [lecture incertaine]
+- Route des Navets
+- Chemin de Magne… [lecture incomplète]
+- Route … [déchirure]
+- Ligne Séparative de la … [lecture incomplète]
+- Route de Paris à Strasbourg
+
+[Cachet : Ecole de Garçons / Champigneulles, lecture à confirmer. Identifiant de reproduction B543956101-M00820-0113-PL-02.]
+
+## Contrôle de transcription
+
+- Couverture, titre, corps du manuscrit et intercalaire : 23 vues traitées dans leur ordre d'origine.
+- Deux planches : vues d'ensemble et six agrandissements par planche examinés ; relevé des inscriptions lisibles, non exhaustif.
+- Les passages reproduisent la lecture du document, non une correction des faits rapportés.
+- Les tableaux ont été transposés en Markdown ; les ruptures entre vues et entre pages G/D sont conservées.
+- Première passe de transcription visuelle, sans OCR ; les lectures douteuses, notamment les noms propres, chiffres, abréviations et toponymes, nécessitent une seconde collation avant édition scientifique. Les crochets ne sont pas du texte original.

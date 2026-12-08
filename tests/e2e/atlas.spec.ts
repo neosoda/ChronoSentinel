@@ -16,8 +16,8 @@ async function openAtlas(page: Page, url = '/explorer') {
 test('accueil : portes d’entrée vers la carte et les époques', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Champigneulles');
-  await expect(page.getByRole('heading', { name: 'Traverser les époques' })).toBeVisible();
-  await expect(page.locator('.period-grid li')).toHaveCount(11);
+  await expect(page.getByRole('navigation', { name: 'Choisir une époque' })).toBeVisible();
+  await expect(page.locator('.ages li')).toHaveCount(11);
   await shot(page, '00-accueil');
   await page.getByRole('link', { name: /XIXe siècle/ }).click();
   await expect(page).toHaveURL(/\/explorer\?periode=xixe/);

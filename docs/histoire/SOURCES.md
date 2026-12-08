@@ -1,5 +1,15 @@
 # Registre de sources et preuves
 
+## Acquisition du 8 décembre 2026
+
+| ID | Référence | Accès et limites |
+|---|---|---|
+| A05 | Bibliothèque municipale de Nancy, Ms. 820 (113), *Notice sur la commune de Champigneulles*, septembre 1888, plans représentant 1832 et 1888. [Dépouillement, index des vues et assertions](MONOGRAPHIE_CHAMPIGNEULLES_1888.md) ; [catalogue CCFr](https://ccfr.bnf.fr/portailccfr/ark:/16871/004D42140463). | 25 scans transmis, consultés visuellement le 08/12/2026 ; droits de reproduction non confirmés. Source contemporaine de 1888, secondaire pour les siècles antérieurs. |
+
+**Saint-Barthélemy :** le manuscrit indique des fouilles du Génie militaire en 1887, fondations de l'église et cimetière, objets déposés au musée de Nancy (vue 0014 G–D). Rapports et inventaires à retrouver. Il date la confirmation des trois églises de 1350, probablement par confusion avec R01 (1130) ; aucune nouvelle preuve de 1350. Disparition attribuée alternativement au XVe et au XVIe siècle, en divergence avec S01 (XVIIe) : chronologie et cause non établies. Ne pas modifier le plan hypothétique sur ces seules mentions.
+
+**Cartographie :** plans 1832 et 1888 consultés ; géoréférencement, droits et intégration à l'atlas non réalisés.
+
 Mise à jour scientifique : 2026-12-07. Les références et niveaux ci-dessous sont consolidés d'après le rapport transmis ; les vérifications de liens de l'intégration sont distinguées des consultations du rapport. Voir [bilan](RECHERCHE_2026-12-07.md) et [données structurées](donnees/sources.json).
 Date de consolidation : 2026-12-06. Les liens non contrôlés pendant cette livraison sont repris du corpus, non des consultations nouvelles. La date de consultation originale, pagination, licence et cote restent à compléter lorsqu'inconnues. Aucun droit de reproduction n'est présumé. Les pages vérifiées ci-dessous ont été retrouvées sur le web le 06/12/2026 ; cela ne signifie pas consultation de tous les originaux.
 

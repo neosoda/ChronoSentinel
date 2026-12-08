@@ -116,3 +116,13 @@ test('l’API publique ne divulgue rien de privé', async ({ request }) => {
   expect(body).not.toContain('fourasse-rempart-hypothese');
   expect((await request.get('/api/admin/corpus')).status()).toBe(401);
 });
+
+test('largeur intermédiaire : la carte reste lisible avec une fiche ouverte', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'Spécifique aux écrans de 861 à 1280 px');
+  await page.setViewportSize({ width: 1000, height: 700 });
+  await openAtlas(page, '/?lieu=centre-ancien');
+  await expect(page.getByTestId('place-sheet')).toBeVisible();
+  const map = (await page.getByTestId('map').boundingBox())!;
+  expect(map.width).toBeGreaterThan(600);
+  await shot(page, '10-largeur-intermediaire');
+});

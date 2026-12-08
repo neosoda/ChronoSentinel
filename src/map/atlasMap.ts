@@ -300,21 +300,22 @@ export class AtlasMap {
     });
     m.addLayer({
       id: 'place-cluster', type: 'symbol', source: 'place-points', filter: ['has', 'point_count'],
-      layout: { 'icon-image': ['concat', 'cluster-', ['to-string', ['get', 'point_count']]], 'icon-allow-overlap': true, 'icon-size': 1 },
+      layout: { 'icon-image': ['concat', 'cluster-', ['to-string', ['get', 'point_count']]], 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'icon-size': 1 },
     });
     m.addLayer({
       id: 'place-point', type: 'symbol', source: 'place-points', filter: ['!', ['has', 'point_count']],
       layout: {
-        'icon-image': ['get', 'icon'], 'icon-allow-overlap': true,
+        // Les repères ne réservent pas de place : seules les étiquettes entrent en collision.
+        'icon-image': ['get', 'icon'], 'icon-allow-overlap': true, 'icon-ignore-placement': true,
         'icon-size': ['interpolate', ['linear'], ['zoom'], 11, 0.85, 14, 1, 17, 1.2],
       },
     });
     // Noms des lieux dès la vue communale ; les étiquettes qui se chevauchent sont masquées.
     m.addLayer({
-      id: 'place-label', type: 'symbol', source: 'place-points', minzoom: 12,
+      id: 'place-label', type: 'symbol', source: 'place-points', minzoom: 11,
       filter: ['!', ['has', 'point_count']],
       layout: {
-        'icon-image': ['concat', 'lbl-', ['get', 'id']], 'icon-anchor': 'top', 'icon-offset': [0, 18],
+        'icon-image': ['concat', 'lbl-', ['get', 'id']], 'icon-anchor': 'top', 'icon-offset': [0, 22],
         'icon-allow-overlap': false, 'icon-padding': 2,
       },
     }, 'place-cluster');

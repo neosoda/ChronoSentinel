@@ -1,7 +1,8 @@
 import type { Corpus, MapLayer, Period, Place } from '../../shared/schema';
 import { formatYear, overlaps, placeInWindow } from '../../shared/logic';
 
-export const CURRENT_YEAR = 2026;
+/** Année courante (bornée au maximum accepté par le schéma). */
+export const CURRENT_YEAR = Math.min(new Date().getFullYear(), 2100);
 
 export type TimeState =
   | { mode: 'tout' }

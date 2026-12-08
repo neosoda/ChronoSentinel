@@ -53,4 +53,12 @@ test('administration : connexion, création dessinée, validation et publication
   await page.getByRole('button', { name: 'Import et export' }).click();
   await expect(page.getByRole('link', { name: /Lieux complets \(GeoJSON/ })).toBeVisible();
   await page.screenshot({ path: 'docs/captures/v1/desktop-09-admin-import-export.png' });
+
+  // Suppression (requête DELETE sans corps) puis disparition de l'atlas public.
+  await page.getByRole('button', { name: /^Lieux/ }).click();
+  await page.getByRole('button', { name: 'Lavoir (test e2e)' }).click();
+  page.once('dialog', (d) => d.accept());
+  await page.getByRole('button', { name: 'Supprimer' }).click();
+  await expect(page.getByRole('status')).toContainText('Supprimé : places/lavoir-test-e2e');
+  expect(await (await request.get('/api/atlas')).text()).not.toContain('lavoir-test-e2e');
 });

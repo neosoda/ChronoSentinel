@@ -1,6 +1,6 @@
 import type { Corpus } from '../shared/schema';
 
-const H = { 'content-type': 'application/json', 'x-chronosentinel': '1' };
+const CSRF = { 'x-chronosentinel': '1' };
 
 export class ApiError extends Error {
   constructor(readonly status: number, message: string, readonly body: unknown) {
@@ -9,15 +9,23 @@ export class ApiError extends Error {
 }
 
 async function call<T>(method: string, url: string, body?: unknown): Promise<T> {
+  // Content-Type JSON uniquement s'il y a un corps (un DELETE sans corps doit rester valide).
+  const json = body !== undefined && !(body instanceof FormData);
   const res = await fetch(url, {
     method,
     credentials: 'same-origin',
-    headers: body instanceof FormData ? { 'x-chronosentinel': '1' } : H,
+    headers: json ? { ...CSRF, 'content-type': 'application/json' } : CSRF,
     body: body === undefined ? undefined : body instanceof FormData ? body : JSON.stringify(body),
   });
   const text = await res.text();
-  const data = text ? JSON.parse(text) : null;
-  if (!res.ok) throw new ApiError(res.status, data?.error ?? res.statusText, data);
+  let data: { error?: string } | null = null;
+  try {
+    data = text ? JSON.parse(text) : null;
+  } catch {
+    // Réponse non JSON (page d'erreur du mandataire inverse, coupure réseau…)
+    if (res.ok) throw new ApiError(res.status, 'Réponse du serveur illisible', text.slice(0, 200));
+  }
+  if (!res.ok) throw new ApiError(res.status, data?.error ?? (res.statusText || `Erreur ${res.status}`), data);
   return data as T;
 }
 

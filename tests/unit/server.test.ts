@@ -1,9 +1,10 @@
-import { mkdtempSync, readFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { brotliCompressSync, brotliDecompressSync } from 'node:zlib';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { buildApp, canTransition } from '../../server/app';
-import { hashPassword, verifyPassword } from '../../server/auth';
+import { buildApp, canTransition, pickEncoding, sameOrigin } from '../../server/app';
+import { hashPassword, Sessions, verifyPassword } from '../../server/auth';
 
 const PASSWORD = 'mot-de-passe-de-test-123';
 let app: Awaited<ReturnType<typeof buildApp>>['app'];
@@ -170,5 +171,97 @@ describe('administration', () => {
     expect(canTransition('a_verifier', 'publie')).toBe(false);
     expect(canTransition('valide', 'publie')).toBe(true);
     expect(canTransition('publie', 'brouillon')).toBe(true);
+  });
+});
+
+describe('durcissement HTTP', () => {
+  it('accepte un DELETE sans corps envoyé avec Content-Type JSON (client d’administration)', async () => {
+    const r = await app.inject({
+      method: 'DELETE',
+      url: '/api/admin/entities/sources/nexiste-pas',
+      headers: { ...H, cookie, 'content-type': 'application/json' },
+    });
+    expect(r.statusCode).toBe(404);
+  });
+  it('refuse une origine « null » ou invalide sans erreur interne', async () => {
+    for (const origin of ['null', 'pas une url']) {
+      const r = await app.inject({ method: 'POST', url: '/api/admin/entities/sources', headers: { ...H, cookie, origin }, payload: {} });
+      expect(r.statusCode).toBe(403);
+    }
+    const login = await app.inject({ method: 'POST', url: '/api/admin/login', headers: { ...H, origin: 'https://evil.example', 'x-forwarded-for': '203.0.113.10' }, payload: { password: PASSWORD } });
+    expect(login.statusCode, login.body).toBe(403);
+  });
+  it('limite les tentatives par adresse client (X-Forwarded-For de Traefik), pas globalement', async () => {
+    const r = await app.inject({ method: 'POST', url: '/api/admin/login', headers: { ...H, 'x-forwarded-for': '198.51.100.20' }, payload: { password: 'faux' } });
+    expect(r.statusCode).toBe(401);
+  });
+  it('protège la déconnexion par l’en-tête anti-CSRF', async () => {
+    const r = await app.inject({ method: 'POST', url: '/api/admin/logout', headers: { cookie } });
+    expect(r.statusCode).toBe(403);
+  });
+  it('rejette un JSON empoisonné (__proto__)', async () => {
+    const r = await app.inject({
+      method: 'POST', url: '/api/admin/import',
+      headers: { ...H, cookie, 'content-type': 'application/json' },
+      payload: '{"format":"corpus","dryRun":true,"data":{},"__proto__":{"x":1}}',
+    });
+    expect(r.statusCode).toBe(400);
+  });
+  it('sert le corpus public compressé avec ETag et 304', async () => {
+    const plain = await app.inject({ method: 'GET', url: '/api/atlas' });
+    const etag = plain.headers.etag as string;
+    expect(etag).toMatch(/^"atlas-/);
+    const br = await app.inject({ method: 'GET', url: '/api/atlas', headers: { 'accept-encoding': 'gzip, br' } });
+    expect(br.headers['content-encoding']).toBe('br');
+    expect(brotliDecompressSync(br.rawPayload).toString()).toBe(plain.body);
+    const gz = await app.inject({ method: 'GET', url: '/api/atlas', headers: { 'accept-encoding': 'gzip, br;q=0' } });
+    expect(gz.headers['content-encoding']).toBe('gzip');
+    const nm = await app.inject({ method: 'GET', url: '/api/atlas', headers: { 'if-none-match': etag } });
+    expect(nm.statusCode).toBe(304);
+  });
+  it('choix de l’encodage', () => {
+    expect(pickEncoding('gzip, deflate, br')).toBe('br');
+    expect(pickEncoding('br;q=0, gzip')).toBe('gzip');
+    expect(pickEncoding('identity')).toBe(null);
+    expect(pickEncoding(undefined)).toBe(null);
+  });
+  it('contrôle d’origine', () => {
+    expect(sameOrigin(undefined, 'a.fr')).toBe(true);
+    expect(sameOrigin('https://a.fr', 'a.fr')).toBe(true);
+    expect(sameOrigin('https://b.fr', 'a.fr')).toBe(false);
+    expect(sameOrigin('null', 'a.fr')).toBe(false);
+  });
+  it('purge les sessions expirées', () => {
+    const s = new Sessions(-1);
+    s.create();
+    s.create();
+    expect(s.size).toBe(1);
+    expect(s.valid('inconnu')).toBe(false);
+  });
+});
+
+describe('fichiers statiques du client', () => {
+  it('cache long sur les fichiers fingerprintés, revalidation sur index.html, précompression', async () => {
+    const web = mkdtempSync(join(tmpdir(), 'cs-web-'));
+    mkdirSync(join(web, 'assets'));
+    writeFileSync(join(web, 'index.html'), '<!doctype html><title>t</title>');
+    const js = 'console.log(1);'.repeat(200);
+    writeFileSync(join(web, 'assets', 'app-abc123.js'), js);
+    writeFileSync(join(web, 'assets', 'app-abc123.js.br'), brotliCompressSync(js));
+    const { app: a } = await buildApp({ dataDir: mkdtempSync(join(tmpdir(), 'cs-d-')), seedFile: 'data/seed/corpus.json', webDir: web });
+    try {
+      const asset = await a.inject({ method: 'GET', url: '/assets/app-abc123.js', headers: { 'accept-encoding': 'br' } });
+      expect(asset.statusCode).toBe(200);
+      expect(asset.headers['cache-control']).toContain('immutable');
+      expect(asset.headers['content-encoding']).toBe('br');
+      const spa = await a.inject({ method: 'GET', url: '/lieu/quelque-chose' });
+      expect(spa.statusCode).toBe(200);
+      expect(spa.headers['cache-control']).toBe('no-cache');
+      const idx = await a.inject({ method: 'GET', url: '/' });
+      expect(idx.headers['cache-control']).toBe('no-cache');
+      expect((await a.inject({ method: 'GET', url: '/api/inexistant' })).statusCode).toBe(404);
+    } finally {
+      await a.close();
+    }
   });
 });

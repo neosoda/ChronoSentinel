@@ -42,7 +42,7 @@ Au premier démarrage, le corpus est initialisé depuis `data/seed/corpus.json`.
 
 ## Données publiques
 
-`toPublicCorpus` ne conserve que les éléments au statut `publie`, supprime `privateNotes`, vide les notes de recherche, remplace la géométrie des lieux `generalise` par leur `publicGeometry`, retire celle des lieux `masque` et purge toute référence vers un élément non publié (médias IA non validés, lieux masqués…). Testé par Vitest et Playwright.
+`toPublicCorpus` ne conserve que les éléments au statut `publie`, supprime `privateNotes`, vide les notes de recherche, remplace la géométrie des lieux `generalise` par leur `publicGeometry`, retire celle des lieux `masque` et purge toute référence vers un élément non publié (médias IA non validés, lieux masqués…), y compris les sources des noms anciens et des relations. Le point de vue d'un média et l'implantation ou l'emprise d'une reconstitution liés à un lieu `generalise` ou `masque` sont retirés, pour ne pas révéler l'emplacement par un autre chemin. Testé par Vitest et Playwright.
 
 ## Carte
 
@@ -57,7 +57,7 @@ Au premier démarrage, le corpus est initialisé depuis `data/seed/corpus.json`.
 
 ## Sécurité
 
-Voir [DEPLOIEMENT.md](DEPLOIEMENT.md) et [DECISIONS.md](DECISIONS.md). Résumé : mot de passe administrateur jamais stocké en clair (empreinte scrypt en variable d'environnement), cookie de session HttpOnly + SameSite=Strict + Secure, en-tête anti-CSRF obligatoire et contrôle d'origine, limitation à 5 tentatives de connexion par minute, CSP stricte (origines cartographiques listées), Helmet, validation Zod de toute écriture, refus des références orphelines, publication impossible sans validation préalable, téléversements filtrés par signature binaire et servis en `nosniff`.
+Voir [DEPLOIEMENT.md](DEPLOIEMENT.md) et [DECISIONS.md](DECISIONS.md). Résumé : mot de passe administrateur jamais stocké en clair (empreinte scrypt en variable d'environnement), cookie de session HttpOnly + SameSite=Strict + Secure, en-tête anti-CSRF obligatoire et contrôle d'origine, limitation à 5 tentatives de connexion par minute et par IP réelle (mandataires de confiance : réseaux privés), CSP stricte (origines cartographiques listées), Helmet, validation Zod de toute écriture, refus des références orphelines, publication impossible sans validation préalable, téléversements filtrés par signature binaire et servis en `nosniff` avec CSP `sandbox`, protection contre la pollution de prototype à l'analyse JSON, sessions expirées purgées.
 
 ## Fondations 3D (sans moteur)
 

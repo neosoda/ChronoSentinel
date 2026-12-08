@@ -25,6 +25,7 @@ export class Sessions {
   private map = new Map<string, number>();
   constructor(private ttlMs = 8 * 3600 * 1000) {}
   create(): string {
+    this.prune();
     const token = randomBytes(32).toString('base64url');
     this.map.set(token, Date.now() + this.ttlMs);
     return token;
@@ -38,6 +39,13 @@ export class Sessions {
       return false;
     }
     return true;
+  }
+  /** Purge des sessions expirées (évite une croissance illimitée de la table). */
+  prune(now = Date.now()) {
+    for (const [t, exp] of this.map) if (exp < now) this.map.delete(t);
+  }
+  get size() {
+    return this.map.size;
   }
   destroy(token: string | undefined) {
     if (token) this.map.delete(token);

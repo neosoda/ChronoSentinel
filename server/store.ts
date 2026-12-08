@@ -79,7 +79,12 @@ export class Store {
     const lines = (await readFile(this.historyFile, 'utf8')).trim().split('\n').filter(Boolean);
     const out: HistoryEntry[] = [];
     for (let i = lines.length - 1; i >= 0 && out.length < (filter.limit ?? 100); i--) {
-      const e = JSON.parse(lines[i]) as HistoryEntry;
+      let e: HistoryEntry;
+      try {
+        e = JSON.parse(lines[i]) as HistoryEntry;
+      } catch {
+        continue; // ligne tronquée (arrêt brutal pendant une écriture) : ignorée
+      }
       if (filter.type && e.type !== filter.type) continue;
       if (filter.id && e.id !== filter.id) continue;
       out.push(e);

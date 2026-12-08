@@ -1,0 +1,13 @@
+# Contexte de build de l'image statique alternative (docker build -f frontend/Dockerfile .).
+# Remplace le .dockerignore racine (liste blanche de l'image de production, qui exclut frontend/).
+**
+!frontend/
+!frontend/**
+frontend/node_modules
+frontend/dist
+frontend/public/data
+!data/
+!data/*.json
+!docs/histoire/donnees/
+!docs/histoire/donnees/**
+!docs/cartographie/reperes.geojson

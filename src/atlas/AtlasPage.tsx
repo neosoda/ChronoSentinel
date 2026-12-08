@@ -13,6 +13,16 @@ import { useAtlasData } from './useAtlasData';
 
 type Tab = 'lieux' | 'couches' | 'chronologie';
 
+const ICONS: Record<string, string> = {
+  lieux: 'M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21zM12 12.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+  couches: 'M12 3 2.5 8 12 13l9.5-5zM2.5 12.5 12 17.5l9.5-5M2.5 16.5 12 21.5l9.5-5',
+  chronologie: 'M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z',
+  comparer: 'M12 3v18M4 6h5v12H4zM15 6h5v12h-5z',
+};
+const Icon = ({ name }: { name: string }) => (
+  <svg className="ico" viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[name]} /></svg>
+);
+
 /** Année lue dans l'URL : entier borné, sinon null (lien partagé altéré). */
 function yearParam(v: string | null): number | null {
   if (v === null || v.trim() === '') return null;
@@ -185,15 +195,18 @@ export function AtlasPage() {
         <div className="toolbar" role="toolbar" aria-label="Outils de la carte">
           {(['lieux', 'couches', 'chronologie'] as Tab[]).map((t) => (
             <button key={t} aria-pressed={panel === t} aria-controls="atlas-panel" onClick={() => setPanel(panel === t ? null : t)}>
+              <Icon name={t} />
               {tabLabel(t)}
             </button>
           ))}
           <button
             className="accent"
             aria-pressed={Boolean(compare)}
+            aria-label={compare ? 'Quitter la comparaison' : 'Comparer deux époques'}
             onClick={() => startCompare(compare ? null : { before: 'etat-major-40', after: 'ortho-ign', mode: 'swipe', label: 'Comparer deux époques' })}
           >
-            {compare ? 'Quitter la comparaison' : <>Comparer<span className="wide-only"> deux époques</span></>}
+            <Icon name="comparer" />
+            <span>{compare ? 'Quitter la comparaison' : <>Comparer<span className="wide-only"> deux époques</span></>}</span>
           </button>
         </div>
 

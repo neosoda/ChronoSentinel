@@ -6,6 +6,9 @@ import maplibregl, {
 } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import type { MapLayer, Place } from '../../shared/schema';
+import { markerPoints } from './markers';
+
+export { MARKER_MAX_EXTENT, markerPoints } from './markers';
 
 export const COMMUNE_BOUNDS: LngLatBoundsLike = [
   [6.07361, 48.692567],
@@ -72,10 +75,6 @@ export function placeToFeatures(places: Place[]): FC {
         },
       })),
   };
-}
-
-function pointsOnly(fc: FC): FC {
-  return { type: 'FeatureCollection', features: fc.features.filter((f) => f.geometry.type === 'Point') };
 }
 
 /** Icônes dessinées localement : la forme porte le sens, pas seulement la couleur. */
@@ -322,7 +321,7 @@ export class AtlasMap {
     await this.ready;
     const fc = placeToFeatures(places);
     (this.map.getSource('places') as GeoJSONSource | undefined)?.setData(fc);
-    (this.map.getSource('place-points') as GeoJSONSource | undefined)?.setData(pointsOnly(fc));
+    (this.map.getSource('place-points') as GeoJSONSource | undefined)?.setData(markerPoints(fc));
   }
 
   async setSelected(id: string | null) {

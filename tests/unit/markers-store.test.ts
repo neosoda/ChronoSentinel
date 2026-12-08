@@ -72,3 +72,12 @@ describe('nouveaux lieux du corpus', () => {
     },
   );
 });
+
+describe('étiquettes de la carte', () => {
+  it('raccourcit les noms longs à un mot et retire les parenthèses', async () => {
+    const { shortLabel } = await import('../../src/map/labels');
+    expect(shortLabel('Château de Haut (hôtel de ville)')).toBe('Château de Haut');
+    expect(shortLabel('Pépinière, arboretum et pisciculture de Bellefontaine')).toBe('Pépinière, arboretum et…');
+    expect(shortLabel('Bel\'Étang')).toBe('Bel\'Étang');
+  });
+});

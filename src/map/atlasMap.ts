@@ -6,6 +6,7 @@ import maplibregl, {
 } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import type { MapLayer, Place } from '../../shared/schema';
+import { shortLabel } from './labels';
 import { markerPoints } from './markers';
 
 export { MARKER_MAX_EXTENT, markerPoints } from './markers';
@@ -77,6 +78,26 @@ export function placeToFeatures(places: Place[]): FC {
   };
 }
 
+/**
+ * Étiquette dessinée localement (pas de serveur de glyphes, D-08) : texte clair
+ * sur pastille sombre, lisible sur le plan IGN comme sur l'orthophoto.
+ */
+function drawLabel(text: string): ImageData {
+  const c = document.createElement('canvas');
+  const g = c.getContext('2d')!;
+  const font = '600 24px "Instrument Sans Variable", "Instrument Sans", system-ui, sans-serif';
+  g.font = font;
+  const w = Math.ceil(g.measureText(text).width) + 24;
+  c.width = w; c.height = 40;
+  g.font = font;
+  g.fillStyle = 'rgba(19,27,23,0.86)';
+  g.beginPath(); g.roundRect(1, 1, w - 2, 38, 19); g.fill();
+  g.strokeStyle = 'rgba(228,187,121,0.75)'; g.lineWidth = 2; g.stroke();
+  g.fillStyle = '#F5EEE0'; g.textBaseline = 'middle';
+  g.fillText(text, 12, 21);
+  return g.getImageData(0, 0, w, 40);
+}
+
 /** Icônes dessinées localement : la forme porte le sens, pas seulement la couleur. */
 function drawIcon(kind: string, text?: string): ImageData {
   const s = 64;
@@ -101,6 +122,9 @@ function drawIcon(kind: string, text?: string): ImageData {
     g.textAlign = 'center'; g.textBaseline = 'middle';
     g.fillText(text ?? '', 32, 34);
   } else {
+    g.beginPath(); g.arc(32, 32, 28, 0, Math.PI * 2);
+    g.fillStyle = 'rgba(19,27,23,0.35)'; g.fill();
+    g.fillStyle = '#F5EEE0';
     g.beginPath(); g.arc(32, 32, 22, 0, Math.PI * 2);
     if (kind === 'mk-solid') {
       g.fillStyle = '#E4BB79'; g.fill(); g.stroke();
@@ -150,7 +174,7 @@ export interface AtlasMapOptions {
   onBasemapState?: (state: BasemapState, activeId: string | null) => void;
 }
 
-const PLACE_LAYERS = ['place-fill', 'place-outline', 'place-line', 'place-point'];
+const PLACE_LAYERS = ['place-fill', 'place-outline', 'place-line', 'place-point', 'place-label'];
 
 export class AtlasMap {
   readonly map: maplibregl.Map;
@@ -163,6 +187,7 @@ export class AtlasMap {
   private overlays: OverlayState[] = [];
   private year: number | null = null;
   private hover: maplibregl.Popup;
+  private labels = new Map<string, string>();
   private geojsonCache = new Map<string, Promise<FC | null>>();
 
   constructor(private opts: AtlasMapOptions) {
@@ -206,6 +231,8 @@ export class AtlasMap {
     this.map.on('styleimagemissing', (e) => {
       const m = /^cluster-(\d+)$/.exec(e.id);
       if (m && !this.map.hasImage(e.id)) this.map.addImage(e.id, drawIcon('cluster', m[1]), { pixelRatio: 2 });
+      const l = e.id.startsWith('lbl-') ? this.labels.get(e.id.slice(4)) : undefined;
+      if (l && !this.map.hasImage(e.id)) this.map.addImage(e.id, drawLabel(l), { pixelRatio: 2 });
     });
   }
 
@@ -237,7 +264,7 @@ export class AtlasMap {
     const m = this.map;
     const empty: FC = { type: 'FeatureCollection', features: [] };
     m.addSource('places', { type: 'geojson', data: empty });
-    m.addSource('place-points', { type: 'geojson', data: empty, cluster: true, clusterRadius: 36, clusterMaxZoom: 13 });
+    m.addSource('place-points', { type: 'geojson', data: empty, cluster: true, clusterRadius: 30, clusterMaxZoom: 13 });
     const isPoly = ['match', ['geometry-type'], ['Polygon', 'MultiPolygon'], true, false] as const;
     const isLine = ['match', ['geometry-type'], ['LineString', 'MultiLineString'], true, false] as const;
     m.addLayer({
@@ -277,8 +304,20 @@ export class AtlasMap {
     });
     m.addLayer({
       id: 'place-point', type: 'symbol', source: 'place-points', filter: ['!', ['has', 'point_count']],
-      layout: { 'icon-image': ['get', 'icon'], 'icon-allow-overlap': true, 'icon-size': 0.9 },
+      layout: {
+        'icon-image': ['get', 'icon'], 'icon-allow-overlap': true,
+        'icon-size': ['interpolate', ['linear'], ['zoom'], 11, 0.85, 14, 1, 17, 1.2],
+      },
     });
+    // Noms des lieux dès la vue communale ; les étiquettes qui se chevauchent sont masquées.
+    m.addLayer({
+      id: 'place-label', type: 'symbol', source: 'place-points', minzoom: 12,
+      filter: ['!', ['has', 'point_count']],
+      layout: {
+        'icon-image': ['concat', 'lbl-', ['get', 'id']], 'icon-anchor': 'top', 'icon-offset': [0, 18],
+        'icon-allow-overlap': false, 'icon-padding': 2,
+      },
+    }, 'place-cluster');
     m.addLayer({
       id: 'place-selected', type: 'line', source: 'places', filter: ['==', ['get', 'id'], ''],
       paint: { 'line-color': '#FFFFFF', 'line-width': 4, 'line-opacity': 0.9 },
@@ -288,7 +327,7 @@ export class AtlasMap {
       paint: { 'circle-radius': 20, 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-color': '#FFFFFF', 'circle-stroke-width': 3 },
     });
 
-    const clickable = ['place-point', 'place-line', 'place-fill', 'place-cluster'];
+    const clickable = ['place-point', 'place-label', 'place-line', 'place-fill', 'place-cluster'];
     m.on('click', (e) => {
       const feats = m.queryRenderedFeatures(e.point, { layers: clickable });
       const f = this.pickBest(feats);
@@ -313,13 +352,14 @@ export class AtlasMap {
   }
 
   private pickBest(feats: MapGeoJSONFeature[]) {
-    const order = ['place-cluster', 'place-point', 'place-line', 'place-fill'];
+    const order = ['place-cluster', 'place-point', 'place-label', 'place-line', 'place-fill'];
     return feats.sort((a, b) => order.indexOf(a.layer.id) - order.indexOf(b.layer.id))[0];
   }
 
   async setPlaces(places: Place[]) {
     await this.ready;
     const fc = placeToFeatures(places);
+    for (const p of places) this.labels.set(p.id, shortLabel(p.name));
     (this.map.getSource('places') as GeoJSONSource | undefined)?.setData(fc);
     (this.map.getSource('place-points') as GeoJSONSource | undefined)?.setData(markerPoints(fc));
   }

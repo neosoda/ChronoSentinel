@@ -1,14 +1,36 @@
-# ChronoSentinel — build applicatif puis image statique nginx (Coolify, port 80)
+# syntax=docker/dockerfile:1
+# ChronoSentinel — image de production (Fastify + client Vite), utilisateur non root.
+# Port 80 (compatible avec l’application Coolify existante) : Docker autorise les ports < 1024
+# aux utilisateurs non root (net.ipv4.ip_unprivileged_port_start=0 par défaut).
+
 FROM node:22-alpine AS build
 WORKDIR /app
-COPY frontend/package.json frontend/package-lock.json ./
-RUN npm ci
-COPY frontend/ ./
-COPY data/ ./data/
+COPY package.json package-lock.json ./
+RUN --mount=type=secret,id=ca,required=false NODE_EXTRA_CA_CERTS=/run/secrets/ca npm ci --no-audit --no-fund
+COPY tsconfig.json vite.config.ts index.html ./
+COPY src ./src
+COPY server ./server
+COPY shared ./shared
+COPY public ./public
+COPY data/seed/corpus.json ./data/seed/corpus.json
 RUN npm run build
 
-FROM nginx:1.27-alpine
-COPY frontend/nginx.conf /etc/nginx/conf.d/default.conf
-COPY --from=build /app/dist/ /usr/share/nginx/html/
+FROM node:22-alpine AS deps
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN --mount=type=secret,id=ca,required=false NODE_EXTRA_CA_CERTS=/run/secrets/ca npm ci --omit=dev --no-audit --no-fund && npm cache clean --force
+
+FROM node:22-alpine
+ENV NODE_ENV=production PORT=80 HOST=0.0.0.0 DATA_DIR=/data SEED_FILE=/app/data/seed/corpus.json WEB_DIR=/app/dist/web
+WORKDIR /app
+COPY --from=deps /app/node_modules ./node_modules
+COPY --from=build /app/dist ./dist
+COPY --from=build /app/data/seed/corpus.json ./data/seed/corpus.json
+COPY package.json ./
+RUN mkdir -p /data && chown node:node /data
+USER node
+VOLUME ["/data"]
 EXPOSE 80
-HEALTHCHECK --interval=30s --timeout=3s CMD wget -qO- http://127.0.0.1/ >/dev/null 2>&1 || exit 1
+HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
+  CMD wget -qO- "http://127.0.0.1:${PORT}/api/health" >/dev/null || exit 1
+CMD ["node", "dist/server/index.mjs"]

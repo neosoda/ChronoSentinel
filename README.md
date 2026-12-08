@@ -35,7 +35,7 @@ Premier voyage : **Saint-Barthélemy, vers 1350**, dans le vallon de Bellefontai
 | V4 | Évolution multi-époques et comparaisons enrichies |
 | V5 | Exploration 3D facultative, uniquement si faisable sans travail manuel disproportionné |
 
-V1 et V2 sont autonomes et constituent le premier produit complet. Aucune dépendance à Blender, Three.js ou à un service IA au runtime. React, TypeScript, Vite, MapLibre, données versionnées et Docker/Coolify forment la pile initiale proposée.
+V1 et V2 sont autonomes et constituent le premier produit complet. Aucune dépendance à Blender, Three.js ou à un service IA au runtime. Pile : React 19, TypeScript, Vite, MapLibre GL, Fastify (administration), Zod, données JSON/GeoJSON versionnées, Docker/Coolify.
 
 ## Rigueur historique
 
@@ -47,13 +47,39 @@ Distinguer **attesté**, **hypothèse plausible**, **inconnu**. Une image géné
 - [Parcours visiteur et conception UX](docs/EXPERIENCE_VISITEUR.md)
 - [Références visuelles approuvées et prototype](docs/design/README.md)
 - [Direction artistique](docs/DIRECTION_ARTISTIQUE.md) · [Bible de Saint-Barthélemy](docs/illustrations/BIBLE_SAINT_BARTHELEMY.md)
-- [Architecture](docs/ARCHITECTURE.md) · [Cartographie](docs/CARTOGRAPHIE.md)
+- [Architecture](docs/ARCHITECTURE.md) · [Modèle de données](docs/MODELE_DONNEES.md) · [Décisions techniques](docs/DECISIONS.md) · [Cartographie et catalogue des couches](docs/CARTOGRAPHIE.md)
+- [Administration](docs/ADMINISTRATION.md) · [Déploiement Docker/Coolify](docs/DEPLOIEMENT.md)
 - [Recherche ciblée : actes 1130/1156, Pestiférés, Noirval](docs/histoire/RECHERCHE_CIBLEE_2026-12-07.md) · [Première passe](docs/histoire/RECHERCHE_2026-12-07.md) · [Chronologie](docs/histoire/CHAMPIGNEULLES.md) · [Sources](docs/histoire/SOURCES.md)
 - [Saint-Barthélemy](docs/histoire/SAINT_BARTHELEMY.md) · [Actes médiévaux](docs/histoire/ACTES_MEDIEVAUX.md) · [Fourasse](docs/histoire/FOURASSE.md) · [Pestiférés](docs/histoire/PESTIFERES.md) · [Au Sarrazin](docs/histoire/AU_SARRAZIN.md) · [Noirval](docs/histoire/NOIRVAL_BONNEFONTAINE.md)
 - [Skill recherche historique](.agents/skills/recherche-historique/SKILL.md) · [Outils de recherche historique, IA et API](docs/histoire/OUTILS_RECHERCHE.md)
 - [Corpus initial et sources](resources/README.md) · [Illustrations](docs/illustrations/README.md)
 - [Roadmap](docs/ROADMAP.md) · [Recette](docs/RECETTE.md) · [Exploitation](docs/OPERATIONS.md)
 
-**État : préparation et recherche.** Le corpus comprend déjà des illustrations conceptuelles et une dalle LiDAR de la Fourasse importées dans Git ; leur vérification de droits et la validation historique restent à faire. Une première application (React/TypeScript/Vite, voir [docs/APPLICATION.md](docs/APPLICATION.md)) est développée sur la branche `feat/app-react-v1` : accueil, atlas cartographique, chronologie, fiches, visite illustrée de Saint-Barthélemy, comparateur documentaire, galerie, archives et recherche. Aucune visite validée scientifiquement ; le moteur cartographique MapLibre (branche dédiée) s'y intégrera via `src/features/map`. Site cible : https://chrono.techsentinel.fr (déploiement non vérifié).
+## Atlas historique interactif (V1)
+
+Une carte réellement interactive de toute la commune : limite officielle, fonds IGN actuels, cartes de Cassini et d'état-major, carte de 1950, photographies aériennes de 1950 à 2022, ombrage LiDAR HD, relief 3D, cadastre et lieux-dits, OpenHistoricalMap. Frise de 11 périodes (ou une année, ou une plage), fiches sourcées avec statut attesté / plausible / hypothétique / inconnu et précision de localisation, ancrage actuel (photos réelles datées, liens Géoportail, Remonter le temps, Street View), comparaison avant/après en rideau ou fondu, catalogue des cartes anciennes (`/cartes`) et administration privée (`/admin`).
+
+<p align="center"><img src="docs/captures/v1/desktop-02-fiche-fourasse.png" alt="Capture de l'atlas : fiche de l'enceinte de la Fourasse (mode hors ligne de l'environnement de test)" width="80%"></p>
+
+### Démarrer
+
+```bash
+npm ci
+npm run seed                # construit data/seed/corpus.json et le valide
+export ADMIN_PASSWORD_HASH="$(npm run -s hash-password -- 'une longue phrase de passe')"
+COOKIE_SECURE=false npm run dev    # client http://localhost:5173, API :8080
+```
+
+Production : `npm run build && npm start`, ou Docker (`docker compose up -d`). Voir [Déploiement](docs/DEPLOIEMENT.md) et [Administration](docs/ADMINISTRATION.md).
+
+### Vérifier
+
+`npm run typecheck && npm run lint && npm run validate:data && npm test && npm run build && npm run test:e2e` — résultats dans la [recette](docs/RECETTE.md).
+
+## Application muséale modulaire (`frontend/`)
+
+Une seconde application, statique et modulaire, vit dans [`frontend/`](frontend/) : accueil immersif, atlas avec frise, chronologie, fiches de lieux, visite illustrée de Saint-Barthélemy vers 1350, comparateur passé/présent documentaire, galerie, histoires, archives et recherche (voir [docs/APPLICATION.md](docs/APPLICATION.md)). Sa carte passe par une interface d'intégration unique (`frontend/src/features/map/MapViewport.tsx`) : le moteur MapLibre de l'application racine (`src/map/atlasMap.ts`, classe `AtlasMap`) peut s'y enregistrer via `frontend/src/features/map/engines/registry.ts` sans modifier les pages. L'image de production reste celle du Dockerfile racine ; une image statique alternative est fournie (`frontend/Dockerfile`).
+
+**État : socle cartographique V1 réalisé et testé localement** (31 tests unitaires et de sécurité, 17 tests Playwright desktop et mobile, image Docker). Aucun déploiement public : site cible https://chrono.techsentinel.fr, mise en ligne sur autorisation. Les illustrations IA restent des concepts « à vérifier », non publiés. Recherche historique ouverte (H 204, MNT Bellefontaine, Lepage, Geindre).
 
 <p align="center"><em>Explorez les lieux. Traversez les siècles.</em></p>

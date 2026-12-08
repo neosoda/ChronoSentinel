@@ -1,0 +1,428 @@
+{
+  "_comment": "Curation éditoriale initiale de l'atlas. Les sources R/S/A et les affirmations proviennent de docs/histoire/donnees et docs/histoire/SOURCES.md (importées par scripts/build-seed.ts). Les géométries sont résolues depuis data/geo (geometryRef). Aucun emplacement n'est créé ici sans objet géographique réel et cité.",
+  "periods": [
+    { "id": "prehistoire", "name": "Préhistoire", "start": -500000, "end": -2201, "order": 1, "description": "Du Paléolithique au Néolithique.", "convention": "Bornes de navigation ; la fin de la Préhistoire est fixée conventionnellement au début de l'âge du Bronze (vers 2200 av. J.-C.)." },
+    { "id": "protohistoire", "name": "Protohistoire", "start": -2200, "end": -53, "order": 2, "description": "Âges du Bronze et du Fer.", "convention": "Jusqu'à la conquête romaine (52 av. J.-C.)." },
+    { "id": "antiquite", "name": "Antiquité", "start": -52, "end": 475, "order": 3, "description": "Époque gallo-romaine.", "convention": "De la conquête à la fin de l'Empire d'Occident (476)." },
+    { "id": "haut-moyen-age", "name": "Haut Moyen Âge", "start": 476, "end": 986, "order": 4, "description": "Mérovingiens et Carolingiens.", "convention": "476–987." },
+    { "id": "moyen-age-central", "name": "Moyen Âge central", "start": 987, "end": 1249, "order": 5, "description": "Essor seigneurial et monastique.", "convention": "Bornes conventionnelles 987–1250." },
+    { "id": "bas-moyen-age", "name": "Bas Moyen Âge", "start": 1250, "end": 1479, "order": 6, "description": "Cadre de la restitution de Saint-Barthélemy vers 1350.", "convention": "Bornes conventionnelles 1250–1480." },
+    { "id": "renaissance", "name": "Renaissance", "start": 1480, "end": 1609, "order": 7, "description": "Duché de Lorraine à la Renaissance.", "convention": "Bornes conventionnelles 1480–1610." },
+    { "id": "epoque-moderne", "name": "Époque moderne", "start": 1610, "end": 1788, "order": 8, "description": "Guerres du XVIIe siècle, rattachement de la Lorraine à la France (1766).", "convention": "1610–1789." },
+    { "id": "xixe", "name": "XIXe siècle", "start": 1789, "end": 1899, "order": 9, "description": "Révolution, canal, chemin de fer, industrialisation.", "convention": "1789–1899." },
+    { "id": "xxe", "name": "XXe siècle", "start": 1900, "end": 1999, "order": 10, "description": "Guerres mondiales, habitat ouvrier, urbanisation.", "convention": "1900–1999." },
+    { "id": "contemporain", "name": "Époque contemporaine", "start": 2000, "end": 2026, "order": 11, "description": "Champigneulles aujourd'hui, point d'ancrage de chaque visite.", "convention": "XXIe siècle, jusqu'à l'année courante." }
+  ],
+  "extraSources": [
+    { "id": "src-ign-adminexpress", "title": "IGN, ADMIN EXPRESS COG, commune 54115 (WFS Géoplateforme)", "url": "https://geoservices.ign.fr/adminexpress", "kind": "base_de_donnees", "access": "Contour récupéré le 07/12/2026 via data.geopf.fr (740 sommets) et recoupé avec geo.api.gouv.fr.", "rights": "Licence Ouverte Etalab 2.0" },
+    { "id": "src-cadastre-lieux-dits", "title": "Cadastre Etalab, lieux-dits de Champigneulles (cadastre.data.gouv.fr)", "url": "https://cadastre.data.gouv.fr/datasets/cadastre-etalab", "kind": "base_de_donnees", "access": "44 lieux-dits récupérés le 07/12/2026 (mise à jour des objets : 26/03/2021).", "rights": "Licence Ouverte 2.0" },
+    { "id": "src-ign-bdtopo", "title": "IGN, BD TOPO V3 (zones d'habitation, lieux-dits non habités, détails orographiques)", "url": "https://geoservices.ign.fr/bdtopo", "kind": "base_de_donnees", "access": "Requêtes WFS data.geopf.fr du 07/12/2026.", "rights": "Licence Ouverte 2.0" },
+    { "id": "src-osm", "title": "OpenStreetMap, objets cités par identifiant (API 0.6)", "url": "https://www.openstreetmap.org/", "kind": "base_de_donnees", "access": "Géométries récupérées le 07/12/2026 ; données contributives, à recouper.", "rights": "ODbL 1.0, © contributeurs OpenStreetMap" },
+    { "id": "src-pop-coordonnees", "title": "POP, notice Mérimée PA00106007 : coordonnées publiées (champ COOR 6.16490 ; 48.72314)", "url": "https://pop.culture.gouv.fr/notice/merimee/PA00106007", "kind": "notice", "access": "Coordonnée lue dans les données de la notice le 07/12/2026 ; typologie de la coordonnée non précisée.", "rights": "Notice © Monuments historiques" },
+    { "id": "src-ign-geoplateforme", "title": "IGN Géoplateforme, service WMTS data.geopf.fr (GetCapabilities)", "url": "https://geoservices.ign.fr/services-geoplateforme-diffusion", "kind": "base_de_donnees", "access": "Capacités et tuiles testées sur Champigneulles le 07/12/2026 (voir docs/CARTOGRAPHIE.md).", "rights": "Données IGN en Licence Ouverte ; conditions propres à certaines couches partenaires (BnF, BRGM) à vérifier" },
+    { "id": "src-ohm", "title": "OpenHistoricalMap, données datées (tuiles vectorielles vtiles.openhistoricalmap.org)", "url": "https://www.openhistoricalmap.org/", "kind": "base_de_donnees", "access": "Couverture constatée le 07/12/2026 : canal de la Marne au Rhin (1849), lignes ferroviaires (1850–1852, 1873–1990, 1881–1990). Données contributives.", "rights": "CC0" },
+    { "id": "src-commons", "title": "Wikimedia Commons, catégorie Champigneulles et sous-catégories", "url": "https://commons.wikimedia.org/wiki/Category:Champigneulles", "kind": "base_de_donnees", "access": "Métadonnées (auteur, date, licence, GPS) lues via l'API le 07/12/2026.", "rights": "Licence propre à chaque fichier" },
+    { "id": "src-wikidata-gare", "title": "Wikidata Q2779510, gare de Champigneulles (date d'ouverture 1850, sans référence)", "url": "https://www.wikidata.org/wiki/Q2779510", "kind": "base_de_donnees", "access": "Lu le 07/12/2026 ; la date P1619 n'a pas de référence.", "rights": "CC0" },
+    { "id": "src-france-cadastre", "title": "France Cadastre, cadastre napoléonien de Champigneulles (7 feuilles : TA, A–F), d'après les Archives départementales 54", "url": "https://france-cadastre.fr/cadastre-ancien/54/champigneulles/", "kind": "site_web", "access": "Agrégateur tiers consulté le 07/12/2026 ; dates des feuilles non indiquées ; originaux à vérifier sur le site des AD54.", "rights": "Documents publics selon le site ; à vérifier" }
+  ],
+  "places": [
+    {
+      "id": "champigneulles", "status": "publie", "name": "Champigneulles", "category": "commune",
+      "altNames": [
+        { "name": "Campaniolas / Campaniolis", "date": "octobre 1130", "sourceIds": ["src-r01"] },
+        { "name": "Champegneulle", "date": "faux daté 1156, fabriqué en 1580", "sourceIds": ["src-r09"] }
+      ],
+      "summary": "Commune de Meurthe-et-Moselle (2 400 ha, 6 551 habitants en 2023), entre la forêt de Haye et la vallée de la Meurthe.",
+      "history": "La plus ancienne mention identifiée du nom figure dans un acte d'octobre 1130 (TELMA 118146), qui cite Saint-Epvre à Champigneulles. Une donation vers 940 attribuée au comte Albolfe n'est connue que par une copie tardive (tradition à vérifier). La « donation de 1156 » longtemps citée est un faux fabriqué en 1580 selon l'édition critique de Bautier : elle ne prouve ni l'événement ni la graphie.\n\nLe territoire communal porte des traces d'occupation bien plus anciennes : mobilier préhistorique et protohistorique aux Pestiférés, enceinte de la Fourasse, établissement gallo-romain Au Sarrazin, atelier sidérurgique médiéval de Noirval-Bonnefontaine. Aucune continuité de peuplement n'est démontrée.",
+      "dates": [{ "start": 1130, "end": 2026, "label": "Nom attesté depuis octobre 1130", "certainty": "atteste" }],
+      "periodIds": [], "certainty": "atteste",
+      "geometryRef": "commune",
+      "location": { "precision": "exacte", "certainty": "atteste", "method": "Limite administrative officielle IGN ADMIN EXPRESS COG (édition la plus récente au 07/12/2026).", "sourceIds": ["src-ign-adminexpress"] },
+      "present": { "description": "Commune de la Métropole du Grand Nancy voisine de Frouard, Pompey, Bouxières-aux-Dames, Malzéville, Maxéville, Laxou et Liverdun. Le territoire comprend une large part de la forêt de Haye à l'ouest et le bourg dans la vallée à l'est.", "landmarks": ["Hôtel de ville (Château de Haut)", "Église Saint-Epvre", "Brasserie de Champigneulles", "Vallon de Bellefontaine"], "observedAt": "2026-12-07", "sourceIds": ["src-ign-adminexpress", "src-ign-bdtopo"] },
+      "claimIds": ["claim-ch-01", "claim-ch-02", "claim-ch-03", "claim-ch-04", "claim-ch-05", "claim-ch-06", "claim-ch-07"],
+      "sourceIds": ["src-r01", "src-r09", "src-r13", "src-s01", "src-a02"],
+      "personIds": ["henri-de-lorraine", "albolfe", "francois-de-rosieres", "ferry-iv"],
+      "storyIds": ["recit-faux-1580"],
+      "relatedPlaceIds": ["centre-ancien", "saint-barthelemy", "fourasse", "pestiferes", "au-sarrazin", "noirval-bonnefontaine"],
+      "comparisons": [
+        { "id": "cmp-commune-cassini", "title": "La commune sur la carte de Cassini et aujourd'hui", "mode": "aligned", "before": { "layerId": "cassini-bnf", "label": "Carte de Cassini (XVIIIe s.)" }, "after": { "layerId": "ortho-ign", "label": "Photographie aérienne actuelle" }, "justification": "Deux couches géoréférencées par l'IGN, superposées dans le même système (Web Mercator).", "limits": "Le géoréférencement de Cassini est approximatif (écarts de plusieurs dizaines à centaines de mètres possibles) ; la carte n'est pas un plan parcellaire." }
+      ]
+    },
+    {
+      "id": "centre-ancien", "status": "publie", "name": "Centre ancien (Vieux Champigneulles)", "category": "quartier",
+      "altNames": [{ "name": "La Ville (lieu-dit cadastral)", "date": "cadastre actuel", "sourceIds": ["src-cadastre-lieux-dits"] }],
+      "summary": "Le quartier que la BD TOPO nomme « Vieux Champigneulles », autour de l'église Saint-Epvre et des châteaux de Haut et de Bas.",
+      "history": "Saint-Epvre de Champigneulles est mentionnée dès octobre 1130. L'ancienneté du noyau bâti actuel, son plan ancien et l'emplacement du sanctuaire de 1130 ne sont pas établis par le corpus : les plans anciens (cadastre napoléonien, archives) restent à exploiter. La carte d'état-major (1820–1866) et les photographies aériennes de 1950–1965 permettent déjà de suivre l'extension du bourg.",
+      "dates": [], "periodIds": [], "certainty": "inconnu",
+      "geometryRef": "vc:Vieux Champigneulles",
+      "location": { "precision": "zone", "certainty": "atteste", "method": "Emprise du quartier « Vieux Champigneulles » dans la BD TOPO (zone d'habitation). Délimitation contemporaine, pas un état historique.", "sourceIds": ["src-ign-bdtopo"] },
+      "present": { "description": "Cœur administratif et religieux actuel : hôtel de ville installé au Château de Haut, église Saint-Epvre, Château de Bas et son parc traversé par le ruisseau de Bellefontaine.", "landmarks": ["Église Saint-Epvre", "Château de Haut (mairie)", "Château de Bas et parc", "Monument aux morts"], "observedAt": "2026-12-07", "sourceIds": ["src-ign-bdtopo", "src-osm", "src-s03"] },
+      "sourceIds": ["src-r01", "src-ign-bdtopo", "src-cadastre-lieux-dits"], "claimIds": ["claim-ch-02"],
+      "mediaIds": ["photo-cpa-champigneulles-1904", "photo-cpa-rue-charlemagne"], "documentIds": ["doc-cadastre-napoleonien"],
+      "relatedPlaceIds": ["eglise-saint-epvre", "chateau-de-haut", "chateau-de-bas", "brasserie"],
+      "comparisons": [
+        { "id": "cmp-centre-1950", "title": "Le bourg vers 1950–1965 et aujourd'hui", "mode": "aligned", "before": { "layerId": "ortho-1950-1965", "label": "Photographies aériennes 1950–1965" }, "after": { "layerId": "ortho-ign", "label": "Photographie aérienne actuelle" }, "justification": "Orthophotographies IGN géoréférencées, même système de coordonnées.", "limits": "La date exacte de la mission couvrant Champigneulles est à relever sur Remonter le temps." },
+        { "id": "cmp-centre-etat-major", "title": "Le bourg sur la carte d'état-major", "mode": "aligned", "before": { "layerId": "etat-major-40", "label": "Carte d'état-major (1820–1866)" }, "after": { "layerId": "plan-ign", "label": "Plan IGN actuel" }, "justification": "Couches IGN géoréférencées.", "limits": "Feuille levée entre 1820 et 1866 : date précise de la minute à vérifier ; précision de quelques dizaines de mètres." }
+      ]
+    },
+    {
+      "id": "eglise-saint-epvre", "status": "publie", "name": "Église Saint-Epvre", "category": "patrimoine_religieux",
+      "altNames": [{ "name": "Saint-Epvre à Champigneulles", "date": "octobre 1130", "sourceIds": ["src-r01"] }],
+      "summary": "Église paroissiale actuelle. Un lieu de culte Saint-Epvre à Champigneulles est attesté dès octobre 1130.",
+      "history": "L'acte d'octobre 1130 (TELMA 118146, édition Calmet) confirme notamment Saint-Epvre à Champigneulles, avec dîmes et offrandes, et un service alterné entre le prêtre de Pixérécourt et celui de Bouxières. L'acte ne décrit pas l'édifice. La date de construction de l'église actuelle n'est pas documentée dans le corpus et la continuité de site avec le sanctuaire de 1130 n'est pas démontrée.",
+      "dates": [
+        { "start": 1130, "end": 1130, "label": "Octobre 1130 : Saint-Epvre mentionnée", "certainty": "atteste" },
+        { "start": null, "end": 2026, "label": "Édifice actuel : date de construction à documenter", "certainty": "inconnu" }
+      ],
+      "periodIds": [], "certainty": "atteste",
+      "geometryRef": "osm:osm-eglise-saint-epvre",
+      "location": { "precision": "batiment", "certainty": "hypothetique", "method": "Emprise du bâtiment actuel (OSM, d'après le cadastre). Le sanctuaire de 1130 pouvait se trouver ailleurs : continuité non démontrée.", "sourceIds": ["src-osm"] },
+      "present": { "description": "Église catholique au centre ancien, rue de l'Église.", "landmarks": ["Centre ancien", "Château de Haut (mairie) à proximité"], "observedAt": "2012-04-24 (photographie)", "sourceIds": ["src-osm", "src-commons", "src-s17"] },
+      "claimIds": ["claim-ch-02", "claim-ch-05"], "sourceIds": ["src-r01", "src-s17", "src-osm"],
+      "mediaIds": ["photo-eglise-2012"], "personIds": ["henri-de-lorraine"], "relatedPlaceIds": ["centre-ancien", "saint-barthelemy"]
+    },
+    {
+      "id": "saint-barthelemy", "status": "publie", "name": "Saint-Barthélemy, village disparu", "category": "village_disparu",
+      "altNames": [
+        { "name": "Église Saint-Barthélemy dans la forêt de Haye", "date": "octobre 1130", "sourceIds": ["src-r01"] },
+        { "name": "Vaulx de Saint-Bertremeu", "date": "1526 (B 7615, d'après Lepage)", "sourceIds": ["src-r03", "src-a04"] },
+        { "name": "Étang et ruisseau Saint-Bertheleme", "date": "1560 (B 7622, d'après Lepage)", "sourceIds": ["src-r03", "src-a04"] },
+        { "name": "Val Saint-Barthelemy", "date": "1590 (B 7646, d'après Lepage)", "sourceIds": ["src-r03", "src-a04"] },
+        { "name": "Saint-Bartholomey", "date": "1594 (B 7651, d'après Lepage)", "sourceIds": ["src-r03", "src-a04"] }
+      ],
+      "summary": "Hameau disparu du vallon de Bellefontaine, présenté par la mairie comme le berceau de Champigneulles. Son église est attestée en 1130 ; son emplacement exact et son plan restent inconnus.",
+      "history": "L'acte d'octobre 1130 mentionne une église Saint-Barthélemy dans la forêt de Haye, consacrée par Henri de Lorraine et exonérée de certaines charges. Il atteste le lieu de culte, pas un village structuré. Les formes « Vaulx de Saint-Bertremeu » (1526), « Étang et ruisseau Saint-Bertheleme » (1560), « Val Saint-Barthelemy » (1590) et « Saint-Bartholomey » (1594) sont relevées par Lepage (1862) d'après les comptes des archives de Lorraine ; les pièces originales restent à contrôler.\n\nSelon la mairie, le hameau disparaît au XVIIe siècle, en lien avec les guerres ; la chronologie exacte est ouverte. Un plan de 1741 (AD54, H 204) indiquerait les vestiges des fondations de la chapelle : il n'a pas encore été vu. Le nombre de maisons, la population, le tracé des chemins et la position des bâtiments sont inconnus. Vers 1350 n'est qu'un cadre de restitution.",
+      "dates": [
+        { "start": 1130, "end": 1130, "label": "Octobre 1130 : église attestée", "certainty": "atteste" },
+        { "start": 1250, "end": 1479, "label": "Vers 1350 : cadre de la restitution (village non décrit)", "certainty": "hypothetique" },
+        { "start": 1526, "end": 1594, "label": "1526–1594 : mentions du Val Saint-Barthélemy (Lepage, pièces à contrôler)", "certainty": "plausible" },
+        { "start": 1600, "end": 1699, "label": "XVIIe siècle : disparition selon la mairie", "certainty": "plausible" },
+        { "start": 1741, "end": 1741, "label": "1741 : plan des héritages signalant les fondations de la chapelle (H 204, non vu)", "certainty": "plausible" }
+      ],
+      "periodIds": [], "certainty": "atteste",
+      "geometryRef": "vallon",
+      "location": { "precision": "zone", "certainty": "plausible", "method": "Zone de travail : fond du vallon défini par le ruisseau de Bellefontaine (OSM) dans son tronçon forestier, tampon de 150 m, enveloppe convexe. La mairie situe l'ancien village dans le vallon de Bellefontaine ; aucune source ne fixe son emprise. Ce n'est pas l'emprise du village. La maison forestière n'est qu'un repère moderne.", "sourceIds": ["src-s01", "src-s02", "src-osm"] },
+      "present": { "description": "Le vallon est aujourd'hui un espace naturel départemental en forêt de Haye : prairies, ruisseau de Bellefontaine, étangs, maison forestière (construite en 1863 selon la presse locale), sentiers balisés. Le nom survit dans le ruisseau de Saint-Barthélemy, l'allée Saint-Barthélémy et le circuit du Val Saint-Barthélémy.", "landmarks": ["Maison forestière de Bellefontaine (repère moderne)", "Ruisseau de Bellefontaine", "Étang des Brasseries", "Circuit du Val Saint-Barthélémy"], "observedAt": "2026-12-07", "sourceIds": ["src-osm", "src-s02", "src-s09", "src-s24"] },
+      "claimIds": ["claim-sb-02", "claim-sb-04", "claim-sb-07", "claim-sb-08", "claim-sb-12"],
+      "sourceIds": ["src-r01", "src-r03", "src-a01", "src-a02", "src-a04", "src-s01", "src-s02", "src-s05"],
+      "documentIds": ["doc-h204", "doc-lepage-1879"],
+      "personIds": ["henri-de-lorraine"],
+      "storyIds": ["memoire-toponymique-saint-barthelemy"],
+      "reconstructionIds": ["rec-saint-barthelemy-1350"],
+      "mediaIds": ["ia-bellefontaine-1350", "photo-cpa-rue-bellefontaine"],
+      "relatedPlaceIds": ["vallon-de-bellefontaine", "noirval-bonnefontaine", "maison-forestiere", "ruisseau-saint-barthelemy", "circuit-val-saint-barthelemy", "eglise-saint-epvre"],
+      "comparisons": [
+        { "id": "cmp-sb-etat-major", "title": "Le vallon sur la carte d'état-major et aujourd'hui", "mode": "aligned", "before": { "layerId": "etat-major-40", "label": "Carte d'état-major (1820–1866)" }, "after": { "layerId": "ortho-ign", "label": "Photographie aérienne actuelle" }, "justification": "Deux couches géoréférencées par l'IGN.", "limits": "Ces cartes sont postérieures de cinq siècles à 1350 : elles montrent le vallon après la disparition du village, pas le hameau." },
+        { "id": "cmp-sb-lidar", "title": "Le relief du vallon (LiDAR HD) et la forêt actuelle", "mode": "aligned", "before": { "layerId": "lidar-hd-ombrage", "label": "Ombrage du MNT LiDAR HD (IGN)" }, "after": { "layerId": "ortho-ign", "label": "Photographie aérienne actuelle" }, "justification": "Le MNT LiDAR HD de l'IGN couvre le vallon via le service d'ombrage ; il diffère de la dalle locale du dépôt, qui ne couvre que la Fourasse.", "limits": "Le relief actuel ne date aucune forme ; aucune anomalie n'est interprétée ici." },
+        { "id": "cmp-sb-restitution", "title": "Restitution hypothétique vers 1350", "mode": "documentary", "before": { "mediaId": "ia-bellefontaine-1350", "label": "Illustration générée par IA, hypothétique" }, "after": { "layerId": "ortho-ign", "label": "Le vallon aujourd'hui" }, "justification": "Comparaison documentaire uniquement : la pose de l'illustration n'est pas appariée à un point de vue réel.", "limits": "Illustration conceptuelle en attente de revue humaine ; ni le plan ni l'emplacement du village ne sont connus." }
+      ]
+    },
+    {
+      "id": "vallon-de-bellefontaine", "status": "publie", "name": "Vallon de Bellefontaine", "category": "patrimoine_naturel",
+      "summary": "Vallon forestier parcouru par le ruisseau de Bellefontaine, secteur de l'ancien village de Saint-Barthélemy selon la mairie.",
+      "history": "Le plan de gestion du site signale des étangs dont trois aménagés au XVIe siècle ; affirmer cinq étangs en 1350 n'est pas démontré. Un étang à truites est cité en 1626 par Lepage (pièce à contrôler). Le paysage hydraulique médiéval reste inconnu.",
+      "dates": [{ "start": 2000, "end": 2026, "label": "Espace naturel actuel", "certainty": "atteste" }],
+      "periodIds": [], "certainty": "atteste",
+      "geometryRef": "osm:osm-ruisseau-bellefontaine",
+      "location": { "precision": "exacte", "certainty": "atteste", "method": "Tracé actuel du ruisseau de Bellefontaine (OSM), y compris ses passages busés en ville.", "sourceIds": ["src-osm"] },
+      "present": { "description": "Site départemental en forêt de Haye : arboretum-pisciculture, maison forestière, étangs, sentiers. Le ruisseau traverse ensuite la ville et le parc du Château de Bas.", "landmarks": ["Maison forestière", "Étang des Brasseries", "Espace paysager de Bellefontaine", "Parc du Château de Bas"], "observedAt": "2026-12-07", "sourceIds": ["src-osm", "src-s02", "src-s20"] },
+      "claimIds": ["claim-sb-08"], "sourceIds": ["src-s02", "src-s05", "src-s09", "src-s20", "src-osm"],
+      "mediaIds": ["photo-parc-bellefontaine-2014", "photo-boite-livres-bellefontaine"],
+      "relatedPlaceIds": ["saint-barthelemy", "maison-forestiere", "etang-des-brasseries", "chateau-de-bas", "noirval-bonnefontaine"]
+    },
+    {
+      "id": "maison-forestiere", "status": "publie", "name": "Maison forestière de Bellefontaine", "category": "repere_contemporain",
+      "summary": "Repère moderne du vallon. Ce n'est pas l'emplacement de la chapelle ni du village de Saint-Barthélemy.",
+      "history": "Sa construction en 1863 est rapportée par la presse locale (Est Républicain, 2023), source secondaire ; la source primaire reste à obtenir. La description OpenStreetMap évoque le siège de la première école forestière, une pisciculture et une pépinière : information à vérifier.",
+      "dates": [{ "start": 1863, "end": 2026, "label": "Construite en 1863 selon la presse locale (à confirmer)", "certainty": "plausible" }],
+      "periodIds": [], "certainty": "plausible",
+      "geometryRef": "osm:osm-maison-forestiere",
+      "location": { "precision": "batiment", "certainty": "atteste", "method": "Emprise du bâtiment (OSM way 116579139, d'après le cadastre).", "sourceIds": ["src-osm", "src-s08"] },
+      "present": { "description": "Bâtiment forestier au cœur du vallon, point de départ des sentiers.", "landmarks": ["Arrêt « Bellefontaine »", "Étangs"], "observedAt": "2026-12-07", "sourceIds": ["src-osm"] },
+      "sourceIds": ["src-s24", "src-s08", "src-osm"], "relatedPlaceIds": ["vallon-de-bellefontaine", "saint-barthelemy"]
+    },
+    {
+      "id": "fourasse", "status": "publie", "name": "Enceinte de la Fourasse", "category": "site_archeologique",
+      "altNames": [{ "name": "Éperon barré de la Fourasse", "date": "usage actuel", "sourceIds": ["src-osm"] }],
+      "summary": "Éperon barré classé monument historique le 16 septembre 1923. Occupation probable au premier âge du Fer ; le rempart n'est pas daté avec certitude.",
+      "history": "Le promontoire d'environ 6 ha, vers 310 m d'altitude, est barré par un rempart à noyau de chaux observé par Bleicher (1883) puis Louis (1967). Le mobilier des fouilles anciennes est difficile à dater ; une fibule à timbale, signalée mais non publiée, constitue l'indice principal d'une occupation à la fin du Hallstatt. Un prolongement à La Tène ancienne est possible. La datation du rempart actuel reste ouverte, comme ses portes, fossés, la fonction du site et son occupation permanente.\n\nLa dalle LiDAR du dépôt couvre ce secteur ; les points et la ligne de rempart qui en ont été tirés sont des hypothèses non expertisées et ne sont pas publiés.",
+      "dates": [
+        { "start": -620, "end": -450, "label": "Hallstatt final probable (bornes conventionnelles)", "certainty": "plausible" },
+        { "start": -450, "end": -250, "label": "La Tène ancienne possible (bornes conventionnelles)", "certainty": "hypothetique" },
+        { "start": 1883, "end": 1883, "label": "1883 : observations de Bleicher", "certainty": "atteste" },
+        { "start": 1923, "end": 1923, "label": "16 septembre 1923 : classement MH", "certainty": "atteste" }
+      ],
+      "periodIds": [], "certainty": "plausible",
+      "geometryRef": "point:6.1649,48.72314",
+      "location": { "precision": "approximative", "certainty": "atteste", "method": "Point publié par la notice Mérimée PA00106007 (POP). Le nœud OpenStreetMap du site est à environ 190 m (6.16379 ; 48.72474). L'emprise de l'enceinte n'est pas représentée : le cercle indique une zone, pas un tracé.", "sourceIds": ["src-pop-coordonnees", "src-s11", "src-osm"] },
+      "present": { "description": "Bois communal sur le rebord du plateau, au-dessus du quartier des Fourasses. Un sentier balisé, le circuit du Vallum de la Fourasse (Club Alpin Français de Nancy), permet de parcourir le secteur. Le site est protégé : aucune prospection ni fouille sans autorisation.", "landmarks": ["Bois communal de la Fourasse", "Quartier des Fourasses", "Circuit du Vallum de la Fourasse"], "observedAt": "2012-10-13 (photographie)", "sourceIds": ["src-osm", "src-ign-bdtopo", "src-commons"] },
+      "claimIds": ["claim-f-01", "claim-f-02", "claim-f-03", "claim-f-04"],
+      "sourceIds": ["src-s11", "src-r05", "src-s12", "src-s22"],
+      "mediaIds": ["photo-fourasse-2012", "ia-fourasse"],
+      "reconstructionIds": ["rec-fourasse-age-du-fer"],
+      "relatedPlaceIds": ["circuit-fourasse", "pestiferes"],
+      "comparisons": [
+        { "id": "cmp-fourasse-lidar", "title": "Le relief de l'éperon (LiDAR HD) sous la forêt", "mode": "aligned", "before": { "layerId": "lidar-hd-ombrage", "label": "Ombrage du MNT LiDAR HD" }, "after": { "layerId": "ortho-ign", "label": "Photographie aérienne actuelle" }, "justification": "Deux couches IGN géoréférencées ; le LiDAR révèle le relief sous le couvert forestier.", "limits": "Le relief ne date pas l'ouvrage ; aucune forme n'est interprétée comme rempart sans expertise." }
+      ]
+    },
+    {
+      "id": "fourasse-rempart-hypothese", "status": "a_verifier", "name": "Fourasse : ligne de rempart présumée (hypothèse LiDAR)", "category": "site_archeologique",
+      "summary": "Trois points et une ligne tirés d'une lecture non expertisée de la dalle LiDAR. Non publiable en l'état.",
+      "history": "Hypothèse issue d'une conversation de travail (docs/cartographie/reperes.geojson). À soumettre à un archéologue et à comparer aux plans publiés avant toute diffusion.",
+      "dates": [], "certainty": "hypothetique",
+      "geometryRef": "legacy:ligne-presumee",
+      "location": { "precision": "approximative", "certainty": "hypothetique", "method": "Lecture visuelle du MNT, non validée.", "sourceIds": ["src-s22"] },
+      "sensitivity": "masque",
+      "sourceIds": ["src-s22"], "relatedPlaceIds": ["fourasse"],
+      "privateNotes": "Ne pas publier : localisation archéologique fine non validée (AGENTS.md)."
+    },
+    {
+      "id": "pestiferes", "status": "publie", "name": "Les Pestiférés (lotissement de la Talinthe)", "category": "site_archeologique",
+      "summary": "Fouille de sauvetage de 1986 : mobilier du Paléolithique supérieur, du Néolithique moyen, du Bronze moyen et du Bronze final I, puis gallo-romain et moderne.",
+      "history": "Reconnu en 1985, le site a été décapé sur environ 1 500 m² et fouillé en 1986 sous la direction de F. Boura (1 200 m²), avec une zone de rejets du Bronze d'environ 250 m². L'ensemble E1 réunit les couches 2 et 3 ; 480 individus céramiques (320 fins, 160 grossiers) relèvent de la phase 2 du Bronze final lorrain. Les vases décorés sont 214 selon le texte et 217 selon le tableau : divergence conservée.\n\nCes attestations ne prouvent pas une occupation continue ; le Mésolithique n'est pas documenté et le plan d'un village du Bronze final n'est pas établi. Le rapport original (Boura et al., 1986, 21 p.) reste à obtenir.",
+      "dates": [
+        { "start": -45000, "end": -12000, "label": "Paléolithique supérieur (mobilier ; bornes conventionnelles)", "certainty": "atteste" },
+        { "start": -4700, "end": -4000, "label": "Néolithique moyen (mobilier ; bornes conventionnelles)", "certainty": "atteste" },
+        { "start": -1600, "end": -1350, "label": "Bronze moyen (mobilier)", "certainty": "atteste" },
+        { "start": -1350, "end": -1150, "label": "Bronze final I, phase 2 lorraine (480 individus céramiques)", "certainty": "atteste" },
+        { "start": 1985, "end": 1986, "label": "Reconnaissance 1985, fouille de sauvetage 1986", "certainty": "atteste" }
+      ],
+      "periodIds": [], "certainty": "atteste",
+      "geometryRef": "multi:ld:LES TALINTES|vc:les Talintes",
+      "location": { "precision": "zone", "certainty": "hypothetique", "method": "Rapprochement par le nom : le lieu-dit cadastral « Les Talintes » et le quartier BD TOPO « les Talintes » ne coïncident pas (environ 500 m d'écart). Les deux zones sont affichées. L'emprise de la fouille n'est pas diffusée.", "sourceIds": ["src-cadastre-lieux-dits", "src-ign-bdtopo", "src-r06"] },
+      "sensitivity": "generalise",
+      "publicGeometryRef": "multi:ld:LES TALINTES|vc:les Talintes",
+      "present": { "description": "Secteur aujourd'hui loti (lotissement de la Talinthe), à l'ouest du bourg, au pied de la forêt.", "landmarks": ["Quartier des Talintes", "Rue de Bellefontaine"], "observedAt": "2026-12-07", "sourceIds": ["src-ign-bdtopo", "src-cadastre-lieux-dits"] },
+      "claimIds": ["claim-p-01", "claim-p-02", "claim-p-03", "claim-p-04", "claim-p-05", "claim-p-06", "claim-p-07"],
+      "sourceIds": ["src-r06", "src-r10", "src-r16"], "documentIds": ["doc-boura-1986"],
+      "relatedPlaceIds": ["fourasse", "au-sarrazin"]
+    },
+    {
+      "id": "au-sarrazin", "status": "publie", "name": "Établissement gallo-romain « Au Sarrazin »", "category": "site_archeologique",
+      "summary": "Établissement rural gallo-romain fouillé en sauvetage vers 1969–1972 : espaces résidentiels, bains, dépôt de bronzes dont une statuette dite de Dionysos.",
+      "history": "Les notices de Gallia (1970, 1972) décrivent un premier ensemble avec dépendances agricoles ou artisanales et espaces résidentiels (hypocauste, piscine, cave avec un dépôt de bronzes probablement destinés à la refonte, dont un Dionysos adolescent lampadophore d'environ 60 cm conservé au Musée lorrain), et un second bâtiment plus petit avec bains, pièce souterraine, statue de déesse-mère et monnaies de Gallien à Magnence. Ces monnaies attestent du mobilier jusqu'au IVe siècle, pas une occupation continue. Plans, phases et dimensions restent à reprendre des rapports.",
+      "dates": [
+        { "start": -52, "end": 475, "label": "Époque gallo-romaine", "certainty": "atteste" },
+        { "start": 253, "end": 353, "label": "Monnaies de Gallien à Magnence (IIIe–IVe s.)", "certainty": "atteste" },
+        { "start": 1969, "end": 1972, "label": "Fouilles de sauvetage (Geindre, Schneider)", "certainty": "atteste" }
+      ],
+      "periodIds": [], "certainty": "atteste",
+      "geometryRef": "ld:SARRAZIN",
+      "location": { "precision": "zone", "certainty": "plausible", "method": "Lieu-dit cadastral « Sarrazin » (17 ha), homonyme du site. L'emprise fouillée n'est pas diffusée.", "sourceIds": ["src-cadastre-lieux-dits"] },
+      "sensitivity": "generalise",
+      "publicGeometryRef": "ld:SARRAZIN",
+      "present": { "description": "Secteur urbanisé entre le bourg ancien et les Fourasses ; une allée porte le nom du Sarrazin.", "landmarks": ["Allée le Sarrazin", "Quartier des Fourasses"], "observedAt": "2026-12-07", "sourceIds": ["src-osm", "src-cadastre-lieux-dits"] },
+      "claimIds": ["claim-ar-01", "claim-ar-02"], "sourceIds": ["src-r07", "src-s15", "src-s16"],
+      "relatedPlaceIds": ["pestiferes", "centre-ancien"]
+    },
+    {
+      "id": "noirval-bonnefontaine", "status": "publie", "name": "Atelier sidérurgique de Noirval-Bonnefontaine", "category": "patrimoine_industriel",
+      "altNames": [{ "name": "Champigneulles Bonnefontaine (rapport Inrap 2015)", "date": "2015", "sourceIds": ["src-r11"] }],
+      "summary": "Atelier de réduction du minerai de fer des XIIIe–XIVe siècles, fouillé en 2013. Son lien avec Saint-Barthélemy et l'abbaye Saint-Arnould reste hypothétique.",
+      "history": "La fouille de 2013 (rapport Dohr, Leroy et al., Inrap, 2015, 353 p.) a mis au jour un établissement de réduction du fer utilisé en plusieurs phases. L'étude dendro-anthracologique de 2025 porte sur près de mille charbons de plus de vingt contextes, presque exclusivement du hêtre : cela ne signifie pas une forêt exclusivement de hêtres. L'activité précisément vers 1350 n'est pas vérifiée et l'appartenance à Saint-Arnould de Metz reste une hypothèse (le titre du rapport porte un point d'interrogation). L'acte de 1320 sur le bois mort ne prouve pas l'approvisionnement de l'atelier.",
+      "dates": [
+        { "start": 1200, "end": 1399, "label": "XIIIe–XIVe siècles : réduction du fer", "certainty": "atteste" },
+        { "start": 2013, "end": 2013, "label": "Fouille archéologique", "certainty": "atteste" }
+      ],
+      "periodIds": [], "certainty": "atteste",
+      "geometryRef": "ld:FOND DU NOIR VAL",
+      "location": { "precision": "zone", "certainty": "hypothetique", "method": "Rapprochement toponymique avec le lieu-dit cadastral « Fond du Noir Val » ; le lieu-dit habité « Bonnefontaine » (BD TOPO) le borde. L'emplacement fin de l'atelier n'est pas diffusé.", "sourceIds": ["src-cadastre-lieux-dits", "src-ign-bdtopo"] },
+      "sensitivity": "generalise",
+      "publicGeometryRef": "ld:FOND DU NOIR VAL",
+      "present": { "description": "Fond de vallon forestier à l'ouest de l'Étang des Brasseries, en forêt de Haye.", "landmarks": ["Étang des Brasseries", "Bonnefontaine", "Bois du Noirval"], "observedAt": "2026-12-07", "sourceIds": ["src-ign-bdtopo", "src-osm"] },
+      "claimIds": ["claim-sb-03", "claim-sb-09", "claim-sb-10", "claim-sb-11", "claim-ch-06"],
+      "sourceIds": ["src-s07", "src-r04", "src-r11", "src-r12", "src-r13"], "documentIds": ["doc-dohr-leroy-2015"],
+      "personIds": ["ferry-iv"], "relatedPlaceIds": ["saint-barthelemy", "vallon-de-bellefontaine", "etang-des-brasseries"]
+    },
+    {
+      "id": "chateau-de-bas", "status": "publie", "name": "Château de Bas", "category": "batiment_ancien",
+      "altNames": [{ "name": "École du Château", "date": "usage actuel", "sourceIds": ["src-osm"] }],
+      "summary": "Château du XVIIIe siècle selon la mairie, aujourd'hui école, dans un parc traversé par le ruisseau de Bellefontaine.",
+      "history": "La mairie rattache le Château de Bas au XVIIIe siècle et rapporte que Voltaire envisagea un achat en 1758 ; les plans et actes restent à obtenir. Le parc conserve un étang de retenue sur le ruisseau de Bellefontaine et les restes d'un moulin (photographie de 2014).",
+      "dates": [{ "start": 1700, "end": 1799, "label": "XVIIIe siècle selon la mairie", "certainty": "plausible" }],
+      "periodIds": [], "certainty": "plausible",
+      "geometryRef": "osm:osm-chateau-de-bas",
+      "location": { "precision": "batiment", "certainty": "atteste", "method": "Emprise actuelle (OSM, d'après le cadastre) ; lieu-dit cadastral « Château de Bas ».", "sourceIds": ["src-osm", "src-cadastre-lieux-dits"] },
+      "present": { "description": "École et parc public (parc du Château).", "landmarks": ["Parc du Château", "Ruisseau de Bellefontaine", "Étang du parc"], "observedAt": "2014-01-03 (photographies)", "sourceIds": ["src-osm", "src-commons", "src-s10"] },
+      "sourceIds": ["src-s01", "src-s10", "src-s18"], "storyIds": ["anecdote-voltaire-1758"], "personIds": ["voltaire"],
+      "mediaIds": ["photo-chateau-bas-2014", "photo-moulin-parc-2014"],
+      "relatedPlaceIds": ["centre-ancien", "chateau-de-haut", "vallon-de-bellefontaine"],
+      "comparisons": [
+        { "id": "cmp-chateau-bas-1950", "title": "Le château et son parc vers 1950–1965", "mode": "aligned", "before": { "layerId": "ortho-1950-1965", "label": "Photographies aériennes 1950–1965" }, "after": { "layerId": "ortho-ign", "label": "Photographie aérienne actuelle" }, "justification": "Orthophotographies IGN géoréférencées.", "limits": "Date exacte de la mission à relever." }
+      ]
+    },
+    {
+      "id": "chateau-de-haut", "status": "publie", "name": "Château de Haut (hôtel de ville)", "category": "batiment_ancien",
+      "summary": "Château abritant aujourd'hui l'hôtel de ville.",
+      "history": "La mairie indique que l'hôtel de ville est installé au Château de Haut. La date de construction et l'histoire du bâtiment ne sont pas encore documentées dans le corpus.",
+      "dates": [{ "start": null, "end": 2026, "label": "Date de construction à documenter", "certainty": "inconnu" }],
+      "periodIds": [], "certainty": "atteste",
+      "geometryRef": "osm:osm-chateau-de-haut",
+      "location": { "precision": "batiment", "certainty": "atteste", "method": "Emprise actuelle (OSM, d'après le cadastre).", "sourceIds": ["src-osm"] },
+      "present": { "description": "Hôtel de ville de Champigneulles.", "landmarks": ["Église Saint-Epvre", "Monument aux résistants"], "observedAt": "2012-06 (photographie)", "sourceIds": ["src-osm", "src-s03", "src-commons"] },
+      "sourceIds": ["src-s03", "src-s01"], "mediaIds": ["photo-mairie-2012"], "relatedPlaceIds": ["centre-ancien", "chateau-de-bas", "eglise-saint-epvre"]
+    },
+    {
+      "id": "brasserie", "status": "publie", "name": "Brasserie de Champigneulles", "category": "patrimoine_industriel",
+      "summary": "Grande brasserie fondée en 1897 selon les sources locales, toujours en activité.",
+      "history": "La fondation de la brasserie en 1897 est rapportée par la mairie et l'office de tourisme. Les « Grands Bureaux », ornés d'une tête de Gambrinus sculptée par Alfred Finot, ont été détruits en 2009 selon la légende d'une photographie de 2007. Les cartes postales anciennes de « Grandes Brasseries de Champigneulles » montrent un entrepôt situé à Épinal, pas l'usine.",
+      "dates": [{ "start": 1897, "end": 2026, "label": "Fondée en 1897 selon la mairie", "certainty": "plausible" }],
+      "periodIds": [], "certainty": "plausible",
+      "geometryRef": "osm:osm-brasserie",
+      "location": { "precision": "batiment", "certainty": "atteste", "method": "Emprise actuelle du bâtiment principal (OSM) ; lieu-dit cadastral « Les Brasseries ».", "sourceIds": ["src-osm", "src-cadastre-lieux-dits"] },
+      "present": { "description": "Site industriel en activité près de la gare et du canal.", "landmarks": ["Gare de Champigneulles", "Lieu-dit Les Brasseries"], "observedAt": "2026-12-07", "sourceIds": ["src-osm"] },
+      "sourceIds": ["src-s01", "src-s08b"], "mediaIds": ["photo-gambrinus-2007", "photo-cpa-entrepot-brasseries"],
+      "relatedPlaceIds": ["gare", "centre-ancien", "etang-des-brasseries"],
+      "comparisons": [
+        { "id": "cmp-brasserie-1950", "title": "La brasserie vers 1950–1965", "mode": "aligned", "before": { "layerId": "ortho-1950-1965", "label": "Photographies aériennes 1950–1965" }, "after": { "layerId": "ortho-ign", "label": "Photographie aérienne actuelle" }, "justification": "Orthophotographies IGN géoréférencées.", "limits": "Date exacte de la mission à relever." }
+      ]
+    },
+    {
+      "id": "gare", "status": "publie", "name": "Gare de Champigneulles", "category": "patrimoine_industriel",
+      "summary": "Gare de la ligne de Paris à Strasbourg, ouverte vers 1850 selon des sources secondaires à vérifier.",
+      "history": "Wikidata donne une ouverture en 1850 sans référence ; OpenHistoricalMap date les sections voisines de la ligne Paris-Est–Strasbourg de juillet 1850 et juin 1852. OpenHistoricalMap signale aussi la ligne de Champigneulles à Sarralbe (1881–1990) et un raccordement (1873–1990). Données contributives : à confirmer par une source primaire.",
+      "dates": [{ "start": 1850, "end": 2026, "label": "Ouverture vers 1850 (à confirmer)", "certainty": "plausible" }],
+      "periodIds": [], "certainty": "plausible",
+      "geometryRef": "point:6.169036,48.735257",
+      "location": { "precision": "batiment", "certainty": "atteste", "method": "Coordonnée Wikidata (référencée), cohérente avec le nœud OSM de la gare.", "sourceIds": ["src-wikidata-gare", "src-osm"] },
+      "present": { "description": "Gare TER desservie par la ligne Nancy–Neufchâteau notamment.", "landmarks": ["Brasserie", "Port fluvial"], "observedAt": "2022-02-24 (photographie)", "sourceIds": ["src-osm", "src-commons"] },
+      "sourceIds": ["src-wikidata-gare", "src-ohm"], "mediaIds": ["photo-gare-2022", "photo-gare-2009", "photo-dorf-champigneulle-1914"],
+      "relatedPlaceIds": ["brasserie"],
+      "comparisons": [
+        { "id": "cmp-gare-etat-major", "title": "Le secteur de la gare sur la carte d'état-major", "mode": "aligned", "before": { "layerId": "etat-major-40", "label": "Carte d'état-major (1820–1866)" }, "after": { "layerId": "plan-ign", "label": "Plan IGN actuel" }, "justification": "Couches IGN géoréférencées.", "limits": "La feuille peut être antérieure à la construction de la voie ; date précise à vérifier." }
+      ]
+    },
+    {
+      "id": "fort-de-frouard", "status": "publie", "name": "Fort de Frouard", "category": "monument",
+      "summary": "Ouvrage fortifié situé sur le territoire communal, en forêt de Haye. Accès réglementé.",
+      "history": "Histoire à documenter : aucune source du corpus ne date encore l'ouvrage. Ne pas confondre avec la Fourasse.",
+      "dates": [], "periodIds": [], "certainty": "atteste",
+      "geometryRef": "osm:osm-fort-de-frouard",
+      "location": { "precision": "batiment", "certainty": "atteste", "method": "Emprise OSM (multipolygone).", "sourceIds": ["src-osm"] },
+      "present": { "description": "Fort en forêt, accès sur autorisation selon OSM.", "landmarks": [], "observedAt": "2026-12-07", "sourceIds": ["src-osm"] },
+      "sourceIds": ["src-osm"]
+    },
+    {
+      "id": "anciens-moulins", "status": "a_verifier", "name": "Ruines du moulin du Bel'Étang", "category": "patrimoine_industriel",
+      "summary": "Ruines de moulin signalées dans OpenStreetMap, dans le vallon.",
+      "history": "Seule source : la contribution OSM « Les anciens moulins de Champigneulles », décrite comme « ruines du moulin du Bel'Étang ». Lepage (1879) traite des « usines » du Val Saint-Barthélemy : à consulter avant publication.",
+      "dates": [], "certainty": "inconnu",
+      "geometryRef": "osm:osm-moulins",
+      "location": { "precision": "batiment", "certainty": "plausible", "method": "Polygone OSM non vérifié sur le terrain.", "sourceIds": ["src-osm"] },
+      "sourceIds": ["src-osm", "src-a01"], "relatedPlaceIds": ["vallon-de-bellefontaine"],
+      "privateNotes": "Vérifier sur place et dans Lepage 1879 avant de publier."
+    },
+    {
+      "id": "etang-des-brasseries", "status": "publie", "name": "Étang des Brasseries", "category": "patrimoine_naturel",
+      "summary": "Étang du vallon, en amont de la maison forestière.",
+      "history": "Le nom suggère un lien avec les brasseries, non documenté ici. Plusieurs étangs du vallon sont postérieurs au Moyen Âge selon le plan de gestion (S05).",
+      "dates": [], "certainty": "atteste",
+      "geometryRef": "osm:osm-etang-des-brasseries",
+      "location": { "precision": "exacte", "certainty": "atteste", "method": "Plan d'eau OSM.", "sourceIds": ["src-osm"] },
+      "present": { "description": "Retenue d'eau en forêt.", "landmarks": ["Bonnefontaine", "Maison forestière"], "observedAt": "2026-12-07", "sourceIds": ["src-osm"] },
+      "sourceIds": ["src-osm", "src-s05"], "relatedPlaceIds": ["vallon-de-bellefontaine", "noirval-bonnefontaine"]
+    },
+    {
+      "id": "ruisseau-saint-barthelemy", "status": "publie", "name": "Ruisseau de Saint-Barthélemy", "category": "patrimoine_naturel",
+      "summary": "Petit cours d'eau du bourg dont le nom conserve la mémoire du hameau disparu.",
+      "history": "Lepage relève dès 1560 un « étang et ruisseau Saint-Bertheleme » (pièce à contrôler). Le ruisseau actuel ainsi nommé dans OSM coule dans le bas du bourg ; son identité avec le cours d'eau de 1560 n'est pas démontrée.",
+      "dates": [{ "start": 1560, "end": 2026, "label": "Hydronyme relevé en 1560 (Lepage), actuel", "certainty": "plausible" }],
+      "certainty": "plausible",
+      "geometryRef": "osm:osm-ruisseau-saint-barthelemy",
+      "location": { "precision": "exacte", "certainty": "atteste", "method": "Tracé actuel OSM, partiellement busé.", "sourceIds": ["src-osm"] },
+      "sourceIds": ["src-osm", "src-r03"], "storyIds": ["memoire-toponymique-saint-barthelemy"], "relatedPlaceIds": ["saint-barthelemy"]
+    },
+    {
+      "id": "circuit-val-saint-barthelemy", "status": "publie", "name": "Circuit du Val Saint-Barthélémy", "category": "itineraire",
+      "summary": "Boucle de randonnée balisée (7 km) parcourant le vallon : un itinéraire actuel pour découvrir le secteur du village disparu.",
+      "history": "Itinéraire contemporain ; il ne suit pas un chemin médiéval documenté.",
+      "dates": [{ "start": 2000, "end": 2026, "label": "Itinéraire actuel", "certainty": "atteste" }],
+      "certainty": "atteste",
+      "geometryRef": "osm:osm-circuit-val-saint-barthelemy",
+      "location": { "precision": "exacte", "certainty": "atteste", "method": "Relation OSM 11173944.", "sourceIds": ["src-osm"] },
+      "sourceIds": ["src-osm"], "relatedPlaceIds": ["saint-barthelemy", "vallon-de-bellefontaine"]
+    },
+    {
+      "id": "circuit-fourasse", "status": "publie", "name": "Circuit du Vallum de la Fourasse", "category": "itineraire",
+      "summary": "Sentier balisé (3,5 km) du Club Alpin Français de Nancy autour de l'éperon de la Fourasse.",
+      "history": "Itinéraire contemporain. Rester sur les sentiers : le site est classé monument historique.",
+      "dates": [{ "start": 2000, "end": 2026, "label": "Itinéraire actuel", "certainty": "atteste" }],
+      "certainty": "atteste",
+      "geometryRef": "osm:osm-circuit-fourasse",
+      "location": { "precision": "exacte", "certainty": "atteste", "method": "Relation OSM 10629872.", "sourceIds": ["src-osm"] },
+      "sourceIds": ["src-osm"], "relatedPlaceIds": ["fourasse"]
+    },
+    {
+      "id": "monument-malepierre", "status": "publie", "name": "Monument des Fusillés de la Malepierre", "category": "monument",
+      "summary": "Monument commémoratif en forêt, au sud-ouest de la commune.",
+      "history": "Histoire à documenter à partir de sources primaires : le corpus ne contient pas encore les dates ni les noms des victimes.",
+      "dates": [], "certainty": "atteste",
+      "geometryRef": "point:6.10499,48.69859",
+      "location": { "precision": "approximative", "certainty": "atteste", "method": "Centre de l'objet OSM way/770059623, cohérent avec la position GPS de la photographie Commons de 2023.", "sourceIds": ["src-osm", "src-commons"] },
+      "present": { "description": "Monument en forêt de Haye.", "landmarks": ["La Grande Malpierre (bois)"], "observedAt": "2023-06-11 (photographie)", "sourceIds": ["src-commons"] },
+      "sourceIds": ["src-osm", "src-commons"], "mediaIds": ["photo-malepierre-2023"]
+    }
+  ],
+  "events": [
+    { "id": "evt-liberation-1944", "status": "publie", "title": "Libération de Champigneulles", "date": { "start": 1944, "end": 1944, "label": "15 septembre 1944 selon la mairie", "certainty": "plausible" }, "summary": "Date donnée par la mairie ; à recouper avec des archives.", "kind": "evenement", "certainty": "plausible", "placeIds": ["champigneulles"], "sourceIds": ["src-s01"] },
+    { "id": "evt-rattachement-1766", "status": "publie", "title": "Rattachement de la Lorraine à la France", "date": { "start": 1766, "end": 1766, "label": "1766", "certainty": "atteste" }, "summary": "Contexte régional cité par la mairie.", "kind": "jalon", "certainty": "atteste", "placeIds": ["champigneulles"], "sourceIds": ["src-s01"] },
+    { "id": "evt-voltaire-1758", "status": "publie", "title": "Voltaire envisage d'acheter le Château de Bas", "date": { "start": 1758, "end": 1758, "label": "1758 selon la mairie", "certainty": "plausible" }, "summary": "Anecdote rapportée par la mairie ; source primaire à obtenir.", "kind": "evenement", "certainty": "plausible", "placeIds": ["chateau-de-bas"], "personIds": ["voltaire"], "sourceIds": ["src-s01"] },
+    { "id": "evt-plan-h204-1741", "status": "publie", "title": "Plan topographique des héritages du Val Saint-Barthélemy", "date": { "start": 1741, "end": 1741, "label": "1741 (inventaire AD54, H 204)", "certainty": "atteste" }, "summary": "L'inventaire décrit un plan indiquant les vestiges des fondations de la chapelle ; le plan n'a pas été vu.", "kind": "document", "certainty": "atteste", "placeIds": ["saint-barthelemy"], "sourceIds": ["src-a02"] },
+    { "id": "evt-classement-fourasse", "status": "publie", "title": "Classement de l'enceinte de la Fourasse", "date": { "start": 1923, "end": 1923, "label": "16 septembre 1923", "certainty": "atteste" }, "summary": "Enceinte et bois dans un périmètre de 100 m classés par arrêté.", "kind": "protection", "certainty": "atteste", "placeIds": ["fourasse"], "claimIds": ["claim-f-01"], "sourceIds": ["src-s11"] },
+    { "id": "evt-fouille-pestiferes", "status": "publie", "title": "Fouille de sauvetage des Pestiférés", "date": { "start": 1985, "end": 1986, "label": "1985–1986", "certainty": "atteste" }, "summary": "Reconnaissance 1985, fouille 1986 (F. Boura).", "kind": "evenement", "certainty": "atteste", "placeIds": ["pestiferes"], "claimIds": ["claim-p-05"], "sourceIds": ["src-r06", "src-r10"] },
+    { "id": "evt-fouille-noirval", "status": "publie", "title": "Fouille de l'atelier de Bonnefontaine", "date": { "start": 2013, "end": 2013, "label": "2013", "certainty": "atteste" }, "summary": "Rapport Inrap 2015, 353 p.", "kind": "evenement", "certainty": "atteste", "placeIds": ["noirval-bonnefontaine"], "sourceIds": ["src-r11"] },
+    { "id": "evt-brasserie-1897", "status": "publie", "title": "Fondation de la brasserie", "date": { "start": 1897, "end": 1897, "label": "1897 selon la mairie", "certainty": "plausible" }, "summary": "", "kind": "evenement", "certainty": "plausible", "placeIds": ["brasserie"], "sourceIds": ["src-s01", "src-s08b"] },
+    { "id": "evt-maison-forestiere-1863", "status": "publie", "title": "Construction de la maison forestière de Bellefontaine", "date": { "start": 1863, "end": 1863, "label": "1863 selon la presse locale", "certainty": "plausible" }, "summary": "Source secondaire ; source primaire à obtenir.", "kind": "evenement", "certainty": "plausible", "placeIds": ["maison-forestiere"], "sourceIds": ["src-s24"] }
+  ],
+  "people": [
+    { "id": "henri-de-lorraine", "status": "publie", "name": "Henri de Lorraine", "roles": ["évêque de Toul"], "dates": null, "summary": "Auteur de l'acte d'octobre 1130 confirmant Saint-Epvre et déclarant avoir consacré l'église Saint-Barthélemy. L'intitulé de l'édition porte « Hugues » : divergence à vérifier.", "certainty": "atteste", "placeIds": ["saint-barthelemy", "eglise-saint-epvre"], "sourceIds": ["src-r01"] },
+    { "id": "albolfe", "status": "publie", "name": "Comte Albolfe", "roles": ["donateur selon une tradition"], "dates": { "start": 930, "end": 950, "label": "vers 940 (tradition)", "certainty": "hypothetique" }, "summary": "Donation vers 940 connue par une copie tardive (H 203) ; chaîne diplomatique non examinée.", "certainty": "hypothetique", "placeIds": ["champigneulles"], "sourceIds": ["src-a02"] },
+    { "id": "francois-de-rosieres", "status": "publie", "name": "François de Rosières", "roles": ["faussaire selon Bautier"], "dates": { "start": 1580, "end": 1580, "label": "1580", "certainty": "atteste" }, "summary": "Auteur, selon l'édition critique de Bautier (1987), du faux attribué à Mathieu Ier et daté de 1156.", "certainty": "atteste", "placeIds": ["champigneulles"], "sourceIds": ["src-r09"] },
+    { "id": "ferry-iv", "status": "publie", "name": "Ferry IV, duc de Lorraine", "roles": ["duc de Lorraine"], "dates": { "start": 1320, "end": 1320, "label": "acte de 1320", "certainty": "atteste" }, "summary": "Acte de 1320 réautorisant les hommes de Champigneulles relevant de Saint-Arnoul à prendre du bois mort en forêt de Haye (AD54, G 1029).", "certainty": "atteste", "placeIds": ["champigneulles", "noirval-bonnefontaine"], "sourceIds": ["src-r13"] },
+    { "id": "voltaire", "status": "publie", "name": "Voltaire", "roles": ["écrivain"], "dates": { "start": 1758, "end": 1758, "label": "projet d'achat en 1758 selon la mairie", "certainty": "plausible" }, "summary": "La mairie rapporte qu'il envisagea d'acheter le Château de Bas en 1758.", "certainty": "plausible", "placeIds": ["chateau-de-bas"], "sourceIds": ["src-s01"] }
+  ],
+  "stories": [
+    { "id": "anecdote-voltaire-1758", "status": "publie", "title": "Voltaire et le Château de Bas", "kind": "anecdote", "body": "Selon la mairie, Voltaire envisagea en 1758 d'acheter le Château de Bas. L'anecdote reste à confirmer par la correspondance ou des actes.", "dates": { "start": 1758, "end": 1758, "label": "1758", "certainty": "plausible" }, "certainty": "plausible", "placeIds": ["chateau-de-bas"], "periodIds": ["epoque-moderne"], "sourceIds": ["src-s01"] },
+    { "id": "recit-faux-1580", "status": "publie", "title": "La fausse donation de 1156", "kind": "recit", "body": "Longtemps, une donation des dîmes de Champigneulles et de Frouard par le duc Mathieu Ier, datée de 1156, a servi de « première mention » de la commune. L'édition critique de Robert-Henri Bautier (1987) établit qu'il s'agit d'un faux fabriqué en 1580 par François de Rosières ; les deux éditions anciennes ne s'accordent d'ailleurs pas sur le jour (21 mars ou 21 mai). La graphie « Champegneulle » qu'il contient date donc du XVIe siècle. La plus ancienne mention sûre reste l'acte d'octobre 1130.", "dates": { "start": 1580, "end": 1580, "label": "1580", "certainty": "atteste" }, "certainty": "atteste", "placeIds": ["champigneulles"], "periodIds": ["renaissance"], "sourceIds": ["src-r09", "src-r02", "src-r01"] },
+    { "id": "memoire-toponymique-saint-barthelemy", "status": "publie", "title": "Le nom de Saint-Barthélemy dans la ville d'aujourd'hui", "kind": "recit", "body": "Le hameau a disparu, mais son nom survit : ruisseau de Saint-Barthélemy, allée Saint-Barthélémy, circuit du Val Saint-Barthélémy. Ces noms actuels témoignent d'une mémoire locale ; ils ne localisent pas le village.", "dates": null, "certainty": "atteste", "placeIds": ["saint-barthelemy", "ruisseau-saint-barthelemy"], "periodIds": ["contemporain"], "sourceIds": ["src-osm"] }
+  ],
+  "documents": [
+    { "id": "doc-h204", "status": "publie", "title": "Plan topographique des héritages du Val Saint-Barthélemy (1741)", "kind": "plan", "date": { "start": 1741, "end": 1741, "label": "1741", "certainty": "atteste" }, "url": "https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/Inventaire_Serie_H_.pdf#page=58", "holder": "Archives départementales de Meurthe-et-Moselle", "reference": "H 204", "availability": "a_obtenir", "rights": "", "placeIds": ["saint-barthelemy"], "sourceIds": ["src-a02"] },
+    { "id": "doc-cadastre-napoleonien", "status": "publie", "title": "Cadastre napoléonien de Champigneulles : tableau d'assemblage et sections A à F", "kind": "plan", "date": null, "url": "https://france-cadastre.fr/cadastre-ancien/54/champigneulles/", "holder": "Archives départementales de Meurthe-et-Moselle", "reference": "7 feuilles (TA, A–F) selon France Cadastre ; 10 numérisations AD54 cotées FRAD054 2 Num 162/01 à 10 importées dans le dépôt (docs/cartographie/cadastre-napoleonien), non géoréférencées", "availability": "en_ligne", "rights": "Documents publics (à confirmer)", "placeIds": ["champigneulles", "centre-ancien"], "sourceIds": ["src-france-cadastre"] },
+    { "id": "doc-lepage-1879", "status": "publie", "title": "H. Lepage, Le Val Saint-Barthélemy, son village, son église, ses usines (1879), p. 81–129", "kind": "autre", "date": { "start": 1879, "end": 1879, "label": "1879", "certainty": "atteste" }, "url": null, "holder": "", "reference": "", "availability": "a_obtenir", "rights": "Domaine public", "placeIds": ["saint-barthelemy"], "sourceIds": ["src-a01"] },
+    { "id": "doc-boura-1986", "status": "publie", "title": "F. Boura et al., L'habitat protohistorique de Champigneulles, lotissement de la « Talinthe » (1986), 21 p.", "kind": "rapport", "date": { "start": 1986, "end": 1986, "label": "1986", "certainty": "atteste" }, "url": null, "holder": "", "reference": "", "availability": "a_obtenir", "rights": "", "placeIds": ["pestiferes"], "sourceIds": ["src-r10"] },
+    { "id": "doc-dohr-leroy-2015", "status": "publie", "title": "M. Dohr, M. Leroy et al., Un établissement sidérurgique médiéval : une forge de l'abbaye Saint-Arnould de Metz ? (Inrap, 2015), 353 p.", "kind": "rapport", "date": { "start": 2015, "end": 2015, "label": "2015", "certainty": "atteste" }, "url": null, "holder": "Inrap", "reference": "", "availability": "a_obtenir", "rights": "", "placeIds": ["noirval-bonnefontaine"], "sourceIds": ["src-r11"] }
+  ],
+  "media": [
+    { "id": "photo-eglise-2012", "status": "publie", "kind": "photo_contemporaine", "title": "Église Saint-Epvre", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Eglise_Champigneulles.JPG/1280px-Eglise_Champigneulles.JPG", "pageUrl": "https://commons.wikimedia.org/wiki/File:Eglise_Champigneulles.JPG", "alt": "Façade et clocher de l'église Saint-Epvre de Champigneulles", "caption": "Photographie du 24 avril 2012.", "dateLabel": "24 avril 2012", "year": 2012, "author": "Aimelaime", "licence": "CC BY-SA 3.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0", "viewpoint": { "lon": 6.164197, "lat": 48.733447, "bearing": null, "source": "EXIF GPS (Commons)" }, "placeIds": ["eglise-saint-epvre"], "sourceIds": ["src-commons"] },
+    { "id": "photo-mairie-2012", "status": "publie", "kind": "photo_contemporaine", "title": "Hôtel de ville (Château de Haut)", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Champigneulles_mairie_156.JPG/1280px-Champigneulles_mairie_156.JPG", "pageUrl": "https://commons.wikimedia.org/wiki/File:Champigneulles_mairie_156.JPG", "alt": "Façade de l'hôtel de ville de Champigneulles", "caption": "Photographie de juin 2012.", "dateLabel": "juin 2012", "year": 2012, "author": "Garitan", "licence": "CC BY-SA 4.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0", "viewpoint": { "lon": 6.165478, "lat": 48.733833, "bearing": null, "source": "EXIF GPS (Commons)" }, "placeIds": ["chateau-de-haut"], "sourceIds": ["src-commons"] },
+    { "id": "photo-chateau-bas-2014", "status": "publie", "kind": "photo_contemporaine", "title": "Château de Bas", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Ch%C3%A2teau_du_bas_06782.JPG/1280px-Ch%C3%A2teau_du_bas_06782.JPG", "pageUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_du_bas_06782.JPG", "alt": "Le Château de Bas vu depuis son parc", "caption": "Photographie du 3 janvier 2014.", "dateLabel": "3 janvier 2014", "year": 2014, "author": "G.Garitan", "licence": "CC BY-SA 3.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0", "placeIds": ["chateau-de-bas"], "sourceIds": ["src-commons"] },
+    { "id": "photo-moulin-parc-2014", "status": "publie", "kind": "photo_contemporaine", "title": "Restes d'un moulin dans le parc du Château de Bas", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Moulin_06780.JPG/1280px-Moulin_06780.JPG", "pageUrl": "https://commons.wikimedia.org/wiki/File:Moulin_06780.JPG", "alt": "Restes d'un moulin et étang de retenue sur le ruisseau de Bellefontaine", "caption": "Selon l'auteur : ce qui reste du moulin, étang formé par la retenue sur le ruisseau de Bellefontaine. Photographie du 3 janvier 2014.", "dateLabel": "3 janvier 2014", "year": 2014, "author": "G.Garitan", "licence": "CC BY-SA 3.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0", "placeIds": ["chateau-de-bas", "vallon-de-bellefontaine"], "sourceIds": ["src-commons"] },
+    { "id": "photo-parc-bellefontaine-2014", "status": "publie", "kind": "photo_contemporaine", "title": "Le ruisseau de Bellefontaine dans le parc du château", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Parc_06776.JPG/1280px-Parc_06776.JPG", "pageUrl": "https://commons.wikimedia.org/wiki/File:Parc_06776.JPG", "alt": "Entrée du parc du Château de Bas avec un pont sur la Bellefontaine", "caption": "Entrée du parc avec pont sur la Bellefontaine. Photographie du 3 janvier 2014.", "dateLabel": "3 janvier 2014", "year": 2014, "author": "G.Garitan", "licence": "CC BY-SA 3.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0", "placeIds": ["vallon-de-bellefontaine", "chateau-de-bas"], "sourceIds": ["src-commons"] },
+    { "id": "photo-boite-livres-bellefontaine", "status": "publie", "kind": "photo_contemporaine", "title": "Espace paysager de Bellefontaine", "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Champigneulles_-_espace_paysager_de_bellefontaine_-_bo%C3%AEte_%C3%A0_livres.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Champigneulles_-_espace_paysager_de_bellefontaine_-_bo%C3%AEte_%C3%A0_livres.jpg", "alt": "Boîte à livres dans l'espace paysager de Bellefontaine", "caption": "Date de prise de vue non renseignée.", "dateLabel": "", "year": null, "author": "Pojiloï_Elf", "licence": "CC BY-SA 4.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0", "viewpoint": { "lon": 6.149589, "lat": 48.72476, "bearing": null, "source": "EXIF GPS (Commons)" }, "placeIds": ["vallon-de-bellefontaine"], "sourceIds": ["src-commons"] },
+    { "id": "photo-fourasse-2012", "status": "publie", "kind": "photo_contemporaine", "title": "Sous-bois de l'éperon de la Fourasse", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Vestige_pr%C3%A9historique_d%27une_cabane_%C3%A0_l%27%C3%A9peron_de_la_Fourasse_%C3%A0_Champigneulles_%2854%29.jpg/1280px-Vestige_pr%C3%A9historique_d%27une_cabane_%C3%A0_l%27%C3%A9peron_de_la_Fourasse_%C3%A0_Champigneulles_%2854%29.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Vestige_pr%C3%A9historique_d%27une_cabane_%C3%A0_l%27%C3%A9peron_de_la_Fourasse_%C3%A0_Champigneulles_(54).jpg", "alt": "Sous-bois sur l'éperon de la Fourasse", "caption": "Photographie du 13 octobre 2012. L'auteur l'intitule « vestige préhistorique d'une cabane » : interprétation non vérifiée.", "dateLabel": "13 octobre 2012", "year": 2012, "author": "Judd1977", "licence": "CC BY-SA 3.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0", "placeIds": ["fourasse"], "sourceIds": ["src-commons"] },
+    { "id": "photo-gare-2022", "status": "publie", "kind": "photo_contemporaine", "title": "Gare de Champigneulles", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Gare_Champigneulles_1307333.jpg/1280px-Gare_Champigneulles_1307333.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Gare_Champigneulles_1307333.jpg", "alt": "Bâtiment voyageurs de la gare de Champigneulles", "caption": "Photographie du 24 février 2022.", "dateLabel": "24 février 2022", "year": 2022, "author": "G.Garitan", "licence": "CC BY-SA 4.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0", "placeIds": ["gare"], "sourceIds": ["src-commons"] },
+    { "id": "photo-gare-2009", "status": "publie", "kind": "photo_contemporaine", "title": "Gare de Champigneulles en 2009", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Gare_de_Champigneulles.jpg/1280px-Gare_de_Champigneulles.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Gare_de_Champigneulles.jpg", "alt": "La gare de Champigneulles en 2009", "caption": "Photographie du 8 mai 2009.", "dateLabel": "8 mai 2009", "year": 2009, "author": "Baudetpi", "licence": "CC BY-SA 3.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0", "placeIds": ["gare"], "sourceIds": ["src-commons"] },
+    { "id": "photo-gambrinus-2007", "status": "publie", "kind": "photo_contemporaine", "title": "Tête de Gambrinus par Alfred Finot", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Alfred_Finot_Champigneulles.JPG/1280px-Alfred_Finot_Champigneulles.JPG", "pageUrl": "https://commons.wikimedia.org/wiki/File:Alfred_Finot_Champigneulles.JPG", "alt": "Tête sculptée de Gambrinus sur la façade des Grands Bureaux de la brasserie", "caption": "Décembre 2007. Selon l'auteur, les Grands Bureaux ont été détruits en 2009.", "dateLabel": "décembre 2007", "year": 2007, "author": "François Bernardin", "licence": "CC BY 3.0", "licenceUrl": "https://creativecommons.org/licenses/by/3.0", "placeIds": ["brasserie"], "sourceIds": ["src-commons"] },
+    { "id": "photo-malepierre-2023", "status": "publie", "kind": "photo_contemporaine", "title": "Monument des Fusillés de la Malepierre", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Le_monument_des_Fusill%C3%A9s_de_la_Malepierre%2C_Champigneulles.jpg/1280px-Le_monument_des_Fusill%C3%A9s_de_la_Malepierre%2C_Champigneulles.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Le_monument_des_Fusill%C3%A9s_de_la_Malepierre,_Champigneulles.jpg", "alt": "Monument commémoratif des Fusillés de la Malepierre", "caption": "Photographie du 11 juin 2023.", "dateLabel": "11 juin 2023", "year": 2023, "author": "Clhu", "licence": "CC BY-SA 4.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0", "viewpoint": { "lon": 6.10481, "lat": 48.69885, "bearing": null, "source": "EXIF GPS (Commons)" }, "placeIds": ["monument-malepierre"], "sourceIds": ["src-commons"] },
+    { "id": "photo-cpa-champigneulles-1904", "status": "publie", "kind": "carte_postale", "title": "Vue ancienne de Champigneulles (carte postale)", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Carte_postale_ancienne_de_Champigneulles.jpg/1280px-Carte_postale_ancienne_de_Champigneulles.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_de_Champigneulles.jpg", "alt": "Carte postale ancienne montrant une vue de Champigneulles", "caption": "Carte postale éditée entre 1904 et 1914 (A. Haas). Emplacement de la prise de vue non établi.", "dateLabel": "entre 1904 et 1914", "year": 1909, "author": "A. Haas", "licence": "Domaine public", "credit": "Limédia Galeries", "placeIds": ["centre-ancien"], "sourceIds": ["src-commons", "src-s23"] },
+    { "id": "photo-cpa-rue-charlemagne", "status": "publie", "kind": "carte_postale", "title": "La rue Charlemagne (carte postale)", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Carte_postale_ancienne_Champigneulles%2C_rue_Charlemagne.jpg/1280px-Carte_postale_ancienne_Champigneulles%2C_rue_Charlemagne.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_Champigneulles,_rue_Charlemagne.jpg", "alt": "Carte postale ancienne de la rue Charlemagne", "caption": "Carte postale éditée entre 1913 et 1930.", "dateLabel": "entre 1913 et 1930", "year": 1920, "author": "Auteur inconnu", "licence": "Domaine public", "credit": "Limédia Galeries", "placeIds": ["centre-ancien"], "sourceIds": ["src-commons", "src-s23"] },
+    { "id": "photo-cpa-rue-bellefontaine", "status": "publie", "kind": "carte_postale", "title": "La rue de Bellefontaine (carte postale)", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Carte_postale_ancienne%2C_Champigneulles%2C_rue_de_Bellefontaine.jpg/1280px-Carte_postale_ancienne%2C_Champigneulles%2C_rue_de_Bellefontaine.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne,_Champigneulles,_rue_de_Bellefontaine.jpg", "alt": "Carte postale ancienne de la rue de Bellefontaine", "caption": "Carte postale éditée entre 1918 et 1930 (Daniel Delboy). La rue de Bellefontaine mène au vallon ; point de vue exact non établi.", "dateLabel": "entre 1918 et 1930", "year": 1924, "author": "Daniel Delboy", "licence": "Domaine public", "credit": "Limédia Galeries", "placeIds": ["saint-barthelemy", "vallon-de-bellefontaine"], "sourceIds": ["src-commons", "src-s23"] },
+    { "id": "photo-cpa-entrepot-brasseries", "status": "publie", "kind": "carte_postale", "title": "Entrepôt des Grandes Brasseries de Champigneulles à Épinal", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Carte_postale%2C_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg/1280px-Carte_postale%2C_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg", "alt": "Carte postale publicitaire de l'entrepôt des Grandes Brasseries de Champigneulles", "caption": "Entrepôt situé 19 rue de la Cour Billot à Épinal, et non à Champigneulles. Carte éditée entre 1880 et 1945 (P. Testart).", "dateLabel": "entre 1880 et 1945", "year": null, "author": "Paul Testart (éditeur)", "licence": "CC0", "credit": "Limédia Galeries", "placeIds": ["brasserie"], "sourceIds": ["src-commons", "src-s23"] },
+    { "id": "photo-dorf-champigneulle-1914", "status": "publie", "kind": "photo_ancienne", "title": "« Dorf Champigneulle » (carte allemande, 1914–1918)", "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dorf_Champigneulle%2C_B.S._Eisenbahn-Betriebs-Komp._Nr._78.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Dorf_Champigneulle,_B.S._Eisenbahn-Betriebs-Komp._Nr._78.jpg", "alt": "Carte postale allemande titrée Dorf Champigneulle, compagnie d'exploitation ferroviaire n° 78", "caption": "Datée de 1914–1918 sur Commons. Champigneulles (Meurthe-et-Moselle) est resté du côté français pendant la guerre : l'identification de ce « Champigneulle » est donc à vérifier (homonyme possible dans les Ardennes).", "dateLabel": "entre 1914 et 1918", "year": 1916, "author": "Auteur inconnu", "licence": "Domaine public", "status_note": "", "placeIds": ["gare"], "sourceIds": ["src-commons"] },
+    { "id": "ia-bellefontaine-1350", "status": "a_verifier", "kind": "reconstitution_ia", "title": "Le vallon vers 1350 : concept de restitution", "url": "/media/illustrations/bellefontaine-1350.webp", "alt": "Illustration générée par IA d'un hameau dans un vallon boisé", "caption": "Image générée par IA, concept artistique hypothétique : ni le plan, ni l'emplacement, ni l'architecture du village ne sont connus.", "dateLabel": "2026", "year": 2026, "author": "Concept ChronoSentinel (IA)", "licence": "À définir", "aiGenerated": true, "placeIds": ["saint-barthelemy"], "sourceIds": [] },
+    { "id": "ia-fourasse", "status": "a_verifier", "kind": "reconstitution_ia", "title": "La Fourasse : concept de restitution", "url": "/media/illustrations/fourasse.webp", "alt": "Illustration générée par IA d'un éperon barré", "caption": "Image générée par IA ; le rempart n'est pas daté et ses structures ne sont pas connues.", "dateLabel": "2026", "year": 2026, "author": "Concept ChronoSentinel (IA)", "licence": "À définir", "aiGenerated": true, "placeIds": ["fourasse"], "sourceIds": [] }
+  ],
+  "reconstructions": [
+    { "id": "rec-saint-barthelemy-1350", "status": "a_verifier", "title": "Saint-Barthélemy vers 1350", "kind": "illustration", "periodLabel": "Vers 1350 (cadre de restitution)", "dates": { "start": 1330, "end": 1370, "label": "vers 1350", "certainty": "hypothetique" }, "placeIds": ["saint-barthelemy"], "mediaIds": ["ia-bellefontaine-1350"], "placement": null, "footprint": null, "hypotheses": ["Habitat rural en matériaux mixtes par analogie régionale (SB-07, hypothèse).", "Lieu de culte représenté par analogie : architecture et position inconnues.", "Aucun étang n'est affirmé pour 1350 (SB-08 rejeté)."], "aiGenerated": true, "certainty": "hypothetique", "sourceIds": ["src-r01", "src-s06"] },
+    { "id": "rec-fourasse-age-du-fer", "status": "a_verifier", "title": "La Fourasse à l'âge du Fer", "kind": "illustration", "periodLabel": "Vers 500 av. J.-C. (cible de restitution)", "dates": { "start": -550, "end": -450, "label": "vers 500 av. J.-C.", "certainty": "hypothetique" }, "placeIds": ["fourasse"], "mediaIds": ["ia-fourasse"], "placement": null, "footprint": null, "hypotheses": ["Portes, fossés, palissades, maisons et fonction du site sont inconnus.", "Le rempart actuel n'est pas daté (F-04 rejeté)."], "aiGenerated": true, "certainty": "hypothetique", "sourceIds": ["src-r05", "src-s11"] }
+  ],
+  "relationships": [
+    { "id": "rel-sb-noirval", "status": "publie", "from": { "type": "place", "id": "saint-barthelemy" }, "to": { "type": "place", "id": "noirval-bonnefontaine" }, "kind": "lie_a", "note": "Même secteur forestier ; lien organisationnel direct non démontré (SB-10).", "certainty": "hypothetique", "sourceIds": ["src-r11", "src-r13"] },
+    { "id": "rel-sb-ruisseau", "status": "publie", "from": { "type": "place", "id": "ruisseau-saint-barthelemy" }, "to": { "type": "place", "id": "saint-barthelemy" }, "kind": "mentionne", "note": "Hydronyme conservant le nom du hameau.", "certainty": "atteste", "sourceIds": ["src-osm", "src-r03"] }
+  ],
+  "researchNotes": [
+    { "id": "note-priorites-archives", "status": "recherche", "title": "Priorités d'accès aux archives", "folder": "Saint-Barthélemy", "body": "H 203/H 204 (scan HD), G 1029, Bautier 1987 p. 143–144, BM Nancy MS 0595, BM Épinal ms 58, Boura 1986, Dohr-Leroy 2015, chapitre 3 Leroy/Merluzzo, Lepage 1879 p. 81–129. Voir docs/histoire/DEMANDE_ARCHIVES.md.", "placeIds": ["saint-barthelemy"], "sourceIds": ["src-a02"] },
+    { "id": "note-mnt-bellefontaine", "status": "recherche", "title": "MNT LiDAR du vallon", "folder": "Cartographie", "body": "La dalle du dépôt (LHD_FXX_0932_6852) couvre la Fourasse, pas Bellefontaine. Le service d'ombrage LiDAR HD de l'IGN couvre bien le vallon pour la visualisation ; acquérir les dalles MNT correspondantes pour les mesures (CS-002).", "placeIds": ["saint-barthelemy", "fourasse"], "sourceIds": ["src-s22"] }
+  ]
+}

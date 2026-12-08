@@ -1,26 +1,64 @@
-# Architecture — illustration d'abord
+# Architecture — socle cartographique V1
 
-## V1–V2
-React + Vite + TypeScript strict ; MapLibre GL JS pour la carte contemporaine ; JSON/GeoJSON versionnés. Site statique sans backend, base de données, compte ou IA au runtime. Vérifier versions compatibles et licences à l'implémentation (documentation officielle Vite/React/MapLibre). Docker multi-stage et serveur statique non-root, Coolify après autorisation. Une seule application Web responsive.
+Mise à jour : 2026-12-07. Remplace l'hypothèse « site statique sans backend » : l'espace d'administration privé exigé par le cahier des charges (§ socle cartographique) impose un serveur minimal. Voir [DECISIONS.md](DECISIONS.md), D-01.
 
-Organisation proposée : src/{app,features,components,styles}, data/{places,periods,scenes,evidence}, public/media, scripts/{gis,media,validation}, tests. Contenus séparés du rendu. Les sources maîtres lourdes restent dans le corpus ou stockage autorisé ; dérivés Web responsives WebP/AVIF avec dimensions, alt, source et checksum. Chargement différé et préchargement limité aux scènes voisines.
+## Vue d'ensemble
 
-## Contrat de données (à implémenter)
-- Place : id, titre, période, description, emprise ou repère et statut de localisation, sources.
-- Scene : id, placeId, image, alt, dimensions, légende, période, version de bible, statut de restitution, pose/direction si connue, sources, hypothèses, crédits/licence.
-- ContemporaryView : id, placeId, image réelle, date de prise de vue ou inconnue, provenance, licence, alt, coordonnées/pose/orientation si vérifiées, repères, précision et statut.
-- Comparison : id, sceneId, contemporaryViewId facultatif, mode (aligned, side-by-side, documentary), dates, points d'appui, justification et limites ; mode aligned uniquement après validation d'appariement. Ces données sont optionnelles si le matériel manque, avec état explicite côté UI.
-- Link : destination sceneId, position normalisée x/y facultative, libellé et direction narrative ; navigation alternative accessible.
-- POI : id, titre, contenu, statut, evidenceIds ; position normalisée dans une image ou zone géographique uniquement si justifiée.
-- Evidence : id, référence, URL/cote, date, nature, extrait autorisé, statut, limites, droits.
+```
+Navigateur ── HTTPS ──> Conteneur unique Node 22 (Fastify 5, non root)
+  │                       ├─ /                 client React (dist/web, Vite)
+  │                       ├─ /api/atlas        corpus PUBLIC filtré (toPublicCorpus)
+  │                       ├─ /api/admin/*      administration (session + anti-CSRF)
+  │                       └─ /media/uploads/*  fichiers téléversés (volume /data)
+  └── tuiles directes ──> data.geopf.fr (IGN), tile.openstreetmap.org, vtiles.openhistoricalmap.org,
+                          s3.amazonaws.com (relief), cadastre.data.gouv.fr (lieux-dits)
+```
 
-Valider schémas, unicité, références et liens de retour, coordonnées WGS84 lon/lat pour GeoJSON, distinction entre ancrage image et localisation réelle. Ne pas exiger de pose métrique lorsque inconnue. Les contenus n'ont pas besoin de connaître la bibliothèque de rendu.
+Aucune base de données, aucune API payante, aucune IA au runtime. Les tuiles ne transitent pas par le serveur : elles sont demandées par le navigateur du visiteur, sans copie ni cache massif.
 
-## Comparateur V1
-Composant React 2D responsive, images appariées en proportions communes, curseur clavier/tactile et boutons Aujourd'hui/époque ; légendes persistantes. Si appariement non démontré, côte à côte ou état documentaire sans fausse superposition. Pas de service IA au runtime ni de moteur 3D requis.
+## Arborescence
 
-## Extensions
-V3 : Pannellum ou équivalent à évaluer sur un panorama équirectangulaire 2:1 continu, testé aux raccords et aux pôles. Audio opt-in, transcription. V4 : enrichissement multi-époques du comparateur V1. V5 : Three.js/R3F, Blender/glTF et terrain métrique seulement après décision et prototype réaliste ; pas de dépendance à ces outils dans V1–V4. Le contrat de contenu peut être étendu sans migration du parcours existant.
+| Chemin | Rôle |
+|---|---|
+| `shared/schema.ts` | Modèle de données Zod (client + serveur). Voir [MODELE_DONNEES.md](MODELE_DONNEES.md). |
+| `shared/logic.ts` | Filtrage public, contrôles d'intégrité, export GeoJSON, logique temporelle. |
+| `server/` | `app.ts` (routes, sécurité), `store.ts` (fichier JSON + journal), `auth.ts` (scrypt, sessions). |
+| `src/map/atlasMap.ts` | Moteur cartographique MapLibre : fonds, superpositions, masque communal, lieux, relief 3D, repli. |
+| `src/atlas/` | Atlas public : couches, frise, fiches, recherche, comparaison, catalogue ChronoMap. |
+| `src/admin/` | Administration : listes, éditeur, dessin de géométries, statuts, import/export, historique. |
+| `data/geo/` | Limite communale officielle et géométries sources vérifiées (OSM, cadastre, BD TOPO). |
+| `data/seed/` | `curation.json` (éditorial) → `corpus.json` (généré par `npm run seed`). |
+| `scripts/` | `build-seed.ts`, `layers.ts` (catalogue des couches), `validate-data.ts`, `hash-password.ts`. |
+| `tests/unit`, `tests/e2e` | Vitest (logique, sécurité serveur) et Playwright (desktop + mobile). |
 
-## Sécurité/maintenance
-Dépendances verrouillées, audit, CSP et origines cartographiques autorisées, données traitées sans HTML arbitraire, aucun secret frontend, aucune collecte. Tests locaux de données, navigation, erreurs, accessibilité et rendu. Pas de service payant indispensable. Cache versionné, rollback par SHA. Aucun code applicatif livré à cette phase.
+## Stockage
+
+`DATA_DIR` (volume `/data` en production) contient :
+- `corpus.json` : corpus complet, écrit de façon atomique (fichier temporaire puis renommage) après validation du schéma **et** de l'intégrité référentielle ;
+- `history.jsonl` : journal en ajout seul (création, modification avec état avant/après, statut, suppression, import, téléversement, connexions) ;
+- `uploads/AAAA-MM/<uuid>.<ext>` : images JPEG/PNG/WebP et PDF, type contrôlé par signature binaire.
+
+Au premier démarrage, le corpus est initialisé depuis `data/seed/corpus.json`. Les écritures sont sérialisées dans le processus (un seul conteneur).
+
+## Données publiques
+
+`toPublicCorpus` ne conserve que les éléments au statut `publie`, supprime `privateNotes`, vide les notes de recherche, remplace la géométrie des lieux `generalise` par leur `publicGeometry`, retire celle des lieux `masque` et purge toute référence vers un élément non publié (médias IA non validés, lieux masqués…). Testé par Vitest et Playwright.
+
+## Carte
+
+- MapLibre GL JS 5, style construit localement (aucun style distant ni police distante : pas de dépendance à un serveur de glyphes).
+- Fond actuel au choix (Plan IGN, orthophoto IGN, OSM). Repli automatique : fond choisi → OSM → rendu hors ligne (papier + limite communale + lieux).
+- Masque assombrissant l'extérieur de la commune, contour officiel ADMIN EXPRESS.
+- Lieux : polygones (contour tireté si incertain), lignes, points regroupés (clusters) avec icônes dont la **forme** porte le statut (plein = attesté, anneau = plausible, tireté « ? » = hypothétique, losange = repère contemporain) et halo d'incertitude.
+- Superpositions avec opacité : cartes anciennes, orthophotos historiques, OpenHistoricalMap filtré par année, relief, cadastre, lieux-dits.
+- Relief 3D : `raster-dem` Terrarium (AWS Open Data) + inclinaison.
+- Comparaison : seconde carte synchronisée, découpée (rideau) ou en fondu, réservée aux couches géoréférencées.
+- La carte n'est jamais recréée en changeant d'époque : la vue est conservée. L'état (lieu, fond, couches, période) est dans l'URL partageable.
+
+## Sécurité
+
+Voir [DEPLOIEMENT.md](DEPLOIEMENT.md) et [DECISIONS.md](DECISIONS.md). Résumé : mot de passe administrateur jamais stocké en clair (empreinte scrypt en variable d'environnement), cookie de session HttpOnly + SameSite=Strict + Secure, en-tête anti-CSRF obligatoire et contrôle d'origine, limitation à 5 tentatives de connexion par minute, CSP stricte (origines cartographiques listées), Helmet, validation Zod de toute écriture, refus des références orphelines, publication impossible sans validation préalable, téléversements filtrés par signature binaire et servis en `nosniff`.
+
+## Fondations 3D (sans moteur)
+
+L'entité `Reconstruction` porte déjà : modèle `glb/gltf`, placement (lon, lat, altitude et référence IGN69, orientation, dimensions, échelle, repère métrique Lambert-93), emprise au sol, hypothèses, statut IA. Aucun moteur 3D n'est embarqué en V1 (règle V5 du projet).

@@ -1,0 +1,217 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { geometryBounds } from '../../shared/logic';
+import { AtlasMap, type BasemapState, type OverlayState } from '../map/atlasMap';
+import { Header } from './Header';
+import { LayerPanel } from './LayerPanel';
+import { PlaceList } from './PlaceList';
+import { PlaceSheet } from './PlaceSheet';
+import { Timeline } from './Timeline';
+import { ChronologyPanel } from './ChronologyPanel';
+import { CompareView, type CompareState } from './CompareView';
+import { representativeYear, timeLabel, visiblePlaces, type TimeState } from './time';
+import { useAtlasData } from './useAtlasData';
+
+type Tab = 'lieux' | 'couches' | 'chronologie';
+
+function readUrl() {
+  const q = new URLSearchParams(window.location.search);
+  const time: TimeState = q.get('periode')
+    ? { mode: 'periode', periodId: q.get('periode')! }
+    : q.get('annee')
+      ? { mode: 'annee', year: Number(q.get('annee')) }
+      : q.get('de') && q.get('a')
+        ? { mode: 'plage', from: Number(q.get('de')), to: Number(q.get('a')) }
+        : { mode: 'tout' };
+  const overlays: OverlayState[] = (q.get('couches') ?? '')
+    .split(',')
+    .filter(Boolean)
+    .map((s) => {
+      const [id, op] = s.split(':');
+      return { id, opacity: op ? Math.min(1, Math.max(0, Number(op) / 100)) : 0.8 };
+    });
+  return { lieu: q.get('lieu'), fond: q.get('fond') ?? 'plan-ign', overlays, time };
+}
+
+export function AtlasPage() {
+  const { data, error } = useAtlasData();
+  const initial = useMemo(() => readUrl(), []);
+  const [basemap, setBasemap] = useState<string>(initial.fond);
+  const [overlays, setOverlays] = useState<OverlayState[]>(initial.overlays);
+  const [time, setTime] = useState<TimeState>(initial.time);
+  const [showPresent, setShowPresent] = useState(true);
+  const [selected, setSelected] = useState<string | null>(initial.lieu);
+  const [terrain, setTerrain] = useState(false);
+  const [compare, setCompare] = useState<CompareState | null>(null);
+  const [tab, setTab] = useState<Tab>('couches');
+  const [drawer, setDrawer] = useState(false);
+  const [bm, setBm] = useState<{ state: BasemapState; active: string | null }>({ state: 'loading', active: null });
+  const mapEl = useRef<HTMLDivElement>(null);
+  const appEl = useRef<HTMLDivElement>(null);
+  const [atlas, setAtlas] = useState<AtlasMap | null>(null);
+
+  const corpus = data?.corpus;
+  const places = useMemo(() => (corpus ? visiblePlaces(corpus.places, time, corpus.periods, showPresent) : []), [corpus, time, showPresent]);
+  const place = corpus?.places.find((p) => p.id === selected) ?? null;
+
+  // Création de la carte (une seule instance : la vue est conservée en changeant d'époque).
+  useEffect(() => {
+    if (!data || !mapEl.current) return;
+    const m = new AtlasMap({
+      container: mapEl.current,
+      catalogue: data.corpus.mapLayers,
+      commune: data.commune,
+      withPlaces: true,
+      onSelect: (id) => setSelected(id),
+      onBasemapState: (state, active) => setBm({ state, active }),
+    });
+    setAtlas(m);
+    (window as unknown as { __atlas?: AtlasMap }).__atlas = m;
+    return () => {
+      m.destroy();
+      setAtlas(null);
+    };
+  }, [data]);
+
+  useEffect(() => {
+    atlas?.setBasemap(basemap);
+  }, [atlas, basemap]);
+  useEffect(() => {
+    if (!atlas) return;
+    if (compare) atlas.setOverlays([{ id: compare.after, opacity: 1 }]);
+    else atlas.setOverlays(overlays);
+  }, [atlas, overlays, compare]);
+  useEffect(() => {
+    atlas?.setPlaces(compare ? [] : places);
+  }, [atlas, places, compare]);
+  useEffect(() => {
+    atlas?.setSelected(selected);
+  }, [atlas, selected]);
+  useEffect(() => {
+    if (corpus) atlas?.setYear(representativeYear(time, corpus.periods));
+  }, [atlas, time, corpus]);
+  useEffect(() => {
+    atlas?.setTerrain(terrain);
+  }, [atlas, terrain]);
+
+  // Lien partageable : état de la carte dans l'URL.
+  useEffect(() => {
+    const q = new URLSearchParams();
+    if (selected) q.set('lieu', selected);
+    if (basemap !== 'plan-ign') q.set('fond', basemap);
+    if (overlays.length) q.set('couches', overlays.map((o) => `${o.id}:${Math.round(o.opacity * 100)}`).join(','));
+    if (time.mode === 'periode') q.set('periode', time.periodId);
+    if (time.mode === 'annee') q.set('annee', String(time.year));
+    if (time.mode === 'plage') {
+      q.set('de', String(time.from));
+      q.set('a', String(time.to));
+    }
+    const s = q.toString();
+    window.history.replaceState(null, '', s ? `/?${s}` : '/');
+  }, [selected, basemap, overlays, time]);
+
+  const focusPlace = useCallback(
+    (id: string) => {
+      setSelected(id);
+      setDrawer(false);
+      const p = corpus?.places.find((x) => x.id === id);
+      if (p?.geometry && atlas) atlas.focus(geometryBounds(p.geometry), p.geometry.type === 'Point');
+    },
+    [corpus, atlas],
+  );
+
+  // Ouverture initiale depuis l'URL : recentrer sur le lieu.
+  const centered = useRef(false);
+  useEffect(() => {
+    if (!atlas || !initial.lieu || centered.current) return;
+    centered.current = true;
+    atlas.whenReady().then(() => focusPlace(initial.lieu!));
+  }, [atlas, initial.lieu, focusPlace]);
+
+  const toggleFullscreen = () => {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else appEl.current?.requestFullscreen?.();
+  };
+
+  if (error) return <div className="fatal" role="alert">Impossible de charger l’atlas : {error}</div>;
+
+  return (
+    <div className={`atlas ${place ? 'has-sheet' : ''} ${drawer ? 'drawer-open' : ''} ${compare ? 'comparing' : ''}`} ref={appEl}>
+      <Header corpus={corpus ?? null} onSelect={focusPlace} />
+      <aside className="side" aria-label="Panneau de navigation">
+        <div className="tabs" role="tablist">
+          {(['couches', 'lieux', 'chronologie'] as Tab[]).map((t) => (
+            <button key={t} role="tab" aria-selected={tab === t} className={tab === t ? 'on' : ''} onClick={() => setTab(t)}>
+              {t === 'couches' ? 'Cartes et couches' : t === 'lieux' ? `Lieux (${places.length})` : 'Chronologie'}
+            </button>
+          ))}
+          <button className="drawer-close" aria-label="Fermer le panneau" onClick={() => setDrawer(false)}>×</button>
+        </div>
+        <div className="side-body">
+          {corpus && tab === 'couches' && (
+            <LayerPanel
+              layers={corpus.mapLayers}
+              periods={corpus.periods}
+              time={time}
+              basemap={basemap}
+              onBasemap={setBasemap}
+              overlays={overlays}
+              onOverlays={setOverlays}
+              terrain={terrain}
+              onTerrain={setTerrain}
+              onCompare={(c) => setCompare(c)}
+              basemapState={bm}
+            />
+          )}
+          {corpus && tab === 'lieux' && (
+            <PlaceList places={places} total={corpus.places.length} selected={selected} onSelect={focusPlace} label={timeLabel(time, corpus.periods)} />
+          )}
+          {corpus && tab === 'chronologie' && <ChronologyPanel corpus={corpus} time={time} onSelectPlace={focusPlace} />}
+        </div>
+      </aside>
+
+      <main className="stage" aria-label="Carte de Champigneulles">
+        <div ref={mapEl} className="map" data-testid="map" role="application" aria-label="Carte interactive. Utilisez l’onglet Lieux pour une liste accessible." />
+        {!data && <p className="loading">Chargement de l’atlas…</p>}
+        <div className="map-tools">
+          <button className="mobile-only" onClick={() => setDrawer(true)}>Couches et lieux</button>
+          <button onClick={() => atlas?.fitCommune()} title="Revenir à la commune entière">Recentrer</button>
+          <button onClick={toggleFullscreen} title="Plein écran">Plein écran</button>
+          <button aria-pressed={terrain} onClick={() => setTerrain(!terrain)} title="Relief 3D">Relief 3D</button>
+          <button
+            aria-pressed={Boolean(compare)}
+            onClick={() => setCompare(compare ? null : { before: 'etat-major-40', after: 'ortho-ign', mode: 'swipe', label: 'Comparer deux époques' })}
+          >
+            {compare ? 'Quitter la comparaison' : 'Comparer'}
+          </button>
+          {!compare && bm.state === 'fallback' && (
+            <p className="notice" role="status">Fond IGN indisponible : fond OpenStreetMap de secours.</p>
+          )}
+          {!compare && bm.state === 'offline' && data && (
+            <p className="notice" role="status">Fonds cartographiques injoignables : affichage hors ligne (limite communale et lieux).</p>
+          )}
+        </div>
+        {compare && atlas && corpus && (
+          <CompareView atlas={atlas} layers={corpus.mapLayers} commune={data?.commune} state={compare} onChange={setCompare} onClose={() => setCompare(null)} />
+        )}
+        {corpus && (
+          <Timeline periods={corpus.periods} time={time} onTime={setTime} showPresent={showPresent} onShowPresent={setShowPresent} />
+        )}
+      </main>
+
+      {place && corpus && (
+        <PlaceSheet
+          place={place}
+          corpus={corpus}
+          onClose={() => setSelected(null)}
+          onSelectPlace={focusPlace}
+          onCompare={(c) => setCompare(c)}
+          onShowLayer={(id) => {
+            const l = corpus.mapLayers.find((x) => x.id === id);
+            if (l?.basemap) setBasemap(id);
+            else if (l && !overlays.some((o) => o.id === id)) setOverlays([...overlays, { id, opacity: l.defaultOpacity }]);
+          }}
+        />
+      )}
+    </div>
+  );
+}

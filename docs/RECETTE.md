@@ -17,3 +17,19 @@ Cibles initiales à mesurer : LCP ≤2,5 s sur profil mobile simulé documenté 
 390/768/1440 px, clavier/focus, contrastes AA, mouvement réduit, alt, accès aux contenus sans hotspots ni carte, erreurs réseau, audio opt-in si présent. Aucun secret, traceur, service payant critique ou contenu externe non autorisé. Tester CSP, dépendances, healthcheck, rollback, non-root.
 
 V3 : panorama continu testé aux raccords/pôles, alternative 2D, audio muet initialement, transcription et droits. V4 : extension multi-époques, dates et limites visibles, pas de fausse correspondance. V5 : recette spécifique uniquement après décision explicite. Rapport avec commandes, versions, résultats observés et captures. Aucun test applicatif exécuté à cette phase documentaire.
+
+## Recette du socle cartographique V1 — 2026-12-07 (résultats observés)
+
+Environnement : conteneur Linux, Node 22, Chromium Playwright 1.63 (rendu WebGL logiciel SwiftShader). Les services de tuiles externes sont **bloqués** dans cet environnement : les tests vérifient donc le repli hors ligne ; l'affichage des tuiles IGN réelles reste à contrôler visuellement (CS-022).
+
+| Contrôle | Commande | Résultat |
+|---|---|---|
+| Types | `npm run typecheck` | OK |
+| Lint | `npm run lint` | OK |
+| Données | `npm run seed` puis `npm run validate:data` | 22 lieux (20 publics), 24 événements, 55 sources, 29 affirmations, 18 médias, 22 couches, 0 erreur, 0 avertissement |
+| Unitaires et sécurité | `npm test` | 31/31 : schéma, filtrage public, masquage, intégrité, scrypt, cookie HttpOnly/SameSite, 401 sans session, anti-CSRF, limitation des connexions, publication bloquée sans validation, références orphelines refusées, téléversement filtré, import simulé |
+| Bout en bout | `npm run build && npm run test:e2e` | 17/17 (1 test admin ignoré sur mobile par choix) : carte, frise, recherche, fiche, 1156 rejeté, suggestions de cartes, liste accessible, comparaison, catalogue, API publique, parcours admin complet |
+| Dépendances | `npm audit` | 0 vulnérabilité |
+| Docker | `docker build` puis `docker run` | image construite, serveur non root, `/api/health` 200, `/admin` 200, API admin 401 sans session |
+
+Captures desktop (1440×900) et mobile (Pixel 7) : [`docs/captures/v1/`](captures/v1/). Elles montrent le mode hors ligne (fond papier) faute d'accès aux tuiles depuis l'environnement de test.

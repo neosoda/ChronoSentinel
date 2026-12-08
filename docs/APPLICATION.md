@@ -1,8 +1,14 @@
-# Application ChronoSentinel — architecture et recette (branche `feat/app-react-v1`)
+# Application ChronoSentinel (modulaire, `frontend/`) — architecture et recette
 
-Application statique **React 19 + TypeScript + Vite**, servie par **nginx** dans une image
-Docker multi-stage (Coolify, port 80). Aucun backend, aucune base, aucun service IA au
-runtime. Commit de référence : voir la branche `feat/app-react-v1`.
+Application statique **React 19 + TypeScript + Vite** dans `frontend/`. Aucun backend,
+aucune base, aucun service IA au runtime. L'application racine (Fastify + atlas MapLibre +
+administration, à la racine du dépôt) reste l'image de production servie par Coolify ;
+cette application statique en est l'alternative modulaire, avec son image dédiée
+(`frontend/Dockerfile`).
+
+> Historique : développée en parallèle sur la branche `feat/app-react-v1`, fusionnée dans
+> `main` après le socle cartographique (PR #4). Voir la section « Intégration du moteur
+> MapLibre » ci-dessous pour le branchement effectif de `src/map/atlasMap.ts`.
 
 ## Arborescence
 
@@ -29,31 +35,36 @@ frontend/
     features/scene3d/         Emplacement réservé V5 (Three.js), aucun moteur embarqué
     components/               Header, Footer, Photo, Dialog, TimelineBand…
   tests/                      vitest : contrat de données, mode comparateur, recherche
-Dockerfile  nginx.conf         Build node:22-alpine → nginx:1.27-alpine (voir DEPLOIEMENT.md)
+frontend/Dockerfile  frontend/nginx.conf   Image statique alternative node:22-alpine → nginx:1.27-alpine
+                                          (l'image de production reste le Dockerfile racine, voir DEPLOIEMENT.md)
 ```
 
-## Cartographie : intégration du moteur MapLibre (branche de Claude)
+## Cartographie : intégration du moteur MapLibre (socle de `main`)
 
-Aucun moteur cartographique n'est développé dans cette branche. Toutes les pages passent
-par **`src/features/map/MapViewport.tsx`**, qui transmet un contrat indépendant du rendu
-(`src/features/map/types.ts`) :
+Aucun moteur cartographique n'est développé dans `frontend/`. Toutes les pages passent
+par **`frontend/src/features/map/MapViewport.tsx`**, qui transmet un contrat indépendant
+du rendu (`frontend/src/features/map/types.ts`) :
 
 - coordonnées **WGS84 `[lon, lat]`** pour repères et zones (GeoJSON) ;
 - caméra **sémantique MapLibre** : `center`, `zoom`, `bearing`, `pitch` ;
-- couches optionnelles `showOrtho` (fond aérien WMS IGN) et `showRelief` (hillshade MNT) ;
+- couches optionnelles `showOrtho` (fond aérien) et `showRelief` (hillshade MNT) ;
 - callbacks `onCameraChange`, `onMarkerSelect`.
 
-Le moteur actif est choisi dans `src/features/map/engines/registry.ts`
+Le moteur actif est choisi dans `frontend/src/features/map/engines/registry.ts`
 (`VITE_MAP_ENGINE`, défaut `static`). Le moteur **`static`** est l'intérim hors ligne :
 grille WGS84 du secteur de travail, repères documentés, relief MNT IGN de la Fourasse
 (dalle mesurée), fond aérien WMS IGN optionnel et volontaire.
 
-**Pour intégrer le moteur MapLibre de l'autre branche**, sans toucher aux pages :
+**Le moteur MapLibre existe désormais à la racine** (`src/map/atlasMap.ts`, classe
+`AtlasMap`, PR #4). Pour le brancher ici sans toucher aux pages :
 
-1. déposer `frontend/src/features/map/engines/MapLibreEngine.tsx` (reçoit
-   `MapViewportProps`, applique `center/zoom/bearing/pitch` via `map.jumpTo`, publie
-   markers/zones en sources GeoJSON, renvoie `onCameraChange` sur `move`) ;
-2. dans `engines/registry.ts` : `registerMapEngine('maplibre', MapLibreEngine, { supportsOrtho: true })` ;
+1. déposer `frontend/src/features/map/engines/MapLibreEngine.tsx` : un composant qui
+   reçoit `MapViewportProps` et instancie `new AtlasMap({ container, … })` (les options
+   `center/zoom/bearing/pitch` correspondent à `map.jumpTo`), publie markers/zones en
+   sources GeoJSON via `placeToFeatures`, et renvoie `onCameraChange` sur l'événement
+   `move` ; ajouter `maplibre-gl` aux dépendances de `frontend/package.json` ;
+2. dans `engines/registry.ts` :
+   `registerMapEngine('maplibre', MapLibreEngine, { supportsOrtho: true })` ;
 3. build avec `VITE_MAP_ENGINE=maplibre`.
 
 Voir `frontend/src/features/map/README.md`.
@@ -75,8 +86,9 @@ npm run dev       # serveur local
 npm run build     # build de production dans dist/
 ```
 
-Docker (Coolify) : build du `Dockerfile` racine, port 80, domaine
-`https://chrono.techsentinel.fr` (voir `docs/DEPLOIEMENT.md`).
+Docker : image de production à la racine du dépôt (Coolify, port 80, domaine
+`https://chrono.techsentinel.fr`) ; image statique alternative via
+`docker build -f frontend/Dockerfile .` (voir `docs/DEPLOIEMENT.md`).
 
 ## Recette effectuée sur cette branche (2026-12-07)
 

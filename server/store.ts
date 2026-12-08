@@ -1,0 +1,96 @@
+import { existsSync } from 'node:fs';
+import { appendFile, mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { Corpus } from '../shared/schema';
+import { checkIntegrity, type IntegrityIssue } from '../shared/logic';
+
+export class IntegrityError extends Error {
+  constructor(readonly issues: IntegrityIssue[]) {
+    super('intégrité du corpus');
+  }
+}
+
+export interface HistoryEntry {
+  at: string;
+  action: 'create' | 'update' | 'delete' | 'status' | 'import' | 'upload';
+  type?: string;
+  id?: string;
+  summary: string;
+  before?: unknown;
+  after?: unknown;
+}
+
+/**
+ * Stockage fichier : corpus.json (écriture atomique), history.jsonl (journal
+ * append-only des modifications) et uploads/. Les écritures sont sérialisées.
+ */
+export class Store {
+  corpus!: Corpus;
+  private queue: Promise<unknown> = Promise.resolve();
+  private publicCache: { version: number; body: string } | null = null;
+  version = 0;
+
+  constructor(readonly dataDir: string, private seedFile: string) {}
+
+  get corpusFile() { return join(this.dataDir, 'corpus.json'); }
+  get historyFile() { return join(this.dataDir, 'history.jsonl'); }
+  get uploadDir() { return join(this.dataDir, 'uploads'); }
+
+  async init() {
+    await mkdir(this.uploadDir, { recursive: true });
+    const file = existsSync(this.corpusFile) ? this.corpusFile : this.seedFile;
+    const raw = JSON.parse(await readFile(file, 'utf8'));
+    this.corpus = Corpus.parse(raw);
+    if (file === this.seedFile) await this.persist();
+  }
+
+  private async persist() {
+    const tmp = `${this.corpusFile}.${process.pid}.tmp`;
+    await writeFile(tmp, JSON.stringify(this.corpus));
+    await rename(tmp, this.corpusFile);
+    this.version++;
+    this.publicCache = null;
+  }
+
+  /** Exécute une mutation sérialisée, valide le corpus complet puis l'enregistre. */
+  mutate<T>(fn: (c: Corpus) => { result: T; history: Omit<HistoryEntry, 'at'> }): Promise<T> {
+    const run = async () => {
+      const draft = structuredClone(this.corpus);
+      const { result, history } = fn(draft);
+      const next = Corpus.parse(draft);
+      const errors = checkIntegrity(next).filter((i) => i.level === 'error');
+      if (errors.length) throw new IntegrityError(errors);
+      this.corpus = next;
+      await this.persist();
+      await this.log(history);
+      return result;
+    };
+    const p = this.queue.then(run, run);
+    this.queue = p.catch(() => undefined);
+    return p;
+  }
+
+  async log(entry: Omit<HistoryEntry, 'at'>) {
+    await appendFile(this.historyFile, JSON.stringify({ at: new Date().toISOString(), ...entry }) + '\n');
+  }
+
+  async history(filter: { type?: string; id?: string; limit?: number }) {
+    if (!existsSync(this.historyFile)) return [];
+    const lines = (await readFile(this.historyFile, 'utf8')).trim().split('\n').filter(Boolean);
+    const out: HistoryEntry[] = [];
+    for (let i = lines.length - 1; i >= 0 && out.length < (filter.limit ?? 100); i--) {
+      const e = JSON.parse(lines[i]) as HistoryEntry;
+      if (filter.type && e.type !== filter.type) continue;
+      if (filter.id && e.id !== filter.id) continue;
+      out.push(e);
+    }
+    return out;
+  }
+
+  cachedPublic(build: () => string): string {
+    if (!this.publicCache || this.publicCache.version !== this.version) {
+      this.publicCache = { version: this.version, body: build() };
+    }
+    return this.publicCache.body;
+  }
+}

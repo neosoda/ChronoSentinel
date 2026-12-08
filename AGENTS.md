@@ -28,6 +28,7 @@ Lire docs/CAHIER_DES_CHARGES.md, docs/EXPERIENCE_VISITEUR.md, docs/DIRECTION_ART
 - Mettre à jour documentation, preuves, hypothèses et roadmap à chaque checkpoint.
 
 ## Référentiel historique actif
+Lire aussi [Archives oubliées, consolidation critique du 08/12](docs/histoire/RECHERCHE_ARCHIVES_OUBLIEES_2026-12-08.md). Le rapport Gemini est une source de pistes, pas un référentiel validé. MGH DH V †295 classe le diplôme prétendu de 1116 comme faux ; pont et pêcherie sont mentionnés, non démontrés à cette date. Conserver les arbitrages 1156 et 1320. Bail 1391 : ne pas projeter la technologie hydraulique en 1350. Opération Bellefontaine et collection virtuelle d'objets en dossiers de recherche, sans publication automatique.
 Lire [seconde passe ciblée](docs/histoire/RECHERCHE_CIBLEE_2026-12-07.md), [première passe](docs/histoire/RECHERCHE_2026-12-07.md) et les dossiers actifs. Utiliser les identifiants et niveaux A–X, préserver contradictions ; 1130 attesté dans édition, 1156 faux de 1580 selon Bautier (ne pas utiliser comme preuve), H204 non visualisé, MNT Bellefontaine absent, rempart Fourasse non daté précisément, cinq étangs en 1350 non prouvés. Ne pas présenter de localisation archéologique fine non validée. Corpus initial `docs/recherche/` historique. Recherche ouverte.
 
 ## Application (socle cartographique V1)

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026. Ajout R21–R24 : recherche de sources anciennes du 08/12/2026. Ajout A05 : monographie de 1888 et deux plans transmis, consultés le 08/12/2026. Ajout 08/12/2026 : Archives oubliées (Gemini, pistes) et consolidation critique (MGH, Dohr/Leroy, Getty).",
   "sources": [
     {
       "id": "R01",
@@ -158,6 +158,108 @@
       "title": "Typo-chronologie de la céramique du Bronze final en Lorraine : premiers éléments de synthèse",
       "url": "https://www.academia.edu/122911556/Typo_chronologie_de_la_c%C3%A9ramique_du_Bronze_final_en_Lorraine_premiers_%C3%A9l%C3%A9ments_de_synth%C3%A8se",
       "access": "Comparaisons typologiques ; référence à compléter."
+    },
+    {
+      "id": "R17",
+      "title": "J. J. Lionnois, Histoire des villes vieille et neuve de Nancy, tome II, Nancy, Vincenot, 1811, p. 197–198, 258–261, 509–511",
+      "url": "https://galeries.limedia.fr/ark:/31124/dh14gxpc4s0twdht/p540.item.r=champigneulles",
+      "access": "PDF Google Livres transmis, 630 pages, OCR interrogé le 08/12/2026. Trois mentions directes, dont la variante Champigneulle. Patentes originales, élégie de Heraudel et dessins des jardins non acquis. Voir SOURCES.md, R17 et LIO-01 à LIO-03. PDF non redistribué."
+    },
+    {
+      "id": "R18",
+      "title": "Henri Lepage, Histoire de Nancy, ville-vieille et ville-neuve, Nancy, M. Gonet, 1838, p. 9, 55, 60, 380–382",
+      "url": null,
+      "access": "PDF transmis et consulté le 08/12/2026, 397 pages physiques. Quatre mentions directes, deux événements : bataille de 1407 selon Lepage ; secours à Désilles par M. Hæner le 31 août 1790. Sources originales à retrouver. Voir SOURCES.md, LEP38-01 et LEP38-02. Fac-similé non redistribué."
+    },
+    {
+      "id": "R19",
+      "title": "Journal de la Société d'archéologie et du Comité du Musée lorrain, 1856–1857, Nancy, A. Lepage, année 1857 p. 103–104, 127, 242–243",
+      "url": null,
+      "access": "PDF transmis, 493 pages physiques, consulté le 08/12/2026. Six occurrences ; mémoire de la bataille, proposition de nom de rue à Nancy, don de M. Marcel d'un objet trouvé à Maxéville. Voir SOURCES.md, JSA-01 à JSA-03. Fac-similé non redistribué."
+    },
+    {
+      "id": "R20",
+      "title": "Panorama du bassin de Nancy, n° 5, Groupe métallurgique, V. Kremer, école lorraine, Bibliothèques de Nancy M-FG-ES-00148",
+      "url": "https://galeries.limedia.fr/ark:/31124/db93dxkcfxp6v1bz/",
+      "access": "Notice Limédia et reproduction WebP consultées le 08/12/2026. Phototypie, date catalogue 1850–1950, domaine public, licence ouverte Etalab. Repère 16 : Brasseries de Champigneulles ; autres légendes à vérifier en haute définition. Voir SOURCES.md PAN-01. JPG archivé dans docs/illustrations/panoramas/B543956101_M-FG-ES-00148.jpg ; présence vérifiée sur main le 08/12/2026. Dimensions et SHA-256 du JPG non vérifiés."
+    },
+    {
+      "id": "R21",
+      "title": "P. Fliche, Note sur une substitution ancienne d'essences forestières aux environs de Nancy, Bulletin de la Société des sciences de Nancy, série II, t. VIII, fasc. XIX, 1886, p. 31 et suivantes",
+      "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1886_8_19.pdf",
+      "access": "Texte indexé consulté le 08/12/2026, p. 32–36 : Fourasse, charbons identifiés comme hêtre, mention d'une donation de 940 (cartulaire de Lay, p. 266, ancienne cote 186) et rappel du droit de bois mort de 1320. Images PDF non accessibles via l'outil ; original du cartulaire et interprétation archéologique moderne à contrôler."
+    },
+    {
+      "id": "R22",
+      "title": "TELMA Chartae Galliae 121140, Pibon pour Bouxières-aux-Dames ; Bautier 1987, n° 42, p. 127–128",
+      "url": "https://telma-chartes.irht.cnrs.fr/chartae-galliae.php/121140",
+      "access": "Transcription indexée retrouvée le 08/12/2026 : Amalwinus de Campeniulis, fils Warnerius, Rodulfus, Tielladus dit Paganus (formes fléchies dans le latin). Datation vers 1070 signalée dans les répertoires ; notice complète inaccessible à l'ouverture, authenticité et identification locale à contrôler."
+    },
+    {
+      "id": "R23",
+      "title": "Coppey, Essai sur la vie préhistorique d'après l'étude de quelques camps anciens de la Lorraine, Bulletin des séances de la Société des sciences de Nancy, 1912, p. 66",
+      "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1912_13.pdf#page=36",
+      "access": "Compte rendu textuel indexé de la séance du 15 juin 1912, consulté le 08/12/2026 : observations sur le rempart de la Fourasse. Fac-similé non visualisé ; mémoire complet et interprétation actuelle à rechercher."
+    },
+    {
+      "id": "R24",
+      "title": "L. Geindre et P. Schneider, La villa romaine du Sarrazin à Champigneulles, Le Pays lorrain, 1972, n° 1, p. 43–49",
+      "url": null,
+      "access": "Référence bibliographique identifiée dans une étude des décors peints et stuqués des cités des Médiomatriques et des Leuques. Rapport de fouille 1969–1971, Metz 1972, également cité dans la thèse Freyssinet 2007. Documents non acquis."
+    },
+    {
+      "id": "A05",
+      "title": "Bibliothèque municipale de Nancy, Ms. 820 (113), Notice sur la commune de Champigneulles, septembre 1888, plans 1832 et 1888",
+      "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D42140463",
+      "access": "25 JPEG transmis et consultés visuellement le 08/12/2026. Dépouillement : docs/histoire/MONOGRAPHIE_CHAMPIGNEULLES_1888.md. Vue 0014 G–D : fouilles du Génie militaire en 1887 et objets au musée de Nancy rapportés ; rapports et inventaires manquants. Date 1350 probablement confondue avec R01 (1130), disparition XVe/XVIe divergente. Droits des reproductions non vérifiés."
+    },
+    {
+      "id": "R25",
+      "title": "Parisse, Gauzelin de Toul ; Bautier, critique de 935",
+      "url": "https://books.openedition.org/pum/7464",
+      "access": "Gemini S09 ; accès anti-robots le 08/12 ; édition à relire"
+    },
+    {
+      "id": "R26",
+      "title": "MGH, DH V †295, préambule Thiel et texte, AD57 H3 n°4",
+      "url": "https://data.mgh.de/databases/ddhv/dhv_295.htm",
+      "access": "Consulté 08/12 ; faux attribué à Berengoz, après 1117/18 et avant 02/04/1123"
+    },
+    {
+      "id": "R27",
+      "title": "Dohr/Leroy, Station de Bellefontaine, Archéologie médiévale 44, 2014 p.318–319",
+      "url": "https://doi.org/10.4000/archeomed.9460",
+      "access": "Texte consulté 08/12, opération 139692 ; bail et sépultures signalés, original du bail non lu"
+    },
+    {
+      "id": "R28",
+      "title": "Kaufmann-Heinimann, Artistry in Bronze, chapitre 18",
+      "url": "https://www.getty.edu/publications/artistryinbronze/statuettes/18-kaufmann/",
+      "access": "Passage Champigneulles consulté 08/12"
+    },
+    {
+      "id": "R29",
+      "title": "Beaupré 1897 p.41 et Leroy 1984, sépultures",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9618384r/f62.texteImage",
+      "access": "Gemini S08, original à lire"
+    },
+    {
+      "id": "R30",
+      "title": "BnF Moreau t.30 f.78 via Lepage 1862",
+      "url": "https://archive.org/stream/dictionnairetopo00lepa/dictionnairetopo00lepa_djvu.txt",
+      "access": "Gemini S11, folio non lu"
+    },
+    {
+      "id": "R31",
+      "title": "Rivière, Une principauté d'Empire face au Royaume ; Hypothèses 2000",
+      "url": "https://shs.cairn.info/revue-hypotheses-2000-1-page-151?tab=texte-integral",
+      "access": "Gemini S23, à recouper"
+    },
+    {
+      "id": "R32",
+      "title": "Acta Sanctorum, acte de 1188, Campagneio",
+      "url": "https://www.heiligenlexikon.de/ActaSanctorum/27.Oktober.html",
+      "access": "Gemini S15 ; attribution à vérifier"
     }
   ]
 }

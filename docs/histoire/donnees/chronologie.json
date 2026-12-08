@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout 08/12/2026 : Archives oubliées (Gemini, pistes) et consolidation critique (MGH, Dohr/Leroy, Getty).",
   "timeline": [
     {
       "id": "T01",
@@ -82,6 +82,26 @@
       "confidence": "A"
     },
     {
+      "id": "T16",
+      "period": "Ve–VIIe siècles",
+      "site": "Bellefontaine",
+      "claimIds": [
+        "SB-13"
+      ],
+      "confidence": "B"
+    },
+    {
+      "id": "T17",
+      "period": "935 (date revendiquée, contestée)",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-08"
+      ],
+      "confidence": "X",
+      "eventType": "rejected_claim",
+      "showAsHistoricalEvent": false
+    },
+    {
       "id": "T10",
       "period": "Vers 940 (tradition)",
       "site": "Champigneulles",
@@ -89,6 +109,27 @@
         "CH-01"
       ],
       "confidence": "C"
+    },
+    {
+      "id": "T18",
+      "period": "Vers 1070",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-09"
+      ],
+      "confidence": "B"
+    },
+    {
+      "id": "T19",
+      "period": "1116 (date portée par un faux)",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-10",
+        "CH-11"
+      ],
+      "confidence": "X",
+      "eventType": "rejected_claim",
+      "showAsHistoricalEvent": false
     },
     {
       "id": "T11",
@@ -113,6 +154,15 @@
       "showAsHistoricalEvent": false
     },
     {
+      "id": "T20",
+      "period": "1188 (attribution douteuse)",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-12"
+      ],
+      "confidence": "C"
+    },
+    {
       "id": "T13",
       "period": "XIIIe–XIVe siècles",
       "site": "Noirval-Bonnefontaine",
@@ -129,6 +179,24 @@
         "CH-06"
       ],
       "confidence": "A"
+    },
+    {
+      "id": "T21",
+      "period": "1391 (bail signalé)",
+      "site": "Bellefontaine",
+      "claimIds": [
+        "SB-15"
+      ],
+      "confidence": "B"
+    },
+    {
+      "id": "T22",
+      "period": "1407",
+      "site": "Champigneulles",
+      "claimIds": [
+        "CH-13"
+      ],
+      "confidence": "B"
     },
     {
       "id": "T15",

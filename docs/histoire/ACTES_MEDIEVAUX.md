@@ -11,3 +11,6 @@
 
 ## Archives ouvertes
 H203 : copie indiquée 1430, contradiction non résolue ; mémoire manuscrit de Dom Calmet sur les droits de Lay/Saint-Arnould, charbonnier et ermitage, vente de l'ermitage signalés dans l'inventaire. H204 : plan 1741 avec fondations de la chapelle selon inventaire, non visualisé. Aucun original examiné dans cette intégration. Voir [rapport de seconde passe](RECHERCHE_CIBLEE_2026-12-07.md).
+
+## Complément critique du 08/12/2026
+[Archives oubliées : consolidation critique](RECHERCHE_ARCHIVES_OUBLIEES_2026-12-08.md). 935 : interpolation contestée selon Gemini/Parisse/Bautier (R25), ne pas utiliser comme preuve authentique ; édition à relire. Vers 1070 : Amalwinus via Lepage (R30), folio non lu ; trois fils non établis. 1116 : **MGH DH V †295, Unecht**, faux attribué à Berengoz après 1117/18 et avant le 02/04/1123 (R26). La mention du pont et de la pêcherie à Campaniolas est attestée dans le texte, mais la confirmation impériale et l'existence à cette date ne le sont pas. Vérifier Calixte II 1123 (AD57 H5 n°3), Gawlik, et autres sources. 1130 : deux églises, pas de preuve de plan ; col. 392 rapportée par Gemini à contrôler contre 291–292. 1156 : X maintenu ; 1320 : R13 maintenu. 1188 : Campagneio, attribution douteuse (R32), 1206/1225 et pouillé 1402 à contrôler.

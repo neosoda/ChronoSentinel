@@ -25,3 +25,21 @@ Les dates de visite sont des cibles, non des garanties de reconstitution. Source
 Aucune extension hors commune. Les monuments actuels ne prouvent pas leur état passé. Pour chaque future scène, constituer un dossier dédié et établir les phases architecturales avant modélisation. Rechercher Limédia Galeries, Gallica, archives départementales, archives municipales, Musée lorrain et Inventaire Grand Est.
 
 La première mention au début du XIVe siècle est réfutée par l'acte de 1130 seul. La graphie Champegneulle du faux de 1580 ne prouve rien pour 1156. Voir [actes médiévaux](ACTES_MEDIEVAUX.md). Aucun continuum de peuplement n'est démontré. Pour 500–1000, le dossier archéologique reste insuffisant. Voir [Pestiférés](PESTIFERES.md), [Au Sarrazin](AU_SARRAZIN.md), [Noirval](NOIRVAL_BONNEFONTAINE.md) et [chronologie structurée](donnees/chronologie.json).
+
+## Jalons complémentaires du 08/12/2026
+[Archives oubliées : consolidation critique](RECHERCHE_ARCHIVES_OUBLIEES_2026-12-08.md).
+
+| Période | Sujet | État |
+|---|---|---|
+| Ve–VIIe siècles | Sépultures mérovingiennes signalées dans le vallon | B, R27/R29 ; emprise inconnue |
+| 935 (date revendiquée) | Campineola dans acte contesté | X comme attestation authentique selon rapport, R25 ; contrôle critique restant |
+| Vers 1070 | Amalwinus de Campeniulis | B, R30, folio à lire |
+| 1116 (date portée) | Pont et pêcherie mentionnés | X pour confirmation impériale, C pour ouvrages ; faux médiéval R26 |
+| 1188 | Moulin Campagneio | C pour attribution, R32 |
+| 1192–1225 | Variantes et droits forestiers | B/C, sources à contrôler |
+| 1230/1231 | Affrontement Lorraine/Bar | C, chronique à retrouver |
+| 1391 | Bail hydraulique sidérurgique signalé | B, R27 ; original et relation à l'atelier à contrôler |
+| 1407 | Bataille de Champigneulles | B, R31 ; date et espace précis ouverts |
+| XVe siècle | Fouerasse, usages forestiers, maison forte | B/C selon objet, documents à contrôler |
+
+Ne pas remplacer les phases déjà documentées ; 1156 X et 1320 A selon passe précédente. Pour 500–1000, sépultures signalées sans preuve de continuité. Les nouvelles expériences sont des dossiers de recherche.

@@ -30,3 +30,6 @@ Attesté localement : mention de l'église vers 1130, sidérurgie dans le secteu
 
 ## Seconde passe
 1130 ne décrit pas un village structuré. L'acte de 1156 est classé faux de 1580 (R09), et ne constitue pas une attestation médiévale. R13 : droit au bois mort en 1320, pas lien économique direct avec l'atelier. Noirval : rapport de fouille Inrap 2015, 353 p., identifié, non obtenu ; activité en 1350 non vérifiée au niveau de l'année. Hêtre dominant dans les charbons (R04), sans extrapolation à tout le couvert forestier. H203 contient aussi un mémoire de Dom Calmet ; H204 reste prioritaire et non visualisé.
+
+## Opération Bellefontaine (08/12/2026)
+[Archives oubliées : consolidation critique](RECHERCHE_ARCHIVES_OUBLIEES_2026-12-08.md). Élargir le récit à un paysage productif (fer, charbon de bois, forêt, eau et droits), sans déduire la disposition des maisons ni l'activité exacte en 1350. R27 : notice des fouilles 2013 et bail hydraulique 1391, litiges Saint-Arnould/Lenoncourt ; lien précis à l'atelier et au village non prouvé. Le moulin vers 1350 demeure D ; 1391 n'autorise pas de roue hydraulique attestée dans la scène 1350. Priorité : H204, Lepage, Geindre, rapport Inrap et bail, MNT propre à Bellefontaine, confrontation aux plans et photos contemporains. Ne pas modifier les scènes validées ni inventer d'emplacement. Distinguer POI de médiation et preuves.

@@ -17,3 +17,6 @@ Divergence 214/217 à conserver. Références Boura 1989, Boura et al. 1986, Kla
 
 ## Musée
 Notice autonome par phase ; formes et décors de céramique d'après planches sourcées et droits vérifiés. La zone de rejets ne justifie pas un plan d'habitat complet. Aucun emplacement fin ajouté ; ancrage contemporain par repères publics vérifiés et vue séparée si correspondance inconnue. Obtenir rapport, planches, inventaires et lieu de conservation. Voir [rapport ciblé](RECHERCHE_CIBLEE_2026-12-07.md).
+
+## Rapport Gemini du 08/12/2026
+[Archives oubliées : consolidation critique](RECHERCHE_ARCHIVES_OUBLIEES_2026-12-08.md). Confirme l'intérêt du Bronze final, références MSH 58071/58468 et Boura 1986 ; données APRAB et 480 individus déjà intégrés. Sépultures protohistoriques locales non confirmées. Ne pas confondre le toponyme moderne lié à la peste et les phases préhistoriques. Obtenir planches et rapport, utiliser les formes documentées pour la collection virtuelle.

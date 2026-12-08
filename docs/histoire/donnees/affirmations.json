@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout 08/12/2026 : Archives oubliées (Gemini, pistes) et consolidation critique (MGH, Dohr/Leroy, Getty).",
   "scale": {
     "A": "attestation directe ou édition/notice documentée, selon la portée indiquée",
     "B": "probable",
@@ -314,6 +314,107 @@
         "R01"
       ],
       "limits": "L'acte atteste le lieu de culte, non l'habitat."
+    },
+    {
+      "id": "CH-08",
+      "confidence": "X",
+      "site": "Champigneulles",
+      "statement": "Acte de 935 contesté comme preuve authentique de Campineola",
+      "sourceIds": [
+        "R25"
+      ],
+      "limits": "Rapport Gemini ; critique originale à lire, ne pas publier comme première mention."
+    },
+    {
+      "id": "CH-09",
+      "confidence": "B",
+      "site": "Champigneulles",
+      "statement": "Amalwinus de Campeniulis mentionné vers 1070",
+      "sourceIds": [
+        "R30"
+      ],
+      "limits": "Transmission indirecte, folio non consulté ; trois fils non établis."
+    },
+    {
+      "id": "CH-10",
+      "confidence": "X",
+      "site": "Champigneulles",
+      "statement": "Le diplôme daté de 1116 est classé faux par MGH",
+      "sourceIds": [
+        "R26"
+      ],
+      "limits": "X pour confirmation impériale ; document médiéval, fabrication après 1117/18 et avant avril 1123."
+    },
+    {
+      "id": "CH-11",
+      "confidence": "C",
+      "site": "Champigneulles",
+      "statement": "Pont et pêcherie mentionnés dans le faux daté de 1116",
+      "sourceIds": [
+        "R26"
+      ],
+      "limits": "Mention textuelle vérifiée ; existence, date, architecture et localisation à corroborer ; aucune géométrie."
+    },
+    {
+      "id": "CH-12",
+      "confidence": "C",
+      "site": "Champigneulles",
+      "statement": "Attribution du moulin de Campagneio de 1188",
+      "sourceIds": [
+        "R32"
+      ],
+      "limits": "Attribution douteuse ; ne pas modéliser."
+    },
+    {
+      "id": "CH-13",
+      "confidence": "B",
+      "site": "Champigneulles",
+      "statement": "Bataille de 1407 rapportée par le corpus",
+      "sourceIds": [
+        "R31"
+      ],
+      "limits": "Chroniques/actes et date exacte à recouper."
+    },
+    {
+      "id": "SB-13",
+      "confidence": "B",
+      "site": "Bellefontaine",
+      "statement": "Sépultures mérovingiennes signalées dans le vallon",
+      "sourceIds": [
+        "R27",
+        "R29"
+      ],
+      "limits": "Pas d'emprise, de datation fine ni de continuité démontrées."
+    },
+    {
+      "id": "SB-14",
+      "confidence": "A",
+      "site": "Noirval-Bonnefontaine",
+      "statement": "Fouille 2013 : crassier de plus d'un mètre, fourneaux superposés, foyers plats",
+      "sourceIds": [
+        "R27"
+      ],
+      "limits": "Notice consultée ; 50 cm = observation de 1973 ; interprétation et phasage ouverts."
+    },
+    {
+      "id": "SB-15",
+      "confidence": "B",
+      "site": "Bellefontaine",
+      "statement": "Bail de 1391 signalant de nouveaux usages hydrauliques sidérurgiques",
+      "sourceIds": [
+        "R27"
+      ],
+      "limits": "Original non consulté ; lien aux structures fouillées possible seulement ; pas d'extrapolation à 1350."
+    },
+    {
+      "id": "AR-03",
+      "confidence": "A",
+      "site": "Au Sarrazin",
+      "statement": "Dépôt métallique en cave incluant une statuette de Bacchus ; destruction vers milieu IVe siècle",
+      "sourceIds": [
+        "R28"
+      ],
+      "limits": "Fonction initiale de la statuette et scénario du dépôt incertains."
     }
   ]
 }

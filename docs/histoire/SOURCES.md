@@ -170,3 +170,19 @@ Dépouillement de la couche texte du volume intégral, recherche des variantes e
 - **Beaupré, 1902** : [Les études préhistoriques en Lorraine de 1889 à 1902](https://www.persee.fr/authority/7417), notice bibliographique identifiée ; texte à acquérir. Lepage 1879 reste non acquis.
 
 Méthode : recherche web par graphies anciennes, bibliographies et titres ; comparaison avec registre existant. Les captures des PDF en ligne ont échoué, seuls les textes indexés ont été exploités. Les originaux et fac-similés concernés restent à vérifier. Aucune localisation sensible, aucun fichier binaire ni modification de restitution.
+
+## Archives oubliées — 08/12/2026
+[Archives oubliées : consolidation critique](RECHERCHE_ARCHIVES_OUBLIEES_2026-12-08.md) ; [rapport intégral Gemini](rapports/2026-12-08-gemini-archives-oubliees.txt). Les identifiants S01–S28 de Gemini sont locaux au rapport. Ne pas les confondre avec ceux de ce registre. R25–R32 ci-dessous : nouvelles références, non validation exhaustive.
+
+| ID | Référence | Accès et limites |
+|---|---|---|
+| R25 | [Parisse, Gauzelin de Toul](https://books.openedition.org/pum/7464) ; [Bautier / dossier critique](https://books.openedition.org/psorbonne/12788) | Rapport Gemini S09 ; accès anti-robots ; 935 contesté, critique à lire. |
+| R26 | [MGH, DH V †295](https://data.mgh.de/databases/ddhv/dhv_295.htm), AD57 H3 n°4 ; [TELMA charte 348](https://telma.irht.cnrs.fr/outils/originaux/charte348/) | MGH texte et préambule consultés 08/12 ; faux attribué à Berengoz (1117/18–avant 02/04/1123). Pont/pêcherie mentionnés, existence et date à corroborer. TELMA extrait indexé. |
+| R27 | [Dohr et Leroy, Station de Bellefontaine, 2014 p.318–319](https://doi.org/10.4000/archeomed.9460) | Texte consulté 08/12, opération 139692 ; fouille, sépultures signalées, bail 1391, litiges. |
+| R28 | [Kaufmann-Heinimann, Artistry in Bronze, ch.18](https://www.getty.edu/publications/artistryinbronze/statuettes/18-kaufmann/) | Passage consulté 08/12, cave/dépôt, incendie, usage initial incertain. |
+| R29 | [Beaupré 1897 p.41](https://gallica.bnf.fr/ark:/12148/bpt6k9618384r/f62.texteImage) ; [PUFC](https://books.openedition.org/pufc/7102) | Gemini S08, texte original à lire, nécropole à préciser. |
+| R30 | BnF Collection Moreau t.30 f.78 ; [Lepage 1862](https://archive.org/stream/dictionnairetopo00lepa/dictionnairetopo00lepa_djvu.txt) | Gemini S11, folio non consulté. |
+| R31 | [Rivière, Une principauté d'Empire face au Royaume](https://www.brepolsonline.net/doi/pdf/10.1484/M.ARTEM-EB.5.117556?download=true), [Hypothèses 2000](https://shs.cairn.info/revue-hypotheses-2000-1-page-151?tab=texte-integral) | Gemini S23 ; bataille 1407, date à recouper sur pièce. |
+| R32 | [Charte 1188 dans Acta Sanctorum](https://www.heiligenlexikon.de/ActaSanctorum/27.Oktober.html) | Gemini S15, Campagneio ; attribution locale C, lecture à contrôler. |
+
+Le faux de 1156 (R09) et le droit de 1320 (R13) restent prioritaires sur le rapport Gemini. La nouvelle critique MGH invalide la présentation du diplôme de 1116 comme original authentique.

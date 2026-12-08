@@ -11,3 +11,6 @@ Archive source disponible dans le projet ChatGPT : Sentinel-Heritage-Champigneul
 - annexes-hors-perimetre/ : deux illustrations d'Essey, exclues du produit.
 
 Les dix illustrations de Champigneulles sont des concepts IA. Ne pas utiliser en preuve ni comme environnement 3D. Les archives et données brutes doivent porter leurs licences et crédits ; aucune licence globale n'est supposée. Les futures illustrations et leurs dérivés doivent disposer de métadonnées de provenance et de droits compatibles. Sources candidates : IGN, archives, analogues régionaux et productions originales. Modèles et textures 3D uniquement si V5 engagée. Éviter les gros binaires dans Git classique.
+
+## Photothèque historique
+- [Cartes postales anciennes — lot 01](phototheque/cartes-postales/README.md) : quatre documents inventoriés, empreintes vérifiées ; fichiers originaux à importer après contrôle des droits.

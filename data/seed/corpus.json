@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-08T17:10:42.687Z",
+ "generatedAt": "2026-12-09T11:36:02.750Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -15,7 +15,7 @@
   {
    "id": "champigneulles",
    "status": "publie",
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-09",
    "createdAt": "2026-12-08",
    "name": "Champigneulles",
    "altNames": [
@@ -36,7 +36,7 @@
    ],
    "category": "commune",
    "summary": "Commune de Meurthe-et-Moselle (2 400 ha, 6 551 habitants en 2023), entre la forêt de Haye et la vallée de la Meurthe.",
-   "history": "La plus ancienne mention identifiée du nom figure dans un acte d'octobre 1130 (TELMA 118146), qui cite Saint-Epvre à Champigneulles. Une donation vers 940 attribuée au comte Albolfe n'est connue que par une copie tardive (tradition à vérifier). La « donation de 1156 » longtemps citée est un faux fabriqué en 1580 selon l'édition critique de Bautier : elle ne prouve ni l'événement ni la graphie.\n\nLe territoire communal porte des traces d'occupation bien plus anciennes : mobilier préhistorique et protohistorique aux Pestiférés, enceinte de la Fourasse, établissement gallo-romain Au Sarrazin, atelier sidérurgique médiéval de Noirval-Bonnefontaine. Aucune continuité de peuplement n'est démontrée.",
+   "history": "La plus ancienne mention identifiée du nom figure dans un acte d'octobre 1130 (TELMA 118146), qui cite Saint-Epvre à Champigneulles. Une donation vers 940 attribuée au comte Albolfe n'est connue que par une copie tardive (tradition à vérifier). La « donation de 1156 » longtemps citée est un faux fabriqué en 1580 selon l'édition critique de Bautier : elle ne prouve ni l'événement ni la graphie.\n\nLe territoire communal porte des traces d'occupation bien plus anciennes : mobilier préhistorique et protohistorique aux Pestiférés, enceinte de la Fourasse, établissement gallo-romain Au Sarrazin, atelier sidérurgique médiéval de Noirval-Bonnefontaine. Aucune continuité de peuplement n'est démontrée.\n\n**Un portrait de 1888.** La notice communale décrit les transports, les écoles, les activités industrielles et forestières. L’instituteur indique 2 573 habitants hors garnison en 1888 ; ce chiffre et les données économiques restent à confronter aux recensements. Les ouvrages de Lionnois (1811) et Lepage (1838) rapportent aussi des épisodes concernant la commune, à distinguer de leurs sources originales.",
    "dates": [
     {
      "start": 1130,
@@ -3077,15 +3077,30 @@
     "src-r09",
     "src-r13",
     "src-s01",
-    "src-a02"
+    "src-a02",
+    "src-a05",
+    "src-r17",
+    "src-r18",
+    "src-r19"
    ],
    "mediaIds": [],
    "documentIds": [
-    "doc-cadastre-napoleonien"
+    "doc-cadastre-napoleonien",
+    "doc-notice-1888",
+    "doc-plan-bourg-1888",
+    "doc-plan-territoire-1832",
+    "doc-lionnois-1811",
+    "doc-lepage-1838",
+    "doc-journal-archeologie-1857",
+    "doc-panorama-nancy-r20"
    ],
    "storyIds": [
     "recit-faux-1580",
-    "accueil-marie-louise-1810"
+    "accueil-marie-louise-1810",
+    "recit-1888-commune",
+    "recit-cuivre-1598",
+    "recit-haener-1790",
+    "recit-memoire-bataille-1857"
    ],
    "eventIds": [
     "evt-liberation-1944",
@@ -3100,7 +3115,10 @@
     "evt-t20",
     "evt-t14",
     "evt-t22",
-    "evt-t15"
+    "evt-t15",
+    "evt-notice-1888",
+    "evt-projet-cuivre-1598",
+    "evt-haener-1790"
    ],
    "personIds": [
     "henri-de-lorraine",
@@ -3115,13 +3133,14 @@
     "fourasse",
     "pestiferes",
     "au-sarrazin",
-    "noirval-bonnefontaine"
+    "noirval-bonnefontaine",
+    "lieu-dit-la-ville"
    ]
   },
   {
    "id": "centre-ancien",
    "status": "publie",
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-09",
    "createdAt": "2026-12-08",
    "name": "Centre ancien (Vieux Champigneulles)",
    "altNames": [
@@ -3135,8 +3154,15 @@
    ],
    "category": "quartier",
    "summary": "Le quartier que la BD TOPO nomme « Vieux Champigneulles », autour de l'église Saint-Epvre et des châteaux de Haut et de Bas.",
-   "history": "Saint-Epvre de Champigneulles est mentionnée dès octobre 1130. L'ancienneté du noyau bâti actuel, son plan ancien et l'emplacement du sanctuaire de 1130 ne sont pas établis par le corpus : les plans anciens (cadastre napoléonien, archives) restent à exploiter. La carte d'état-major (1820–1866) et les photographies aériennes de 1950–1965 permettent déjà de suivre l'extension du bourg.",
-   "dates": [],
+   "history": "Saint-Epvre de Champigneulles est mentionnée dès octobre 1130. L'ancienneté du noyau bâti actuel, son plan ancien et l'emplacement du sanctuaire de 1130 ne sont pas établis par le corpus : les plans anciens (cadastre napoléonien, archives) restent à exploiter. La carte d'état-major (1820–1866) et les photographies aériennes de 1950–1965 permettent déjà de suivre l'extension du bourg.\n\n**Deux plans à lire.** Le manuscrit Ms. 820 (113) conserve le plan du bourg daté 1888 (PL_1) et le plan du territoire « en 1832 » (PL_2). Le premier indique notamment les châteaux, l’église, les installations industrielles et les gares. Le second annonce une échelle 1:10 000. Ces documents ne sont pas encore géoréférencés ; leur comparaison avec le cadastre et les repères modernes doit précéder toute superposition.",
+   "dates": [
+    {
+     "start": 1888,
+     "end": 1888,
+     "label": "Plan du bourg de 1888",
+     "certainty": "atteste"
+    }
+   ],
    "periodIds": [],
    "certainty": "inconnu",
    "geometry": {
@@ -3379,24 +3405,35 @@
    "sourceIds": [
     "src-r01",
     "src-ign-bdtopo",
-    "src-cadastre-lieux-dits"
+    "src-cadastre-lieux-dits",
+    "src-a05"
    ],
    "mediaIds": [
     "photo-cpa-champigneulles-1904",
     "photo-cpa-rue-charlemagne"
    ],
    "documentIds": [
-    "doc-cadastre-napoleonien"
+    "doc-cadastre-napoleonien",
+    "doc-notice-1888",
+    "doc-plan-bourg-1888",
+    "doc-plan-territoire-1832",
+    "doc-cpa-vue-01889"
    ],
-   "storyIds": [],
-   "eventIds": [],
+   "storyIds": [
+    "recit-1888-commune"
+   ],
+   "eventIds": [
+    "evt-notice-1888"
+   ],
    "personIds": [],
    "reconstructionIds": [],
    "relatedPlaceIds": [
     "eglise-saint-epvre",
     "chateau-de-haut",
     "chateau-de-bas",
-    "brasserie"
+    "brasserie",
+    "lieu-dit-la-ville",
+    "lieu-dit-cote-saint-evre"
    ]
   },
   {
@@ -3566,7 +3603,10 @@
    "mediaIds": [
     "photo-eglise-2012"
    ],
-   "documentIds": [],
+   "documentIds": [
+    "doc-notice-1888",
+    "doc-plan-bourg-1888"
+   ],
    "storyIds": [
     "crane-adam-pieta"
    ],
@@ -3585,13 +3625,14 @@
     "centre-ancien",
     "saint-barthelemy",
     "chapelle-notre-dame-de-pitie",
-    "chateau-de-haut"
+    "chateau-de-haut",
+    "lieu-dit-cote-saint-evre"
    ]
   },
   {
    "id": "saint-barthelemy",
    "status": "publie",
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-09",
    "createdAt": "2026-12-08",
    "name": "Saint-Barthélemy, village disparu",
    "altNames": [
@@ -3637,7 +3678,7 @@
    ],
    "category": "village_disparu",
    "summary": "Hameau disparu du vallon de Bellefontaine, présenté par la mairie comme le berceau de Champigneulles. Son église est attestée en 1130 ; son emplacement exact et son plan restent inconnus.",
-   "history": "L'acte d'octobre 1130 mentionne une église Saint-Barthélemy dans la forêt de Haye, consacrée par Henri de Lorraine et exonérée de certaines charges. Il atteste le lieu de culte, pas un village structuré. Les formes « Vaulx de Saint-Bertremeu » (1526), « Étang et ruisseau Saint-Bertheleme » (1560), « Val Saint-Barthelemy » (1590) et « Saint-Bartholomey » (1594) sont relevées par Lepage (1862) d'après les comptes des archives de Lorraine ; les pièces originales restent à contrôler.\n\nSelon la mairie, le hameau disparaît au XVIIe siècle, en lien avec les guerres ; la chronologie exacte est ouverte. Un plan de 1741 (AD54, H 204) indiquerait les vestiges des fondations de la chapelle : il n'a pas encore été vu. Le nombre de maisons, la population, le tracé des chemins et la position des bâtiments sont inconnus. Vers 1350 n'est qu'un cadre de restitution.",
+   "history": "L'acte d'octobre 1130 mentionne une église Saint-Barthélemy dans la forêt de Haye, consacrée par Henri de Lorraine et exonérée de certaines charges. Il atteste le lieu de culte, pas un village structuré. Les formes « Vaulx de Saint-Bertremeu » (1526), « Étang et ruisseau Saint-Bertheleme » (1560), « Val Saint-Barthelemy » (1590) et « Saint-Bartholomey » (1594) sont relevées par Lepage (1862) d'après les comptes des archives de Lorraine ; les pièces originales restent à contrôler.\n\nSelon la mairie, le hameau disparaît au XVIIe siècle, en lien avec les guerres ; la chronologie exacte est ouverte. Un plan de 1741 (AD54, H 204) indiquerait les vestiges des fondations de la chapelle : il n'a pas encore été vu. Le nombre de maisons, la population, le tracé des chemins et la position des bâtiments sont inconnus. Vers 1350 n'est qu'un cadre de restitution.\n\n**Une piste archéologique de 1887.** La notice communale de 1888 (vue 0014 G–D) rapporte des fouilles du Génie militaire, des fondations de l’église, un cimetière et des objets remis au musée de Nancy. Le rapport, les plans et l’inventaire manquent. Elle propose une disparition au XVe siècle par la peste, mais évoque ailleurs une épidémie au XVIe siècle, en divergence avec le XVIIe siècle selon la mairie. Son acte daté de 1350 paraît confondu avec la confirmation de 1130 ; cette date ne prouve pas l’état du village.",
    "dates": [
     {
      "start": 1130,
@@ -3667,6 +3708,12 @@
      "start": 1741,
      "end": 1741,
      "label": "1741 : plan des héritages signalant les fondations de la chapelle (H 204, non vu)",
+     "certainty": "plausible"
+    },
+    {
+     "start": 1887,
+     "end": 1887,
+     "label": "Fouilles signalées en 1888",
      "certainty": "plausible"
     }
    ],
@@ -3881,7 +3928,9 @@
     "src-a04",
     "src-s01",
     "src-s02",
-    "src-s05"
+    "src-s05",
+    "src-a05",
+    "src-r27"
    ],
    "mediaIds": [
     "ia-bellefontaine-1350",
@@ -3889,14 +3938,19 @@
    ],
    "documentIds": [
     "doc-h204",
-    "doc-lepage-1879"
+    "doc-lepage-1879",
+    "doc-notice-1888",
+    "doc-dohr-leroy-2014"
    ],
    "storyIds": [
-    "memoire-toponymique-saint-barthelemy"
+    "memoire-toponymique-saint-barthelemy",
+    "recit-fouilles-1887",
+    "recit-forge-2013"
    ],
    "eventIds": [
     "evt-plan-h204-1741",
-    "evt-t11"
+    "evt-t11",
+    "evt-fouilles-sb-1887"
    ],
    "personIds": [
     "henri-de-lorraine"
@@ -3917,13 +3971,13 @@
   {
    "id": "vallon-de-bellefontaine",
    "status": "publie",
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-09",
    "createdAt": "2026-12-08",
    "name": "Vallon de Bellefontaine",
    "altNames": [],
    "category": "patrimoine_naturel",
    "summary": "Vallon forestier parcouru par le ruisseau de Bellefontaine, secteur de l'ancien village de Saint-Barthélemy selon la mairie.",
-   "history": "Le plan de gestion du site signale des étangs dont trois aménagés au XVIe siècle ; affirmer cinq étangs en 1350 n'est pas démontré. Un étang à truites est cité en 1626 par Lepage (pièce à contrôler). Le paysage hydraulique médiéval reste inconnu.",
+   "history": "Le plan de gestion du site signale des étangs dont trois aménagés au XVIe siècle ; affirmer cinq étangs en 1350 n'est pas démontré. Un étang à truites est cité en 1626 par Lepage (pièce à contrôler). Le paysage hydraulique médiéval reste inconnu.\n\n**Un paysage productif.** La notice de 1888 (vues 0004–0007) décrit une cartonnerie, une scierie, un moulin, un étang et l’ancienne papeterie ; elle mentionne également les fontaines de Noirvald et la source près du monument de Lorentz. Ces descriptions concernent le XIXe siècle, pas le Moyen Âge. Les positions des installations disparues restent à établir.",
    "dates": [
     {
      "start": 2000,
@@ -4243,7 +4297,9 @@
     "src-s05",
     "src-s09",
     "src-s20",
-    "src-osm"
+    "src-osm",
+    "src-a05",
+    "src-r17"
    ],
    "mediaIds": [
     "photo-parc-bellefontaine-2014",
@@ -4251,11 +4307,22 @@
     "photo-moulin-parc-2014",
     "photo-cpa-rue-bellefontaine"
    ],
-   "documentIds": [],
-   "storyIds": [],
+   "documentIds": [
+    "doc-notice-1888",
+    "doc-plan-territoire-1832",
+    "doc-lionnois-1811",
+    "doc-dohr-leroy-2014",
+    "doc-cpa-rue-01891"
+   ],
+   "storyIds": [
+    "recit-cuivre-1598",
+    "recit-forge-2013"
+   ],
    "eventIds": [
     "evt-t16",
-    "evt-t21"
+    "evt-t21",
+    "evt-projet-cuivre-1598",
+    "evt-cartonnerie-1888"
    ],
    "personIds": [],
    "reconstructionIds": [],
@@ -4264,7 +4331,9 @@
     "maison-forestiere",
     "etang-des-brasseries",
     "chateau-de-bas",
-    "noirval-bonnefontaine"
+    "noirval-bonnefontaine",
+    "cartonnerie-ancienne",
+    "lieu-dit-piece-bellefontaine"
    ]
   },
   {
@@ -4380,7 +4449,7 @@
   {
    "id": "fourasse",
    "status": "publie",
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-09",
    "createdAt": "2026-12-08",
    "name": "Enceinte de la Fourasse",
    "altNames": [
@@ -4394,7 +4463,7 @@
    ],
    "category": "site_archeologique",
    "summary": "Éperon barré classé monument historique le 16 septembre 1923. Occupation probable au premier âge du Fer ; le rempart n'est pas daté avec certitude.",
-   "history": "Le promontoire d'environ 6 ha, vers 310 m d'altitude, est barré par un rempart à noyau de chaux observé par Bleicher (1883) puis Louis (1967). Le mobilier des fouilles anciennes est difficile à dater ; une fibule à timbale, signalée mais non publiée, constitue l'indice principal d'une occupation à la fin du Hallstatt. Un prolongement à La Tène ancienne est possible. La datation du rempart actuel reste ouverte, comme ses portes, fossés, la fonction du site et son occupation permanente.\n\nLa dalle LiDAR du dépôt couvre ce secteur ; les points et la ligne de rempart qui en ont été tirés sont des hypothèses non expertisées et ne sont pas publiés.",
+   "history": "Le promontoire d'environ 6 ha, vers 310 m d'altitude, est barré par un rempart à noyau de chaux observé par Bleicher (1883) puis Louis (1967). Le mobilier des fouilles anciennes est difficile à dater ; une fibule à timbale, signalée mais non publiée, constitue l'indice principal d'une occupation à la fin du Hallstatt. Un prolongement à La Tène ancienne est possible. La datation du rempart actuel reste ouverte, comme ses portes, fossés, la fonction du site et son occupation permanente.\n\nLa dalle LiDAR du dépôt couvre ce secteur ; les points et la ligne de rempart qui en ont été tirés sont des hypothèses non expertisées et ne sont pas publiés.\n\n**Les fouilles anciennes.** La notice de 1888 (vues 0006 et 0015) évoque des fouilles de la faculté de Nancy en 1885–1886, dont les inventaires n’auraient pas été laissés à la mairie. Elle interprète l’enceinte comme romaine, une attribution ancienne non validée. Les rapports et inventaires sont à retrouver ; aucun nouveau tracé de rempart n’en est déduit.",
    "dates": [
     {
      "start": -620,
@@ -4483,13 +4552,16 @@
     "src-s11",
     "src-r05",
     "src-s12",
-    "src-s22"
+    "src-s22",
+    "src-a05"
    ],
    "mediaIds": [
     "photo-fourasse-2012",
     "ia-fourasse"
    ],
-   "documentIds": [],
+   "documentIds": [
+    "doc-notice-1888"
+   ],
    "storyIds": [],
    "eventIds": [
     "evt-classement-fourasse",
@@ -5017,13 +5089,13 @@
   {
    "id": "au-sarrazin",
    "status": "publie",
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-09",
    "createdAt": "2026-12-08",
    "name": "Établissement gallo-romain « Au Sarrazin »",
    "altNames": [],
    "category": "site_archeologique",
    "summary": "Établissement rural gallo-romain fouillé en sauvetage vers 1969–1972 : espaces résidentiels, bains, dépôt de bronzes dont une statuette dite de Dionysos.",
-   "history": "Les notices de Gallia (1970, 1972) décrivent un premier ensemble avec dépendances agricoles ou artisanales et espaces résidentiels (hypocauste, piscine, cave avec un dépôt de bronzes probablement destinés à la refonte, dont un Dionysos adolescent lampadophore d'environ 60 cm conservé au Musée lorrain), et un second bâtiment plus petit avec bains, pièce souterraine, statue de déesse-mère et monnaies de Gallien à Magnence. Ces monnaies attestent du mobilier jusqu'au IVe siècle, pas une occupation continue. Plans, phases et dimensions restent à reprendre des rapports.",
+   "history": "Les notices de Gallia (1970, 1972) décrivent un premier ensemble avec dépendances agricoles ou artisanales et espaces résidentiels (hypocauste, piscine, cave avec un dépôt de bronzes probablement destinés à la refonte, dont un Dionysos adolescent lampadophore d'environ 60 cm conservé au Musée lorrain), et un second bâtiment plus petit avec bains, pièce souterraine, statue de déesse-mère et monnaies de Gallien à Magnence. Ces monnaies attestent du mobilier jusqu'au IVe siècle, pas une occupation continue. Plans, phases et dimensions restent à reprendre des rapports.\n\n**Les bronzes.** Kaufmann-Heinimann signale une statuette de Bacchus presque entière, sans bras gauche, dans le dépôt de cave ; monnaies et traces de feu orientent vers une destruction au milieu du IVe siècle. La collecte pour recyclage est une interprétation, non une certitude sur l’usage ou les personnes.",
    "dates": [
     {
      "start": -52,
@@ -5258,11 +5330,16 @@
    "sourceIds": [
     "src-r07",
     "src-s15",
-    "src-s16"
+    "src-s16",
+    "src-r28"
    ],
    "mediaIds": [],
-   "documentIds": [],
-   "storyIds": [],
+   "documentIds": [
+    "doc-bronze-getty"
+   ],
+   "storyIds": [
+    "recit-bronzes-sarrazin"
+   ],
    "eventIds": [
     "evt-t08",
     "evt-t09"
@@ -5277,7 +5354,7 @@
   {
    "id": "noirval-bonnefontaine",
    "status": "publie",
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-09",
    "createdAt": "2026-12-08",
    "name": "Atelier sidérurgique de Noirval-Bonnefontaine",
    "altNames": [
@@ -5291,7 +5368,7 @@
    ],
    "category": "patrimoine_industriel",
    "summary": "Atelier de réduction du minerai de fer des XIIIe–XIVe siècles, fouillé en 2013. Son lien avec Saint-Barthélemy et l'abbaye Saint-Arnould reste hypothétique.",
-   "history": "La fouille de 2013 (rapport Dohr, Leroy et al., Inrap, 2015, 353 p.) a mis au jour un établissement de réduction du fer utilisé en plusieurs phases. L'étude dendro-anthracologique de 2025 porte sur près de mille charbons de plus de vingt contextes, presque exclusivement du hêtre : cela ne signifie pas une forêt exclusivement de hêtres. L'activité précisément vers 1350 n'est pas vérifiée et l'appartenance à Saint-Arnould de Metz reste une hypothèse (le titre du rapport porte un point d'interrogation). L'acte de 1320 sur le bois mort ne prouve pas l'approvisionnement de l'atelier.",
+   "history": "La fouille de 2013 (rapport Dohr, Leroy et al., Inrap, 2015, 353 p.) a mis au jour un établissement de réduction du fer utilisé en plusieurs phases. L'étude dendro-anthracologique de 2025 porte sur près de mille charbons de plus de vingt contextes, presque exclusivement du hêtre : cela ne signifie pas une forêt exclusivement de hêtres. L'activité précisément vers 1350 n'est pas vérifiée et l'appartenance à Saint-Arnould de Metz reste une hypothèse (le titre du rapport porte un point d'interrogation). L'acte de 1320 sur le bois mort ne prouve pas l'approvisionnement de l'atelier.\n\n**La fouille publiée en 2014.** Dohr et Leroy décrivent des fourneaux superposés, des foyers plats et un crassier de plus d’un mètre sur environ 1 200 m². Les fossés suggèrent des circulations d’eau ; aucun bâtiment construit n’a été reconnu, hors indices dispersés. Le bail de 1391 signale de nouveaux systèmes hydrauliques, sans preuve qu’ils correspondent aux vestiges fouillés ni qu’ils existaient en 1350.",
    "dates": [
     {
      "start": 1200,
@@ -5887,13 +5964,17 @@
     "src-r04",
     "src-r11",
     "src-r12",
-    "src-r13"
+    "src-r13",
+    "src-r27"
    ],
    "mediaIds": [],
    "documentIds": [
-    "doc-dohr-leroy-2015"
+    "doc-dohr-leroy-2015",
+    "doc-dohr-leroy-2014"
    ],
-   "storyIds": [],
+   "storyIds": [
+    "recit-forge-2013"
+   ],
    "eventIds": [
     "evt-fouille-noirval",
     "evt-t13"
@@ -6101,7 +6182,9 @@
     "photo-escalier-chateau-bas-2014",
     "photo-parc-bellefontaine-2014"
    ],
-   "documentIds": [],
+   "documentIds": [
+    "doc-plan-bourg-1888"
+   ],
    "storyIds": [
     "anecdote-voltaire-1758",
     "tete-apollon-2008"
@@ -6312,7 +6395,9 @@
     "photo-mairie-2012",
     "photo-mairie-arriere-2010"
    ],
-   "documentIds": [],
+   "documentIds": [
+    "doc-plan-bourg-1888"
+   ],
    "storyIds": [],
    "eventIds": [
     "evt-lotissement-1924",
@@ -6633,7 +6718,9 @@
     "photo-gare-2009",
     "photo-dorf-champigneulle-1914"
    ],
-   "documentIds": [],
+   "documentIds": [
+    "doc-plan-bourg-1888"
+   ],
    "storyIds": [],
    "eventIds": [],
    "personIds": [],
@@ -9433,7 +9520,9 @@
    "mediaIds": [
     "photo-port-fluvial-2022"
    ],
-   "documentIds": [],
+   "documentIds": [
+    "doc-plan-bourg-1888"
+   ],
    "storyIds": [],
    "eventIds": [
     "evt-canal-1853"
@@ -9907,7 +9996,9 @@
    "mediaIds": [
     "photo-pots-pharmacie-bruyeres"
    ],
-   "documentIds": [],
+   "documentIds": [
+    "doc-notice-1888"
+   ],
    "storyIds": [],
    "eventIds": [],
    "personIds": [],
@@ -9966,7 +10057,10 @@
     "src-ot-chateau-bas"
    ],
    "mediaIds": [],
-   "documentIds": [],
+   "documentIds": [
+    "doc-notice-1888",
+    "doc-plan-bourg-1888"
+   ],
    "storyIds": [],
    "eventIds": [
     "evt-papeterie-1840"
@@ -9976,19 +10070,20 @@
    "relatedPlaceIds": [
     "chateau-de-bas",
     "faiencerie",
-    "vallon-de-bellefontaine"
+    "vallon-de-bellefontaine",
+    "cartonnerie-ancienne"
    ]
   },
   {
    "id": "forges-hauts-fourneaux",
    "status": "publie",
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-09",
    "createdAt": "2026-12-08",
    "name": "Hauts-fourneaux, fonderie et forges (XIXe siècle)",
    "altNames": [],
    "category": "patrimoine_industriel",
    "summary": "Usines sidérurgiques qui employaient plus de 700 ouvriers vers 1880 et firent de Champigneulles une commune industrielle.",
-   "history": "La notice communale de 1888 décrit une commune transformée par la métallurgie : hauts-fourneaux et fonderies (300 ouvriers en 1880, 150 en 1887, en faillite au moment où l'instituteur écrit), forges et laminoirs (plus de 400 ouvriers) produisant des bandes de fer pour roues et essieux. On extrait alors du minerai de fer dans une mine encore exploitée, de la castine et du sable. Le plan du bourg de 1888 localise hauts-fourneaux, fonderie, forges et laminoirs et cités ouvrières entre la gare et le canal.\n\nLa population passe de 1 528 habitants en 1872 à 2 573 en 1886 (recensements). Les chiffres d'ouvriers sont ceux de l'instituteur et restent à recouper avec les archives industrielles.",
+   "history": "La notice communale de 1888 décrit une commune transformée par la métallurgie : hauts-fourneaux et fonderies (300 ouvriers en 1880, 150 en 1887, en faillite au moment où l'instituteur écrit), forges et laminoirs (plus de 400 ouvriers) produisant des bandes de fer pour roues et essieux. On extrait alors du minerai de fer dans une mine encore exploitée, de la castine et du sable. Le plan du bourg de 1888 localise hauts-fourneaux, fonderie, forges et laminoirs et cités ouvrières entre la gare et le canal.\n\nLa population passe de 1 528 habitants en 1872 à 2 573 en 1886 (recensements). Les chiffres d'ouvriers sont ceux de l'instituteur et restent à recouper avec les archives industrielles.\n\nLe panorama dessiné du bassin de Nancy (cote M-FG-ES-00148, date de catalogue 1850–1950) constitue un complément iconographique à consulter. Ce n’est ni une photographie ni un plan géométrique.",
    "dates": [
     {
      "start": 1870,
@@ -10025,11 +10120,18 @@
    "claimIds": [],
    "sourceIds": [
     "src-a05",
-    "src-wp-champigneulles"
+    "src-wp-champigneulles",
+    "src-r20"
    ],
    "mediaIds": [],
-   "documentIds": [],
-   "storyIds": [],
+   "documentIds": [
+    "doc-notice-1888",
+    "doc-plan-bourg-1888",
+    "doc-panorama-nancy-r20"
+   ],
+   "storyIds": [
+    "recit-1888-commune"
+   ],
    "eventIds": [
     "evt-crise-forges-1887"
    ],
@@ -10038,8 +10140,689 @@
    "relatedPlaceIds": [
     "canal-marne-au-rhin",
     "gare",
-    "brasserie"
+    "brasserie",
+    "cartonnerie-ancienne"
    ]
+  },
+  {
+   "id": "cartonnerie-ancienne",
+   "status": "publie",
+   "name": "Ancienne cartonnerie de Champigneulles",
+   "category": "patrimoine_industriel",
+   "summary": "Cartonnerie signalée en 1888, installée dans une ancienne scierie ; emplacement précis non établi.",
+   "history": "La notice communale de 1888 (vues 0005 G–D et 0011) décrit une cartonnerie à environ deux kilomètres du centre, installée dans une ancienne scierie. Elle évoque la fabrication de cartons et des essais de tableaux noirs, panneaux et sabots. L’établissement et ses activités sont rapportés par l’instituteur ; sa date de fondation et sa position précise restent inconnues. Aucun point n’est attribué sur la carte.",
+   "dates": [
+    {
+     "start": 1888,
+     "end": 1888,
+     "label": "Mention en 1888",
+     "certainty": "atteste"
+    }
+   ],
+   "periodIds": [
+    "xixe"
+   ],
+   "certainty": "plausible",
+   "location": {
+    "precision": "inconnue",
+    "certainty": "inconnu",
+    "method": "Description de la notice 1888, non géoréférencée. Aucune emprise déduite des distances rapportées.",
+    "sourceIds": [
+     "src-a05"
+    ]
+   },
+   "present": {
+    "description": "État et emplacement actuels à déterminer ; les repères du vallon ne prouvent pas la position de la cartonnerie.",
+    "landmarks": [],
+    "observedAt": "",
+    "sourceIds": []
+   },
+   "sourceIds": [
+    "src-a05"
+   ],
+   "relatedPlaceIds": [
+    "vallon-de-bellefontaine",
+    "papeterie",
+    "forges-hauts-fourneaux"
+   ],
+   "altNames": [],
+   "claimIds": [],
+   "mediaIds": [],
+   "documentIds": [
+    "doc-notice-1888"
+   ],
+   "storyIds": [],
+   "eventIds": [
+    "evt-cartonnerie-1888"
+   ],
+   "personIds": [],
+   "reconstructionIds": [],
+   "comparisons": [],
+   "sensitivity": "public",
+   "geometry": null,
+   "publicGeometry": null,
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "lieu-dit-la-ville",
+   "status": "publie",
+   "name": "La Ville",
+   "category": "lieu_dit",
+   "altNames": [],
+   "summary": "Lieu-dit figurant sous le nom « LA VILLE » dans les données cadastrales contemporaines.",
+   "history": "Ce repère toponymique permet de lire la carte actuelle. L'origine du nom et son ancienneté ne sont pas établies ; l'emprise cadastrale ne constitue pas un périmètre historique ou archéologique.",
+   "dates": [
+    {
+     "start": 2021,
+     "end": 2021,
+     "label": "2021 : date de mise à jour indiquée par le jeu cadastral",
+     "certainty": "atteste"
+    }
+   ],
+   "periodIds": [
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "location": {
+    "precision": "zone",
+    "certainty": "atteste",
+    "method": "Polygone du lieu-dit « LA VILLE » dans le jeu cadastral conservé dans data/geo/raw/zones.json ; mise à jour indiquée : 26 mars 2021. Emprise cadastrale contemporaine uniquement.",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Repère cadastral ; l'état actuel du terrain et l'histoire du nom restent à documenter.",
+    "landmarks": [],
+    "observedAt": "2021-03-26 (données cadastrales)",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sourceIds": [
+    "src-cadastre-lieux-dits"
+   ],
+   "relatedPlaceIds": [
+    "centre-ancien",
+    "champigneulles"
+   ],
+   "comparisons": [],
+   "claimIds": [],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [],
+   "personIds": [],
+   "reconstructionIds": [],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.16242,
+       48.73379
+      ],
+      [
+       6.16188,
+       48.73354
+      ],
+      [
+       6.16071,
+       48.73317
+      ],
+      [
+       6.15881,
+       48.73271
+      ],
+      [
+       6.15842,
+       48.73251
+      ],
+      [
+       6.15884,
+       48.73186
+      ],
+      [
+       6.15968,
+       48.73092
+      ],
+      [
+       6.16043,
+       48.73032
+      ],
+      [
+       6.16085,
+       48.73007
+      ],
+      [
+       6.16123,
+       48.73047
+      ],
+      [
+       6.16225,
+       48.73112
+      ],
+      [
+       6.16294,
+       48.73129
+      ],
+      [
+       6.16451,
+       48.73145
+      ],
+      [
+       6.16549,
+       48.73174
+      ],
+      [
+       6.16647,
+       48.73224
+      ],
+      [
+       6.16806,
+       48.73265
+      ],
+      [
+       6.16914,
+       48.73279
+      ],
+      [
+       6.16909,
+       48.73299
+      ],
+      [
+       6.16882,
+       48.73421
+      ],
+      [
+       6.16902,
+       48.73436
+      ],
+      [
+       6.16915,
+       48.7343
+      ],
+      [
+       6.16927,
+       48.73437
+      ],
+      [
+       6.16915,
+       48.73446
+      ],
+      [
+       6.16801,
+       48.73508
+      ],
+      [
+       6.16696,
+       48.73575
+      ],
+      [
+       6.16664,
+       48.73505
+      ],
+      [
+       6.1664,
+       48.73511
+      ],
+      [
+       6.16432,
+       48.73615
+      ],
+      [
+       6.16288,
+       48.73565
+      ],
+      [
+       6.1611,
+       48.73456
+      ],
+      [
+       6.16131,
+       48.73444
+      ],
+      [
+       6.16168,
+       48.73447
+      ],
+      [
+       6.16203,
+       48.73441
+      ],
+      [
+       6.16218,
+       48.73429
+      ],
+      [
+       6.16254,
+       48.73384
+      ],
+      [
+       6.16242,
+       48.73379
+      ]
+     ]
+    ]
+   },
+   "publicGeometry": null,
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "lieu-dit-cote-saint-evre",
+   "status": "publie",
+   "name": "Côte Saint-Evre",
+   "category": "lieu_dit",
+   "altNames": [],
+   "summary": "Lieu-dit figurant sous le nom « COTE SAINT-EVRE » dans les données cadastrales contemporaines.",
+   "history": "Ce repère toponymique permet de lire la carte actuelle. L'origine du nom et son ancienneté ne sont pas établies ; l'emprise cadastrale ne constitue pas un périmètre historique ou archéologique.",
+   "dates": [
+    {
+     "start": 2021,
+     "end": 2021,
+     "label": "2021 : date de mise à jour indiquée par le jeu cadastral",
+     "certainty": "atteste"
+    }
+   ],
+   "periodIds": [
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "location": {
+    "precision": "zone",
+    "certainty": "atteste",
+    "method": "Polygone du lieu-dit « COTE SAINT-EVRE » dans le jeu cadastral conservé dans data/geo/raw/zones.json ; mise à jour indiquée : 26 mars 2021. Emprise cadastrale contemporaine uniquement.",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Repère cadastral ; l'état actuel du terrain et l'histoire du nom restent à documenter.",
+    "landmarks": [],
+    "observedAt": "2021-03-26 (données cadastrales)",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sourceIds": [
+    "src-cadastre-lieux-dits"
+   ],
+   "relatedPlaceIds": [
+    "eglise-saint-epvre",
+    "centre-ancien"
+   ],
+   "comparisons": [],
+   "claimIds": [],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [],
+   "personIds": [],
+   "reconstructionIds": [],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.15147,
+       48.7355
+      ],
+      [
+       6.15097,
+       48.73554
+      ],
+      [
+       6.15096,
+       48.73551
+      ],
+      [
+       6.14942,
+       48.73577
+      ],
+      [
+       6.14905,
+       48.73587
+      ],
+      [
+       6.148,
+       48.73629
+      ],
+      [
+       6.14782,
+       48.73604
+      ],
+      [
+       6.14822,
+       48.7357
+      ],
+      [
+       6.14847,
+       48.73555
+      ],
+      [
+       6.14971,
+       48.73506
+      ],
+      [
+       6.14987,
+       48.73495
+      ],
+      [
+       6.1505,
+       48.73474
+      ],
+      [
+       6.15095,
+       48.73455
+      ],
+      [
+       6.15152,
+       48.7344
+      ],
+      [
+       6.15149,
+       48.73437
+      ],
+      [
+       6.1519,
+       48.73419
+      ],
+      [
+       6.15198,
+       48.73428
+      ],
+      [
+       6.1523,
+       48.73413
+      ],
+      [
+       6.15327,
+       48.73382
+      ],
+      [
+       6.15403,
+       48.73366
+      ],
+      [
+       6.15499,
+       48.7343
+      ],
+      [
+       6.15477,
+       48.7345
+      ],
+      [
+       6.15457,
+       48.73442
+      ],
+      [
+       6.15449,
+       48.73446
+      ],
+      [
+       6.15339,
+       48.73533
+      ],
+      [
+       6.15212,
+       48.73536
+      ],
+      [
+       6.15147,
+       48.7355
+      ]
+     ]
+    ]
+   },
+   "publicGeometry": null,
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "lieu-dit-piece-bellefontaine",
+   "status": "publie",
+   "name": "Pièce de la Bellefontaine",
+   "category": "lieu_dit",
+   "altNames": [],
+   "summary": "Lieu-dit figurant sous le nom « PIECE DE LA BELLEFONTAINE » dans les données cadastrales contemporaines.",
+   "history": "Ce repère toponymique permet de lire la carte actuelle. L'origine du nom et son ancienneté ne sont pas établies ; l'emprise cadastrale ne constitue pas un périmètre historique ou archéologique.",
+   "dates": [
+    {
+     "start": 2021,
+     "end": 2021,
+     "label": "2021 : date de mise à jour indiquée par le jeu cadastral",
+     "certainty": "atteste"
+    }
+   ],
+   "periodIds": [
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "location": {
+    "precision": "zone",
+    "certainty": "atteste",
+    "method": "Polygone du lieu-dit « PIECE DE LA BELLEFONTAINE » dans le jeu cadastral conservé dans data/geo/raw/zones.json ; mise à jour indiquée : 26 mars 2021. Emprise cadastrale contemporaine uniquement.",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Repère cadastral ; l'état actuel du terrain et l'histoire du nom restent à documenter.",
+    "landmarks": [],
+    "observedAt": "2021-03-26 (données cadastrales)",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sourceIds": [
+    "src-cadastre-lieux-dits"
+   ],
+   "relatedPlaceIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "comparisons": [],
+   "claimIds": [],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [],
+   "personIds": [],
+   "reconstructionIds": [],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.1428,
+       48.725
+      ],
+      [
+       6.14157,
+       48.72407
+      ],
+      [
+       6.1413,
+       48.72373
+      ],
+      [
+       6.14,
+       48.72321
+      ],
+      [
+       6.13855,
+       48.72289
+      ],
+      [
+       6.13837,
+       48.72289
+      ],
+      [
+       6.13651,
+       48.7222
+      ],
+      [
+       6.13609,
+       48.72198
+      ],
+      [
+       6.13533,
+       48.72182
+      ],
+      [
+       6.13478,
+       48.72179
+      ],
+      [
+       6.13452,
+       48.72191
+      ],
+      [
+       6.13384,
+       48.72206
+      ],
+      [
+       6.1336,
+       48.72223
+      ],
+      [
+       6.13335,
+       48.72232
+      ],
+      [
+       6.13326,
+       48.72226
+      ],
+      [
+       6.13277,
+       48.72259
+      ],
+      [
+       6.13255,
+       48.72267
+      ],
+      [
+       6.13108,
+       48.72279
+      ],
+      [
+       6.13035,
+       48.72257
+      ],
+      [
+       6.12974,
+       48.72252
+      ],
+      [
+       6.12989,
+       48.72223
+      ],
+      [
+       6.13014,
+       48.72205
+      ],
+      [
+       6.13118,
+       48.72151
+      ],
+      [
+       6.13146,
+       48.7211
+      ],
+      [
+       6.13152,
+       48.72081
+      ],
+      [
+       6.13149,
+       48.72077
+      ],
+      [
+       6.13084,
+       48.72009
+      ],
+      [
+       6.13039,
+       48.71973
+      ],
+      [
+       6.13274,
+       48.7211
+      ],
+      [
+       6.13327,
+       48.72084
+      ],
+      [
+       6.13384,
+       48.72073
+      ],
+      [
+       6.13463,
+       48.72061
+      ],
+      [
+       6.13511,
+       48.72059
+      ],
+      [
+       6.1356,
+       48.72063
+      ],
+      [
+       6.13643,
+       48.72075
+      ],
+      [
+       6.1379,
+       48.7211
+      ],
+      [
+       6.13977,
+       48.72146
+      ],
+      [
+       6.14113,
+       48.72187
+      ],
+      [
+       6.14232,
+       48.72232
+      ],
+      [
+       6.14338,
+       48.72295
+      ],
+      [
+       6.14412,
+       48.72369
+      ],
+      [
+       6.14521,
+       48.72446
+      ],
+      [
+       6.14415,
+       48.72521
+      ],
+      [
+       6.14342,
+       48.72476
+      ],
+      [
+       6.1428,
+       48.725
+      ]
+     ]
+    ]
+   },
+   "publicGeometry": null,
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
   }
  ],
  "events": [
@@ -11431,6 +12214,129 @@
     "src-r09",
     "src-r02"
    ]
+  },
+  {
+   "id": "evt-fouilles-sb-1887",
+   "status": "publie",
+   "title": "Fouilles de l’église Saint-Barthélemy signalées par l’instituteur",
+   "date": {
+    "start": 1887,
+    "end": 1887,
+    "label": "1887, selon la notice de 1888",
+    "certainty": "plausible"
+   },
+   "summary": "La notice 1888, vue 0014 G–D, rapporte des fondations, un cimetière et des objets remis au musée de Nancy. Rapport original et position non retrouvés.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "saint-barthelemy"
+   ],
+   "sourceIds": [
+    "src-a05"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "evt-notice-1888",
+   "status": "publie",
+   "title": "Rédaction de la notice communale",
+   "date": {
+    "start": 1888,
+    "end": 1888,
+    "label": "Septembre 1888",
+    "certainty": "atteste"
+   },
+   "summary": "Manuscrit Ms. 820 (113), portrait du territoire, du bourg et de ses activités. Le plan du bourg est daté 1888 ; l’autre représente 1832.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles",
+    "centre-ancien"
+   ],
+   "sourceIds": [
+    "src-a05"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "evt-projet-cuivre-1598",
+   "status": "publie",
+   "title": "Autorisation de manufacture de cuivre rapportée par Lionnois",
+   "date": {
+    "start": 1598,
+    "end": 1598,
+    "label": "4 avril 1598, selon Lionnois",
+    "certainty": "plausible"
+   },
+   "summary": "L’autorisation envisage le ruisseau de Champigneulles ou un autre lieu. L’implantation effective n’est pas démontrée.",
+   "kind": "document",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-r17"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "evt-haener-1790",
+   "status": "publie",
+   "title": "M. Hæner porte secours à Désilles selon Lepage",
+   "date": {
+    "start": 1790,
+    "end": 1790,
+    "label": "31 août 1790, selon Lepage",
+    "certainty": "plausible"
+   },
+   "summary": "Officier de la garde nationale de Champigneulles, selon une source secondaire publiée en 1838. Identité complète à vérifier.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r18"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "evt-cartonnerie-1888",
+   "status": "publie",
+   "title": "La cartonnerie décrite dans la notice communale",
+   "date": {
+    "start": 1888,
+    "end": 1888,
+    "label": "1888",
+    "certainty": "atteste"
+   },
+   "summary": "Mention d’une cartonnerie installée dans une ancienne scierie ; position exacte et date de fondation non vérifiées.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "cartonnerie-ancienne",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-a05"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
   }
  ],
  "people": [
@@ -12001,6 +12907,188 @@
    "sourceIds": [
     "src-a05"
    ]
+  },
+  {
+   "id": "recit-fouilles-1887",
+   "status": "publie",
+   "title": "Sur les traces de l’église disparue : les fouilles de 1887",
+   "kind": "recit",
+   "body": "La notice communale rédigée en septembre 1888 (Ms. 820, vue 0014 G–D) rapporte que le Génie militaire aurait dégagé en 1887 les fondations de l’église Saint-Barthélemy et l’emplacement du cimetière. Des objets auraient été déposés au musée de Nancy. Ce témoignage, écrit l’année suivante, est une piste importante, mais le rapport de fouilles, les plans et les inventaires ne sont pas retrouvés. Il ne permet pas de positionner l’église sur la carte actuelle.",
+   "dates": {
+    "start": 1887,
+    "end": 1887,
+    "label": "1887, selon la notice de 1888",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "saint-barthelemy"
+   ],
+   "periodIds": [
+    "xixe"
+   ],
+   "sourceIds": [
+    "src-a05"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "recit-1888-commune",
+   "status": "publie",
+   "title": "Champigneulles racontée par son instituteur en 1888",
+   "kind": "recit",
+   "body": "La notice communale décrit un bourg relié à Nancy par le chemin de fer et le canal, marqué par les usines, les bois et les terres agricoles. Elle annonce 2 573 habitants hors garnison et décrit les écoles, les vignes, la métallurgie et les déplacements. Ces chiffres sont ceux du manuscrit, à confronter aux recensements. Les deux plans associés montrent le bourg industriel en 1888 et le territoire représenté en 1832 ; aucun des deux n’est encore géoréférencé.",
+   "dates": {
+    "start": 1888,
+    "end": 1888,
+    "label": "1888",
+    "certainty": "atteste"
+   },
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles",
+    "centre-ancien",
+    "forges-hauts-fourneaux"
+   ],
+   "periodIds": [
+    "xixe"
+   ],
+   "sourceIds": [
+    "src-a05"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "recit-cuivre-1598",
+   "status": "publie",
+   "title": "Un projet de manufacture de cuivre en 1598",
+   "kind": "recit",
+   "body": "Lionnois (1811, t. II, p. 509–511) rapporte une autorisation du duc Charles III, datée du 4 avril 1598, pour créer une manufacture de cuivre et de laiton, avec martinet et moulin sur le ruisseau de Champigneulles ou dans un autre lieu adapté. L’acte original n’a pas été retrouvé : rien ne prouve que les installations aient réellement été construites ici. Aucun lien n’est établi avec l’atelier médiéval de Noirval.",
+   "dates": {
+    "start": 1598,
+    "end": 1598,
+    "label": "4 avril 1598, selon Lionnois",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles",
+    "vallon-de-bellefontaine"
+   ],
+   "periodIds": [
+    "renaissance"
+   ],
+   "sourceIds": [
+    "src-r17"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "recit-haener-1790",
+   "status": "publie",
+   "title": "Un officier de Champigneulles lors de l’affaire de Nancy",
+   "kind": "recit",
+   "body": "Henri Lepage (1838, p. 380–382) rapporte que, le 31 août 1790, M. Hæner, officier de la garde nationale de Champigneulles, porta secours à Désilles. Lepage s’appuie sur une biographie secondaire encore à retrouver. Le prénom, le domicile et le parcours militaire du personnage restent à vérifier ; son appartenance à la garde locale ne prouve pas qu’il soit né dans la commune.",
+   "dates": {
+    "start": 1790,
+    "end": 1790,
+    "label": "31 août 1790, selon Lepage",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "periodIds": [
+    "epoque-moderne"
+   ],
+   "sourceIds": [
+    "src-r18"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "recit-memoire-bataille-1857",
+   "status": "publie",
+   "title": "Comment la bataille de 1407 était commémorée en 1857",
+   "kind": "recit",
+   "body": "Le Journal de la Société d’archéologie de 1857 (p. 103–104 et 127) évoque la victoire de Charles II et propose de donner à une rue de Nancy le nom de Champigneulles ou de sa bataille. Il rapporte aussi une tradition sur les prières de la duchesse Marguerite de Bavière. Il s’agit d’un témoignage de la mémoire du XIXe siècle, non d’une preuve contemporaine de la bataille. L’adoption de la proposition et le champ de bataille restent à établir.",
+   "dates": {
+    "start": 1857,
+    "end": 1857,
+    "label": "1857",
+    "certainty": "atteste"
+   },
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "periodIds": [
+    "xixe"
+   ],
+   "sourceIds": [
+    "src-r18",
+    "src-r19"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "recit-bronzes-sarrazin",
+   "status": "publie",
+   "title": "Le dépôt de bronzes du Sarrazin",
+   "kind": "recit",
+   "body": "Dans Artistry in Bronze, A. Kaufmann-Heinimann décrit un dépôt métallique dans une cave, dont une statuette de Bacchus presque complète, sans bras gauche. La destruction est placée vers le milieu du IVe siècle d’après les monnaies et les traces de feu. L’autrice propose que ces métaux aient été rassemblés en vue d’un recyclage ; leur usage originel et l’identité des personnes qui les ont réunis ne sont pas établis.",
+   "dates": {
+    "start": 325,
+    "end": 375,
+    "label": "Vers le milieu du IVe siècle",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "au-sarrazin"
+   ],
+   "periodIds": [
+    "antiquite"
+   ],
+   "sourceIds": [
+    "src-r28"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "recit-forge-2013",
+   "status": "publie",
+   "title": "Les traces matérielles du travail du fer à Bellefontaine",
+   "kind": "recit",
+   "body": "La notice archéologique de Dohr et Leroy (2014, p. 318–319) décrit environ 1 200 m² fouillés en 2013, des fourneaux dont trois superposés, au moins cinq foyers plats et un crassier de plus d’un mètre. Des fossés témoignent de circulations d’eau ; aucun bâtiment construit n’est identifié, hors indices dispersés. Le bail de 1391 signale de nouveaux systèmes hydrauliques, mais sa correspondance avec cet atelier reste à établir. Rien ne permet de projeter automatiquement ces aménagements en 1350.",
+   "dates": {
+    "start": 2013,
+    "end": 2013,
+    "label": "Fouille de 2013",
+    "certainty": "atteste"
+   },
+   "certainty": "atteste",
+   "placeIds": [
+    "noirval-bonnefontaine",
+    "saint-barthelemy",
+    "vallon-de-bellefontaine"
+   ],
+   "periodIds": [
+    "contemporain",
+    "bas-moyen-age"
+   ],
+   "sourceIds": [
+    "src-r27"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
   }
  ],
  "sources": [
@@ -13925,6 +15013,289 @@
    "sourceIds": [
     "src-r11"
    ]
+  },
+  {
+   "id": "doc-notice-1888",
+   "status": "publie",
+   "title": "Notice sur la commune de Champigneulles (1888)",
+   "kind": "archive",
+   "date": {
+    "start": 1888,
+    "end": 1888,
+    "label": "Septembre 1888",
+    "certainty": "atteste"
+   },
+   "url": null,
+   "holder": "Bibliothèques de Nancy",
+   "reference": "Ms. 820 (113) ; vues 0001–0023",
+   "availability": "consulte",
+   "rights": "Notice descriptive uniquement ; droits de reproduction des scans à vérifier.",
+   "placeIds": [
+    "champigneulles",
+    "centre-ancien",
+    "saint-barthelemy",
+    "fourasse",
+    "eglise-saint-epvre",
+    "papeterie",
+    "faiencerie",
+    "forges-hauts-fourneaux",
+    "vallon-de-bellefontaine",
+    "cartonnerie-ancienne"
+   ],
+   "sourceIds": [
+    "src-a05"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "doc-plan-bourg-1888",
+   "status": "publie",
+   "title": "Plan du bourg de Champigneulles (1888)",
+   "kind": "plan",
+   "date": {
+    "start": 1888,
+    "end": 1888,
+    "label": "1888",
+    "certainty": "atteste"
+   },
+   "url": null,
+   "holder": "Bibliothèques de Nancy",
+   "reference": "Ms. 820 (113), PL_1 ; B543956101M00820_113_PL_1",
+   "availability": "consulte",
+   "rights": "Notice descriptive uniquement ; droits de reproduction des scans à vérifier. Plan non géoréférencé.",
+   "placeIds": [
+    "centre-ancien",
+    "champigneulles",
+    "papeterie",
+    "forges-hauts-fourneaux",
+    "gare",
+    "chateau-de-bas",
+    "chateau-de-haut",
+    "eglise-saint-epvre",
+    "canal-marne-au-rhin"
+   ],
+   "sourceIds": [
+    "src-a05"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "doc-plan-territoire-1832",
+   "status": "publie",
+   "title": "Plan du territoire communal « en 1832 »",
+   "kind": "plan",
+   "date": {
+    "start": 1832,
+    "end": 1832,
+    "label": "1832 (date représentée)",
+    "certainty": "atteste"
+   },
+   "url": null,
+   "holder": "Bibliothèques de Nancy",
+   "reference": "Ms. 820 (113), PL_2 ; B543956101M00820_113_PL_2",
+   "availability": "consulte",
+   "rights": "Notice descriptive uniquement ; droits de reproduction des scans à vérifier. Date matérielle non établie ; échelle annoncée 1:10 000, non géoréférencé.",
+   "placeIds": [
+    "champigneulles",
+    "centre-ancien",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-a05"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "doc-lionnois-1811",
+   "status": "publie",
+   "title": "J. J. Lionnois, Histoire des villes vieille et neuve de Nancy, tome II (1811)",
+   "kind": "autre",
+   "date": {
+    "start": 1811,
+    "end": 1811,
+    "label": "1811",
+    "certainty": "atteste"
+   },
+   "url": null,
+   "holder": "Bibliothèque numérique ; exemplaire transmis",
+   "reference": "p. 197–198, 258–261, 509–511",
+   "availability": "consulte",
+   "rights": "Notice et paraphrases ; fac-similé non redistribué.",
+   "placeIds": [
+    "champigneulles",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-r17"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "doc-lepage-1838",
+   "status": "publie",
+   "title": "Henri Lepage, Histoire de Nancy, ville-vieille et ville-neuve (1838)",
+   "kind": "autre",
+   "date": {
+    "start": 1838,
+    "end": 1838,
+    "label": "1838",
+    "certainty": "atteste"
+   },
+   "url": null,
+   "holder": "Exemplaire numérique transmis",
+   "reference": "p. 9, 55, 60, 380–382",
+   "availability": "consulte",
+   "rights": "Notice et paraphrases ; fac-similé non redistribué.",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r18"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "doc-journal-archeologie-1857",
+   "status": "publie",
+   "title": "Journal de la Société d’archéologie et du Comité du Musée lorrain (1857)",
+   "kind": "autre",
+   "date": {
+    "start": 1857,
+    "end": 1857,
+    "label": "1857",
+    "certainty": "atteste"
+   },
+   "url": null,
+   "holder": "Exemplaire numérique transmis",
+   "reference": "p. 103–104, 127, 242–243",
+   "availability": "consulte",
+   "rights": "Notice et paraphrases ; fac-similé non redistribué.",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r19"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "doc-panorama-nancy-r20",
+   "status": "publie",
+   "title": "Panorama du bassin de Nancy : groupe métallurgique",
+   "kind": "autre",
+   "date": {
+    "start": 1850,
+    "end": 1950,
+    "label": "1850–1950 (catalogue)",
+    "certainty": "plausible"
+   },
+   "url": "https://galeries.limedia.fr/ark:/31124/db93dxkcfxp6v1bz/",
+   "holder": "Bibliothèques de Nancy, Limédia",
+   "reference": "M-FG-ES-00148",
+   "availability": "en_ligne",
+   "rights": "Domaine public / Licence Ouverte Etalab selon le registre ; dessin, non relevé géométrique.",
+   "placeIds": [
+    "champigneulles",
+    "forges-hauts-fourneaux"
+   ],
+   "sourceIds": [
+    "src-r20"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "doc-dohr-leroy-2014",
+   "status": "publie",
+   "title": "Dohr et Leroy, Station de Bellefontaine, Archéologie médiévale 44 (2014)",
+   "kind": "rapport",
+   "date": {
+    "start": 2014,
+    "end": 2014,
+    "label": "2014",
+    "certainty": "atteste"
+   },
+   "url": "https://doi.org/10.4000/archeomed.9460",
+   "holder": "Archéologie médiévale",
+   "reference": "p. 318–319, opération 139692",
+   "availability": "en_ligne",
+   "rights": "Lien vers la publication ; pas de reproduction des figures.",
+   "placeIds": [
+    "noirval-bonnefontaine",
+    "vallon-de-bellefontaine",
+    "saint-barthelemy"
+   ],
+   "sourceIds": [
+    "src-r27"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "doc-bronze-getty",
+   "status": "publie",
+   "title": "A. Kaufmann-Heinimann, Artistry in Bronze, chapitre 18",
+   "kind": "autre",
+   "date": null,
+   "url": "https://www.getty.edu/publications/artistryinbronze/statuettes/18-kaufmann/",
+   "holder": "Getty",
+   "reference": "Passage consacré à Champigneulles",
+   "availability": "en_ligne",
+   "rights": "Lien vers la publication ; pas de reproduction des objets.",
+   "placeIds": [
+    "au-sarrazin"
+   ],
+   "sourceIds": [
+    "src-r28"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "doc-cpa-vue-01889",
+   "status": "publie",
+   "title": "Carte postale : vue générale, chevaux et charrette",
+   "kind": "autre",
+   "date": null,
+   "url": null,
+   "holder": "Bibliothèques de Nancy (cote du lot)",
+   "reference": "B543956101_P-FG-CP-01889",
+   "availability": "a_obtenir",
+   "rights": "JPG conservé dans Git ; notice originale, date et droits à confirmer. Pas de reproduction publique ni de point de vue.",
+   "placeIds": [
+    "centre-ancien"
+   ],
+   "sourceIds": [
+    "src-s23"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "doc-cpa-rue-01891",
+   "status": "publie",
+   "title": "Carte postale : rue de Bellefontaine, n° 7",
+   "kind": "autre",
+   "date": null,
+   "url": null,
+   "holder": "Bibliothèques de Nancy (cote du lot)",
+   "reference": "B543956101_P-FG-CP-01891",
+   "availability": "a_obtenir",
+   "rights": "JPG conservé dans Git ; notice originale, droits et équivalence à vérifier. Pas de localisation précise.",
+   "placeIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-s23"
+   ],
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
   }
  ],
  "media": [

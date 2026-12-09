@@ -186,3 +186,7 @@ Méthode : recherche web par graphies anciennes, bibliographies et titres ; comp
 | R32 | [Charte 1188 dans Acta Sanctorum](https://www.heiligenlexikon.de/ActaSanctorum/27.Oktober.html) | Gemini S15, Campagneio ; attribution locale C, lecture à contrôler. |
 
 Le faux de 1156 (R09) et le droit de 1320 (R13) restent prioritaires sur le rapport Gemini. La nouvelle critique MGH invalide la présentation du diplôme de 1116 comme original authentique.
+
+## Fonds patrimonial : repérage du 9 décembre 2026
+
+Voir [index des acquisitions et journal](archives/INDEX-2026-12-09.md) et [catalogue JSON](archives/catalogue-2026-12-09.json) : 30 notices ou ensembles complémentaires, dont le cadastre (10 feuilles annoncées par AD54), des cartes postales, des vues de Bellefontaine et des archives industrielles. Aucun original téléchargé dans cette passe (blocages d'accès) ; droits et statuts renseignés individuellement. Ces entrées FP ne constituent pas des assertions historiques validées et ne sont pas publiées dans l'application.

@@ -3133,7 +3133,8 @@
     "fourasse",
     "pestiferes",
     "au-sarrazin",
-    "noirval-bonnefontaine"
+    "noirval-bonnefontaine",
+    "lieu-dit-la-ville"
    ]
   },
   {
@@ -3430,7 +3431,9 @@
     "eglise-saint-epvre",
     "chateau-de-haut",
     "chateau-de-bas",
-    "brasserie"
+    "brasserie",
+    "lieu-dit-la-ville",
+    "lieu-dit-cote-saint-evre"
    ]
   },
   {
@@ -3622,7 +3625,8 @@
     "centre-ancien",
     "saint-barthelemy",
     "chapelle-notre-dame-de-pitie",
-    "chateau-de-haut"
+    "chateau-de-haut",
+    "lieu-dit-cote-saint-evre"
    ]
   },
   {
@@ -4328,7 +4332,8 @@
     "etang-des-brasseries",
     "chateau-de-bas",
     "noirval-bonnefontaine",
-    "cartonnerie-ancienne"
+    "cartonnerie-ancienne",
+    "lieu-dit-piece-bellefontaine"
    ]
   },
   {
@@ -10195,6 +10200,626 @@
    "comparisons": [],
    "sensitivity": "public",
    "geometry": null,
+   "publicGeometry": null,
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "lieu-dit-la-ville",
+   "status": "publie",
+   "name": "La Ville",
+   "category": "lieu_dit",
+   "altNames": [],
+   "summary": "Lieu-dit figurant sous le nom « LA VILLE » dans les données cadastrales contemporaines.",
+   "history": "Ce repère toponymique permet de lire la carte actuelle. L'origine du nom et son ancienneté ne sont pas établies ; l'emprise cadastrale ne constitue pas un périmètre historique ou archéologique.",
+   "dates": [
+    {
+     "start": 2021,
+     "end": 2021,
+     "label": "2021 : date de mise à jour indiquée par le jeu cadastral",
+     "certainty": "atteste"
+    }
+   ],
+   "periodIds": [
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "location": {
+    "precision": "zone",
+    "certainty": "atteste",
+    "method": "Polygone du lieu-dit « LA VILLE » dans le jeu cadastral conservé dans data/geo/raw/zones.json ; mise à jour indiquée : 26 mars 2021. Emprise cadastrale contemporaine uniquement.",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Repère cadastral ; l'état actuel du terrain et l'histoire du nom restent à documenter.",
+    "landmarks": [],
+    "observedAt": "2021-03-26 (données cadastrales)",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sourceIds": [
+    "src-cadastre-lieux-dits"
+   ],
+   "relatedPlaceIds": [
+    "centre-ancien",
+    "champigneulles"
+   ],
+   "comparisons": [],
+   "claimIds": [],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [],
+   "personIds": [],
+   "reconstructionIds": [],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.16242,
+       48.73379
+      ],
+      [
+       6.16188,
+       48.73354
+      ],
+      [
+       6.16071,
+       48.73317
+      ],
+      [
+       6.15881,
+       48.73271
+      ],
+      [
+       6.15842,
+       48.73251
+      ],
+      [
+       6.15884,
+       48.73186
+      ],
+      [
+       6.15968,
+       48.73092
+      ],
+      [
+       6.16043,
+       48.73032
+      ],
+      [
+       6.16085,
+       48.73007
+      ],
+      [
+       6.16123,
+       48.73047
+      ],
+      [
+       6.16225,
+       48.73112
+      ],
+      [
+       6.16294,
+       48.73129
+      ],
+      [
+       6.16451,
+       48.73145
+      ],
+      [
+       6.16549,
+       48.73174
+      ],
+      [
+       6.16647,
+       48.73224
+      ],
+      [
+       6.16806,
+       48.73265
+      ],
+      [
+       6.16914,
+       48.73279
+      ],
+      [
+       6.16909,
+       48.73299
+      ],
+      [
+       6.16882,
+       48.73421
+      ],
+      [
+       6.16902,
+       48.73436
+      ],
+      [
+       6.16915,
+       48.7343
+      ],
+      [
+       6.16927,
+       48.73437
+      ],
+      [
+       6.16915,
+       48.73446
+      ],
+      [
+       6.16801,
+       48.73508
+      ],
+      [
+       6.16696,
+       48.73575
+      ],
+      [
+       6.16664,
+       48.73505
+      ],
+      [
+       6.1664,
+       48.73511
+      ],
+      [
+       6.16432,
+       48.73615
+      ],
+      [
+       6.16288,
+       48.73565
+      ],
+      [
+       6.1611,
+       48.73456
+      ],
+      [
+       6.16131,
+       48.73444
+      ],
+      [
+       6.16168,
+       48.73447
+      ],
+      [
+       6.16203,
+       48.73441
+      ],
+      [
+       6.16218,
+       48.73429
+      ],
+      [
+       6.16254,
+       48.73384
+      ],
+      [
+       6.16242,
+       48.73379
+      ]
+     ]
+    ]
+   },
+   "publicGeometry": null,
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "lieu-dit-cote-saint-evre",
+   "status": "publie",
+   "name": "Côte Saint-Evre",
+   "category": "lieu_dit",
+   "altNames": [],
+   "summary": "Lieu-dit figurant sous le nom « COTE SAINT-EVRE » dans les données cadastrales contemporaines.",
+   "history": "Ce repère toponymique permet de lire la carte actuelle. L'origine du nom et son ancienneté ne sont pas établies ; l'emprise cadastrale ne constitue pas un périmètre historique ou archéologique.",
+   "dates": [
+    {
+     "start": 2021,
+     "end": 2021,
+     "label": "2021 : date de mise à jour indiquée par le jeu cadastral",
+     "certainty": "atteste"
+    }
+   ],
+   "periodIds": [
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "location": {
+    "precision": "zone",
+    "certainty": "atteste",
+    "method": "Polygone du lieu-dit « COTE SAINT-EVRE » dans le jeu cadastral conservé dans data/geo/raw/zones.json ; mise à jour indiquée : 26 mars 2021. Emprise cadastrale contemporaine uniquement.",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Repère cadastral ; l'état actuel du terrain et l'histoire du nom restent à documenter.",
+    "landmarks": [],
+    "observedAt": "2021-03-26 (données cadastrales)",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sourceIds": [
+    "src-cadastre-lieux-dits"
+   ],
+   "relatedPlaceIds": [
+    "eglise-saint-epvre",
+    "centre-ancien"
+   ],
+   "comparisons": [],
+   "claimIds": [],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [],
+   "personIds": [],
+   "reconstructionIds": [],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.15147,
+       48.7355
+      ],
+      [
+       6.15097,
+       48.73554
+      ],
+      [
+       6.15096,
+       48.73551
+      ],
+      [
+       6.14942,
+       48.73577
+      ],
+      [
+       6.14905,
+       48.73587
+      ],
+      [
+       6.148,
+       48.73629
+      ],
+      [
+       6.14782,
+       48.73604
+      ],
+      [
+       6.14822,
+       48.7357
+      ],
+      [
+       6.14847,
+       48.73555
+      ],
+      [
+       6.14971,
+       48.73506
+      ],
+      [
+       6.14987,
+       48.73495
+      ],
+      [
+       6.1505,
+       48.73474
+      ],
+      [
+       6.15095,
+       48.73455
+      ],
+      [
+       6.15152,
+       48.7344
+      ],
+      [
+       6.15149,
+       48.73437
+      ],
+      [
+       6.1519,
+       48.73419
+      ],
+      [
+       6.15198,
+       48.73428
+      ],
+      [
+       6.1523,
+       48.73413
+      ],
+      [
+       6.15327,
+       48.73382
+      ],
+      [
+       6.15403,
+       48.73366
+      ],
+      [
+       6.15499,
+       48.7343
+      ],
+      [
+       6.15477,
+       48.7345
+      ],
+      [
+       6.15457,
+       48.73442
+      ],
+      [
+       6.15449,
+       48.73446
+      ],
+      [
+       6.15339,
+       48.73533
+      ],
+      [
+       6.15212,
+       48.73536
+      ],
+      [
+       6.15147,
+       48.7355
+      ]
+     ]
+    ]
+   },
+   "publicGeometry": null,
+   "createdAt": "2026-12-09",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "id": "lieu-dit-piece-bellefontaine",
+   "status": "publie",
+   "name": "Pièce de la Bellefontaine",
+   "category": "lieu_dit",
+   "altNames": [],
+   "summary": "Lieu-dit figurant sous le nom « PIECE DE LA BELLEFONTAINE » dans les données cadastrales contemporaines.",
+   "history": "Ce repère toponymique permet de lire la carte actuelle. L'origine du nom et son ancienneté ne sont pas établies ; l'emprise cadastrale ne constitue pas un périmètre historique ou archéologique.",
+   "dates": [
+    {
+     "start": 2021,
+     "end": 2021,
+     "label": "2021 : date de mise à jour indiquée par le jeu cadastral",
+     "certainty": "atteste"
+    }
+   ],
+   "periodIds": [
+    "contemporain"
+   ],
+   "certainty": "atteste",
+   "location": {
+    "precision": "zone",
+    "certainty": "atteste",
+    "method": "Polygone du lieu-dit « PIECE DE LA BELLEFONTAINE » dans le jeu cadastral conservé dans data/geo/raw/zones.json ; mise à jour indiquée : 26 mars 2021. Emprise cadastrale contemporaine uniquement.",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sensitivity": "public",
+   "present": {
+    "description": "Repère cadastral ; l'état actuel du terrain et l'histoire du nom restent à documenter.",
+    "landmarks": [],
+    "observedAt": "2021-03-26 (données cadastrales)",
+    "sourceIds": [
+     "src-cadastre-lieux-dits"
+    ]
+   },
+   "sourceIds": [
+    "src-cadastre-lieux-dits"
+   ],
+   "relatedPlaceIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "comparisons": [],
+   "claimIds": [],
+   "mediaIds": [],
+   "documentIds": [],
+   "storyIds": [],
+   "eventIds": [],
+   "personIds": [],
+   "reconstructionIds": [],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.1428,
+       48.725
+      ],
+      [
+       6.14157,
+       48.72407
+      ],
+      [
+       6.1413,
+       48.72373
+      ],
+      [
+       6.14,
+       48.72321
+      ],
+      [
+       6.13855,
+       48.72289
+      ],
+      [
+       6.13837,
+       48.72289
+      ],
+      [
+       6.13651,
+       48.7222
+      ],
+      [
+       6.13609,
+       48.72198
+      ],
+      [
+       6.13533,
+       48.72182
+      ],
+      [
+       6.13478,
+       48.72179
+      ],
+      [
+       6.13452,
+       48.72191
+      ],
+      [
+       6.13384,
+       48.72206
+      ],
+      [
+       6.1336,
+       48.72223
+      ],
+      [
+       6.13335,
+       48.72232
+      ],
+      [
+       6.13326,
+       48.72226
+      ],
+      [
+       6.13277,
+       48.72259
+      ],
+      [
+       6.13255,
+       48.72267
+      ],
+      [
+       6.13108,
+       48.72279
+      ],
+      [
+       6.13035,
+       48.72257
+      ],
+      [
+       6.12974,
+       48.72252
+      ],
+      [
+       6.12989,
+       48.72223
+      ],
+      [
+       6.13014,
+       48.72205
+      ],
+      [
+       6.13118,
+       48.72151
+      ],
+      [
+       6.13146,
+       48.7211
+      ],
+      [
+       6.13152,
+       48.72081
+      ],
+      [
+       6.13149,
+       48.72077
+      ],
+      [
+       6.13084,
+       48.72009
+      ],
+      [
+       6.13039,
+       48.71973
+      ],
+      [
+       6.13274,
+       48.7211
+      ],
+      [
+       6.13327,
+       48.72084
+      ],
+      [
+       6.13384,
+       48.72073
+      ],
+      [
+       6.13463,
+       48.72061
+      ],
+      [
+       6.13511,
+       48.72059
+      ],
+      [
+       6.1356,
+       48.72063
+      ],
+      [
+       6.13643,
+       48.72075
+      ],
+      [
+       6.1379,
+       48.7211
+      ],
+      [
+       6.13977,
+       48.72146
+      ],
+      [
+       6.14113,
+       48.72187
+      ],
+      [
+       6.14232,
+       48.72232
+      ],
+      [
+       6.14338,
+       48.72295
+      ],
+      [
+       6.14412,
+       48.72369
+      ],
+      [
+       6.14521,
+       48.72446
+      ],
+      [
+       6.14415,
+       48.72521
+      ],
+      [
+       6.14342,
+       48.72476
+      ],
+      [
+       6.1428,
+       48.725
+      ]
+     ]
+    ]
+   },
    "publicGeometry": null,
    "createdAt": "2026-12-09",
    "updatedAt": "2026-12-09"

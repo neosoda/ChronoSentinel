@@ -37,7 +37,7 @@ export function useWorkspace(hasPlace: boolean, comparing: boolean, initialPlace
     ? ['carte', ...(desired.includes('frise') && !activeDrawer ? ['frise' as const] : []), ...(activeDrawer ? [activeDrawer] : [])]
     : desired;
   const open = useCallback((id: PaneId) => {
-    setLayout(old => reveal(old, id));
+    setLayout(old => old.hidden.includes(id) || old.collapsed.includes(id) ? { ...reveal(old, id), mode: 'personnalise' } : old);
     setDrawer(id === 'frise' ? 'carte' : id);
     setMaximized(null);
   }, []);
@@ -48,7 +48,7 @@ export function useWorkspace(hasPlace: boolean, comparing: boolean, initialPlace
   }, []);
   const apply = (mode: Mode) => {
     setLayout(old => mode === 'personnalise' ? { ...old, mode } : preset(mode));
-    setDrawer(mode === 'libre' && hasPlace ? 'fiche' : modeDrawer[mode]);
+    if (mode !== 'personnalise') setDrawer(mode === 'libre' && hasPlace ? 'fiche' : modeDrawer[mode]);
     setMaximized(null);
   };
   const reset = () => apply('libre');
@@ -78,7 +78,7 @@ export function WorkspaceBar({ state: s }: { state: WorkspaceState }) {
           const reduced = s.layout.collapsed.includes(id);
           return <button key={id} disabled={!s.available.includes(id) || s.comparing} aria-pressed={on}
             title={!s.available.includes(id) ? 'Choisissez un lieu sur la carte' : reduced ? 'Restaurer le panneau réduit' : labels[id]}
-            onClick={() => on && s.visible.length > 1 ? s.close(id) : s.open(id)}>
+            onClick={() => s.compact && id === 'carte' ? s.open(id) : on && s.visible.length > 1 ? s.close(id) : s.open(id)}>
             {labels[id]}{reduced ? ' · réduit' : ''}
           </button>;
         })}

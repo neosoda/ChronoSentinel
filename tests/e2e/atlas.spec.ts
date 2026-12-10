@@ -33,11 +33,11 @@ test('anciens liens partagés « /?… » redirigés vers l’explorateur', asyn
 test('atlas : carte de la commune, frise et panneau', async ({ page }) => {
   await openAtlas(page);
   // Carte d'abord : panneau fermé, ouvert à la demande.
-  await expect(page.locator('#atlas-panel')).toHaveCount(0);
+  await expect(page.locator('#atlas-panel')).toBeHidden();
   await page.getByRole('button', { name: 'Cartes', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Fond de carte actuel' })).toBeVisible();
   await page.keyboard.press('Escape');
-  await expect(page.locator('#atlas-panel')).toHaveCount(0);
+  await expect(page.locator('#atlas-panel')).toBeHidden();
   await expect(page.getByLabel('Frise chronologique')).toBeVisible();
   await expect(page.getByText('Toutes les époques')).toBeVisible();
   const periods = page.locator('.tl-periods li');

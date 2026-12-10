@@ -45,8 +45,16 @@ export function CompareView({ atlas, layers, state, onChange, onClose, commune }
     const sync = () => m.map.jumpTo({ center: main.getCenter(), zoom: main.getZoom(), bearing: main.getBearing(), pitch: main.getPitch() });
     sync();
     main.on('move', sync);
+    const container = el.current;
+    let frame = 0;
+    const observer = new ResizeObserver(() => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => { if (container.clientWidth && container.clientHeight) { m.map.resize(); sync(); } });
+    });
+    observer.observe(container);
     setCmp(m);
     return () => {
+      observer.disconnect(); cancelAnimationFrame(frame);
       main.off('move', sync);
       m.destroy();
     };

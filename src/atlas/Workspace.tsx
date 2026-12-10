@@ -29,7 +29,7 @@ export function useWorkspace(hasPlace: boolean, comparing: boolean, initialPlace
   useEffect(() => {
     try { localStorage.setItem(DRAWER_KEY, drawer); } catch { /* Stockage facultatif. */ }
   }, [drawer]);
-  const [maximized, setMaximized] = useState<PaneId | null>(null);
+  const [maximized, setMaximized] = useState<PaneId | null>(() => layout.mode === 'immersion' && initialPlace ? 'images' : null);
   useEffect(() => {
     const query = window.matchMedia(compactQuery);
     const change = () => setCompact(query.matches);
@@ -63,6 +63,7 @@ export function useWorkspace(hasPlace: boolean, comparing: boolean, initialPlace
   const openSelected = useCallback(() => {
     const mode = modeRef.current;
     open(mode === 'immersion' ? 'images' : mode === 'recherche' ? 'archives' : 'fiche');
+    if (mode === 'immersion') setMaximized('images');
   }, [open]);
   const close = useCallback((id: PaneId, collapse = false) => {
     setLayout(old => conceal(old, id, collapse));
@@ -76,7 +77,7 @@ export function useWorkspace(hasPlace: boolean, comparing: boolean, initialPlace
       setLayout(old => ({ ...(custom ?? old), mode }));
     } else setLayout(preset(mode));
     if (mode !== 'personnalise') setDrawer(mode === 'libre' && hasPlace ? 'fiche' : modeDrawer[mode]);
-    setMaximized(null);
+    setMaximized(mode === 'immersion' && hasPlace ? 'images' : null);
   };
   const reset = () => {
     customRef.current = null;
@@ -120,10 +121,22 @@ export function WorkspaceBar({ state: s }: { state: WorkspaceState }) {
 }
 
 export function Workspace({ state: s, slots }: { state: WorkspaceState; slots: Record<PaneId, ReactNode> }) {
-  const { panes, dividers } = geometry(s.layout.tree, s.visible);
+  const workspaceRef = useRef<HTMLDivElement>(null);
+  const [dimensions, setDimensions] = useState({ width: 0, height: 0 });
+  useEffect(() => {
+    const element = workspaceRef.current;
+    if (!element) return;
+    const observer = new ResizeObserver(([entry]) => {
+      const { width, height } = entry.contentRect;
+      setDimensions(old => old.width === width && old.height === height ? old : { width, height });
+    });
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+  const { panes, dividers } = geometry(s.layout.tree, s.visible, dimensions);
   const [dropTarget, setDropTarget] = useState<PaneId | null>(null);
   return (
-    <div className="workspace" data-compact={s.compact} data-focused={s.focused ?? ''} data-frise={s.visible.includes('frise')} data-testid="workspace">
+    <div ref={workspaceRef} className="workspace" data-compact={s.compact} data-focused={s.focused ?? ''} data-frise={s.visible.includes('frise')} data-testid="workspace">
       {PANES.map(id => {
         const on = s.visible.includes(id);
         const others = s.visible.filter(other => other !== id);
@@ -177,7 +190,7 @@ export function Workspace({ state: s, slots }: { state: WorkspaceState; slots: R
           : { top: 'calc(' + (r.y + r.h * ratio) * 100 + '% - 5px)', left: r.x * 100 + '%', height: 10, width: r.w * 100 + '%' };
         return <div key={d.path} className={'dock-divider ' + axis} style={style} role="separator" tabIndex={0}
           aria-label="Redimensionner les panneaux" aria-orientation={vertical ? 'vertical' : 'horizontal'}
-          aria-valuemin={18} aria-valuemax={82} aria-valuenow={Math.round(ratio * 100)}
+          aria-valuemin={Math.round(d.min * 100)} aria-valuemax={Math.round(d.max * 100)} aria-valuenow={Math.round(ratio * 100)}
           onPointerDown={e => { if (e.button === 0) { e.preventDefault(); e.currentTarget.focus(); e.currentTarget.setPointerCapture(e.pointerId); } }}
           onPointerMove={e => {
             if (!e.currentTarget.hasPointerCapture(e.pointerId)) return;
@@ -192,7 +205,7 @@ export function Workspace({ state: s, slots }: { state: WorkspaceState; slots: R
             const minus = vertical ? 'ArrowLeft' : 'ArrowUp', plus = vertical ? 'ArrowRight' : 'ArrowDown';
             if (![minus, plus, 'Home', 'End'].includes(e.key)) return;
             e.preventDefault();
-            s.size(d.path, e.key === 'Home' ? .18 : e.key === 'End' ? .82 : ratio + (e.key === minus ? -.03 : .03));
+            s.size(d.path, e.key === 'Home' ? d.min : e.key === 'End' ? d.max : ratio + (e.key === minus ? -.03 : .03));
           }} />;
       })}
     </div>

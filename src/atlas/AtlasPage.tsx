@@ -262,6 +262,9 @@ export function AtlasPage() {
               <h2>{panel === 'couches' ? 'Cartes et couches' : tabLabel(panel)}</h2>
               <button className="drawer-close" aria-label="Fermer le panneau" onClick={() => closePane('outils')}>×</button>
             </div>
+            <div className="tabs" role="group" aria-label="Contenu du panneau de navigation">
+              {([["lieux", "Liste des lieux"], ["couches", "Cartes et couches"], ["chronologie", "Repères chronologiques"]] as const).map(([id, label]) => <button key={id} aria-pressed={panel === id} onClick={() => setPanel(id)}>{label}</button>)}
+            </div>
             <div className="side-body">
               {panel === 'couches' && (
                 <LayerPanel

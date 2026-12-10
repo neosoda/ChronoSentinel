@@ -44,6 +44,15 @@ describe('disposition de l’atlas', () => {
     expect(shown(reveal(l, 'fiche'), PANES)).toContain('fiche');
     expect(shown(preset('immersion'), ['carte', 'frise', 'outils'])).toEqual(['carte']);
   });
+  it('les subdivisions imbriquées restent dimensionnées pour la fenêtre', () => {
+    let l = preset('libre');
+    for (const id of PANES.filter(id => id !== 'carte')) l = dock(l, id, 'carte', 'left');
+    for (const d of geometry(l.tree, PANES).dividers) l = resize(l, d.path, .82);
+    for (const r of Object.values(geometry(l.tree, PANES, { width: 1366, height: 650 }).panes)) {
+      expect(r.w * 1366).toBeGreaterThanOrEqual(189.99);
+      expect(r.h * 650).toBeGreaterThanOrEqual(99.99);
+    }
+  });
   it('redimensionnement borné et préférences corrompues rejetées', () => {
     const l = resize(preset('libre'), '', 100);
     expect(typeof l.tree !== 'string' && l.tree.ratio).toBe(.82);

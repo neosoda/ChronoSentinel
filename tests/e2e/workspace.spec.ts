@@ -54,7 +54,11 @@ test('redimensionnement, ancrage et masquage conservent la carte et la lecture',
   test.skip(isMobile, 'Docking desktop');
   await page.setViewportSize({ width: 1920, height: 1080 });
   await open(page);
-  await page.waitForFunction(() => Boolean((window as unknown as { __atlas?: unknown }).__atlas));
+  await page.waitForFunction(() => {
+    const a = (window as unknown as { __atlas?: { map: { loaded(): boolean; isMoving(): boolean } } }).__atlas;
+    return a?.map.loaded() && !a.map.isMoving();
+  });
+  await page.waitForTimeout(1200);
   const map = page.getByTestId('map');
   const before = await map.boundingBox();
   const sheet = page.getByTestId('place-sheet');
@@ -72,7 +76,7 @@ test('redimensionnement, ancrage et masquage conservent la carte et la lecture',
   const r = (await horizontal.boundingBox())!;
   await page.mouse.move(r.x + r.width / 2, r.y + r.height / 2);
   await page.mouse.down(); await page.mouse.move(r.x + r.width / 2, r.y + r.height / 2 - 60, { steps: 6 }); await page.mouse.up();
-  expect(await sheet.evaluate(el => el.scrollTop)).toBe(scroll);
+  await expect.poll(() => sheet.evaluate(el => el.scrollTop)).toBe(scroll);
   await page.getByLabel('Ancrer Récit et lieu', { exact: true }).selectOption('carte:left');
   const l = (await pane(page, 'fiche').boundingBox())!, m = (await pane(page, 'carte').boundingBox())!;
   expect(l.x).toBeLessThan(m.x);

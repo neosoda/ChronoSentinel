@@ -7,7 +7,7 @@ export type Edge = 'left' | 'right' | 'top' | 'bottom';
 export type Tree = PaneId | { axis: 'x' | 'y'; ratio: number; a: Tree; b: Tree };
 export interface Layout { version: 1; mode: Mode; tree: Tree; hidden: PaneId[]; collapsed: PaneId[] }
 export interface Rect { x: number; y: number; w: number; h: number }
-export interface Divider { path: string; axis: 'x' | 'y'; ratio: number; rect: Rect }
+export interface Divider { path: string; axis: 'x' | 'y'; ratio: number; min: number; max: number; rect: Rect }
 export const STORAGE_KEY = 'chronosentinel.workspace.v1';
 export const labels: Record<PaneId, string> = { carte: 'Carte', fiche: 'Récit et lieu', outils: 'Navigation', frise: 'Frise', images: 'Images', archives: 'Archives et sources' };
 export const modeLabels: Record<Mode, string> = { libre: 'Exploration libre', lecture: 'Lecture historique', cartographie: 'Exploration cartographique', immersion: 'Immersion', recherche: 'Recherche documentaire', personnalise: 'Personnalisé' };
@@ -82,17 +82,36 @@ export function resize(layout: Layout, path: string, value: number): Layout {
   };
   return { ...layout, mode: 'personnalise', tree: visit(layout.tree, path) };
 }
-export function geometry(tree: Tree, visible: readonly PaneId[]) {
+export function geometry(tree: Tree, visible: readonly PaneId[], size?: { width: number; height: number }) {
   const panes: Partial<Record<PaneId, Rect>> = {};
   const dividers: Divider[] = [];
   const has = (n: Tree): boolean => typeof n === 'string' ? visible.includes(n) : has(n.a) || has(n.b);
+  // Bornes adaptatives : même six panneaux empilés conservent une zone de lecture.
+  const count = Math.max(1, visible.length);
+  const leaf = size && size.width > 0 && size.height > 0
+    ? { w: Math.min(190 / size.width, 1 / count), h: Math.min(100 / size.height, 1 / count) }
+    : { w: 0, h: 0 };
+  const required = (n: Tree): { w: number; h: number } => {
+    if (!has(n)) return { w: 0, h: 0 };
+    if (typeof n === 'string') return leaf;
+    const a = required(n.a), b = required(n.b);
+    return n.axis === 'x' ? { w: a.w + b.w, h: Math.max(a.h, b.h) } : { w: Math.max(a.w, b.w), h: a.h + b.h };
+  };
   const visit = (n: Tree, rect: Rect, path: string) => {
     if (typeof n === 'string') { if (visible.includes(n)) panes[n] = rect; return; }
     const a = has(n.a), b = has(n.b);
     if (!a && !b) return;
     if (!a || !b) { visit(a ? n.a : n.b, rect, path + (a ? 'a' : 'b')); return; }
-    dividers.push({ path, axis: n.axis, ratio: n.ratio, rect });
-    const { x, y, w, h } = rect, r = n.ratio;
+    const { x, y, w, h } = rect;
+    const ra = required(n.a), rb = required(n.b);
+    const extent = n.axis === 'x' ? w : h;
+    const minA = (n.axis === 'x' ? ra.w : ra.h) / extent;
+    const minB = (n.axis === 'x' ? rb.w : rb.h) / extent;
+    const lower = Math.max(.18, minA), upper = Math.min(.82, 1 - minB);
+    const min = lower <= upper ? lower : minA;
+    const max = lower <= upper ? upper : Math.max(minA, 1 - minB);
+    const r = Math.min(max, Math.max(min, n.ratio));
+    dividers.push({ path, axis: n.axis, ratio: r, min, max, rect });
     if (n.axis === 'x') {
       visit(n.a, { x, y, w: w * r, h }, path + 'a');
       visit(n.b, { x: x + w * r, y, w: w * (1 - r), h }, path + 'b');

@@ -526,7 +526,13 @@ export class AtlasMap {
 
   focus(bounds: [number, number, number, number], isPoint: boolean) {
     if (isPoint) this.map.flyTo({ center: [bounds[0], bounds[1]], zoom: Math.max(this.map.getZoom(), 16) });
-    else this.map.fitBounds([[bounds[0], bounds[1]], [bounds[2], bounds[3]]], { padding: { top: 80, bottom: 170, left: 60, right: 60 }, maxZoom: 17 });
+    else {
+      const container = this.map.getContainer();
+      const width = container.clientWidth || 400, height = container.clientHeight || 300;
+      const side = Math.min(60, Math.floor(width * .12));
+      const padding = { top: Math.min(80, Math.floor(height * .15)), bottom: Math.min(100, Math.floor(height * .18)), left: side, right: side };
+      this.map.fitBounds([[bounds[0], bounds[1]], [bounds[2], bounds[3]]], { padding, maxZoom: 17 });
+    }
   }
 
   isPlaceLayer(id: string) {

@@ -95,3 +95,6 @@
 .workspace .sheet .media img { width: 100%; }
 .workspace .dock-images .sheet .gallery { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
 .workspace .dock-images .sheet .media img { max-height: 76dvh; }
+
+.workspace .side > .tabs { flex: 0 0 auto; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+.workspace .side > .tabs button { min-width: 75px; font-size: 11px; padding: 8px 4px; }

@@ -15,9 +15,11 @@ React Resizable Panels convient aux séparateurs mais ne fournit pas seul le doc
 - Sélectionner un lieu rend ses images et archives disponibles. Les sources et avertissements d'incertitude restent issus des fiches publiques existantes. Aucune restitution ni localisation n'est ajoutée.
 - La comparaison s'affiche temporairement sur la carte entière ; les dispositions ne modifient pas les paramètres de l'URL.
 
-Les préférences (arbre, mode, masquages, réductions et dernier panneau compact) sont locales au navigateur, versionnées et validées à la lecture. Le mode personnalisé est conservé séparément. Le stockage n'est pas requis pour faire fonctionner le site. Les tailles des panneaux sont relatives ; les limites de rétrécissement d'une branche sont 18–82 %. Les contenus défilent indépendamment. Les panneaux visuels restent 2D ; ce contrat de conteneur est réutilisable pour une future scène 3D, mais aucune scène 3D n'a été validée ici.
+Les préférences (arbre, mode, masquages, réductions et dernier panneau compact) sont locales au navigateur, versionnées et validées à la lecture. Le mode personnalisé est conservé séparément. Le stockage n'est pas requis pour faire fonctionner le site. Les tailles des panneaux sont relatives ; les rapports stockés sont bornés à 18–82 %, complétés par des minima adaptatifs (cibles 190×100 px, réduites si la fenêtre l'exige). Les contenus défilent indépendamment. Les panneaux visuels restent 2D ; ce contrat de conteneur est réutilisable pour une future scène 3D, mais aucune scène 3D n'a été validée ici.
 
 ## Validation et limites
+
+Contrôle isolé avant ajustement des tailles minimales : TypeScript strict sur le blob exact 1018d65ea496a7adc817f7416c29461f94e99f86, puis 11 904 configurations de géométrie vérifiées (modes, sous-ensembles visibles, ancrages, redimensionnements et sérialisation). Ce contrôle n'est pas le build applicatif ni la suite Vitest.
 
 État : implémentation en revue, **pas de recette applicative complète**. Le clone et le registre npm sont injoignables depuis l'environnement de travail ; l'application publique n'a pas pu être ouverte, le navigateur connecté n'est pas accessible. Les captures avant/après réelles ne sont pas produites. Ne pas fusionner avant exécution sur un environnement autorisé.
 

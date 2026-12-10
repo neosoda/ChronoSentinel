@@ -4,7 +4,7 @@
 
 Le frontend actif est `src/` (Dockerfile racine). Le frontend historique `frontend/` n'est pas modifié. L'espace `/explorer` utilise un arbre binaire de divisions horizontales et verticales et une géométrie normalisée. Les six panneaux sont des frères React à clés stables, afin que le changement de rectangle, d'ancrage ou de visibilité ne recrée pas l'instance MapLibre. Aucun paquet supplémentaire, aucun changement de données, de publication ou d'API.
 
-React Resizable Panels convient aux séparateurs mais ne fournit pas seul le docking ; Dockview fournit un docking plus complet mais implique une dépendance et une intégration de composants supplémentaires ; dnd-kit couvre le déplacement mais pas le dimensionnement. Ce choix privilégie les composants et la pile déjà en place, avec un périmètre borné à six panneaux. La maintenance et les versions récentes des bibliothèques externes n'ont pas pu être vérifiées dans cet environnement.
+Les documentations officielles consultées le 10/12/2026 montrent que [React Resizable Panels](https://github.com/bvaughn/react-resizable-panels) propose séparateurs clavier, grilles et espaces à onglets déplaçables ; sa documentation avertit que le déplacement DOM peut réinitialiser certains états du navigateur. [Dockview](https://dockview.dev/docs/) offre un docking complet, [navigation clavier](https://dockview.dev/docs/advanced/keyboard/) et [annonces accessibles](https://dockview.dev/docs/advanced/accessibility/). [dnd-kit](https://dndkit.com/react/guides/sensors/) couvre les capteurs pointeur/clavier, mais ne constitue pas seul un gestionnaire de redimensionnement. Choix : six conteneurs DOM stables, rectangles CSS, aucune nouvelle dépendance ni complexité de fenêtres flottantes ; Dockview reste une alternative si les besoins dépassent ce périmètre. Compatibilité d'intégration et performances comparées non mesurées.
 
 ## Utilisation
 
@@ -19,7 +19,7 @@ Les préférences (arbre, mode, masquages, réductions et dernier panneau compac
 
 ## Validation et limites
 
-Contrôle isolé avant ajustement des tailles minimales : TypeScript strict sur le blob exact 1018d65ea496a7adc817f7416c29461f94e99f86, puis 11 904 configurations de géométrie vérifiées (modes, sous-ensembles visibles, ancrages, redimensionnements et sérialisation). Ce contrôle n'est pas le build applicatif ni la suite Vitest.
+Contrôle isolé final sur le blob exact 8a6f10c6cd29ebaabf3ababe27d1913e43783a5c : compilation TypeScript stricte réussie, puis 59 520 configurations géométriques vérifiées (modes, sous-ensembles visibles, ancrages, redimensionnements, sérialisation et tailles minimales pour quatre tailles desktop). Reproductible avec `node --experimental-strip-types scripts/check-workspace-layout.mjs` sous Node 22. Ce contrôle n'est pas le build applicatif ni la suite Vitest.
 
 État : implémentation en revue, **pas de recette applicative complète**. Le clone et le registre npm sont injoignables depuis l'environnement de travail ; l'application publique n'a pas pu être ouverte, le navigateur connecté n'est pas accessible. Les captures avant/après réelles ne sont pas produites. Ne pas fusionner avant exécution sur un environnement autorisé.
 

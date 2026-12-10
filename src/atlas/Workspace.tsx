@@ -1,8 +1,10 @@
-import { useCallback, useEffect, useState, type CSSProperties, type ReactNode } from 'react';
+import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { PANES, MODES, STORAGE_KEY, labels, modeLabels, preset, parseLayout, shown, reveal, conceal, dock, resize, geometry, type PaneId, type Mode, type Edge, type Rect } from './workspaceLayout';
 
 const compactQuery = '(max-width: 1280px)';
 const isCompact = () => window.matchMedia(compactQuery).matches;
+const CUSTOM_KEY = STORAGE_KEY + '.custom';
+const DRAWER_KEY = STORAGE_KEY + '.drawer';
 const dragType = 'application/x-chronosentinel-pane';
 const modeDrawer: Record<Mode, PaneId> = { libre: 'carte', lecture: 'fiche', cartographie: 'carte', immersion: 'images', recherche: 'archives', personnalise: 'carte' };
 const edges: { id: Edge; label: string }[] = [{ id: 'left', label: 'À gauche de' }, { id: 'right', label: 'À droite de' }, { id: 'top', label: 'Au-dessus de' }, { id: 'bottom', label: 'Sous' }];
@@ -12,7 +14,21 @@ export function useWorkspace(hasPlace: boolean, comparing: boolean, initialPlace
     try { return parseLayout(localStorage.getItem(STORAGE_KEY)); } catch { return preset('libre'); }
   });
   const [compact, setCompact] = useState(isCompact);
-  const [drawer, setDrawer] = useState<PaneId>(() => layout.mode === 'libre' || layout.mode === 'personnalise' ? (initialPlace ? 'fiche' : 'carte') : modeDrawer[layout.mode]);
+  const [drawer, setDrawer] = useState<PaneId>(() => {
+    if (layout.mode === 'personnalise') {
+      try { const id = localStorage.getItem(DRAWER_KEY) as PaneId; if (PANES.includes(id) && (initialPlace || id === 'outils' || id === 'carte' || id === 'frise')) return id; } catch { /* Stockage facultatif. */ }
+    }
+    return layout.mode === 'libre' || layout.mode === 'personnalise' ? (initialPlace ? 'fiche' : 'carte') : modeDrawer[layout.mode];
+  });
+  const customRef = useRef<ReturnType<typeof preset> | null>(null);
+  const modeRef = useRef(layout.mode);
+  useEffect(() => {
+    modeRef.current = layout.mode;
+    if (layout.mode === 'personnalise') customRef.current = layout;
+  }, [layout]);
+  useEffect(() => {
+    try { localStorage.setItem(DRAWER_KEY, drawer); } catch { /* Stockage facultatif. */ }
+  }, [drawer]);
   const [maximized, setMaximized] = useState<PaneId | null>(null);
   useEffect(() => {
     const query = window.matchMedia(compactQuery);
@@ -22,10 +38,13 @@ export function useWorkspace(hasPlace: boolean, comparing: boolean, initialPlace
   }, []);
   useEffect(() => {
     // Ne pas écrire à chaque mouvement de pointeur ; la dernière disposition gagne.
-    const timer = window.setTimeout(() => {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(layout)); } catch { /* Navigation privée ou quota. */ }
-    }, 120);
-    const flush = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(layout)); } catch { /* Stockage facultatif. */ } };
+    const flush = () => {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(layout));
+        if (customRef.current) localStorage.setItem(CUSTOM_KEY, JSON.stringify(customRef.current));
+      } catch { /* Navigation privée ou quota. */ }
+    };
+    const timer = window.setTimeout(flush, 120);
     window.addEventListener('pagehide', flush);
     return () => { window.clearTimeout(timer); window.removeEventListener('pagehide', flush); };
   }, [layout]);
@@ -41,21 +60,33 @@ export function useWorkspace(hasPlace: boolean, comparing: boolean, initialPlace
     setDrawer(id === 'frise' ? 'carte' : id);
     setMaximized(null);
   }, []);
+  const openSelected = useCallback(() => {
+    const mode = modeRef.current;
+    open(mode === 'immersion' ? 'images' : mode === 'recherche' ? 'archives' : 'fiche');
+  }, [open]);
   const close = useCallback((id: PaneId, collapse = false) => {
     setLayout(old => conceal(old, id, collapse));
     setDrawer(old => old === id ? 'carte' : old);
     setMaximized(old => old === id ? null : old);
   }, []);
   const apply = (mode: Mode) => {
-    setLayout(old => mode === 'personnalise' ? { ...old, mode } : preset(mode));
+    if (mode === 'personnalise') {
+      let custom = customRef.current;
+      if (!custom) { try { const raw = localStorage.getItem(CUSTOM_KEY); if (raw) custom = parseLayout(raw); } catch { /* Stockage facultatif. */ } }
+      setLayout(old => ({ ...(custom ?? old), mode }));
+    } else setLayout(preset(mode));
     if (mode !== 'personnalise') setDrawer(mode === 'libre' && hasPlace ? 'fiche' : modeDrawer[mode]);
     setMaximized(null);
   };
-  const reset = () => apply('libre');
+  const reset = () => {
+    customRef.current = null;
+    try { localStorage.removeItem(CUSTOM_KEY); } catch { /* Stockage facultatif. */ }
+    apply('libre');
+  };
   const move = (id: PaneId, target: PaneId, edge: Edge) => setLayout(old => dock(old, id, target, edge));
   const size = (path: string, value: number) => setLayout(old => resize(old, path, value));
   const maximize = (id: PaneId) => setMaximized(old => old === id ? null : id);
-  return { layout, compact, available, visible, focused, comparing, open, close, apply, reset, move, size, maximize };
+  return { layout, compact, available, desired, visible, focused, comparing, open, openSelected, close, apply, reset, move, size, maximize };
 }
 type WorkspaceState = ReturnType<typeof useWorkspace>;
 const rectStyle = (r?: Rect): CSSProperties => r ? {
@@ -68,7 +99,7 @@ export function WorkspaceBar({ state: s }: { state: WorkspaceState }) {
     <div className="workspace-bar" aria-label="Personnaliser l’espace d’exploration">
       <label className="workspace-mode">
         <span>Disposition</span>
-        <select aria-label="Disposition" value={s.layout.mode} onChange={e => s.apply(e.target.value as Mode)}>
+        <select aria-label="Disposition" disabled={s.comparing} value={s.layout.mode} onChange={e => s.apply(e.target.value as Mode)}>
           {MODES.map(mode => <option key={mode} value={mode}>{modeLabels[mode]}</option>)}
         </select>
       </label>
@@ -103,7 +134,7 @@ export function Workspace({ state: s, slots }: { state: WorkspaceState; slots: R
               if (s.compact || !e.dataTransfer.types.includes(dragType)) return;
               e.preventDefault(); e.dataTransfer.dropEffect = 'move'; setDropTarget(id);
             }}
-            onDragLeave={e => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setDropTarget(null); }}
+            onDragLeave={e => { if (!(e.relatedTarget instanceof Node) || !e.currentTarget.contains(e.relatedTarget)) setDropTarget(null); }}
             onDrop={e => {
               if (!e.dataTransfer.types.includes(dragType)) return;
               e.preventDefault(); setDropTarget(null);

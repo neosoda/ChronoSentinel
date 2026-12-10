@@ -37,3 +37,7 @@ Captures desktop (1440×900) et mobile (Pixel 7) : [`docs/captures/v1/`](capture
 ### Contrôle en production — 2026-12-08
 Après fusion (PR 4 et 5), sur https://chrono.techsentinel.fr : `/api/health` répond `{"ok":true}`, en-tête CSP présent, administration désactivée (aucune empreinte définie). Dans un navigateur connecté, les tuiles Plan IGN et état-major se chargent (HTTP 200), aucune bascule de secours, masque communal et 22 objets de lieux rendus. Défaut constaté puis corrigé (PR 5) : entre 861 et 1280 px, la fiche réduisait la carte à environ 140 px ; elle se superpose désormais à la carte (largeur de carte mesurée : 604 px à 904 px de fenêtre).
 
+
+
+## Recette espace modulable — 2026-12-10 (cibles, non résultats)
+Voir [WORKSPACE.md](WORKSPACE.md) et les suites unitaires/E2E dédiées. Matrice de six dimensions, interactions clavier/pointeur/tactile, persistance, comparaison, scroll et caméra. Captures avant/après et revue visuelle obligatoires. Aucun résultat de lint/build/E2E n'est revendiqué à ce checkpoint.

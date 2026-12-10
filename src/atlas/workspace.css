@@ -88,3 +88,10 @@
   .workspace .compare-bar { max-height: 64%; }
 }
 @media (prefers-reduced-motion: reduce) { .workspace * { scroll-behavior: auto !important; } }
+
+/* Quand l’espace est très étroit, le menu d’ancrage reste utilisable au clavier. */
+@container (max-width: 220px) { .dock-head { overflow-x: auto; } .dock-title { flex: 0 0 56px; } }
+.workspace .sheet-head h2 { margin: 4px 44px 12px 0; font-size: 26px; }
+.workspace .sheet .media img { width: 100%; }
+.workspace .dock-images .sheet .gallery { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.workspace .dock-images .sheet .media img { max-height: 76dvh; }

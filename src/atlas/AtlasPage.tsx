@@ -78,7 +78,7 @@ export function AtlasPage() {
   const places = useMemo(() => (corpus ? visiblePlaces(corpus.places, time, corpus.periods, showPresent) : []), [corpus, time, showPresent]);
   const place = corpus?.places.find((p) => p.id === selected) ?? null;
   const workspace = useWorkspace(Boolean(place), Boolean(compare), Boolean(initial.lieu));
-  const { open: openPane, close: closePane } = workspace;
+  const { open: openPane, openSelected, close: closePane } = workspace;
   const toolsVisible = workspace.visible.includes('outils');
 
   // Création de la carte (une seule instance : la vue est conservée en changeant d'époque).
@@ -89,7 +89,7 @@ export function AtlasPage() {
       catalogue: data.corpus.mapLayers,
       commune: data.commune,
       withPlaces: true,
-      onSelect: (id) => { setSelected(id); openPane('fiche'); },
+      onSelect: (id) => { setSelected(id); openSelected(); },
       onBasemapState: (state, active) => setBm({ state, active }),
     });
     setAtlas(m);
@@ -98,7 +98,7 @@ export function AtlasPage() {
       m.destroy();
       setAtlas(null);
     };
-  }, [data, openPane]);
+  }, [data, openSelected]);
 
   // MapLibre suit le conteneur, pas uniquement la fenêtre.
   useEffect(() => {
@@ -154,11 +154,11 @@ export function AtlasPage() {
   const focusPlace = useCallback(
     (id: string) => {
       setSelected(id);
-      openPane('fiche');
+      openSelected();
       const p = corpus?.places.find((x) => x.id === id);
       if (p?.geometry && atlas) atlas.focus(geometryBounds(p.geometry), p.geometry.type === 'Point');
     },
-    [corpus, atlas, openPane],
+    [corpus, atlas, openSelected],
   );
 
   // Ouverture initiale depuis l'URL : recentrer sur le lieu.
@@ -297,8 +297,8 @@ export function AtlasPage() {
         <PlaceSheet
           place={place}
           corpus={corpus}
-          separateImages={!workspace.compact && workspace.visible.includes('images')}
-          separateArchives={!workspace.compact && workspace.visible.includes('archives')}
+          separateImages={!workspace.compact && workspace.desired.includes('images')}
+          separateArchives={!workspace.compact && workspace.desired.includes('archives')}
           onClose={() => setSelected(null)}
           onSelectPlace={focusPlace}
           onCompare={startCompare}

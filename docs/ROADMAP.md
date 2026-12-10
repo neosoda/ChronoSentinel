@@ -56,3 +56,7 @@ Champigneulles devient le titre principal de l'accueil ; Saint-Barthélemy est u
 
 ## Lieux connus et histoires — 08/12/2026
 [Enrichissement des lieux](histoire/RECHERCHE_LIEUX_2026-12-08.md) : 36 lieux (34 publics), dont 14 nouveaux (monuments, parc, moulin, canal, Bellefontaine, industries disparues). Liste des lieux avec recherche et thèmes, fiches avec « Le saviez-vous ? » et « À découvrir aussi », repères cliquables sur les petits bâtiments (D-21), rafraîchissement du corpus initial sur volume persistant (D-22). À faire : localiser papeterie, forges et faïencerie par géoréférencement du plan de 1888.
+
+
+## Checkpoint 2026-12-10 — espace d’exploration modulable
+CS-006/CS-008 : implémentation de six panneaux, modes, redimensionnement et ancrage desktop, tiroirs compacts et préférences locales. En revue ; recette complète, captures et validation avant fusion restent ouvertes. Voir [WORKSPACE.md](WORKSPACE.md).

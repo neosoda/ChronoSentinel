@@ -4,6 +4,7 @@ import { App } from './App';
 import '@fontsource-variable/fraunces/opsz.css';
 import '@fontsource-variable/instrument-sans/index.css';
 import './styles.css';
+import './atlas/workspace.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

@@ -55,19 +55,25 @@ function externalLinks(lon: number, lat: number) {
   ];
 }
 
-export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare, onShowLayer }: {
+export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare, onShowLayer, view = 'all', separateImages = false, separateArchives = false }: {
   place: Place;
   corpus: Corpus;
   onClose: () => void;
   onSelectPlace: (id: string) => void;
   onCompare: (c: CompareState) => void;
   onShowLayer: (id: string) => void;
+  view?: 'all' | 'images' | 'archives';
+  separateImages?: boolean;
+  separateArchives?: boolean;
 }) {
   const ref = useRef<HTMLElement>(null);
   useEffect(() => {
-    ref.current?.focus();
+    if (view === 'all' && ref.current?.getClientRects().length) ref.current.focus();
     ref.current?.scrollTo?.({ top: 0 });
-  }, [p.id]);
+  }, [p.id, view]);
+  const full = view === 'all';
+  const showImages = view === 'images' || (full && !separateImages);
+  const showArchives = view === 'archives' || (full && !separateArchives);
 
   const media = p.mediaIds.map((id) => corpus.media.find((m) => m.id === id)).filter(Boolean) as Media[];
   const present = media.filter((m) => m.kind === 'photo_contemporaine');
@@ -87,11 +93,11 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
   const layerTitle = (id?: string) => corpus.mapLayers.find((l) => l.id === id)?.title ?? id ?? '';
 
   return (
-    <aside className="sheet" aria-label={`Fiche : ${p.name}`} tabIndex={-1} ref={ref} data-testid="place-sheet">
+    <aside className="sheet" aria-label={`${view === 'all' ? 'Fiche' : view === 'images' ? 'Images' : 'Archives'} : ${p.name}`} tabIndex={-1} ref={ref} data-testid={full ? 'place-sheet' : 'place-' + view}>
       <header className="sheet-head">
         <p className="kicker">{CATEGORY_LABELS[p.category]}</p>
-        <h1>{p.name}</h1>
-        <button className="close" onClick={onClose} aria-label="Fermer la fiche">×</button>
+        {full ? <h1>{p.name}</h1> : <h2>{p.name}</h2>}
+        <button className="close" onClick={onClose} aria-label={full ? "Fermer la fiche" : "Fermer ce dossier"}>×</button>
         <p className="badges">
           <span className={`badge cert-${p.certainty}`}>Historicité : {CERTAINTY_LABELS[p.certainty]}</span>
           <span className="badge">{PRECISION_LABELS[p.location.precision]}</span>
@@ -100,9 +106,9 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </p>
       </header>
 
-      {p.summary && <p className="lead">{p.summary}</p>}
+      {full && p.summary && <p className="lead">{p.summary}</p>}
 
-      {stories.length > 0 && (
+      {full && stories.length > 0 && (
         <section className="dyk" aria-label="Le saviez-vous ?">
           <h2>Le saviez-vous ?</h2>
           {stories.map((s) => (
@@ -118,16 +124,16 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      <section className="present-block">
+      {full && <section className="present-block">
         <h2>Aujourd’hui</h2>
         {p.present.description ? <p>{p.present.description}</p> : <p className="muted">État actuel à documenter.</p>}
         {p.present.landmarks.length > 0 && (
           <ul className="landmarks">{p.present.landmarks.map((l) => <li key={l}>{l}</li>)}</ul>
         )}
         {p.present.observedAt && <p className="muted small">Observé ou vérifié : {p.present.observedAt} <SourceRefs ids={p.present.sourceIds} corpus={corpus} /></p>}
-        {present.length > 0 ? (
+        {present.length > 0 ? (showImages ? (
           <div className="gallery">{present.map((m) => <MediaFigure key={m.id} m={m} />)}</div>
-        ) : (
+        ) : <p className="small muted">Photographies dans le panneau Images.</p>) : (
           <p className="muted small">Aucune photographie contemporaine datée et libre de droits n’est encore associée.</p>
         )}
         {center && p.sensitivity !== 'masque' && (
@@ -137,9 +143,13 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
             ))}
           </ul>
         )}
-      </section>
+      </section>}
 
-      {p.comparisons.length > 0 && (
+      {view === 'images' && present.length > 0 && <section><h2>Photographies contemporaines</h2><div className="gallery">{present.map(m => <MediaFigure key={m.id} m={m} />)}</div></section>}
+      {view === 'images' && !media.length && !recs.length && <p className="muted">Aucune illustration publiée pour ce lieu.</p>}
+      {view === 'archives' && !docs.length && !claims.length && !allSources.length && <p className="muted">Aucune archive ou source publiée pour ce lieu.</p>}
+
+      {full && p.comparisons.length > 0 && (
         <section>
           <h2>Passé et présent</h2>
           <ul className="comparisons">
@@ -169,7 +179,7 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      {p.history && (
+      {full && p.history && (
         <section>
           <h2>Histoire</h2>
           <div className="history"><RichText text={p.history} /></div>
@@ -177,7 +187,7 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      {p.dates.length > 0 && (
+      {full && p.dates.length > 0 && (
         <section>
           <h2>Dates</h2>
           <ul className="dates">
@@ -188,7 +198,7 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      {p.altNames.length > 0 && (
+      {full && p.altNames.length > 0 && (
         <section>
           <h2>Noms et variantes</h2>
           <ul className="names">
@@ -199,7 +209,7 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      {claims.length > 0 && (
+      {showArchives && claims.length > 0 && (
         <section>
           <h2>Ce que disent les sources</h2>
           <ul className="claims">
@@ -214,14 +224,14 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      {old.length > 0 && (
+      {showImages && old.length > 0 && (
         <section>
           <h2>Images anciennes</h2>
           <div className="gallery">{old.map((m) => <MediaFigure key={m.id} m={m} />)}</div>
         </section>
       )}
 
-      {(ai.length > 0 || recs.length > 0) && (
+      {showImages && (ai.length > 0 || recs.length > 0) && (
         <section>
           <h2>Restitutions hypothétiques</h2>
           {recs.map((r) => (
@@ -234,7 +244,7 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      {events.length > 0 && (
+      {full && events.length > 0 && (
         <section>
           <h2>Chronologie du lieu</h2>
           <ol className="events">
@@ -249,7 +259,7 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      {people.length > 0 && (
+      {full && people.length > 0 && (
         <section>
           <h2>Personnages</h2>
           <ul>
@@ -260,7 +270,7 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      {docs.length > 0 && (
+      {showArchives && docs.length > 0 && (
         <section>
           <h2>Documents et archives</h2>
           <ul>
@@ -275,7 +285,7 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      {related.length > 0 && (
+      {full && related.length > 0 && (
         <section>
           <h2>À découvrir aussi</h2>
           <ul className="related">
@@ -291,15 +301,15 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
         </section>
       )}
 
-      <section>
+      {full && <section>
         <h2>Localisation</h2>
         <p>
           {PRECISION_LABELS[p.location.precision]} · certitude de l’emplacement : {CERTAINTY_LABELS[p.location.certainty]}
         </p>
         {p.location.method && <p className="small">{p.location.method} <SourceRefs ids={p.location.sourceIds} corpus={corpus} /></p>}
-      </section>
+      </section>}
 
-      {allSources.length > 0 && (
+      {showArchives && allSources.length > 0 && (
         <section>
           <h2>Sources</h2>
           <ol className="sources">

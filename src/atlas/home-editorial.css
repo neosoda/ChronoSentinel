@@ -1,0 +1,74 @@
+
+/* Accueil uniquement : atlas éditorial, sans toucher à l'espace de travail. */
+.home .wrap { max-width: 1440px; padding-inline: clamp(20px, 4vw, 64px); }
+.home .hero { display: block; min-height: 0; overflow: clip; background: radial-gradient(ellipse at 82% 25%, #2b3c30 0%, transparent 58%), var(--ink); }
+.home .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: center; gap: clamp(28px, 5vw, 84px); padding-block: clamp(34px, 5vw, 80px) 36px; }
+.home .hero-copy { min-width: 0; }
+.home .home-kicker { color: var(--gold); font-size: 12px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; margin: 0 0 14px; }
+.home .hero h1 { font-size: clamp(40px, 4.5vw, 75px); line-height: 1.04; letter-spacing: -.035em; max-width: none; margin: 0 0 22px; }
+.home .hero h1 span { display: block; color: var(--gold); }
+.home .hero .lead { max-width: 42ch; line-height: 1.6; }
+.home .hero-cta { margin-top: 24px; }
+.home .hero-cta .btn { min-height: 44px; justify-content: center; }
+.home .home-stats { display: flex; flex-wrap: wrap; gap: 12px 26px; padding: 18px 0 0; margin: 24px 0 0; border-top: 1px solid var(--line); }
+.home .home-stats div { display: flex; flex-direction: column; }
+.home .home-stats dt { font-size: 12px; color: var(--muted); order: 2; }
+.home .home-stats dd { margin: 0; font-family: var(--serif); font-size: 25px; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.home .home-visual { position: relative; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(120px, .42fr); grid-template-rows: 1fr auto; min-height: clamp(270px, 28vw, 430px); border: 1px solid var(--line-strong); border-radius: 18px; overflow: hidden; background: #1b2821; }
+.home .home-photo { display: block; position: relative; min-height: 230px; color: var(--paper); text-decoration: none; overflow: hidden; background: #26372c; }
+.home .home-photo img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; }
+.home .home-photo-label { position: absolute; inset: auto 0 0; background: linear-gradient(transparent, #101813ed 45%); padding: 42px 18px 16px; display: grid; gap: 4px; }
+.home .home-photo-label strong { font-family: var(--serif); font-size: clamp(18px, 2vw, 26px); line-height: 1.2; font-weight: 450; }
+.home .home-photo-label small { color: #e8e1d2; overflow-wrap: anywhere; }
+.home .home-map-panel { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 16px; text-decoration: none; color: var(--paper); background: repeating-linear-gradient(0deg, transparent 0 31px, #ffffff08 31px 32px), repeating-linear-gradient(90deg, transparent 0 31px, #ffffff08 31px 32px), #1b2821; }
+.home .home-map-panel:only-of-type { grid-column: 1 / -1; }
+.home .home-map-panel .hero-map { position: static; transform: none; width: 100%; max-width: 300px; height: auto; opacity: 1; pointer-events: none; }
+.home .home-map-panel .hero-map-line { animation: none; }
+.home .home-map-panel .hero-map-glow { stroke-width: 4; }
+.home .home-map-panel strong { font-size: 13px; text-align: center; }
+.home .home-map-panel small { color: var(--muted); text-align: center; }
+.home .home-visual:not(.has-photo) .home-map-panel { grid-column: 1 / -1; min-height: 260px; }
+.home .home-visual-caption { grid-column: 1 / -1; margin: 0; padding: 12px 18px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.home .home-visual a:focus-visible { outline-offset: -4px; }
+.home .ages { padding-block: 20px 34px; }
+.home .home-section-head { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 15px; }
+.home .home-section-head h2 { font-size: clamp(24px, 2.7vw, 38px); margin: 0; }
+.home .home-section-head p { color: var(--muted); margin: 5px 0 0; font-size: 14px; }
+.home .ages ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 6px; align-items: stretch; overflow: visible; padding: 3px; margin-inline: -3px; }
+.home .ages li { min-width: 0; }
+.home .ages a { position: relative; display: flex; flex-direction: column; min-height: 122px; height: 100%; gap: 5px; padding: 13px 10px 12px; border: 1px solid var(--line); border-radius: 9px; background: #ffffff04; }
+.home .ages a:hover { border-color: var(--gold-2); background: #e4bb7910; }
+.home .age-index { color: var(--gold); font-size: 11px; font-variant-numeric: tabular-nums; }
+.home .age-name { margin: 0; font-size: 13px; font-weight: 600; overflow-wrap: anywhere; }
+.home .age-dates { margin: 0; font-size: 11px; overflow-wrap: anywhere; }
+.home .age-count { margin: auto 0 0; padding-top: 5px; color: var(--muted); font: 11px/1.35 var(--sans); }
+.home .places { padding-block: 52px 25px; }
+.home .places-grid { gap: clamp(16px, 3vw, 32px); margin-bottom: 20px; }
+.home .place-lead { min-height: 380px; }
+.home .place-lead-body { padding: 70px 24px 24px; }
+.home .place-index a { min-height: 68px; }
+.home .maps-band { width: calc(100% - clamp(40px, 8vw, 128px)); max-width: 1312px; padding: clamp(22px, 4vw, 48px); margin: 36px auto 54px; grid-template-columns: minmax(0, 1fr) minmax(0, auto); border: 1px solid var(--line); }
+.home .maps-band h2 { font-size: clamp(27px, 3vw, 40px); }
+.home .home-empty { color: var(--muted); margin: 14px 0; }
+@media (max-width: 900px) {
+  .home .hero-inner { grid-template-columns: 1fr; gap: 24px; }
+  .home .hero h1 { font-size: clamp(39px, 7vw, 63px); }
+  .home .home-visual { min-height: 250px; }
+  .home .ages ol { display: flex; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: thin; padding-bottom: 10px; }
+  .home .ages li { flex: 0 0 140px; scroll-snap-align: start; }
+  .home .maps-band { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .home .hero-inner { padding-block: 26px 18px; }
+  .home .hero h1 { font-size: clamp(32px, 9.5vw, 43px); }
+  .home .hero-cta { gap: 8px; }
+  .home .hero-cta .btn { flex: 1 1 145px; padding-inline: 12px; }
+  .home .home-visual { grid-template-columns: minmax(0, 1fr) 100px; min-height: 0; }
+  .home .home-photo { min-height: 200px; }
+  .home .home-map-panel { padding: 8px; }
+  .home .home-photo-label { padding-inline: 12px; }
+  .home .home-map-panel small { font-size: 10px; }
+  .home .places { padding-top: 32px; }
+  .home .place-lead { min-height: 310px; }
+  .home .maps-band-cta .btn { width: 100%; justify-content: center; text-align: center; }
+}

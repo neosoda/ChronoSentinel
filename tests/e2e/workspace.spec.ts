@@ -125,3 +125,23 @@ test('tactile : lecture, restauration de la carte et images', async ({ page, isM
   await page.getByRole('button', { name: 'Agrandir Images', exact: true }).tap();
   await expect(pane(page, 'carte')).toBeHidden();
 });
+
+test('le panneau Carte reste affiché après rechargement du même lieu', async ({page, isMobile}) => {
+  test.skip(!isMobile, 'Test tactile');
+  await page.setViewportSize({width:390,height:844});
+  const sheet = page.locator('[data-pane="fiche"]');
+  const mode = page.getByLabel('Disposition', {exact:true});
+  await page.goto('/explorer?lieu=saint-barthelemy');
+  await expect(sheet).toBeVisible();
+  await expect(mode).toHaveValue('libre');
+  await page.getByRole('group',{name:'Panneaux'}).getByRole('button',{name:'Carte',exact:true}).tap();
+  await expect(sheet).toBeHidden();
+  await expect(mode).toHaveValue('libre');
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('chronosentinel.workspace.v1.drawer'))).toBe('carte');
+  await page.reload();
+  await expect(mode).toHaveValue('libre');
+  await expect(sheet).toBeHidden({timeout:2500});
+  await expect(page.locator('[data-pane="carte"]')).toBeVisible();
+  await page.goto('/explorer?lieu=champigneulles');
+  await expect(sheet).toBeVisible();
+});

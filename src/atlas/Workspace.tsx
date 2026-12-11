@@ -15,9 +15,16 @@ export function useWorkspace(hasPlace: boolean, comparing: boolean, initialPlace
   });
   const [compact, setCompact] = useState(isCompact);
   const [drawer, setDrawer] = useState<PaneId>(() => {
-    if (layout.mode === 'personnalise') {
-      try { const id = localStorage.getItem(DRAWER_KEY) as PaneId; if (PANES.includes(id) && (initialPlace || id === 'outils' || id === 'carte' || id === 'frise')) return id; } catch { /* Stockage facultatif. */ }
-    }
+    try {
+      // Un lien vers un lieu ouvre sa fiche en mode Libre ; un rechargement
+      // en format compact conserve le panneau que le lecteur vient de choisir.
+      const navigation = window.performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
+      const resumeLibre = layout.mode === 'libre' && compact && navigation?.type === 'reload';
+      if (layout.mode === 'personnalise' || resumeLibre) {
+        const id = localStorage.getItem(DRAWER_KEY) as PaneId;
+        if (PANES.includes(id) && (initialPlace || id === 'outils' || id === 'carte' || id === 'frise')) return id;
+      }
+    } catch { /* Stockage facultatif. */ }
     return layout.mode === 'libre' || layout.mode === 'personnalise' ? (initialPlace ? 'fiche' : 'carte') : modeDrawer[layout.mode];
   });
   const customRef = useRef<ReturnType<typeof preset> | null>(null);

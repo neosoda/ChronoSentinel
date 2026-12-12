@@ -13,6 +13,7 @@ import { AtlasMap, type BasemapState, type OverlayState } from '../../map/atlasM
 import { CertaintyLabel } from '../../ui/Certainty';
 import { AiNotice, Picture } from '../../ui/Figure';
 import { Icon } from '../../ui/Icon';
+import { Locator } from '../../ui/Locator';
 import { Failure, Loading, Shell } from '../../ui/Shell';
 import { TimeBar } from './TimeBar';
 
@@ -86,20 +87,29 @@ function Explorer({ data }: { data: AtlasData }) {
   const place = corpus.places.find((p) => p.id === selected) ?? null;
 
   // Une seule instance de carte : la vue est conservée en changeant d'époque.
+  // Sans WebGL (navigateur ancien, accélération désactivée), MapLibre ne peut pas démarrer :
+  // on bascule sur un plan statique cliquable plutôt que de laisser la page vide.
+  const [noWebgl, setNoWebgl] = useState(false);
   useEffect(() => {
-    if (!mapEl.current) return;
-    const m = new AtlasMap({
+    if (!mapEl.current || noWebgl) return;
+    let m: AtlasMap;
+    try {
+      m = new AtlasMap({
       container: mapEl.current,
       catalogue: corpus.mapLayers,
       commune: data.commune,
       withPlaces: true,
       onSelect: (id) => setSelected(id),
       onBasemapState: (state, active) => setBm({ state, active }),
-    });
+      });
+    } catch {
+      setNoWebgl(true);
+      return;
+    }
     setAtlas(m);
     (window as unknown as { __atlas?: AtlasMap }).__atlas = m;
     return () => { m.destroy(); setAtlas(null); };
-  }, [corpus, data.commune]);
+  }, [corpus, data.commune, noWebgl]);
 
   useEffect(() => {
     const el = mapEl.current;
@@ -190,6 +200,19 @@ function Explorer({ data }: { data: AtlasData }) {
     <div className={`explorer ${drawer ? 'has-drawer' : ''} ${place ? 'has-card' : ''} ${compare ? 'is-comparing' : ''}`} ref={stageEl}>
       <h1 className="sr-only">Carte historique de Champigneulles</h1>
       <div ref={mapEl} className="explorer-map" data-testid="map" role="application" aria-label="Carte interactive. Le bouton Lieux ouvre une liste accessible des lieux." />
+      {noWebgl && (
+        <div className="map-static">
+          <Locator
+            commune={data.commune}
+            marks={places.filter((p) => p.geometry).map((p) => ({ id: p.id, geometry: p.geometry!, certainty: p.location.certainty }))}
+            focus={selected}
+            title="Plan statique de la commune et des lieux"
+          />
+          <p className="map-static-note" role="status">
+            La carte interactive demande WebGL, indisponible dans ce navigateur. Plan simplifié ci-dessus ; la liste des lieux, les dossiers et les époques restent accessibles.
+          </p>
+        </div>
+      )}
 
       <div className="map-dock" role="toolbar" aria-label="Outils de la carte">
         <button className={`dock-btn ${drawer === 'lieux' ? 'is-on' : ''}`} aria-pressed={drawer === 'lieux'} aria-controls={drawer ? 'map-drawer' : undefined} onClick={() => setDrawer(drawer === 'lieux' ? null : 'lieux')}>
@@ -201,17 +224,18 @@ function Explorer({ data }: { data: AtlasData }) {
         <button
           className={`dock-btn ${compare ? 'is-on' : ''}`}
           aria-pressed={Boolean(compare)}
+          disabled={noWebgl}
           onClick={() => setCompare(compare ? null : { before: 'etat-major-40', after: 'ortho-ign', mode: 'swipe', label: 'Comparer deux époques' })}
         >
           <Icon name="compare" size={18} /> <span>{compare ? 'Quitter' : 'Comparer'}<span className="wide-only">{compare ? ' la comparaison' : ''}</span></span>
         </button>
       </div>
 
-      <div className="map-actions" role="group" aria-label="Vue">
+      {!noWebgl && <div className="map-actions" role="group" aria-label="Vue">
         <button className="btn-icon" onClick={() => atlas?.fitCommune()} aria-label="Recentrer sur la commune" title="Recentrer sur la commune"><Icon name="locate" /></button>
         <button className="btn-icon" aria-pressed={terrain} onClick={() => setTerrain(!terrain)} aria-label="Relief en 3D" title="Relief en 3D"><Icon name="terrain" /></button>
         <button className="btn-icon" onClick={toggleFullscreen} aria-label="Plein écran" title="Plein écran"><Icon name="expand" /></button>
-      </div>
+      </div>}
 
       {notice && (
         <p className="map-notice" role="status">
@@ -254,7 +278,7 @@ function Explorer({ data }: { data: AtlasData }) {
         </aside>
       )}
 
-      {place && !compare && <PlaceCard corpus={corpus} p={place} onClose={() => setSelected(null)} onCompare={setCompare} />}
+      {place && !compare && <PlaceCard corpus={corpus} p={place} onClose={() => setSelected(null)} onCompare={noWebgl ? undefined : setCompare} />}
 
       {!compare && <TimeBar periods={corpus.periods} time={time} onTime={setTime} count={places.length} />}
 
@@ -266,7 +290,7 @@ function Explorer({ data }: { data: AtlasData }) {
 }
 
 /** Carte du lieu sélectionné : l'essentiel, puis le dossier complet en un geste. */
-function PlaceCard({ corpus, p, onClose, onCompare }: { corpus: Corpus; p: Place; onClose: () => void; onCompare: (c: CompareState) => void }) {
+function PlaceCard({ corpus, p, onClose, onCompare }: { corpus: Corpus; p: Place; onClose: () => void; onCompare?: (c: CompareState) => void }) {
   const cover = coverOf(corpus, p);
   const aligned = p.comparisons.find((c) => c.mode === 'aligned' && c.before.layerId && c.after.layerId);
   const ref = useRef<HTMLElement>(null);
@@ -286,7 +310,7 @@ function PlaceCard({ corpus, p, onClose, onCompare }: { corpus: Corpus; p: Place
         {p.summary && <p className="pc-sum">{p.summary}</p>}
         <div className="pc-actions">
           <a className="btn btn-primary" {...linkProps(paths.place(p.id))}>Ouvrir le dossier <Icon name="right" size={16} /></a>
-          {aligned && (
+          {aligned && onCompare && (
             <button className="btn btn-ghost" onClick={() => onCompare({ before: aligned.before.layerId!, after: aligned.after.layerId!, mode: 'swipe', label: aligned.title })}>
               <Icon name="compare" size={16} /> Comparer
             </button>

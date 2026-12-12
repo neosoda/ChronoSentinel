@@ -5394,40 +5394,40 @@
       "id": "ia-lot-complementaire-03",
       "status": "a_verifier",
       "kind": "reconstitution_ia",
-      "title": "Moulin à blé vers 1500 — vue 1",
+      "title": "Moulin des Générations vers 1500 — vue 1",
       "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-03.webp",
-      "alt": "Évocation visuelle hypothétique : Moulin à blé vers 1500 — vue 1",
-      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Moulin représenté, localisation, architecture et fonctionnement non identifiés.",
+      "alt": "Évocation visuelle hypothétique : Moulin des Générations vers 1500 — vue 1",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Selon l’office de tourisme, un moulin est construit vers 1350 et reconstruit en 1862 ; les détails de cette vue vers 1500 sont conjecturaux.",
       "dateLabel": "Date de création inconnue",
       "year": null,
       "author": "Provenance à documenter",
       "licence": "À vérifier avant diffusion",
       "aiGenerated": true,
       "placeIds": [
-        "champigneulles"
+        "moulin-des-generations"
       ],
       "sourceIds": [
-        "src-a05"
+        "src-ot-moulin"
       ]
     },
     {
       "id": "ia-lot-complementaire-04",
       "status": "a_verifier",
       "kind": "reconstitution_ia",
-      "title": "Moulin à blé vers 1500 — vue 2",
+      "title": "Moulin des Générations vers 1500 — vue 2",
       "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-04.webp",
-      "alt": "Évocation visuelle hypothétique : Moulin à blé vers 1500 — vue 2",
-      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Moulin représenté et relation avec la première vue non établis.",
+      "alt": "Évocation visuelle hypothétique : Moulin des Générations vers 1500 — vue 2",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Moulin situé dans le secteur du futur domaine du château de Bas ; aspect et continuité entre les vues non démontrés.",
       "dateLabel": "Date de création inconnue",
       "year": null,
       "author": "Provenance à documenter",
       "licence": "À vérifier avant diffusion",
       "aiGenerated": true,
       "placeIds": [
-        "champigneulles"
+        "moulin-des-generations"
       ],
       "sourceIds": [
-        "src-a05"
+        "src-ot-moulin"
       ]
     },
     {
@@ -5574,10 +5574,10 @@
       "id": "ia-lot-complementaire-12",
       "status": "a_verifier",
       "kind": "reconstitution_ia",
-      "title": "Scène de Libération — date à préciser",
+      "title": "Libération de Champigneulles — 15 septembre 1944",
       "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-12.webp",
-      "alt": "Évocation visuelle hypothétique : Scène de Libération — date à préciser",
-      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Événement précis, date et rue à identifier ; scène non documentée.",
+      "alt": "Évocation visuelle hypothétique : Libération de Champigneulles — 15 septembre 1944",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Selon le récit municipal, un premier détachement américain entre dans la ville le 15 septembre 1944 ; rue, accueil, personnages et véhicules représentés sont hypothétiques.",
       "dateLabel": "Date de création inconnue",
       "year": null,
       "author": "Provenance à documenter",
@@ -5586,7 +5586,9 @@
       "placeIds": [
         "champigneulles"
       ],
-      "sourceIds": []
+      "sourceIds": [
+        "src-s01"
+      ]
     },
     {
       "id": "ia-lot-complementaire-13",
@@ -5612,10 +5614,10 @@
       "id": "ia-lot-complementaire-14",
       "status": "a_verifier",
       "kind": "reconstitution_ia",
-      "title": "Vie quotidienne au Néolithique",
+      "title": "Vie quotidienne au Néolithique — évocation générale",
       "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-14.webp",
-      "alt": "Évocation visuelle hypothétique : Vie quotidienne au Néolithique",
-      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Scène générale ; rattachement à un site, chronologie fine et village non établis.",
+      "alt": "Évocation visuelle hypothétique : Vie quotidienne au Néolithique — évocation générale",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Évocation générale, sans site précis ni preuve d’un village représenté à cet emplacement.",
       "dateLabel": "Date de création inconnue",
       "year": null,
       "author": "Provenance à documenter",
@@ -5630,10 +5632,10 @@
       "id": "ia-lot-complementaire-15",
       "status": "a_verifier",
       "kind": "reconstitution_ia",
-      "title": "Village médiéval et Château de Haut",
+      "title": "Maison forte de Champigneulles vers 1300",
       "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-15.webp",
-      "alt": "Évocation visuelle hypothétique : Village médiéval et Château de Haut",
-      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Époque précise, architecture, village et cadrage de la scène à vérifier.",
+      "alt": "Évocation visuelle hypothétique : Maison forte de Champigneulles vers 1300",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Évocation de la maison forte médiévale à l’emplacement du futur Château de Haut ; la date vers 1300 et l’architecture représentée restent à étayer.",
       "dateLabel": "Date de création inconnue",
       "year": null,
       "author": "Provenance à documenter",
@@ -5794,17 +5796,17 @@
     {
       "id": "rec-lot-complementaire-03",
       "status": "a_verifier",
-      "title": "Moulin à blé vers 1500 — vue 1",
+      "title": "Moulin des Générations vers 1500 — vue 1",
       "kind": "illustration",
       "periodLabel": "Vers 1500",
       "dates": {
         "start": 1500,
         "end": 1500,
-        "label": "Vers 1500",
+        "label": "vers 1500",
         "certainty": "hypothetique"
       },
       "placeIds": [
-        "champigneulles"
+        "moulin-des-generations"
       ],
       "mediaIds": [
         "ia-lot-complementaire-03"
@@ -5812,29 +5814,29 @@
       "placement": null,
       "footprint": null,
       "hypotheses": [
-        "Moulin représenté, localisation, architecture et fonctionnement non identifiés.",
+        "Selon l’office de tourisme, un moulin est construit vers 1350 et reconstruit en 1862 ; les détails de cette vue vers 1500 sont conjecturaux.",
         "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
       ],
       "aiGenerated": true,
       "certainty": "hypothetique",
       "sourceIds": [
-        "src-a05"
+        "src-ot-moulin"
       ]
     },
     {
       "id": "rec-lot-complementaire-04",
       "status": "a_verifier",
-      "title": "Moulin à blé vers 1500 — vue 2",
+      "title": "Moulin des Générations vers 1500 — vue 2",
       "kind": "illustration",
       "periodLabel": "Vers 1500",
       "dates": {
         "start": 1500,
         "end": 1500,
-        "label": "Vers 1500",
+        "label": "vers 1500",
         "certainty": "hypothetique"
       },
       "placeIds": [
-        "champigneulles"
+        "moulin-des-generations"
       ],
       "mediaIds": [
         "ia-lot-complementaire-04"
@@ -5842,13 +5844,13 @@
       "placement": null,
       "footprint": null,
       "hypotheses": [
-        "Moulin représenté et relation avec la première vue non établis.",
+        "Moulin situé dans le secteur du futur domaine du château de Bas ; aspect et continuité entre les vues non démontrés.",
         "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
       ],
       "aiGenerated": true,
       "certainty": "hypothetique",
       "sourceIds": [
-        "src-a05"
+        "src-ot-moulin"
       ]
     },
     {
@@ -6059,10 +6061,15 @@
     {
       "id": "rec-lot-complementaire-12",
       "status": "a_verifier",
-      "title": "Scène de Libération — date à préciser",
+      "title": "Libération de Champigneulles — 15 septembre 1944",
       "kind": "illustration",
-      "periodLabel": "Période à préciser",
-      "dates": null,
+      "periodLabel": "Vers 1944",
+      "dates": {
+        "start": 1944,
+        "end": 1944,
+        "label": "15 septembre 1944",
+        "certainty": "atteste"
+      },
       "placeIds": [
         "champigneulles"
       ],
@@ -6072,12 +6079,14 @@
       "placement": null,
       "footprint": null,
       "hypotheses": [
-        "Événement précis, date et rue à identifier ; scène non documentée.",
+        "Selon le récit municipal, un premier détachement américain entre dans la ville le 15 septembre 1944 ; rue, accueil, personnages et véhicules représentés sont hypothétiques.",
         "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
       ],
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "sourceIds": []
+      "sourceIds": [
+        "src-s01"
+      ]
     },
     {
       "id": "rec-lot-complementaire-13",
@@ -6112,9 +6121,9 @@
     {
       "id": "rec-lot-complementaire-14",
       "status": "a_verifier",
-      "title": "Vie quotidienne au Néolithique",
+      "title": "Vie quotidienne au Néolithique — évocation générale",
       "kind": "illustration",
-      "periodLabel": "Période à préciser",
+      "periodLabel": "Néolithique — évocation générale",
       "dates": null,
       "placeIds": [
         "champigneulles"
@@ -6125,7 +6134,7 @@
       "placement": null,
       "footprint": null,
       "hypotheses": [
-        "Scène générale ; rattachement à un site, chronologie fine et village non établis.",
+        "Évocation générale, sans site précis ni preuve d’un village représenté à cet emplacement.",
         "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
       ],
       "aiGenerated": true,
@@ -6135,10 +6144,15 @@
     {
       "id": "rec-lot-complementaire-15",
       "status": "a_verifier",
-      "title": "Village médiéval et Château de Haut",
+      "title": "Maison forte de Champigneulles vers 1300",
       "kind": "illustration",
-      "periodLabel": "Période à préciser",
-      "dates": null,
+      "periodLabel": "Vers 1300",
+      "dates": {
+        "start": 1300,
+        "end": 1300,
+        "label": "vers 1300",
+        "certainty": "hypothetique"
+      },
       "placeIds": [
         "chateau-de-haut"
       ],
@@ -6148,7 +6162,7 @@
       "placement": null,
       "footprint": null,
       "hypotheses": [
-        "Époque précise, architecture, village et cadrage de la scène à vérifier.",
+        "Évocation de la maison forte médiévale à l’emplacement du futur Château de Haut ; la date vers 1300 et l’architecture représentée restent à étayer.",
         "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
       ],
       "aiGenerated": true,

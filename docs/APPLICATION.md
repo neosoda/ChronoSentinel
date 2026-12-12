@@ -35,7 +35,7 @@ frontend/
     features/scene3d/         Emplacement réservé V5 (Three.js), aucun moteur embarqué
     components/               Header, Footer, Photo, Dialog, TimelineBand…
   tests/                      vitest : contrat de données, mode comparateur, recherche
-frontend/Dockerfile  frontend/nginx.conf   Image statique alternative node:22-alpine → nginx:1.27-alpine
+frontend/Dockerfile  frontend/nginx.conf   Image statique alternative node:26-alpine → nginx:1.29-alpine
                                           (l'image de production reste le Dockerfile racine, voir DEPLOIEMENT.md)
 ```
 

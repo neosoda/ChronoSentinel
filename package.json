@@ -6,7 +6,7 @@
   "type": "module",
   "license": "UNLICENSED",
   "engines": {
-    "node": ">=22"
+    "node": ">=26"
   },
   "scripts": {
     "dev": "concurrently -k -n api,web \"npm:dev:api\" \"npm:dev:web\"",

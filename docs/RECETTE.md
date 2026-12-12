@@ -20,7 +20,7 @@ V3 : panorama continu testé aux raccords/pôles, alternative 2D, audio muet ini
 
 ## Recette du socle cartographique V1 — 2026-12-07 (résultats observés)
 
-Environnement : conteneur Linux, Node 22, Chromium Playwright 1.63 (rendu WebGL logiciel SwiftShader). Les services de tuiles externes sont **bloqués** dans cet environnement : les tests vérifient donc le repli hors ligne ; l'affichage des tuiles IGN réelles reste à contrôler visuellement (CS-022).
+Environnement : conteneur Linux, Node 26 LTS, Chromium Playwright 1.63 (rendu WebGL logiciel SwiftShader). Les services de tuiles externes sont **bloqués** dans cet environnement : les tests vérifient donc le repli hors ligne ; l'affichage des tuiles IGN réelles reste à contrôler visuellement (CS-022).
 
 | Contrôle | Commande | Résultat |
 |---|---|---|

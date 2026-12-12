@@ -9,4 +9,4 @@ Les illustrations constituent le cœur du produit V1–V2. Suivre la [direction 
 
 ## Catalogue des nouvelles reconstitutions
 
-Le [catalogue JSON](reconstitutions/catalogue.json) organise les nouvelles productions par époque et lieu, avec métadonnées et fichiers associés. Les ressources au statut `a_verifier` ou dont les fichiers sont incomplets restent hors runtime. Au Sarrazin vers 200 : WebP préparé, original PNG à intégrer avant clôture ; aucune publication ni nouvelle géolocalisation.
+Le [catalogue JSON](reconstitutions/catalogue.json) organise les nouvelles productions par époque et lieu, avec métadonnées et fichiers associés. Les ressources au statut `a_verifier` ou dont les fichiers sont incomplets restent hors runtime. Au Sarrazin vers 200 : WebP archivé, PNG original non disponible dans le dépôt (empreinte et chemin attendu conservés dans la notice). L'absence du PNG ne bloque pas l'archivage documentaire ; aucune publication ni nouvelle géolocalisation.

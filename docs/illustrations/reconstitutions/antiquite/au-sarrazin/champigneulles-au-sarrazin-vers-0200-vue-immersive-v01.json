@@ -77,7 +77,7 @@
     "iteration": "Version corrigée pour réduire la monumentalité et l'aspect méditerranéen ; détails non validés."
   },
   "quality": {
-    "technical": "PNG original inchangé localement ; dérivé WebP qualité 84, méthode 6, dimensions natives 1672 × 941, pas de 4K native.",
+    "technical": "Dérivé WebP conservé, qualité 84 et méthode 6 selon la provenance initiale, dimensions natives 1672 × 941, pas de 4K native. PNG original absent du dépôt et non disponible pour réimport à ce jour ; empreintes historiques conservées.",
     "reviewRequired": true,
     "notes": [
       "Souche de cheminée visible : forme à contrôler pour l'époque romaine.",
@@ -94,7 +94,8 @@
       "height": 941,
       "sha256": "eb7122b35008832de78ea903a36fd46a467dd67f01bfc25bd6a9a0e4aa1457f7",
       "gitBlobSha": "20aaaf1ec89d23862f8e8382368c3143ee7ac98d",
-      "repositoryState": "a_importer"
+      "repositoryState": "a_importer",
+      "note": "Original attendu, non présent dans le dépôt. Son absence ne bloque pas l'archivage du WebP ; aucune conversion du WebP n'est présentée comme l'original."
     },
     "web": {
       "path": "docs/illustrations/reconstitutions/antiquite/au-sarrazin/champigneulles-au-sarrazin-vers-0200-vue-immersive-v01.webp",

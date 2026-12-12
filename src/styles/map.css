@@ -213,3 +213,8 @@
   .explorer.has-drawer .map-notice { left: calc(min(24rem, 100%) + (100% - min(24rem, 100%)) / 2); }
 }
 .map-loading { min-height: 100svh; background: var(--c-charcoal-0); color: var(--c-paper-2); display: grid; place-items: center; }
+/* Repli sans WebGL : plan statique de la commune */
+.map-static { position: absolute; inset: 0; display: grid; place-items: center; align-content: center; gap: var(--s-4); padding: calc(var(--target) + var(--s-6)) var(--gutter) 9rem; background: var(--c-charcoal-1); }
+.map-static .locator { width: min(56rem, 100%); max-height: 62vh; --surface: var(--c-charcoal-2); --text-3: var(--c-paper-3); --accent-text: var(--c-copper-light); --bg: var(--c-charcoal-1); }
+.map-static-note { max-width: 40rem; text-align: center; color: var(--c-paper-2); font-size: var(--fs-sm); }
+.dock-btn:disabled { opacity: 0.45; pointer-events: none; }

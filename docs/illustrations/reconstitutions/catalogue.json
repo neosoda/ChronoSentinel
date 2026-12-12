@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "description": "Inventaire de préparation des reconstitutions historiques IA, hors diffusion applicative. Les ressources incomplètes ou à vérifier ne sont pas publiables.",
+  "items": [
+    {
+      "id": "rec-au-sarrazin-0200-v01",
+      "placeId": "au-sarrazin",
+      "periodId": "antiquite",
+      "depictedYear": 200,
+      "title": "Au Sarrazin — domaine gallo-romain vers 200 apr. J.-C.",
+      "status": "a_verifier",
+      "certainty": "hypothetique",
+      "aiGenerated": true,
+      "metadata": "docs/illustrations/reconstitutions/antiquite/au-sarrazin/champigneulles-au-sarrazin-vers-0200-vue-immersive-v01.json",
+      "original": "docs/illustrations/reconstitutions/antiquite/au-sarrazin/champigneulles-au-sarrazin-vers-0200-vue-immersive-v01.png",
+      "web": "docs/illustrations/reconstitutions/antiquite/au-sarrazin/champigneulles-au-sarrazin-vers-0200-vue-immersive-v01.webp",
+      "assetState": "incomplet",
+      "sourceIds": [
+        "src-r07",
+        "src-s15",
+        "src-s16"
+      ],
+      "assetNote": "WebP disponible ; PNG original absent, chemin attendu et empreintes conservés dans la notice. Archivage documentaire autorisé, diffusion applicative non autorisée avant revue humaine."
+    }
+  ]
+}

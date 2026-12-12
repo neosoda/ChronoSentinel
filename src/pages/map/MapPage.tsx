@@ -82,7 +82,7 @@ function Explorer({ data }: { data: AtlasData }) {
   const stageEl = useRef<HTMLDivElement>(null);
   const [atlas, setAtlas] = useState<AtlasMap | null>(null);
 
-  const places = useMemo(() => visiblePlaces(corpus.places, time, corpus.periods, showPresent), [corpus, time, showPresent]);
+  const places = useMemo(() => visiblePlaces(corpus.places, time, corpus.periods, showPresent, corpus.reconstructions), [corpus, time, showPresent]);
   const place = corpus.places.find((p) => p.id === selected) ?? null;
 
   // Une seule instance de carte : la vue est conservée en changeant d'époque.

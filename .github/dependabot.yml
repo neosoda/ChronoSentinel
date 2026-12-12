@@ -1,5 +1,3 @@
-# Géré par SentinelCommander AutoPilot
-# Toute modification manuelle sera conservée si la première ligne est retirée.
 version: 2
 updates:
   - package-ecosystem: "docker"
@@ -13,6 +11,12 @@ updates:
     open-pull-requests-limit: 3
     cooldown:
       default-days: 5
+    ignore:
+      # Node.js : seule la ligne LTS active (26 « Lithium ») est autorisée.
+      # Bloque les migrations vers les majeurs non-LTS (27+), conserve les
+      # mises à jour mineures/patch et de sécurité de la ligne 26.
+      - dependency-name: "node"
+        versions: [">=27"]
     groups:
       minor-et-patch:
         applies-to: "version-updates"
@@ -53,6 +57,11 @@ updates:
     cooldown:
       default-days: 5
       semver-major-days: 30
+    ignore:
+      # Aligné sur la LTS Node.js 26 : bloque @types/node >= 27 (majeurs non-LTS),
+      # conserve les mises à jour de la ligne 26.
+      - dependency-name: "@types/node"
+        versions: [">=27"]
     groups:
       minor-et-patch:
         applies-to: "version-updates"

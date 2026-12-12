@@ -13,7 +13,7 @@ Observé sur `main` (600869f) en desktop 1440×900 et Pixel 7 :
 - **Fiches** lisibles mais sans hiérarchie muséale : pas de couverture, sources et récits empilés en cartes à bord doré.
 - **Cartes anciennes** : catalogue en grille de cartes, sans lien avec les époques.
 - **Mesures** : décalage de mise en page (CLS) de 0,49 sur l'accueil desktop ; MapLibre (230 ko compressés) préchargé sur toutes les pages.
-- **Restitutions IA** : 18 images transmises par Neo, au statut « À vérifier », non servies.
+- **Restitutions IA** : images transmises par Neo ; pendant la refonte, main a publié les lots complémentaire (16) et « huit » (8) en WebP pleine taille ; les concepts Bellefontaine 1350 et Fourasse restaient « À vérifier ».
 
 ## 2. Directions artistiques explorées
 
@@ -55,7 +55,7 @@ Chaque parcours est couvert par un test de bout en bout (`tests/e2e/site.spec.ts
 
 - **Suppression de l'espace à panneaux.** Une carte plein écran avec un tiroir unique et une fiche courte ; le récit complet vit dans le dossier, page à part entière, liée dans les deux sens. Une seule instance MapLibre, jamais recréée.
 - **Dossier muséal.** Couverture (restitution si elle existe, sinon archive, sinon photographie actuelle), puis : Aujourd'hui (repères pour retrouver le lieu, photographies datées) → Autrefois (archives, restitutions signalées, hypothèses dépliables) → Passé et présent (comparaison alignée vers la carte, ou documentaire sans curseur) → Récit → Le saviez-vous → Chronologie (dates rejetées barrées) → Ce que disent les sources → Personnages → Dates et localisation → Archives et sources → Lieux associés. Plan de situation hors ligne et sommaire collant sur grand écran ; sur téléphone, le texte passe avant le plan.
-- **Restitutions IA publiées** sur décision de Neo (carte de décision du 12/12 : « Publier la sélection via la PR »). Les 18 images sont converties en WebP 640/1280/plein (`scripts/restitutions-web.py`, 8,9 Mo au total), servies depuis `/media/` avec un cache d'une semaine, et toujours accompagnées de la mention « Restitution IA · hypothèse, pas une preuve », y compris en vignette et en visionneuse. Leur crédit dit « Image générée par IA, transmise au projet (outil non précisé) ». Une liste fermée dans les tests empêche toute autre image IA d'être publiée sans revue. Les cinq images du lot `resources/reconstitutions/revue-2026-12-12/` ne sont pas intégrées.
+- **Restitutions IA publiées** sur décision de Neo (carte de décision du 12/12 : « Publier la sélection via la PR »). Les deux concepts Bellefontaine 1350 et Fourasse rejoignent les 24 images publiées sur main ; les 26 images sont déclinées en WebP 640/1280/plein (`scripts/restitutions-web.py`, 13 Mo au total, plein format recompressé), servies depuis `/media/` avec un cache d'une semaine, et toujours accompagnées de la mention « Restitution IA · hypothèse, pas une preuve », y compris en vignette et en visionneuse. Crédits et droits : ceux validés sur main (« Diffusion autorisée par le porteur du projet »). Une liste fermée dans les tests empêche toute autre image IA d'être publiée sans revue. Les cinq images du lot `resources/reconstitutions/revue-2026-12-12/` ne sont pas intégrées.
 - **Pas de moteur 3D.** Conformément à AGENTS.md (V5 facultative, décision explicite requise), la seule 3D est l'inclinaison du relief MapLibre, présentée comme telle.
 - **Fonctions indisponibles affichées honnêtement** : fonds cartographiques injoignables → « rendu hors ligne » ; image injoignable → cadre neutre « Image momentanément indisponible » ; époque peu documentée → « dossier de recherche ouvert », sans contenu inventé.
 - **Défilement de l'accueil** : 7 s par image, pause au survol et au focus, bouton Pause (WCAG 2.2.2), désactivé si `prefers-reduced-motion`.
@@ -68,12 +68,13 @@ Environnement : conteneur de développement, Chromium Playwright, build de produ
 |---|---|
 | `npm run typecheck`, `npm run lint` | OK |
 | `npm run validate:data` | 40 lieux (38 publics), 0 remarque |
-| `npm test` (Vitest) | 53/53 |
-| `npm run test:e2e` (Playwright, desktop 1440×900 + Pixel 7) | 56 réussis, 2 ignorés (spécifiques à un profil) |
+| `npm test` (Vitest) | 55/55 (après intégration de main) |
+| `npm run test:e2e` (Playwright, desktop 1440×900 + Pixel 7) | 56 réussis, 2 ignorés (spécifiques à un profil). Dans le conteneur, navigateur préinstallé passé par `PW_CHROMIUM_PATH` (version différente de `@playwright/test`) |
 | Accessibilité automatique (axe-core 4.14 via `@axe-core/playwright`, règles WCAG 2.0/2.1/2.2 A et AA, 9 pages × 2 profils) | 0 violation grave ou critique |
 | Débordement horizontal | 0 sur 57 pages (toutes les époques et tous les lieux) × 360, 768, 1024 px ; 0 sur les pages principales à 1000, 1440, 2560 et 3840 px |
+| Image Docker (Dockerfile racine) | Construite et démarrée : `/api/health` 200, restitutions servies, 26 médias IA dans l'API publique |
 | Erreurs JavaScript | 0 `pageerror` sur l'ensemble des parcours capturés |
-| Contenu historique | Corpus inchangé hormis le statut et le crédit des 18 restitutions ; mêmes sources, dates rejetées toujours affichées comme telles, API publique toujours filtrée (test dédié) |
+| Contenu historique | Corpus de main inchangé hormis la publication des deux concepts Bellefontaine 1350 et Fourasse (et de leurs notices de restitution) ; mêmes sources, dates rejetées toujours affichées comme telles, API publique toujours filtrée (test dédié) |
 
 Défauts trouvés et corrigés pendant les deux passes de critique visuelle : dossier qui élargissait la page sur mobile (libellés de comparaison et sources sans retour à la ligne), titres illisibles sur image chargée, onglets « Hier et aujourd'hui » repliés sur deux lignes, navigation sur deux lignes à 1000 px, frise masquée sous le tiroir, couches mal alignées, règle d'époques ne montrant pas l'époque courante sur mobile, date répétée dans le titre des événements, vignettes IA sans mention dans « Lieux associés » et les listes d'époque, bouton de recherche sans nom accessible sur mobile, contrastes insuffisants (patine, compteurs, dates de la frise), cibles trop petites (références), `aria-controls` vers un tiroir absent.
 
@@ -109,12 +110,12 @@ Notes argumentées par l'équipe de conception, sans test utilisateur : ce sont 
 | 6 | Accessibilité | 9 | axe-core sans violation grave, clavier complet, lien d'évitement, pause du défilement, mouvement réduit, cibles ≥ 24 px. Lecteur d'écran non testé manuellement. |
 | 7 | Responsive (téléphone → 4K) | 9 | 0 débordement sur 57 pages × 3 largeurs, barre d'onglets, mise à l'échelle 4K. Tablette paysage vue seulement à 1000–1024 px. |
 | 8 | Performance | 8 | CLS résolu, chargement de MapLibre à la demande, LCP ≤ 2,5 s sur 3 pages types sur 5 en 4G lente ; carte et chapitre au-dessus. |
-| 9 | Maintenabilité (design system, code) | 9 | Jetons centralisés, composants partagés, pages découpées, 12 fichiers obsolètes supprimés, tests réécrits. |
+| 9 | Maintenabilité (design system, code) | 9 | Jetons centralisés, composants partagés, pages découpées, 16 fichiers obsolètes supprimés, tests réécrits. |
 | 10 | Honnêteté fonctionnelle | 10 | Aucune fonction simulée : rendu hors ligne, image indisponible, dossiers de recherche ouverts, 3D décrite comme relief. |
 
 ## 8. Limites et suites
 
-- **Production** : en vertu de D-22, si l'administration de production a déjà enregistré des modifications (`history.jsonl` non vide), le nouveau corpus initial ne remplace pas celui du volume `/data` : les restitutions resteraient alors « À vérifier » en ligne et devraient être publiées depuis l'administration. À vérifier après fusion.
+- **Production** : si l'administration de production a déjà enregistré des modifications (`history.jsonl` non vide, D-22), le corpus du volume `/data` est conservé ; main y ajoute automatiquement les lots complémentaire et « huit » (`server/store.ts`), mais pas les deux concepts Bellefontaine 1350 et Fourasse, qui resteraient alors « À vérifier » et seraient à publier depuis l'administration. À vérifier après déploiement.
 - Photographies Wikimedia et fonds IGN/OSM non visibles depuis le conteneur : la recette visuelle de ces contenus reste à faire en production.
 - Lot `revue-2026-12-12` (5 images, dont « Au Sarrazin ») non intégré ; concept Fourasse en basse définition (784 px).
 - Application `frontend/` (branche historique) non modifiée ; elle n'est pas servie par le Dockerfile racine.

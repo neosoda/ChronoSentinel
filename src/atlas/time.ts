@@ -1,4 +1,4 @@
-import type { Corpus, MapLayer, Period, Place } from '../../shared/schema';
+import type { Corpus, MapLayer, Period, Place, Reconstruction } from '../../shared/schema';
 import { formatYear, overlaps, placeInWindow } from '../../shared/logic';
 
 /** Année courante (bornée au maximum accepté par le schéma). */
@@ -45,12 +45,13 @@ export function representativeYear(t: TimeState, periods: Period[]): number | nu
   return Math.min(w[1], CURRENT_YEAR);
 }
 
-export function visiblePlaces(places: Place[], t: TimeState, periods: Period[], showPresent: boolean): Place[] {
+export function visiblePlaces(places: Place[], t: TimeState, periods: Period[], showPresent: boolean, reconstructions: Reconstruction[] = []): Place[] {
   const w = timeWindow(t, periods);
   if (!w) return places;
   return places.filter(
     (p) =>
       placeInWindow(p, w[0], w[1], showPresent) ||
+      reconstructions.some((r) => r.placeIds.includes(p.id) && r.dates && overlaps(r.dates, w[0], w[1])) ||
       (showPresent && (p.category === 'repere_contemporain' || p.category === 'itineraire')),
   );
 }

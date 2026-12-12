@@ -43,6 +43,29 @@ export class Store {
     const raw = JSON.parse(await readFile(file, 'utf8'));
     this.corpus = Corpus.parse(raw);
     if (file === this.seedFile) await this.persist();
+    else await this.addApprovedIllustrations();
+  }
+
+  /** Ajoute le lot validé sans remplacer les modifications du volume administré. */
+  private async addApprovedIllustrations() {
+    if (!existsSync(this.seedFile)) return;
+    const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+    const prefixes = ['lot-complementaire-', 'lot-huit-'];
+    const media = seed.media.filter((m) => m.status === 'publie' && prefixes.some((p) => m.id.startsWith(`ia-${p}`)) && !this.corpus.media.some((x) => x.id === m.id));
+    const recs = seed.reconstructions.filter((r) => r.status === 'publie' && prefixes.some((p) => r.id.startsWith(`rec-${p}`)) && !this.corpus.reconstructions.some((x) => x.id === r.id));
+    if (!media.length && !recs.length) return;
+    const draft = structuredClone(this.corpus);
+    const sourceIds = new Set([...media, ...recs].flatMap((x) => x.sourceIds));
+    for (const source of seed.sources) if (sourceIds.has(source.id) && !draft.sources.some((x) => x.id === source.id)) draft.sources.push(source);
+    draft.media.push(...media);
+    draft.reconstructions.push(...recs);
+    for (const place of draft.places) {
+      for (const m of media) if (m.placeIds.includes(place.id) && !place.mediaIds.includes(m.id)) place.mediaIds.push(m.id);
+      for (const r of recs) if (r.placeIds.includes(place.id) && !place.reconstructionIds.includes(r.id)) place.reconstructionIds.push(r.id);
+    }
+    if (checkIntegrity(draft).some((i) => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
   }
 
   /**

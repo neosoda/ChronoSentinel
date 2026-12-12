@@ -21,7 +21,7 @@ Les préférences (arbre, mode, masquages, réductions et dernier panneau compac
 
 ## Validation et limites
 
-Contrôle isolé final sur le blob exact 8a6f10c6cd29ebaabf3ababe27d1913e43783a5c : compilation TypeScript stricte réussie, puis 59 520 configurations géométriques vérifiées (modes, sous-ensembles visibles, ancrages, redimensionnements, sérialisation et tailles minimales pour quatre tailles desktop). Reproductible avec `node --experimental-strip-types scripts/check-workspace-layout.mjs` sous Node 22. Ce contrôle n'est pas le build applicatif ni la suite Vitest.
+Contrôle isolé final sur le blob exact 8a6f10c6cd29ebaabf3ababe27d1913e43783a5c : compilation TypeScript stricte réussie, puis 59 520 configurations géométriques vérifiées (modes, sous-ensembles visibles, ancrages, redimensionnements, sérialisation et tailles minimales pour quatre tailles desktop). Reproductible avec `node --experimental-strip-types scripts/check-workspace-layout.mjs` sous Node 26 LTS. Ce contrôle n'est pas le build applicatif ni la suite Vitest.
 
 État : implémentation en revue, **pas de recette applicative complète**. Le clone et le registre npm sont injoignables depuis l'environnement de travail ; l'application publique n'a pas pu être ouverte, le navigateur connecté n'est pas accessible. Les captures avant/après réelles ne sont pas produites. Ne pas fusionner avant exécution sur un environnement autorisé.
 

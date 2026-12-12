@@ -20,7 +20,7 @@ V3 : panorama continu testé aux raccords/pôles, alternative 2D, audio muet ini
 
 ## Recette du socle cartographique V1 — 2026-12-07 (résultats observés)
 
-Environnement : conteneur Linux, Node 22, Chromium Playwright 1.63 (rendu WebGL logiciel SwiftShader). Les services de tuiles externes sont **bloqués** dans cet environnement : les tests vérifient donc le repli hors ligne ; l'affichage des tuiles IGN réelles reste à contrôler visuellement (CS-022).
+Environnement : conteneur Linux, Node 26 LTS, Chromium Playwright 1.63 (rendu WebGL logiciel SwiftShader). Les services de tuiles externes sont **bloqués** dans cet environnement : les tests vérifient donc le repli hors ligne ; l'affichage des tuiles IGN réelles reste à contrôler visuellement (CS-022).
 
 | Contrôle | Commande | Résultat |
 |---|---|---|
@@ -44,5 +44,5 @@ Voir [WORKSPACE.md](WORKSPACE.md) et les suites unitaires/E2E dédiées. Matrice
 
 ## Refonte v3 — 12/12/2026
 
-Rapport complet dans [REFONTE_V3.md § 6](REFONTE_V3.md#6-rapport-de-validation) : typecheck, lint, `validate:data`, 53 tests unitaires, 56 tests Playwright (desktop + Pixel 7) dont 18 contrôles axe-core WCAG A/AA sans violation grave, 0 débordement horizontal sur 57 pages × 3 largeurs, mesures LCP/CLS/INP avant/après avec protocole. Les suites `tests/e2e/atlas.spec.ts` et `workspace.spec.ts` sont remplacées par `site.spec.ts` et `a11y.spec.ts`.
+Rapport complet dans [REFONTE_V3.md § 6](REFONTE_V3.md#6-rapport-de-validation) : typecheck, lint, `validate:data`, 55 tests unitaires, 56 tests Playwright (desktop + Pixel 7) dont 18 contrôles axe-core WCAG A/AA sans violation grave, 0 débordement horizontal sur 57 pages × 3 largeurs, mesures LCP/CLS/INP avant/après avec protocole. Les suites `tests/e2e/atlas.spec.ts` et `workspace.spec.ts` sont remplacées par `site.spec.ts` et `a11y.spec.ts`.
 

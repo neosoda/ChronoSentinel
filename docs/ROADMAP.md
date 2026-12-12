@@ -73,7 +73,15 @@ Seize images et leurs variantes WebP sont inventoriées dans `resources/reconsti
 
 La visionneuse des restitutions dans les fiches propose agrandissement, zoom, navigation et fermeture clavier ; seuls les médias publiés par le filtre du corpus peuvent y apparaître. Typecheck, lint, tests unitaires et build réussis le 12/12/2026. La recette Playwright n’a pas démarré sous Windows : le serveur de test utilise `rm`, indisponible dans cet environnement.
 
+## Publication du lot complémentaire — 12/12/2026
+
+Neo a validé les 16 restitutions et confirmé les droits de diffusion. Médias et notices sont publiés avec avertissement IA, hypothèses et sources ; vues liées aux lieux existants, sans nouvelle géométrie ni appariement photographique. Les WebP sont livrés avec le site ; le corpus initial ajoute le lot aux volumes édités sans remplacer leurs données existantes. Les dates de navigation du Néolithique sont une convention générale, non une datation locale.
+
+## Huit illustrations supplémentaires — 12/12/2026
+
+Neo a validé les huit images et confirmé les droits de diffusion. Elles sont associées aux lieux existants et à leurs périodes, avec limites explicites ; la villa romaine est une évocation communale sans attribution au Sarrazin, la vue vers 940 n’atteste aucun village, les étangs et intérieurs ne créent aucun emplacement historique. Originaux et empreintes dans `resources/reconstitutions/lot-huit-2026-12-12/` ; WebP servis par le site. Aucun appariement avec une photographie actuelle n’est établi.
+
 ## Refonte v3 « Atlas documentaire » — 12/12/2026
 
-Accueil « porte du temps », carte plein écran, 11 chapitres d'époque, index et dossiers muséaux des lieux, archives (cartes, documents, sources, méthode), recherche globale, design system centralisé. Les 18 restitutions sélectionnées sont publiées sur décision de Neo (D-24). Typecheck, lint, 53 tests unitaires, 56 tests Playwright dont contrôle axe-core WCAG AA réussis le 12/12/2026 dans le conteneur. Rapport, mesures et limites : [REFONTE_V3.md](REFONTE_V3.md). Suites : recette visuelle en production (photos Wikimedia, fonds IGN), lot `revue-2026-12-12`, performance de la carte sur mobile, test avec des visiteurs.
+Accueil « porte du temps », carte plein écran, 11 chapitres d'époque, index et dossiers muséaux des lieux, archives (cartes, documents, sources, méthode), recherche globale, design system centralisé. Restitutions : les 24 images des lots complémentaire et « huit » (publiées sur main) et les deux concepts Bellefontaine 1350 et Fourasse (D-24) sont servies en WebP 640/1280/plein. Typecheck, lint, 55 tests unitaires, 56 tests Playwright dont contrôle axe-core WCAG AA réussis le 12/12/2026 dans le conteneur. Rapport, mesures et limites : [REFONTE_V3.md](REFONTE_V3.md). Suites : recette visuelle en production (photos Wikimedia, fonds IGN), lot `revue-2026-12-12`, performance de la carte sur mobile, test avec des visiteurs.
 

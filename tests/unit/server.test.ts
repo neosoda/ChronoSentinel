@@ -84,6 +84,7 @@ describe('API publique', () => {
     for (const m of c.media as { kind: string; aiGenerated: boolean }[]) {
       if (m.kind === 'reconstitution_ia') expect(m.aiGenerated).toBe(true);
     }
+    expect(c.media.filter((m: { aiGenerated: boolean }) => m.aiGenerated)).toHaveLength(26);
   });
 });
 

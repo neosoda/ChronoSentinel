@@ -1,0 +1,106 @@
+[
+  {
+    "id": "lot-huit-01",
+    "original_name": "bellefontaine-saint-barthelemy_interieur-maison-paysanne_vers-13502.png",
+    "original": "image-01.png",
+    "web": "/media/reconstitutions/lot-huit-2026-12-12/image-01.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sha256_original": "7b1d174572c9ae86292963c22da366747e67d88ead0ab6f89dcba604d43c6bd8",
+    "sha256_web": "1511895dbf59025067aab3ae3178e3b3269f9807b5b4f6b4278aee374b77c2d3",
+    "limites": "La mention de l’église en 1130 ne documente pas l’intérieur des habitations en 1350 ; foyer, objets, famille et architecture sont hypothétiques."
+  },
+  {
+    "id": "lot-huit-02",
+    "original_name": "Villa rustica romaine au cœur des campagnes.png",
+    "original": "image-02.png",
+    "web": "/media/reconstitutions/lot-huit-2026-12-12/image-02.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sha256_original": "9bb1dbcf640f8f61e346345bee8b7d3497733cf7296a01716ef785c6324cc57d",
+    "sha256_web": "0686e472c9257b31b6b2a3971b7ad2e647009fd2c4a0010bd1cc30ae21d99dd4",
+    "limites": "Évocation générale : aucun lieu précis ni plan local ne sont établis ; ce n’est pas une restitution du site Au Sarrazin."
+  },
+  {
+    "id": "lot-huit-03",
+    "original_name": "Champigneulles vers 940, à la fin de l'époque carolingienne.png",
+    "original": "image-03.png",
+    "web": "/media/reconstitutions/lot-huit-2026-12-12/image-03.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sha256_original": "43fffe76ee92d5ed804d6f423c10022c001ec4067db6e1ff2245410f47999e6d",
+    "sha256_web": "b6d895ecd51aa5290e4ec6afa563322a573381df4b3cb9c7457f50bb17f92cab",
+    "limites": "La donation vers 940 est connue par une tradition tardive à vérifier ; bâtiments, église, population et implantation ne sont pas attestés."
+  },
+  {
+    "id": "lot-huit-04",
+    "original_name": "bellefontaine-saint-barthelemy_interieur-maison-paysanne_vers-1350.png",
+    "original": "image-04.png",
+    "web": "/media/reconstitutions/lot-huit-2026-12-12/image-04.webp",
+    "dimensions": [
+      3840,
+      2160
+    ],
+    "sha256_original": "87f201b54b78566a523ec560a68eca993dda63052a728a8b17f81bfed2efc696",
+    "sha256_web": "bbedf2963622c347e8fae05c2e3d22ffd25d5d73d37e1dab88da614001b51034",
+    "limites": "Foyer, outils, vêtements, activités et organisation du logement sont des choix illustratifs sans preuve locale ; continuité avec l’autre vue non démontrée."
+  },
+  {
+    "id": "lot-huit-05",
+    "original_name": "champigneulles-centre_chapelle-notre-dame-de-pitie_vers-1900.png",
+    "original": "image-05.png",
+    "web": "/media/reconstitutions/lot-huit-2026-12-12/image-05.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sha256_original": "d8b974505655cdac65652c29a0c5c319cea314dfc6fef378cbc39844cff3f0d2",
+    "sha256_web": "bd0f8c80932093f2ce64544d49f44ffffa66d9d95d9d6b1f80fb81a048b66264",
+    "limites": "La chapelle est documentée ; son emplacement précis, ses abords et le cadrage de cette scène restent à vérifier."
+  },
+  {
+    "id": "lot-huit-06",
+    "original_name": "bellefontaine_anciens-etangs_vers-1600.png",
+    "original": "image-06.png",
+    "web": "/media/reconstitutions/lot-huit-2026-12-12/image-06.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sha256_original": "009846e7b47c7afb1bcba3eb24199803b46aebf514e8aee5f418c00e880aa255",
+    "sha256_web": "7ae5d2ebff418d0076c3d48f69e2a24c753224be5eb956c899300fa082962df2",
+    "limites": "Le plan de gestion signale des étangs aménagés au XVIe siècle ; l’identification, la forme et l’emplacement de celui-ci vers 1600 sont inconnus."
+  },
+  {
+    "id": "lot-huit-07",
+    "original_name": "champigneulles-plateau-de-haye_fort-de-frouard_1883_1.png",
+    "original": "image-07.png",
+    "web": "/media/reconstitutions/lot-huit-2026-12-12/image-07.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sha256_original": "e442a6cabaae045d9a0e84623bb5be16acf2a6d57490f892ee3f4cb879b104ca",
+    "sha256_web": "c2e60ef36bd2bb2d9365f1835ec7a7fff14df5a6d5c6dea64e188a7c7f0344e9",
+    "limites": "Le fort est daté de 1879–1883 selon le dossier ; topographie, plan, vue et éléments visibles ne sont pas authentifiés."
+  },
+  {
+    "id": "lot-huit-08",
+    "original_name": "champigneulles-plateau-de-haye_fort-de-frouard_1883_2.png",
+    "original": "image-08.png",
+    "web": "/media/reconstitutions/lot-huit-2026-12-12/image-08.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sha256_original": "325b141c0ad09f4c5ffec99016a1aa1aa6580f8321a2a1229fe456efdb9e6e90",
+    "sha256_web": "bfeed65e84fa135b5b022177728193e208ecbd5902b7286661d6edba98559aed",
+    "limites": "Le fort est daté de 1879–1883 selon le dossier ; bâtiments, abords et angle de vue restent hypothétiques."
+  }
+]

@@ -24,6 +24,10 @@ for i in range(1, 17):
     SOURCES[f'/media/reconstitutions/lot-complementaire-2026-12-12/image-{i:02d}.webp'] = (
         f'resources/reconstitutions/lot-complementaire-2026-12-12/image-{i:02d}.webp'
     )
+for i in range(1, 9):
+    SOURCES[f'/media/reconstitutions/lot-huit-2026-12-12/image-{i:02d}.webp'] = (
+        f'resources/reconstitutions/lot-huit-2026-12-12/image-{i:02d}.png'
+    )
 
 corpus = json.loads((ROOT / 'data/seed/corpus.json').read_text(encoding='utf-8'))
 done = 0

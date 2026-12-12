@@ -194,3 +194,7 @@ Voir [index des acquisitions et journal](archives/INDEX-2026-12-09.md) et [catal
 ## Recherche complémentaire — 12 décembre 2026
 
 Voir [audit et recherche complémentaire](RECHERCHE_COMPLEMENTAIRE_2026-12-12.md) : contrôles MGH/Fourasse, approfondissement des articles FP-20261209-023/024, fonds Ancement 24 Z, avis de concession minière 1893, affiche Prouvé 1917, Beausoleil et nouvelles pistes de sinistres/industries. Les identifiants CS-20261212-01 à 08 sont documentés dans le dossier lié, avec statuts d'accès ; 08 est un contrôle négatif hors commune. Aucune nouvelle pièce originale acquise ni assertion publique modifiée. Les références antérieures et divergences restent conservées.
+
+## R33 — Fort de Frouard / fort Drouot (12 décembre 2026)
+
+[Cédric et Julie Vaubourg, Fortif’Séré, Le fort de Frouard ou fort Drouot](https://fortifsere.fr/fortiffsere/troueedecharmes/index_fichiers/Page4575.html). Page HTML consultée le 12/12/2026, date de publication non indiquée. Source secondaire spécialisée : construction du 12/05/1879 au 15/10/1883 selon les auteurs, chronologie des modernisations de 1887 à 1914, descriptions architecturales et légendes de photographies historiques (dont une vue aérienne de 1942 et une vue de l’entrée vers 1890). Les originaux du Génie militaire et les images individuelles n’ont pas été contrôlés ; ne pas projeter les états tardifs sur 1883. Crédits et copyright indiqués sur le site ; aucune reproduction autorisée présumée.

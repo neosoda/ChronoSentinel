@@ -1,0 +1,7 @@
+# Lot complémentaire : restitutions en attente de revue
+
+Seize images transmises par Neo sont conservées ici avec leurs originaux et des versions WebP générées localement (qualité 84, sans agrandissement). Le manifeste associe chaque fichier à son nom initial, ses dimensions et ses empreintes SHA-256. Les fichiers sont traités comme des évocations IA à confirmer : outil exact, prompts, date de création et droits ne sont pas fournis dans cette conversation.
+
+Les entrées correspondantes dans `data/seed/curation.json` sont au statut `a_verifier`, avec des dates de restitution indicatives et des références au corpus existant. Elles ne constituent pas une validation des bâtiments, des costumes, du point de vue ou de la localisation représentés. Aucune coordonnée de caméra n’est ajoutée. Les URL prévues ne sont pas encore servies ; après revue, les médias doivent être transférés par l’administration suivant le mécanisme existant et leurs entrées vérifiées. La sélection des images validées et leur publication restent à faire.
+
+Les lieux et dates du moulin, de la scène de Libération, du village néolithique et de la vue du Château de Haut sont en attente de précisions de Neo. Pour la scène de 1650, la date de disparition du village et l’aspect des ruines demeurent incertains. H204 n’a pas été visualisé ; la vue de 1741 ne l’illustre pas comme preuve. Les scènes 1130 ne documentent ni le plan du village ni l’architecture de son église. Aucun cadrage actuel apparié n’est identifié.

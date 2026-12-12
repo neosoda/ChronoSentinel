@@ -5349,8 +5349,324 @@
    "sourceIds": [
     "src-commons"
    ]
-  }
- ],
+  },
+    {
+      "id": "ia-lot-complementaire-01",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Bellefontaine — printemps 1870",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-01.webp",
+      "alt": "Évocation visuelle hypothétique : Bellefontaine — printemps 1870",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. La construction de la maison forestière vers 1863 est rapportée ; l’aspect en 1870 et le cadrage sont à vérifier.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "maison-forestiere"
+      ],
+      "sourceIds": [
+        "src-s24"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-02",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Cité ouvrière Beausoleil vers 1930",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-02.webp",
+      "alt": "Évocation visuelle hypothétique : Cité ouvrière Beausoleil vers 1930",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Lien avec la brasserie à examiner ; architecture et point de vue non vérifiés.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "brasserie"
+      ],
+      "sourceIds": [
+        "src-s01"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-03",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Moulin à blé vers 1500 — vue 1",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-03.webp",
+      "alt": "Évocation visuelle hypothétique : Moulin à blé vers 1500 — vue 1",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Moulin représenté, localisation, architecture et fonctionnement non identifiés.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-a05"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-04",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Moulin à blé vers 1500 — vue 2",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-04.webp",
+      "alt": "Évocation visuelle hypothétique : Moulin à blé vers 1500 — vue 2",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Moulin représenté et relation avec la première vue non établis.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-a05"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-05",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Champigneulles vers 1880 — industrie et transports",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-05.webp",
+      "alt": "Évocation visuelle hypothétique : Champigneulles vers 1880 — industrie et transports",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Disposition des industries, canal, gare et paysage non vérifiée.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-a05"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-06",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Gare de Champigneulles vers 1910",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-06.webp",
+      "alt": "Évocation visuelle hypothétique : Gare de Champigneulles vers 1910",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Aspect de la gare, matériel ferroviaire et cadrage non vérifiés.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "gare"
+      ],
+      "sourceIds": [
+        "src-wikidata-gare"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-07",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Château de Bas — été 1758",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-07.webp",
+      "alt": "Évocation visuelle hypothétique : Château de Bas — été 1758",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Architecture, jardins, roue et cadrage de cette scène non vérifiés.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "chateau-de-bas"
+      ],
+      "sourceIds": [
+        "src-s10"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-08",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Faïencerie au XVIIIe siècle",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-08.webp",
+      "alt": "Évocation visuelle hypothétique : Faïencerie au XVIIIe siècle",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Emplacement non localisé ; atelier, matériel et gestes représentés non attestés.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "faiencerie"
+      ],
+      "sourceIds": [
+        "src-a05"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-09",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Saint-Barthélemy — automne 1650",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-09.webp",
+      "alt": "Évocation visuelle hypothétique : Saint-Barthélemy — automne 1650",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Date de disparition, état des ruines, architecture et étang en 1650 non établis.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "saint-barthelemy"
+      ],
+      "sourceIds": [
+        "src-r03"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-10",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Saint-Barthélemy vers 1130 — vue 1",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-10.webp",
+      "alt": "Évocation visuelle hypothétique : Saint-Barthélemy vers 1130 — vue 1",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Une église est mentionnée dans l’édition de 1130 ; plan du village, église et paysage représentés non établis.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "saint-barthelemy"
+      ],
+      "sourceIds": [
+        "src-r01"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-11",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Saint-Barthélemy vers 1130 — vue 2",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-11.webp",
+      "alt": "Évocation visuelle hypothétique : Saint-Barthélemy vers 1130 — vue 2",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Une église est mentionnée dans l’édition de 1130 ; maisons, cimetière, église et point de vue non établis.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "saint-barthelemy"
+      ],
+      "sourceIds": [
+        "src-r01"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-12",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Scène de Libération — date à préciser",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-12.webp",
+      "alt": "Évocation visuelle hypothétique : Scène de Libération — date à préciser",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Événement précis, date et rue à identifier ; scène non documentée.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": []
+    },
+    {
+      "id": "ia-lot-complementaire-13",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Vallon de Bellefontaine vers 1741",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-13.webp",
+      "alt": "Évocation visuelle hypothétique : Vallon de Bellefontaine vers 1741",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. H204 est décrit dans un inventaire mais non visualisé ; paysage, vestiges et chronologie de disparition non établis.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "vallon-de-bellefontaine"
+      ],
+      "sourceIds": [
+        "src-a02"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-14",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Vie quotidienne au Néolithique",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-14.webp",
+      "alt": "Évocation visuelle hypothétique : Vie quotidienne au Néolithique",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Scène générale ; rattachement à un site, chronologie fine et village non établis.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": []
+    },
+    {
+      "id": "ia-lot-complementaire-15",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Village médiéval et Château de Haut",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-15.webp",
+      "alt": "Évocation visuelle hypothétique : Village médiéval et Château de Haut",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Époque précise, architecture, village et cadrage de la scène à vérifier.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "chateau-de-haut"
+      ],
+      "sourceIds": [
+        "src-s03"
+      ]
+    },
+    {
+      "id": "ia-lot-complementaire-16",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Église Saint-Epvre vers 1780",
+      "url": "/media/reconstitutions/lot-complementaire-2026-12-12/image-16.webp",
+      "alt": "Évocation visuelle hypothétique : Église Saint-Epvre vers 1780",
+      "caption": "Image de reconstitution attribuée à une génération IA, à vérifier. Le dossier décrit un chœur de 1618 et une nef de 1774 ; l’apparence de cette scène reste à confronter aux sources.",
+      "dateLabel": "Date de création inconnue",
+      "year": null,
+      "author": "Provenance à documenter",
+      "licence": "À vérifier avant diffusion",
+      "aiGenerated": true,
+      "placeIds": [
+        "eglise-saint-epvre"
+      ],
+      "sourceIds": [
+        "src-s17"
+      ]
+    }
+  ],
  "reconstructions": [
   {
    "id": "rec-saint-barthelemy-1350",
@@ -5414,8 +5730,464 @@
     "src-r05",
     "src-s11"
    ]
-  }
- ],
+  },
+    {
+      "id": "rec-lot-complementaire-01",
+      "status": "a_verifier",
+      "title": "Bellefontaine — printemps 1870",
+      "kind": "illustration",
+      "periodLabel": "Vers 1870",
+      "dates": {
+        "start": 1870,
+        "end": 1870,
+        "label": "Vers 1870",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "maison-forestiere"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-01"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "La construction de la maison forestière vers 1863 est rapportée ; l’aspect en 1870 et le cadrage sont à vérifier.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-s24"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-02",
+      "status": "a_verifier",
+      "title": "Cité ouvrière Beausoleil vers 1930",
+      "kind": "illustration",
+      "periodLabel": "Vers 1930",
+      "dates": {
+        "start": 1930,
+        "end": 1930,
+        "label": "Vers 1930",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "brasserie"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-02"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Lien avec la brasserie à examiner ; architecture et point de vue non vérifiés.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-s01"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-03",
+      "status": "a_verifier",
+      "title": "Moulin à blé vers 1500 — vue 1",
+      "kind": "illustration",
+      "periodLabel": "Vers 1500",
+      "dates": {
+        "start": 1500,
+        "end": 1500,
+        "label": "Vers 1500",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-03"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Moulin représenté, localisation, architecture et fonctionnement non identifiés.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-a05"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-04",
+      "status": "a_verifier",
+      "title": "Moulin à blé vers 1500 — vue 2",
+      "kind": "illustration",
+      "periodLabel": "Vers 1500",
+      "dates": {
+        "start": 1500,
+        "end": 1500,
+        "label": "Vers 1500",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-04"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Moulin représenté et relation avec la première vue non établis.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-a05"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-05",
+      "status": "a_verifier",
+      "title": "Champigneulles vers 1880 — industrie et transports",
+      "kind": "illustration",
+      "periodLabel": "Vers 1880",
+      "dates": {
+        "start": 1880,
+        "end": 1880,
+        "label": "Vers 1880",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-05"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Disposition des industries, canal, gare et paysage non vérifiée.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-a05"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-06",
+      "status": "a_verifier",
+      "title": "Gare de Champigneulles vers 1910",
+      "kind": "illustration",
+      "periodLabel": "Vers 1910",
+      "dates": {
+        "start": 1910,
+        "end": 1910,
+        "label": "Vers 1910",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "gare"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-06"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Aspect de la gare, matériel ferroviaire et cadrage non vérifiés.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-wikidata-gare"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-07",
+      "status": "a_verifier",
+      "title": "Château de Bas — été 1758",
+      "kind": "illustration",
+      "periodLabel": "Vers 1758",
+      "dates": {
+        "start": 1758,
+        "end": 1758,
+        "label": "Vers 1758",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "chateau-de-bas"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-07"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Architecture, jardins, roue et cadrage de cette scène non vérifiés.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-s10"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-08",
+      "status": "a_verifier",
+      "title": "Faïencerie au XVIIIe siècle",
+      "kind": "illustration",
+      "periodLabel": "Période à préciser",
+      "dates": null,
+      "placeIds": [
+        "faiencerie"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-08"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Emplacement non localisé ; atelier, matériel et gestes représentés non attestés.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-a05"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-09",
+      "status": "a_verifier",
+      "title": "Saint-Barthélemy — automne 1650",
+      "kind": "illustration",
+      "periodLabel": "Vers 1650",
+      "dates": {
+        "start": 1650,
+        "end": 1650,
+        "label": "Vers 1650",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "saint-barthelemy"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-09"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Date de disparition, état des ruines, architecture et étang en 1650 non établis.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r03"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-10",
+      "status": "a_verifier",
+      "title": "Saint-Barthélemy vers 1130 — vue 1",
+      "kind": "illustration",
+      "periodLabel": "Vers 1130",
+      "dates": {
+        "start": 1130,
+        "end": 1130,
+        "label": "Vers 1130",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "saint-barthelemy"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-10"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Une église est mentionnée dans l’édition de 1130 ; plan du village, église et paysage représentés non établis.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r01"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-11",
+      "status": "a_verifier",
+      "title": "Saint-Barthélemy vers 1130 — vue 2",
+      "kind": "illustration",
+      "periodLabel": "Vers 1130",
+      "dates": {
+        "start": 1130,
+        "end": 1130,
+        "label": "Vers 1130",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "saint-barthelemy"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-11"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Une église est mentionnée dans l’édition de 1130 ; maisons, cimetière, église et point de vue non établis.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r01"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-12",
+      "status": "a_verifier",
+      "title": "Scène de Libération — date à préciser",
+      "kind": "illustration",
+      "periodLabel": "Période à préciser",
+      "dates": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-12"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Événement précis, date et rue à identifier ; scène non documentée.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": []
+    },
+    {
+      "id": "rec-lot-complementaire-13",
+      "status": "a_verifier",
+      "title": "Vallon de Bellefontaine vers 1741",
+      "kind": "illustration",
+      "periodLabel": "Vers 1741",
+      "dates": {
+        "start": 1741,
+        "end": 1741,
+        "label": "Vers 1741",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "vallon-de-bellefontaine"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-13"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "H204 est décrit dans un inventaire mais non visualisé ; paysage, vestiges et chronologie de disparition non établis.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-a02"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-14",
+      "status": "a_verifier",
+      "title": "Vie quotidienne au Néolithique",
+      "kind": "illustration",
+      "periodLabel": "Période à préciser",
+      "dates": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-14"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Scène générale ; rattachement à un site, chronologie fine et village non établis.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": []
+    },
+    {
+      "id": "rec-lot-complementaire-15",
+      "status": "a_verifier",
+      "title": "Village médiéval et Château de Haut",
+      "kind": "illustration",
+      "periodLabel": "Période à préciser",
+      "dates": null,
+      "placeIds": [
+        "chateau-de-haut"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-15"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Époque précise, architecture, village et cadrage de la scène à vérifier.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-s03"
+      ]
+    },
+    {
+      "id": "rec-lot-complementaire-16",
+      "status": "a_verifier",
+      "title": "Église Saint-Epvre vers 1780",
+      "kind": "illustration",
+      "periodLabel": "Vers 1780",
+      "dates": {
+        "start": 1780,
+        "end": 1780,
+        "label": "Vers 1780",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "eglise-saint-epvre"
+      ],
+      "mediaIds": [
+        "ia-lot-complementaire-16"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Le dossier décrit un chœur de 1618 et une nef de 1774 ; l’apparence de cette scène reste à confronter aux sources.",
+        "Point de vue, droits et provenance à vérifier ; image non géoréférencée."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-s17"
+      ]
+    }
+  ],
  "relationships": [
   {
    "id": "rel-sb-noirval",

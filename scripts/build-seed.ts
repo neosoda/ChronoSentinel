@@ -71,7 +71,7 @@ for (const s of legacySources) {
 // Lignes complémentaires du registre SOURCES.md (premier tableau, colonnes : ID | titre | apport | état).
 const md = readFileSync(resolve(root, 'docs/histoire/SOURCES.md'), 'utf8');
 for (const line of md.split('\n')) {
-  const m = line.match(/^\| *([SA]\d+b?) *\| *(.+?) *\| *(.+?) *\| *(.+?) *\|$/);
+  const m = line.trimEnd().match(/^\| *([SA]\d+b?) *\| *(.+?) *\| *(.+?) *\| *(.+?) *\|$/);
   if (!m || seenSources.has(m[1])) continue;
   const [, id, ref, contrib, state] = m;
   const link = ref.match(/\[([^\]]+)\]\((https:[^)]+)\)/);

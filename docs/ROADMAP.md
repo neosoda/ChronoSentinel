@@ -66,3 +66,7 @@ CS-006/CS-008 : implémentation de six panneaux, modes, redimensionnement et anc
 - CS-006 : composition de l'accueil communal revue, photographie issue du corpus public (hors IA), limite communale conservée, compteurs calculés et navigation chronologique directe. CSS dédiée à l'accueil, sans dépendance supplémentaire.
 - Validation restante : typecheck, lint, build et captures à 390, 768, 1280 et 1920 px ; vérifier navigation clavier, chargement/absence de corpus et liens vers carte, période et lieu. Pas d'exécution locale revendiquée (accès Git au conteneur indisponible).
 - Revue visuelle avant fusion et déploiement.
+
+## Lot de restitutions complémentaire — 12/12/2026
+
+Seize images et leurs variantes WebP sont inventoriées dans `resources/reconstitutions/lot-complementaire-2026-12-12/`. Les notices et rattachements sont préparés en statut à vérifier, sans nouvelle géométrie ni publication automatique. Revue humaine, droits, origine et compléments sur plusieurs scènes restent ouverts avant diffusion. Les URL des notices nécessitent un téléversement via l’administration avant activation.

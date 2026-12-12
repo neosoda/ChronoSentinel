@@ -8,6 +8,12 @@ frontend/dist
 frontend/public/data
 !data/
 !data/*.json
+!docs/
+!docs/histoire/
 !docs/histoire/donnees/
-!docs/histoire/donnees/**
+!docs/histoire/donnees/chronologie.json
+!docs/histoire/donnees/affirmations.json
+!docs/histoire/donnees/sources.json
+!docs/histoire/donnees/sites.geojson
+!docs/cartographie/
 !docs/cartographie/reperes.geojson

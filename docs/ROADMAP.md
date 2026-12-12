@@ -76,3 +76,7 @@ La visionneuse des restitutions dans les fiches propose agrandissement, zoom, na
 ## Publication du lot complémentaire — 12/12/2026
 
 Neo a validé les 16 restitutions et confirmé les droits de diffusion. Médias et notices sont publiés avec avertissement IA, hypothèses et sources ; vues liées aux lieux existants, sans nouvelle géométrie ni appariement photographique. Les WebP sont livrés avec le site ; le corpus initial ajoute le lot aux volumes édités sans remplacer leurs données existantes. Les dates de navigation du Néolithique sont une convention générale, non une datation locale.
+
+## Huit illustrations supplémentaires — 12/12/2026
+
+Neo a validé les huit images et confirmé les droits de diffusion. Elles sont associées aux lieux existants et à leurs périodes, avec limites explicites ; la villa romaine est une évocation communale sans attribution au Sarrazin, la vue vers 940 n’atteste aucun village, les étangs et intérieurs ne créent aucun emplacement historique. Originaux et empreintes dans `resources/reconstitutions/lot-huit-2026-12-12/` ; WebP servis par le site. Aucun appariement avec une photographie actuelle n’est établi.

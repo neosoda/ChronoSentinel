@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-12T19:54:15.533Z",
+ "generatedAt": "2026-12-12T20:08:58.426Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -3086,7 +3086,9 @@
    "mediaIds": [
     "ia-lot-complementaire-05",
     "ia-lot-complementaire-12",
-    "ia-lot-complementaire-14"
+    "ia-lot-complementaire-14",
+    "ia-lot-huit-02",
+    "ia-lot-huit-03"
    ],
    "documentIds": [
     "doc-cadastre-napoleonien",
@@ -3133,7 +3135,9 @@
    "reconstructionIds": [
     "rec-lot-complementaire-05",
     "rec-lot-complementaire-12",
-    "rec-lot-complementaire-14"
+    "rec-lot-complementaire-14",
+    "rec-lot-huit-02",
+    "rec-lot-huit-03"
    ],
    "relatedPlaceIds": [
     "centre-ancien",
@@ -3948,7 +3952,9 @@
     "photo-cpa-rue-bellefontaine",
     "ia-lot-complementaire-09",
     "ia-lot-complementaire-10",
-    "ia-lot-complementaire-11"
+    "ia-lot-complementaire-11",
+    "ia-lot-huit-01",
+    "ia-lot-huit-04"
    ],
    "documentIds": [
     "doc-h204",
@@ -3973,7 +3979,9 @@
     "rec-saint-barthelemy-1350",
     "rec-lot-complementaire-09",
     "rec-lot-complementaire-10",
-    "rec-lot-complementaire-11"
+    "rec-lot-complementaire-11",
+    "rec-lot-huit-01",
+    "rec-lot-huit-04"
    ],
    "relatedPlaceIds": [
     "vallon-de-bellefontaine",
@@ -4323,7 +4331,8 @@
     "photo-boite-livres-bellefontaine",
     "photo-moulin-parc-2014",
     "photo-cpa-rue-bellefontaine",
-    "ia-lot-complementaire-13"
+    "ia-lot-complementaire-13",
+    "ia-lot-huit-06"
    ],
    "documentIds": [
     "doc-notice-1888",
@@ -4344,7 +4353,8 @@
    ],
    "personIds": [],
    "reconstructionIds": [
-    "rec-lot-complementaire-13"
+    "rec-lot-complementaire-13",
+    "rec-lot-huit-06"
    ],
    "relatedPlaceIds": [
     "saint-barthelemy",
@@ -6972,14 +6982,20 @@
     "src-wp-fort-frouard",
     "src-a05"
    ],
-   "mediaIds": [],
+   "mediaIds": [
+    "ia-lot-huit-07",
+    "ia-lot-huit-08"
+   ],
    "documentIds": [],
    "storyIds": [],
    "eventIds": [
     "evt-fort-1879"
    ],
    "personIds": [],
-   "reconstructionIds": [],
+   "reconstructionIds": [
+    "rec-lot-huit-07",
+    "rec-lot-huit-08"
+   ],
    "relatedPlaceIds": []
   },
   {
@@ -8927,7 +8943,9 @@
     "src-ot-eglise",
     "src-a05"
    ],
-   "mediaIds": [],
+   "mediaIds": [
+    "ia-lot-huit-05"
+   ],
    "documentIds": [],
    "storyIds": [
     "crane-adam-pieta"
@@ -8938,7 +8956,9 @@
     "evt-chapelle-demolie-1937"
    ],
    "personIds": [],
-   "reconstructionIds": [],
+   "reconstructionIds": [
+    "rec-lot-huit-05"
+   ],
    "relatedPlaceIds": [
     "eglise-saint-epvre",
     "gare"
@@ -16489,6 +16509,198 @@
    "sourceIds": [
     "src-s17"
    ]
+  },
+  {
+   "id": "ia-lot-huit-01",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "kind": "reconstitution_ia",
+   "title": "Saint-Barthélemy vers 1350 — intérieur paysan, vue 1",
+   "url": "/media/reconstitutions/lot-huit-2026-12-12/image-01.webp",
+   "alt": "Restitution IA hypothétique : Saint-Barthélemy vers 1350 — intérieur paysan, vue 1",
+   "caption": "Image générée par IA, hypothétique. La mention de l’église en 1130 ne documente pas l’intérieur des habitations en 1350 ; foyer, objets, famille et architecture sont hypothétiques.",
+   "dateLabel": "Date de création inconnue",
+   "year": null,
+   "author": "Provenance à documenter",
+   "licence": "Diffusion autorisée par le porteur du projet",
+   "credit": "",
+   "aiGenerated": true,
+   "viewpoint": null,
+   "placeIds": [
+    "saint-barthelemy"
+   ],
+   "sourceIds": [
+    "src-r01"
+   ]
+  },
+  {
+   "id": "ia-lot-huit-02",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "kind": "reconstitution_ia",
+   "title": "Établissement rural romain — évocation générale",
+   "url": "/media/reconstitutions/lot-huit-2026-12-12/image-02.webp",
+   "alt": "Restitution IA hypothétique : Établissement rural romain — évocation générale",
+   "caption": "Image générée par IA, hypothétique. Évocation générale : aucun lieu précis ni plan local ne sont établis ; ce n’est pas une restitution du site Au Sarrazin.",
+   "dateLabel": "Date de création inconnue",
+   "year": null,
+   "author": "Provenance à documenter",
+   "licence": "Diffusion autorisée par le porteur du projet",
+   "credit": "",
+   "aiGenerated": true,
+   "viewpoint": null,
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r07"
+   ]
+  },
+  {
+   "id": "ia-lot-huit-03",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "kind": "reconstitution_ia",
+   "title": "Champigneulles vers 940 — évocation carolingienne",
+   "url": "/media/reconstitutions/lot-huit-2026-12-12/image-03.webp",
+   "alt": "Restitution IA hypothétique : Champigneulles vers 940 — évocation carolingienne",
+   "caption": "Image générée par IA, hypothétique. La donation vers 940 est connue par une tradition tardive à vérifier ; bâtiments, église, population et implantation ne sont pas attestés.",
+   "dateLabel": "Date de création inconnue",
+   "year": null,
+   "author": "Provenance à documenter",
+   "licence": "Diffusion autorisée par le porteur du projet",
+   "credit": "",
+   "aiGenerated": true,
+   "viewpoint": null,
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r01"
+   ]
+  },
+  {
+   "id": "ia-lot-huit-04",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "kind": "reconstitution_ia",
+   "title": "Saint-Barthélemy vers 1350 — intérieur paysan, vue 2",
+   "url": "/media/reconstitutions/lot-huit-2026-12-12/image-04.webp",
+   "alt": "Restitution IA hypothétique : Saint-Barthélemy vers 1350 — intérieur paysan, vue 2",
+   "caption": "Image générée par IA, hypothétique. Foyer, outils, vêtements, activités et organisation du logement sont des choix illustratifs sans preuve locale ; continuité avec l’autre vue non démontrée.",
+   "dateLabel": "Date de création inconnue",
+   "year": null,
+   "author": "Provenance à documenter",
+   "licence": "Diffusion autorisée par le porteur du projet",
+   "credit": "",
+   "aiGenerated": true,
+   "viewpoint": null,
+   "placeIds": [
+    "saint-barthelemy"
+   ],
+   "sourceIds": [
+    "src-r01"
+   ]
+  },
+  {
+   "id": "ia-lot-huit-05",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "kind": "reconstitution_ia",
+   "title": "Chapelle Notre-Dame-de-Pitié vers 1900",
+   "url": "/media/reconstitutions/lot-huit-2026-12-12/image-05.webp",
+   "alt": "Restitution IA hypothétique : Chapelle Notre-Dame-de-Pitié vers 1900",
+   "caption": "Image générée par IA, hypothétique. La chapelle est documentée ; son emplacement précis, ses abords et le cadrage de cette scène restent à vérifier.",
+   "dateLabel": "Date de création inconnue",
+   "year": null,
+   "author": "Provenance à documenter",
+   "licence": "Diffusion autorisée par le porteur du projet",
+   "credit": "",
+   "aiGenerated": true,
+   "viewpoint": null,
+   "placeIds": [
+    "chapelle-notre-dame-de-pitie"
+   ],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "ia-lot-huit-06",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "kind": "reconstitution_ia",
+   "title": "Étangs du vallon de Bellefontaine vers 1600",
+   "url": "/media/reconstitutions/lot-huit-2026-12-12/image-06.webp",
+   "alt": "Restitution IA hypothétique : Étangs du vallon de Bellefontaine vers 1600",
+   "caption": "Image générée par IA, hypothétique. Le plan de gestion signale des étangs aménagés au XVIe siècle ; l’identification, la forme et l’emplacement de celui-ci vers 1600 sont inconnus.",
+   "dateLabel": "Date de création inconnue",
+   "year": null,
+   "author": "Provenance à documenter",
+   "licence": "Diffusion autorisée par le porteur du projet",
+   "credit": "",
+   "aiGenerated": true,
+   "viewpoint": null,
+   "placeIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-s05"
+   ]
+  },
+  {
+   "id": "ia-lot-huit-07",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "kind": "reconstitution_ia",
+   "title": "Fort de Frouard vers 1883 — vue 1",
+   "url": "/media/reconstitutions/lot-huit-2026-12-12/image-07.webp",
+   "alt": "Restitution IA hypothétique : Fort de Frouard vers 1883 — vue 1",
+   "caption": "Image générée par IA, hypothétique. Le fort est daté de 1879–1883 selon le dossier ; topographie, plan, vue et éléments visibles ne sont pas authentifiés.",
+   "dateLabel": "Date de création inconnue",
+   "year": null,
+   "author": "Provenance à documenter",
+   "licence": "Diffusion autorisée par le porteur du projet",
+   "credit": "",
+   "aiGenerated": true,
+   "viewpoint": null,
+   "placeIds": [
+    "fort-de-frouard"
+   ],
+   "sourceIds": [
+    "src-wp-fort-frouard"
+   ]
+  },
+  {
+   "id": "ia-lot-huit-08",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "kind": "reconstitution_ia",
+   "title": "Fort de Frouard vers 1883 — vue 2",
+   "url": "/media/reconstitutions/lot-huit-2026-12-12/image-08.webp",
+   "alt": "Restitution IA hypothétique : Fort de Frouard vers 1883 — vue 2",
+   "caption": "Image générée par IA, hypothétique. Le fort est daté de 1879–1883 selon le dossier ; bâtiments, abords et angle de vue restent hypothétiques.",
+   "dateLabel": "Date de création inconnue",
+   "year": null,
+   "author": "Provenance à documenter",
+   "licence": "Diffusion autorisée par le porteur du projet",
+   "credit": "",
+   "aiGenerated": true,
+   "viewpoint": null,
+   "placeIds": [
+    "fort-de-frouard"
+   ],
+   "sourceIds": [
+    "src-wp-fort-frouard"
+   ]
   }
  ],
  "reconstructions": [
@@ -17102,6 +17314,278 @@
    "certainty": "hypothetique",
    "sourceIds": [
     "src-s17"
+   ],
+   "experienceUrl": null
+  },
+  {
+   "id": "rec-lot-huit-01",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "title": "Saint-Barthélemy vers 1350 — intérieur paysan, vue 1",
+   "kind": "illustration",
+   "periodLabel": "Vers 1350",
+   "dates": {
+    "start": 1350,
+    "end": 1350,
+    "label": "Vers 1350",
+    "certainty": "hypothetique"
+   },
+   "placeIds": [
+    "saint-barthelemy"
+   ],
+   "mediaIds": [
+    "ia-lot-huit-01"
+   ],
+   "model": null,
+   "placement": null,
+   "footprint": null,
+   "hypotheses": [
+    "La mention de l’église en 1130 ne documente pas l’intérieur des habitations en 1350 ; foyer, objets, famille et architecture sont hypothétiques.",
+    "Point de vue non géoréférencé ; génération et références visuelles à documenter."
+   ],
+   "aiGenerated": true,
+   "certainty": "hypothetique",
+   "sourceIds": [
+    "src-r01"
+   ],
+   "experienceUrl": null
+  },
+  {
+   "id": "rec-lot-huit-02",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "title": "Établissement rural romain — évocation générale",
+   "kind": "illustration",
+   "periodLabel": "Antiquité — évocation générale",
+   "dates": {
+    "start": -52,
+    "end": 475,
+    "label": "Antiquité — évocation générale",
+    "certainty": "hypothetique"
+   },
+   "placeIds": [
+    "champigneulles"
+   ],
+   "mediaIds": [
+    "ia-lot-huit-02"
+   ],
+   "model": null,
+   "placement": null,
+   "footprint": null,
+   "hypotheses": [
+    "Évocation générale : aucun lieu précis ni plan local ne sont établis ; ce n’est pas une restitution du site Au Sarrazin.",
+    "Point de vue non géoréférencé ; génération et références visuelles à documenter."
+   ],
+   "aiGenerated": true,
+   "certainty": "hypothetique",
+   "sourceIds": [
+    "src-r07"
+   ],
+   "experienceUrl": null
+  },
+  {
+   "id": "rec-lot-huit-03",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "title": "Champigneulles vers 940 — évocation carolingienne",
+   "kind": "illustration",
+   "periodLabel": "Vers 940",
+   "dates": {
+    "start": 940,
+    "end": 940,
+    "label": "Vers 940",
+    "certainty": "hypothetique"
+   },
+   "placeIds": [
+    "champigneulles"
+   ],
+   "mediaIds": [
+    "ia-lot-huit-03"
+   ],
+   "model": null,
+   "placement": null,
+   "footprint": null,
+   "hypotheses": [
+    "La donation vers 940 est connue par une tradition tardive à vérifier ; bâtiments, église, population et implantation ne sont pas attestés.",
+    "Point de vue non géoréférencé ; génération et références visuelles à documenter."
+   ],
+   "aiGenerated": true,
+   "certainty": "hypothetique",
+   "sourceIds": [
+    "src-r01"
+   ],
+   "experienceUrl": null
+  },
+  {
+   "id": "rec-lot-huit-04",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "title": "Saint-Barthélemy vers 1350 — intérieur paysan, vue 2",
+   "kind": "illustration",
+   "periodLabel": "Vers 1350",
+   "dates": {
+    "start": 1350,
+    "end": 1350,
+    "label": "Vers 1350",
+    "certainty": "hypothetique"
+   },
+   "placeIds": [
+    "saint-barthelemy"
+   ],
+   "mediaIds": [
+    "ia-lot-huit-04"
+   ],
+   "model": null,
+   "placement": null,
+   "footprint": null,
+   "hypotheses": [
+    "Foyer, outils, vêtements, activités et organisation du logement sont des choix illustratifs sans preuve locale ; continuité avec l’autre vue non démontrée.",
+    "Point de vue non géoréférencé ; génération et références visuelles à documenter."
+   ],
+   "aiGenerated": true,
+   "certainty": "hypothetique",
+   "sourceIds": [
+    "src-r01"
+   ],
+   "experienceUrl": null
+  },
+  {
+   "id": "rec-lot-huit-05",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "title": "Chapelle Notre-Dame-de-Pitié vers 1900",
+   "kind": "illustration",
+   "periodLabel": "Vers 1900",
+   "dates": {
+    "start": 1900,
+    "end": 1900,
+    "label": "Vers 1900",
+    "certainty": "hypothetique"
+   },
+   "placeIds": [
+    "chapelle-notre-dame-de-pitie"
+   ],
+   "mediaIds": [
+    "ia-lot-huit-05"
+   ],
+   "model": null,
+   "placement": null,
+   "footprint": null,
+   "hypotheses": [
+    "La chapelle est documentée ; son emplacement précis, ses abords et le cadrage de cette scène restent à vérifier.",
+    "Point de vue non géoréférencé ; génération et références visuelles à documenter."
+   ],
+   "aiGenerated": true,
+   "certainty": "hypothetique",
+   "sourceIds": [
+    "src-a05"
+   ],
+   "experienceUrl": null
+  },
+  {
+   "id": "rec-lot-huit-06",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "title": "Étangs du vallon de Bellefontaine vers 1600",
+   "kind": "illustration",
+   "periodLabel": "Vers 1600",
+   "dates": {
+    "start": 1600,
+    "end": 1600,
+    "label": "Vers 1600",
+    "certainty": "hypothetique"
+   },
+   "placeIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "mediaIds": [
+    "ia-lot-huit-06"
+   ],
+   "model": null,
+   "placement": null,
+   "footprint": null,
+   "hypotheses": [
+    "Le plan de gestion signale des étangs aménagés au XVIe siècle ; l’identification, la forme et l’emplacement de celui-ci vers 1600 sont inconnus.",
+    "Point de vue non géoréférencé ; génération et références visuelles à documenter."
+   ],
+   "aiGenerated": true,
+   "certainty": "hypothetique",
+   "sourceIds": [
+    "src-s05"
+   ],
+   "experienceUrl": null
+  },
+  {
+   "id": "rec-lot-huit-07",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "title": "Fort de Frouard vers 1883 — vue 1",
+   "kind": "illustration",
+   "periodLabel": "Vers 1883",
+   "dates": {
+    "start": 1883,
+    "end": 1883,
+    "label": "Vers 1883",
+    "certainty": "hypothetique"
+   },
+   "placeIds": [
+    "fort-de-frouard"
+   ],
+   "mediaIds": [
+    "ia-lot-huit-07"
+   ],
+   "model": null,
+   "placement": null,
+   "footprint": null,
+   "hypotheses": [
+    "Le fort est daté de 1879–1883 selon le dossier ; topographie, plan, vue et éléments visibles ne sont pas authentifiés.",
+    "Point de vue non géoréférencé ; génération et références visuelles à documenter."
+   ],
+   "aiGenerated": true,
+   "certainty": "hypothetique",
+   "sourceIds": [
+    "src-wp-fort-frouard"
+   ],
+   "experienceUrl": null
+  },
+  {
+   "id": "rec-lot-huit-08",
+   "status": "publie",
+   "updatedAt": "2026-12-12",
+   "createdAt": "2026-12-12",
+   "title": "Fort de Frouard vers 1883 — vue 2",
+   "kind": "illustration",
+   "periodLabel": "Vers 1883",
+   "dates": {
+    "start": 1883,
+    "end": 1883,
+    "label": "Vers 1883",
+    "certainty": "hypothetique"
+   },
+   "placeIds": [
+    "fort-de-frouard"
+   ],
+   "mediaIds": [
+    "ia-lot-huit-08"
+   ],
+   "model": null,
+   "placement": null,
+   "footprint": null,
+   "hypotheses": [
+    "Le fort est daté de 1879–1883 selon le dossier ; bâtiments, abords et angle de vue restent hypothétiques.",
+    "Point de vue non géoréférencé ; génération et références visuelles à documenter."
+   ],
+   "aiGenerated": true,
+   "certainty": "hypothetique",
+   "sourceIds": [
+    "src-wp-fort-frouard"
    ],
    "experienceUrl": null
   }

@@ -75,6 +75,23 @@ describe('rafraîchissement du corpus initial', () => {
     expect(s.corpus.media.filter((m) => m.id.startsWith('ia-lot-complementaire-'))).toHaveLength(16);
     expect(s.corpus.places.find((p) => p.id === 'saint-barthelemy')?.mediaIds).toContain('ia-lot-complementaire-09');
   });
+
+  it('ajoute le nouveau lot à un corpus déjà administré', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'cs-seed-'));
+    const c = JSON.parse(readFileSync(SEED, 'utf8'));
+    c.media = c.media.filter((m: { id: string }) => !m.id.startsWith('ia-lot-huit-'));
+    c.reconstructions = c.reconstructions.filter((r: { id: string }) => !r.id.startsWith('rec-lot-huit-'));
+    for (const p of c.places) {
+      p.mediaIds = p.mediaIds.filter((id: string) => !id.startsWith('ia-lot-huit-'));
+      p.reconstructionIds = p.reconstructionIds.filter((id: string) => !id.startsWith('rec-lot-huit-'));
+    }
+    writeFileSync(join(dir, 'corpus.json'), JSON.stringify(c));
+    writeFileSync(join(dir, 'history.jsonl'), '{"action":"update"}\n');
+    const s = new Store(dir, SEED);
+    await s.init();
+    expect(s.corpus.media.filter((m) => m.id.startsWith('ia-lot-huit-'))).toHaveLength(8);
+    expect(s.corpus.places.find((p) => p.id === 'fort-de-frouard')?.mediaIds).toContain('ia-lot-huit-07');
+  });
 });
 
 describe('nouveaux lieux du corpus', () => {

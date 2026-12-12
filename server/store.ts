@@ -50,9 +50,9 @@ export class Store {
   private async addApprovedIllustrations() {
     if (!existsSync(this.seedFile)) return;
     const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
-    const prefix = 'lot-complementaire-';
-    const media = seed.media.filter((m) => m.status === 'publie' && m.id.startsWith(`ia-${prefix}`) && !this.corpus.media.some((x) => x.id === m.id));
-    const recs = seed.reconstructions.filter((r) => r.status === 'publie' && r.id.startsWith(`rec-${prefix}`) && !this.corpus.reconstructions.some((x) => x.id === r.id));
+    const prefixes = ['lot-complementaire-', 'lot-huit-'];
+    const media = seed.media.filter((m) => m.status === 'publie' && prefixes.some((p) => m.id.startsWith(`ia-${p}`)) && !this.corpus.media.some((x) => x.id === m.id));
+    const recs = seed.reconstructions.filter((r) => r.status === 'publie' && prefixes.some((p) => r.id.startsWith(`rec-${p}`)) && !this.corpus.reconstructions.some((x) => x.id === r.id));
     if (!media.length && !recs.length) return;
     const draft = structuredClone(this.corpus);
     const sourceIds = new Set([...media, ...recs].flatMap((x) => x.sourceIds));

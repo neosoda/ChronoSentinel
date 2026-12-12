@@ -3,7 +3,7 @@
 # Port 80 (compatible avec l’application Coolify existante) : Docker autorise les ports < 1024
 # aux utilisateurs non root (net.ipv4.ip_unprivileged_port_start=0 par défaut).
 
-FROM node:22-alpine AS build
+FROM node:25-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN --mount=type=secret,id=ca,required=false NODE_EXTRA_CA_CERTS=/run/secrets/ca npm ci --no-audit --no-fund
@@ -15,12 +15,12 @@ COPY public ./public
 COPY data/seed/corpus.json ./data/seed/corpus.json
 RUN npm run build
 
-FROM node:22-alpine AS deps
+FROM node:25-alpine AS deps
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN --mount=type=secret,id=ca,required=false NODE_EXTRA_CA_CERTS=/run/secrets/ca npm ci --omit=dev --no-audit --no-fund && npm cache clean --force
 
-FROM node:22-alpine
+FROM node:25-alpine
 ENV NODE_ENV=production PORT=80 HOST=0.0.0.0 DATA_DIR=/data SEED_FILE=/app/data/seed/corpus.json WEB_DIR=/app/dist/web
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules

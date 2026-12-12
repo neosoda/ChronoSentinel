@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026. Ajout R21–R24 : recherche de sources anciennes du 08/12/2026. Ajout A05 : monographie de 1888 et deux plans transmis, consultés le 08/12/2026. Ajout 08/12/2026 : Archives oubliées (Gemini, pistes) et consolidation critique (MGH, Dohr/Leroy, Getty).",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026. Ajout R21–R24 : recherche de sources anciennes du 08/12/2026. Ajout A05 : monographie de 1888 et deux plans transmis, consultés le 08/12/2026. Ajout 08/12/2026 : Archives oubliées (Gemini, pistes) et consolidation critique (MGH, Dohr/Leroy, Getty). Ajout R33 : Fortif’Séré, fort de Frouard, page consultée le 12/12/2026.",
   "sources": [
     {
       "id": "R01",
@@ -260,6 +260,12 @@
       "title": "Acta Sanctorum, acte de 1188, Campagneio",
       "url": "https://www.heiligenlexikon.de/ActaSanctorum/27.Oktober.html",
       "access": "Gemini S15 ; attribution à vérifier"
+    },
+    {
+      "id": "R33",
+      "title": "Cédric et Julie Vaubourg, Fortif’Séré, Le fort de Frouard ou fort Drouot",
+      "url": "https://fortifsere.fr/fortiffsere/troueedecharmes/index_fichiers/Page4575.html",
+      "access": "Page HTML consultée le 12/12/2026, date de publication non indiquée. Source secondaire spécialisée : construction du 12/05/1879 au 15/10/1883 selon les auteurs, chronologie des modernisations de 1887 à 1914, descriptions architecturales et légendes de photographies historiques (dont une vue aérienne de 1942 et une vue de l’entrée vers 1890). Les originaux du Génie militaire et les images individuelles n’ont pas été contrôlés ; ne pas projeter les états tardifs sur 1883. Crédits et copyright indiqués sur le site ; aucune reproduction autorisée présumée."
     }
   ]
 }

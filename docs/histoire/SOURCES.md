@@ -190,3 +190,7 @@ Le faux de 1156 (R09) et le droit de 1320 (R13) restent prioritaires sur le rapp
 ## Fonds patrimonial : repérage du 9 décembre 2026
 
 Voir [index des acquisitions et journal](archives/INDEX-2026-12-09.md) et [catalogue JSON](archives/catalogue-2026-12-09.json) : 30 notices ou ensembles complémentaires, dont le cadastre (10 feuilles annoncées par AD54), des cartes postales, des vues de Bellefontaine et des archives industrielles. Aucun original téléchargé dans cette passe (blocages d'accès) ; droits et statuts renseignés individuellement. Ces entrées FP ne constituent pas des assertions historiques validées et ne sont pas publiées dans l'application.
+
+## Recherche complémentaire — 12 décembre 2026
+
+Voir [audit et recherche complémentaire](RECHERCHE_COMPLEMENTAIRE_2026-12-12.md) : contrôles MGH/Fourasse, approfondissement des articles FP-20261209-023/024, fonds Ancement 24 Z, avis de concession minière 1893, affiche Prouvé 1917, Beausoleil et nouvelles pistes de sinistres/industries. Les identifiants CS-20261212-01 à 08 sont documentés dans le dossier lié, avec statuts d'accès ; 08 est un contrôle négatif hors commune. Aucune nouvelle pièce originale acquise ni assertion publique modifiée. Les références antérieures et divergences restent conservées.

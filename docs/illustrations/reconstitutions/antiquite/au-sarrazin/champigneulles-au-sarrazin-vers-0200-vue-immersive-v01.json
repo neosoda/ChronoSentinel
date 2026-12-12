@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "id": "rec-au-sarrazin-0200-v01",
+  "title": "Au Sarrazin — domaine gallo-romain vers 200 apr. J.-C.",
+  "placeId": "au-sarrazin",
+  "place": "Au Sarrazin, Champigneulles (Meurthe-et-Moselle, France)",
+  "periodId": "antiquite",
+  "periodLabel": "Antiquité gallo-romaine",
+  "depictedYear": 200,
+  "dateCertainty": "hypothetique",
+  "status": "a_verifier",
+  "certainty": "hypothetique",
+  "aiGenerated": true,
+  "description": "Évocation documentaire à hauteur humaine d'un domaine rural gallo-romain, avec habitation, dépendances agricoles, puits, enclos, habitants, animaux et cultures dans un paysage lorrain.",
+  "alt": "Chemin de terre menant à un ensemble rural gallo-romain conjectural, avec bâtiments en calcaire, toits de tuiles, puits, travailleurs et animaux.",
+  "caption": "Reconstitution hypothétique générée par IA — Au Sarrazin, vers 200 apr. J.-C. Ni plan, ni élévations, ni cadrage géographique validés.",
+  "sourceIds": [
+    "src-r07",
+    "src-s15",
+    "src-s16"
+  ],
+  "sources": [
+    {
+      "id": "R07",
+      "reference": "Roger Billoret, Circonscriptions Lorraine, Gallia 28(2), 1970, p. 281",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1970_num_28_2_2559",
+      "access": "notice et extrait textuel consultés ; figure 1 non vérifiée",
+      "contribution": "Vestiges d'un ensemble résidentiel et de dépendances agricoles ou artisanales ; un plan de substructions est signalé."
+    },
+    {
+      "id": "S15",
+      "reference": "Roger Billoret, Circonscription de Lorraine, Gallia 30(2), 1972, p. 349",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1972_num_30_2_2615",
+      "access": "notice et extrait textuel consultés",
+      "contribution": "Second bâtiment plus modeste, bains, pièce souterraine et mobilier."
+    },
+    {
+      "id": "S16",
+      "reference": "Musée lorrain, Statuette dite de Dionysos, inv. 2007.0.2126",
+      "url": "https://musee-lorrain.nancy.fr/les-collections/les-oeuvres-majeures/oeuvre-majeure/statuette-dite-de-dionysos",
+      "access": "notice institutionnelle consultée",
+      "contribution": "Puits, hypocauste, piscine, fours et bâtiments d'exploitation ; construction difficile à dater, abandon au milieu du IVe siècle."
+    }
+  ],
+  "furtherResearch": [
+    {
+      "id": "R24",
+      "reference": "L. Geindre et P. Schneider, La villa romaine du Sarrazin à Champigneulles, Le Pays lorrain, 1972, p. 43–49 ; rapport de fouilles 1969–1971, Metz, 1972.",
+      "access": "références repérées dans le corpus ; documents non acquis"
+    }
+  ],
+  "historicalEvidence": [
+    "Existence de l'établissement rural, de bâtiments d'habitation et d'exploitation, de bains et d'un puits attestée par les notices.",
+    "La phase précise vers 200 apr. J.-C. n'est pas démontrée."
+  ],
+  "hypotheses": [
+    "Disposition des bâtiments, élévations, ouvertures, couvertures, matériaux visibles, vêtements, activités, animaux et cultures proposés à titre illustratif.",
+    "Paysage, saison, cadrage et chemin fictifs : aucune photographie contemporaine appariée ni MNT local utilisé.",
+    "Le plan archéologique signalé dans Gallia n'a pas été exploité pour construire cette image."
+  ],
+  "geography": {
+    "precision": "zone",
+    "placeRef": "au-sarrazin",
+    "viewpoint": null,
+    "placement": null,
+    "footprint": null,
+    "georeferenced": false,
+    "note": "Rattachement au lieu existant uniquement ; pas de nouvelle géométrie ni coordonnées."
+  },
+  "provenance": {
+    "tool": "OpenAI ImageGen via ChatGPT",
+    "generationId": "be786853-5e44-4806-aa29-90338ba92358",
+    "createdAt": "2026-12-12",
+    "credit": "ChronoSentinel — illustration générée par IA",
+    "rights": "À vérifier avant diffusion applicative",
+    "prompt": "Restitution hypothétique du domaine gallo-romain Au Sarrazin vers 200 : architecture rurale lorraine, calcaire, tuiles romaines, dépendances, activités agricoles, point de vue humain, été, style documentaire naturel 35 mm, éviter les anachronismes.",
+    "iteration": "Version corrigée pour réduire la monumentalité et l'aspect méditerranéen ; détails non validés."
+  },
+  "quality": {
+    "technical": "Dérivé WebP conservé, qualité 84 et méthode 6 selon la provenance initiale, dimensions natives 1672 × 941, pas de 4K native. PNG original absent du dépôt et non disponible pour réimport à ce jour ; empreintes historiques conservées.",
+    "reviewRequired": true,
+    "notes": [
+      "Souche de cheminée visible : forme à contrôler pour l'époque romaine.",
+      "Identifier les végétaux du potager et écarter les espèces anachroniques ; vérifier la morphologie du domaine avec le plan de fouilles.",
+      "Revue historique et artistique humaine obligatoire avant publication."
+    ]
+  },
+  "assets": {
+    "original": {
+      "path": "docs/illustrations/reconstitutions/antiquite/au-sarrazin/champigneulles-au-sarrazin-vers-0200-vue-immersive-v01.png",
+      "mimeType": "image/png",
+      "bytes": 3703602,
+      "width": 1672,
+      "height": 941,
+      "sha256": "eb7122b35008832de78ea903a36fd46a467dd67f01bfc25bd6a9a0e4aa1457f7",
+      "gitBlobSha": "20aaaf1ec89d23862f8e8382368c3143ee7ac98d",
+      "repositoryState": "a_importer",
+      "note": "Original attendu, non présent dans le dépôt. Son absence ne bloque pas l'archivage du WebP ; aucune conversion du WebP n'est présentée comme l'original."
+    },
+    "web": {
+      "path": "docs/illustrations/reconstitutions/antiquite/au-sarrazin/champigneulles-au-sarrazin-vers-0200-vue-immersive-v01.webp",
+      "mimeType": "image/webp",
+      "bytes": 487662,
+      "width": 1672,
+      "height": 941,
+      "sha256": "e6d9c000cc9723b4ec79f5f9ac9b7471de5499f7a6c43f40932fc0c1f20dfe44",
+      "gitBlobSha": "895ee74d45b10785cbc6cc12e89edd0f1fb4af32",
+      "repositoryState": "importe"
+    }
+  },
+  "integration": {
+    "mediaId": "ia-au-sarrazin-0200-v01",
+    "reconstructionId": "rec-au-sarrazin-0200-v01",
+    "placeId": "au-sarrazin",
+    "periodId": "antiquite",
+    "status": "a_verifier",
+    "runtimePublished": false,
+    "note": "Catalogue de préparation hors runtime ; après revue, enregistrer dans data/seed/curation.json ou via administration et mettre le WebP à disposition du serveur, sans géométrie inventée."
+  }
+}

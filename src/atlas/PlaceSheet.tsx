@@ -261,6 +261,7 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
             <div key={r.id} className="rec">
               <strong>{r.title}</strong> <span className="badge cert-hypothetique">{CERTAINTY_LABELS[r.certainty]}</span>
               <ul className="small">{r.hypotheses.map((h, i) => <li key={i}>{h}</li>)}</ul>
+              {r.sourceIds.length > 0 && <p className="small">Sources : <SourceRefs ids={r.sourceIds} corpus={corpus} /></p>}
             </div>
           ))}
           <div className="gallery">{ai.map((m, i) => <MediaFigure key={m.id} m={m} onOpen={() => setImageIndex(i)} />)}</div>

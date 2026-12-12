@@ -75,7 +75,7 @@ export function AtlasPage() {
   const [atlas, setAtlas] = useState<AtlasMap | null>(null);
 
   const corpus = data?.corpus;
-  const places = useMemo(() => (corpus ? visiblePlaces(corpus.places, time, corpus.periods, showPresent) : []), [corpus, time, showPresent]);
+  const places = useMemo(() => (corpus ? visiblePlaces(corpus.places, time, corpus.periods, showPresent, corpus.reconstructions) : []), [corpus, time, showPresent]);
   const place = corpus?.places.find((p) => p.id === selected) ?? null;
   const workspace = useWorkspace(Boolean(place), Boolean(compare), Boolean(initial.lieu));
   const { open: openPane, openSelected, close: closePane } = workspace;

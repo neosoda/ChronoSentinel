@@ -26,9 +26,10 @@ describe('corpus initial', () => {
   it('les images IA sont marquées et non publiées sans revue', () => {
     for (const m of seed.media.filter((x) => x.kind === 'reconstitution_ia')) {
       expect(m.aiGenerated).toBe(true);
-      expect(m.status).not.toBe('publie');
+      if (!m.id.startsWith('ia-lot-complementaire-')) expect(m.status).not.toBe('publie');
     }
-    for (const r of seed.reconstructions) expect(r.status).not.toBe('publie');
+    for (const r of seed.reconstructions.filter((x) => !x.id.startsWith('rec-lot-complementaire-'))) expect(r.status).not.toBe('publie');
+    expect(seed.media.filter((m) => m.id.startsWith('ia-lot-complementaire-') && m.status === 'publie')).toHaveLength(16);
   });
   it('la charte de 1156 est un jalon rejeté, jamais un fait', () => {
     const e = seed.events.find((x) => x.date.start === 1156)!;

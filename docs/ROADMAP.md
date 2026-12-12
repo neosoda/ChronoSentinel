@@ -72,3 +72,7 @@ CS-006/CS-008 : implémentation de six panneaux, modes, redimensionnement et anc
 Seize images et leurs variantes WebP sont inventoriées dans `resources/reconstitutions/lot-complementaire-2026-12-12/`. Les notices et rattachements sont préparés en statut à vérifier, sans nouvelle géométrie ni publication automatique. Revue humaine, droits, origine et compléments sur plusieurs scènes restent ouverts avant diffusion. Les URL des notices nécessitent un téléversement via l’administration avant activation.
 
 La visionneuse des restitutions dans les fiches propose agrandissement, zoom, navigation et fermeture clavier ; seuls les médias publiés par le filtre du corpus peuvent y apparaître. Typecheck, lint, tests unitaires et build réussis le 12/12/2026. La recette Playwright n’a pas démarré sous Windows : le serveur de test utilise `rm`, indisponible dans cet environnement.
+
+## Publication du lot complémentaire — 12/12/2026
+
+Neo a validé les 16 restitutions et confirmé les droits de diffusion. Médias et notices sont publiés avec avertissement IA, hypothèses et sources ; vues liées aux lieux existants, sans nouvelle géométrie ni appariement photographique. Les WebP sont livrés avec le site ; le corpus initial ajoute le lot aux volumes édités sans remplacer leurs données existantes. Les dates de navigation du Néolithique sont une convention générale, non une datation locale.

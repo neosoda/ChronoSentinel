@@ -80,7 +80,8 @@ describe('API publique', () => {
     expect(body).not.toContain('privateNotes');
     expect(c.researchNotes).toEqual([]);
     expect(c.places.some((p: { id: string }) => p.id === 'fourasse-rempart-hypothese')).toBe(false);
-    expect(c.media.some((m: { aiGenerated: boolean }) => m.aiGenerated)).toBe(false);
+    expect(c.media.filter((m: { aiGenerated: boolean }) => m.aiGenerated)).toHaveLength(16);
+    expect(c.media.filter((m: { aiGenerated: boolean; id: string }) => m.aiGenerated && !m.id.startsWith('ia-lot-complementaire-'))).toHaveLength(0);
   });
 });
 

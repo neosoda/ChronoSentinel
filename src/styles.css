@@ -487,7 +487,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 420; font-optical-sizing: a
 .related button span { font-weight: 600; }
 .related button small { color: #5d665e; }
 .media-open { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
-.media-open img { display: block; width: 100%; }
+.media-open img { display: block; width: 100%; aspect-ratio: 16 / 9; }
 .image-viewer { width: min(96vw, 1500px); max-width: none; height: min(94vh, 1050px); max-height: none; padding: 16px; background: #18211f; color: #fff; border: 0; }
 .image-viewer::backdrop { background: rgb(0 0 0 / 85%); }
 .image-viewer header, .image-viewer-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; }

@@ -9,7 +9,7 @@ Avant la première mise en ligne de l'application, dans Coolify :
 
 ## Image
 
-`Dockerfile` multi-étapes : build (Vite + esbuild), dépendances de production seules, image finale `node:22-alpine` exécutée en utilisateur `node` (non root), volume `/data`, port 80 (identique à la page d'attente, donc aux étiquettes Traefik existantes), `HEALTHCHECK` sur `/api/health`. Taille mesurée : environ 370 Mo.
+`Dockerfile` multi-étapes : build (Vite + esbuild), dépendances de production seules, image finale `node:26-alpine` exécutée en utilisateur `node` (non root), volume `/data`, port 80 (identique à la page d'attente, donc aux étiquettes Traefik existantes), `HEALTHCHECK` sur `/api/health`. Taille mesurée : environ 370 Mo.
 
 ```bash
 docker build -t chronosentinel .

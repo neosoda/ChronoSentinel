@@ -5,7 +5,7 @@ Mise à jour : 2026-12-07. Remplace l'hypothèse « site statique sans backend �
 ## Vue d'ensemble
 
 ```
-Navigateur ── HTTPS ──> Conteneur unique Node 22 (Fastify 5, non root)
+Navigateur ── HTTPS ──> Conteneur unique Node 26 LTS (Fastify 5, non root)
   │                       ├─ /                 client React (dist/web, Vite)
   │                       ├─ /api/atlas        corpus PUBLIC filtré (toPublicCorpus)
   │                       ├─ /api/admin/*      administration (session + anti-CSRF)

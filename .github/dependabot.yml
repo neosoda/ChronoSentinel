@@ -1,5 +1,3 @@
-# Géré par SentinelCommander AutoPilot
-# Toute modification manuelle sera conservée si la première ligne est retirée.
 version: 2
 updates:
   - package-ecosystem: "docker"

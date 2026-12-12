@@ -1,56 +1,58 @@
-import { lazy, Suspense, useEffect, useState } from 'react';
-import { AtlasPage } from './atlas/AtlasPage';
-import { HomePage } from './atlas/HomePage';
-import { MapCatalogue } from './atlas/MapCatalogue';
+import { lazy, Suspense } from 'react';
+import { useLocation } from './app/router';
+import { ArchivesPage } from './pages/ArchivesPage';
+import { HomePage } from './pages/HomePage';
+import { PeriodPage, PeriodsPage } from './pages/PeriodsPage';
+import { PlacePage } from './pages/PlacePage';
+import { PlacesPage } from './pages/PlacesPage';
+
+export { linkProps, navigate } from './app/router';
 
 const AdminApp = lazy(() => import('./admin/AdminApp'));
+// MapLibre (≈ 230 ko compressés) n'est chargé que pour la carte.
+const MapPage = lazy(() => import('./pages/map/MapPage').then((m) => ({ default: m.MapPage })));
 
-/** Paramètres d'URL de l'atlas : leur présence sur « / » signale un ancien lien partagé. */
-const ATLAS_PARAMS = ['lieu', 'fond', 'couches', 'periode', 'annee', 'de', 'a'];
+/** Paramètres de la carte : leur présence sur « / » signale un ancien lien partagé. */
+const MAP_PARAMS = ['lieu', 'fond', 'couches', 'periode', 'annee', 'de', 'a'];
 
-export function navigate(path: string) {
-  window.history.pushState(null, '', path);
-  window.dispatchEvent(new PopStateEvent('popstate'));
-  window.scrollTo?.(0, 0);
-}
-
-/** Lien interne sans rechargement (clic molette et Ctrl+clic conservés). */
-export function linkProps(path: string) {
-  return {
-    href: path,
-    onClick: (e: React.MouseEvent) => {
-      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-      e.preventDefault();
-      navigate(path);
-    },
-  };
-}
-
-function currentPath() {
-  const { pathname, search } = window.location;
-  // Compatibilité : les anciens liens « /?lieu=… » ouvrent l'explorateur au même état.
-  if (pathname === '/' && ATLAS_PARAMS.some((k) => new URLSearchParams(search).has(k))) {
+function resolve(path: string, search: string): string {
+  // Compatibilité : les anciens liens « /?lieu=… » et « /atlas » ouvrent la carte au même état.
+  if (path === '/' && MAP_PARAMS.some((k) => new URLSearchParams(search).has(k))) {
     window.history.replaceState(null, '', `/explorer${search}`);
     return '/explorer';
   }
-  return pathname;
+  if (path.startsWith('/atlas')) {
+    window.history.replaceState(null, '', `/explorer${search}`);
+    return '/explorer';
+  }
+  if (path.startsWith('/cartes')) {
+    window.history.replaceState(null, '', '/archives/cartes');
+    return '/archives/cartes';
+  }
+  return path.replace(/\/+$/, '') || '/';
 }
 
 export function App() {
-  const [path, setPath] = useState(currentPath);
-  useEffect(() => {
-    const on = () => setPath(currentPath());
-    window.addEventListener('popstate', on);
-    return () => window.removeEventListener('popstate', on);
-  }, []);
-  if (path.startsWith('/admin')) {
+  const loc = useLocation();
+  const path = resolve(loc.path, loc.search);
+  const seg = path.split('/').filter(Boolean).map(decodeURIComponent);
+
+  if (seg[0] === 'admin') {
     return (
-      <Suspense fallback={<p className="loading">Chargement de l’administration…</p>}>
+      <Suspense fallback={<p className="state-loading">Chargement de l’administration…</p>}>
         <AdminApp />
       </Suspense>
     );
   }
-  if (path.startsWith('/cartes')) return <MapCatalogue />;
-  if (path.startsWith('/explorer') || path.startsWith('/atlas')) return <AtlasPage />;
+  if (seg[0] === 'explorer') {
+    return (
+      <Suspense fallback={<div className="theme-dark map-loading"><p className="state-loading" role="status"><span className="spinner" aria-hidden="true" />Chargement de la carte…</p></div>}>
+        <MapPage />
+      </Suspense>
+    );
+  }
+  if (seg[0] === 'epoques') return seg[1] ? <PeriodPage id={seg[1]} /> : <PeriodsPage />;
+  if (seg[0] === 'lieux') return seg[1] ? <PlacePage id={seg[1]} /> : <PlacesPage />;
+  if (seg[0] === 'archives') return <ArchivesPage section={seg[1] ?? null} />;
   return <HomePage />;
 }

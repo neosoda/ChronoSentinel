@@ -1,0 +1,170 @@
+/*
+ * ChronoSentinel — design tokens (v3, « Atlas documentaire »).
+ * Source unique des couleurs, typographies, espacements, rayons, ombres et durées.
+ * Documentation : docs/DESIGN_SYSTEM.md. Ne pas coder de valeur brute ailleurs.
+ */
+:root {
+  /* — Palette brute : pierre lorraine, forêt de Haye, cuivre patiné — */
+  --c-charcoal-0: #0e100d;
+  --c-charcoal-1: #141712;
+  --c-charcoal-2: #1c1f1a;
+  --c-charcoal-3: #272b25;
+  --c-charcoal-4: #3a3f37;
+  --c-ivory: #f6f1e8;
+  --c-stone-1: #ede5d7;
+  --c-stone-2: #e2d7c4;
+  --c-stone-3: #cfc1a9;
+  --c-ink-1: #1d1f1b;
+  --c-ink-2: #45433d;
+  --c-ink-3: #635f56;
+  --c-paper-1: #f0eadf;
+  --c-paper-2: #c9c1b2;
+  --c-paper-3: #9d968a;
+  --c-copper: #b0703f;
+  --c-copper-ink: #7f4525;
+  --c-copper-light: #dba676;
+  --c-forest: #2e4a3b;
+  --c-forest-light: #9fc0ab;
+  --c-patina: #4a6960;
+  --c-patina-light: #9fbdb3;
+  --c-rust: #8e3b2e;
+  --c-rust-light: #e39a88;
+
+  /* — Typographie — */
+  --font-serif: 'Newsreader Variable', 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Instrument Sans Variable', 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-2xs: 0.75rem;
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-read: 1.125rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.375rem, 1.1rem + 0.9vw, 1.75rem);
+  --fs-2xl: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem);
+  --fs-3xl: clamp(2.25rem, 1.5rem + 3vw, 4rem);
+  --fs-4xl: clamp(2.75rem, 1.6rem + 4.8vw, 5.75rem);
+  --fs-display: clamp(3.5rem, 1rem + 10vw, 10rem);
+  --lh-tight: 1.02;
+  --lh-title: 1.12;
+  --lh-ui: 1.4;
+  --lh-read: 1.65;
+  --tracking-caps: 0.14em;
+
+  /* — Espacements (base 4 px) — */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4rem;
+  --s-9: 6rem;
+  --s-10: 8rem;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --measure: 66ch;
+  --wrap: 82rem;
+  --wrap-wide: 104rem;
+
+  /* — Formes — */
+  --r-0: 0;
+  --r-1: 2px;
+  --r-2: 6px;
+  --r-pill: 999px;
+  --hairline: 1px;
+  --target: 44px;
+
+  /* — Ombres : rares, réservées aux éléments flottant sur la carte ou une image — */
+  --sh-float: 0 1px 2px rgb(0 0 0 / 0.18), 0 12px 32px -8px rgb(0 0 0 / 0.45);
+  --sh-raise: 0 1px 2px rgb(30 25 15 / 0.08), 0 8px 24px -12px rgb(30 25 15 / 0.25);
+
+  /* — Mouvement — */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-inout: cubic-bezier(0.6, 0, 0.3, 1);
+  --dur-1: 120ms;
+  --dur-2: 220ms;
+  --dur-3: 420ms;
+  --dur-slow: 900ms;
+
+  /* — Plans de superposition — */
+  --z-map-ui: 10;
+  --z-sheet: 20;
+  --z-header: 30;
+  --z-dialog: 50;
+
+  color-scheme: light;
+}
+
+/* Thème clair : dossiers, lieux, archives (lecture longue). */
+:root,
+.theme-light {
+  --bg: var(--c-ivory);
+  --surface: var(--c-stone-1);
+  --surface-2: var(--c-stone-2);
+  --text: var(--c-ink-1);
+  --text-2: var(--c-ink-2);
+  --text-3: var(--c-ink-3);
+  --line: color-mix(in srgb, var(--c-ink-1) 14%, transparent);
+  --line-strong: color-mix(in srgb, var(--c-ink-1) 32%, transparent);
+  --accent: var(--c-copper);
+  --accent-text: var(--c-copper-ink);
+  --on-accent: #fff;
+  --focus: var(--c-copper-ink);
+  --scrim: rgb(20 18 14 / 0.55);
+  --primary-bg: var(--c-ink-1);
+  --primary-fg: var(--c-ivory);
+  --primary-hover: var(--c-copper-ink);
+  /* Statuts de preuve (formes doublées par un libellé, jamais la couleur seule) */
+  --cert-atteste: var(--c-forest);
+  --cert-plausible: var(--c-patina);
+  --cert-hypothetique: var(--c-copper-ink);
+  --cert-inconnu: var(--c-ink-3);
+  --cert-rejete: var(--c-rust);
+  color-scheme: light;
+}
+
+/* Thème sombre : accueil, carte, visionneuse (immersion). */
+.theme-dark {
+  --bg: var(--c-charcoal-1);
+  --surface: var(--c-charcoal-2);
+  --surface-2: var(--c-charcoal-3);
+  --text: var(--c-paper-1);
+  --text-2: var(--c-paper-2);
+  --text-3: var(--c-paper-3);
+  --line: color-mix(in srgb, var(--c-paper-1) 14%, transparent);
+  --line-strong: color-mix(in srgb, var(--c-paper-1) 34%, transparent);
+  --accent: var(--c-copper-light);
+  --accent-text: var(--c-copper-light);
+  --on-accent: var(--c-charcoal-0);
+  --focus: var(--c-copper-light);
+  --scrim: rgb(0 0 0 / 0.6);
+  --primary-bg: var(--c-copper-light);
+  --primary-fg: var(--c-charcoal-0);
+  --primary-hover: #e8b98d;
+  --cert-atteste: var(--c-forest-light);
+  --cert-plausible: var(--c-patina-light);
+  --cert-hypothetique: var(--c-copper-light);
+  --cert-inconnu: var(--c-paper-3);
+  --cert-rejete: var(--c-rust-light);
+  color-scheme: dark;
+}
+
+/* Écrans 4K : l'échelle suit la distance de lecture. */
+@media (min-width: 2200px) {
+  html { font-size: 118.75%; }
+}
+@media (min-width: 3200px) {
+  html { font-size: 150%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 0ms;
+    --dur-2: 0ms;
+    --dur-3: 0ms;
+    --dur-slow: 0ms;
+  }
+}
+
+/* Chaque surface thématique recalcule sa couleur de texte (sinon héritée du parent). */
+.theme-light, .theme-dark { color: var(--text); }

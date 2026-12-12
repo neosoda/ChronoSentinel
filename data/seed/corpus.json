@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-12T20:08:58.426Z",
+ "generatedAt": "2026-12-12T20:28:52.582Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -15816,7 +15816,7 @@
   },
   {
    "id": "ia-bellefontaine-1350",
-   "status": "a_verifier",
+   "status": "publie",
    "updatedAt": "2026-12-12",
    "createdAt": "2026-12-12",
    "kind": "reconstitution_ia",
@@ -15827,7 +15827,7 @@
    "dateLabel": "2026",
    "year": 2026,
    "author": "Concept ChronoSentinel (IA)",
-   "licence": "À définir",
+   "licence": "Diffusion autorisée par le porteur du projet",
    "credit": "",
    "aiGenerated": true,
    "viewpoint": null,
@@ -15838,7 +15838,7 @@
   },
   {
    "id": "ia-fourasse",
-   "status": "a_verifier",
+   "status": "publie",
    "updatedAt": "2026-12-12",
    "createdAt": "2026-12-12",
    "kind": "reconstitution_ia",
@@ -15849,7 +15849,7 @@
    "dateLabel": "2026",
    "year": 2026,
    "author": "Concept ChronoSentinel (IA)",
-   "licence": "À définir",
+   "licence": "Diffusion autorisée par le porteur du projet",
    "credit": "",
    "aiGenerated": true,
    "viewpoint": null,
@@ -16706,7 +16706,7 @@
  "reconstructions": [
   {
    "id": "rec-saint-barthelemy-1350",
-   "status": "a_verifier",
+   "status": "publie",
    "updatedAt": "2026-12-12",
    "createdAt": "2026-12-12",
    "title": "Saint-Barthélemy vers 1350",
@@ -16742,7 +16742,7 @@
   },
   {
    "id": "rec-fourasse-age-du-fer",
-   "status": "a_verifier",
+   "status": "publie",
    "updatedAt": "2026-12-12",
    "createdAt": "2026-12-12",
    "title": "La Fourasse à l'âge du Fer",

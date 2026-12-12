@@ -5094,7 +5094,7 @@
   },
   {
    "id": "ia-bellefontaine-1350",
-   "status": "a_verifier",
+   "status": "publie",
    "kind": "reconstitution_ia",
    "title": "Le vallon vers 1350 : concept de restitution",
    "url": "/media/illustrations/bellefontaine-1350.webp",
@@ -5103,7 +5103,7 @@
    "dateLabel": "2026",
    "year": 2026,
    "author": "Concept ChronoSentinel (IA)",
-   "licence": "À définir",
+   "licence": "Diffusion autorisée par le porteur du projet",
    "aiGenerated": true,
    "placeIds": [
     "saint-barthelemy"
@@ -5112,7 +5112,7 @@
   },
   {
    "id": "ia-fourasse",
-   "status": "a_verifier",
+   "status": "publie",
    "kind": "reconstitution_ia",
    "title": "La Fourasse : concept de restitution",
    "url": "/media/illustrations/fourasse.webp",
@@ -5121,7 +5121,7 @@
    "dateLabel": "2026",
    "year": 2026,
    "author": "Concept ChronoSentinel (IA)",
-   "licence": "À définir",
+   "licence": "Diffusion autorisée par le porteur du projet",
    "aiGenerated": true,
    "placeIds": [
     "fourasse"
@@ -5832,7 +5832,7 @@
  "reconstructions": [
   {
    "id": "rec-saint-barthelemy-1350",
-   "status": "a_verifier",
+   "status": "publie",
    "title": "Saint-Barthélemy vers 1350",
    "kind": "illustration",
    "periodLabel": "Vers 1350 (cadre de restitution)",
@@ -5864,7 +5864,7 @@
   },
   {
    "id": "rec-fourasse-age-du-fer",
-   "status": "a_verifier",
+   "status": "publie",
    "title": "La Fourasse à l'âge du Fer",
    "kind": "illustration",
    "periodLabel": "Vers 500 av. J.-C. (cible de restitution)",

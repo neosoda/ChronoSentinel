@@ -463,7 +463,11 @@ export async function buildApp(opts: AppOptions) {
       cacheControl: false,
       setHeaders: (res, path) => {
         // Fichiers fingerprintés par Vite : cache long ; le reste (index.html, géodonnées) revalidé.
-        res.header('cache-control', /[\\/]assets[\\/]/.test(path) ? 'public, max-age=31536000, immutable' : 'no-cache');
+        // Restitutions (public/media) : fichiers stables, cache d'une semaine.
+        res.header(
+          'cache-control',
+          /[\\/]assets[\\/]/.test(path) ? 'public, max-age=31536000, immutable' : /[\\/]media[\\/]/.test(path) ? 'public, max-age=604800' : 'no-cache',
+        );
       },
     });
     app.setNotFoundHandler((req, reply) => {

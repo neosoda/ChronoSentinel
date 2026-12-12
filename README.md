@@ -57,9 +57,9 @@ Distinguer **attesté**, **hypothèse plausible**, **inconnu**. Une image géné
 
 ## Atlas historique interactif (V1)
 
-Une carte réellement interactive de toute la commune : limite officielle, fonds IGN actuels, cartes de Cassini et d'état-major, carte de 1950, photographies aériennes de 1950 à 2022, ombrage LiDAR HD, relief 3D, cadastre et lieux-dits, OpenHistoricalMap. Frise de 11 périodes (ou une année, ou une plage), fiches sourcées avec statut attesté / plausible / hypothétique / inconnu et précision de localisation, ancrage actuel (photos réelles datées, liens Géoportail, Remonter le temps, Street View), comparaison avant/après en rideau ou fondu, catalogue des cartes anciennes (`/cartes`) et administration privée (`/admin`).
+Une carte réellement interactive de toute la commune : limite officielle, fonds IGN actuels, cartes de Cassini et d'état-major, carte de 1950, photographies aériennes de 1950 à 2022, ombrage LiDAR HD, relief 3D, cadastre et lieux-dits, OpenHistoricalMap. Frise de 11 périodes (ou une année, ou une plage), fiches sourcées avec statut attesté / plausible / hypothétique / inconnu et précision de localisation, ancrage actuel (photos réelles datées, liens Géoportail, Remonter le temps, Street View), comparaison avant/après en rideau ou fondu. Depuis la refonte v3 « Atlas documentaire » : accueil « porte du temps » (`/`), carte plein écran (`/explorer`), chapitres d'époque (`/epoques`), index et dossiers des lieux (`/lieux`), archives et méthode (`/archives`), recherche globale (`/` ou `Ctrl+K`) et administration privée (`/admin`). Voir [REFONTE_V3.md](docs/REFONTE_V3.md) et [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md).
 
-<p align="center"><img src="docs/captures/v1/desktop-02-fiche-fourasse.png" alt="Capture de l'atlas : fiche de l'enceinte de la Fourasse (mode hors ligne de l'environnement de test)" width="80%"></p>
+<p align="center"><img src="docs/captures/v1/desktop-00-accueil.png" alt="Capture de l'accueil : restitution du Néolithique en plein cadre, signalée comme hypothèse (mode hors ligne de l'environnement de test)" width="80%"></p>
 
 ### Démarrer
 

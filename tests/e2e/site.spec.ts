@@ -1,0 +1,223 @@
+import { expect, test, type Page } from '@playwright/test';
+
+/** Captures de référence (AGENTS.md : docs/captures/v1/). */
+const shot = (page: Page, name: string) =>
+  page.screenshot({ path: `docs/captures/v1/${test.info().project.name}-${name}.png` });
+
+async function openMap(page: Page, url = '/explorer') {
+  await page.goto(url);
+  await expect(page.getByTestId('map').locator('canvas')).toBeVisible();
+  await page.waitForFunction(() => {
+    const a = (window as unknown as { __atlas?: { map: { loaded(): boolean } } }).__atlas;
+    return a?.map.loaded();
+  });
+  await page.waitForTimeout(1200);
+}
+
+const noHorizontalOverflow = async (page: Page) =>
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+
+test.describe('accueil', () => {
+  test('porte du temps : titre, appels à l’action, restitutions signalées', async ({ page }) => {
+    await page.goto('/');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Champigneulles');
+    await expect(page.getByRole('link', { name: /Explorer la carte/ })).toBeVisible();
+    await expect(page.getByRole('link', { name: /Voyager dans le temps/ })).toBeVisible();
+    // Toute restitution IA visible porte sa mention.
+    await expect(page.locator('.gate .ai-notice')).toContainText('Restitution IA');
+    await page.getByRole('button', { name: /Mettre en pause le défilement/ }).click();
+    await expect(page.getByRole('button', { name: /Reprendre le défilement/ })).toBeVisible();
+    const stops = page.getByRole('group', { name: /Choisir une époque de l’ouverture/ }).getByRole('button', { pressed: false });
+    await stops.first().click();
+    await noHorizontalOverflow(page);
+    await shot(page, '00-accueil');
+  });
+
+  test('premier dossier atteint en deux actions au plus', async ({ page }) => {
+    await page.goto('/');
+    // Action 1 : faire défiler jusqu'à la salle des lieux remarquables ; action 2 : ouvrir un dossier.
+    await page.getByRole('region', { name: 'Lieux remarquables' }).getByRole('link', { name: /Saint-Barthélemy/ }).first().click();
+    await expect(page).toHaveURL(/\/lieux\/saint-barthelemy$/);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Saint-Barthélemy');
+  });
+
+  test('les âges mènent au chapitre d’époque', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('list', { name: 'Époques' }).getByRole('link', { name: /XIXe siècle/ }).click();
+    await expect(page).toHaveURL(/\/epoques\/xixe$/);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('XIXe siècle');
+  });
+});
+
+test.describe('redirections des anciens liens', () => {
+  test('« /?lieu= » ouvre la carte sur le lieu', async ({ page }) => {
+    await page.goto('/?lieu=champigneulles&periode=xixe');
+    await expect(page).toHaveURL(/\/explorer\?lieu=champigneulles&periode=xixe/);
+    await expect(page.getByTestId('place-card').getByRole('heading')).toContainText('Champigneulles');
+  });
+  test('« /cartes » et « /atlas » restent valides', async ({ page }) => {
+    await page.goto('/cartes');
+    await expect(page).toHaveURL(/\/archives\/cartes$/);
+    await page.goto('/atlas');
+    await expect(page).toHaveURL(/\/explorer/);
+  });
+});
+
+test.describe('carte', () => {
+  test('carte plein écran, frise et tiroir des cartes anciennes', async ({ page }) => {
+    await openMap(page);
+    await expect(page.locator('#map-drawer')).toHaveCount(0);
+    const timebar = page.getByRole('region', { name: 'Frise chronologique' });
+    await expect(timebar.locator('.timebar-periods li')).toHaveCount(11);
+    await timebar.getByRole('button', { name: /XIXe siècle/ }).click();
+    await expect(timebar.locator('.timebar-label strong')).toHaveText('XIXe siècle');
+    await expect(page).toHaveURL(/periode=xixe/);
+    await page.getByRole('toolbar', { name: 'Outils de la carte' }).getByRole('button', { name: /Cartes/ }).click();
+    const drawer = page.locator('#map-drawer');
+    await expect(drawer.getByRole('heading', { name: 'Fond de carte actuel' })).toBeVisible();
+    await drawer.locator('.suggest').getByRole('button', { name: /état-major/ }).click();
+    await expect(page.getByLabel(/Opacité de Carte de l'état-major/)).toBeVisible();
+    await expect(page).toHaveURL(/couches=etat-major-40/);
+    await shot(page, '01-carte-xixe');
+    await page.keyboard.press('Escape');
+    await expect(drawer).toHaveCount(0);
+  });
+
+  test('année précise et « Aujourd’hui »', async ({ page }) => {
+    await openMap(page);
+    const timebar = page.getByRole('region', { name: 'Frise chronologique' });
+    await timebar.getByRole('button', { name: 'Année…' }).click();
+    await timebar.getByRole('spinbutton').fill('1850');
+    await timebar.getByRole('button', { name: 'Afficher', exact: true }).click();
+    await expect(timebar.locator('.timebar-label strong')).toHaveText('Année 1850');
+    await timebar.getByRole('button', { name: 'Aujourd’hui', exact: true }).click();
+    await expect(timebar.locator('.timebar-label strong')).toHaveText(/Année 20\d\d/);
+  });
+
+  test('liste accessible des lieux, carte du lieu, puis dossier', async ({ page }) => {
+    await openMap(page);
+    await page.getByRole('toolbar', { name: 'Outils de la carte' }).getByRole('button', { name: /Lieux/ }).click();
+    const list = page.locator('.place-list');
+    await expect(list).toContainText('Saint-Barthélemy');
+    await expect(list).not.toContainText('ligne de rempart présumée');
+    await list.getByRole('button', { name: /Église Saint-Epvre/ }).click();
+    const card = page.getByTestId('place-card');
+    await expect(card.getByRole('heading')).toContainText('Saint-Epvre');
+    await expect(page).toHaveURL(/lieu=eglise-saint-epvre/);
+    await shot(page, '02-carte-lieu');
+    await card.getByRole('link', { name: /Ouvrir le dossier/ }).click();
+    await expect(page).toHaveURL(/\/lieux\/eglise-saint-epvre$/);
+    await expect(page.getByRole('link', { name: /Retour à la carte/ })).toBeVisible();
+  });
+
+  test('comparaison avant/après depuis la carte du lieu', async ({ page }) => {
+    await openMap(page, '/explorer?lieu=centre-ancien');
+    await page.getByTestId('place-card').getByRole('button', { name: /Comparer/ }).click();
+    const cmp = page.getByTestId('compare');
+    await expect(cmp).toBeVisible();
+    await cmp.getByLabel('Après').selectOption('ortho-1950-1965');
+    await cmp.getByLabel('Position de la comparaison').fill('0.3');
+    await cmp.getByRole('button', { name: 'Fondu' }).click();
+    await shot(page, '03-comparaison');
+    await cmp.getByRole('button', { name: 'Fermer' }).click();
+    await expect(cmp).toBeHidden();
+  });
+
+  test('lien partagé de comparaison depuis un dossier', async ({ page }) => {
+    await page.goto('/lieux/centre-ancien');
+    await page.getByRole('link', { name: /Comparer Carte d'état-major/ }).click();
+    await expect(page).toHaveURL(/comparer=etat-major-40/);
+    await expect(page.getByTestId('compare').getByLabel('Avant')).toHaveValue('etat-major-40');
+  });
+});
+
+test.describe('dossiers de lieux', () => {
+  test('dossier complet : présent, passé, sources, niveaux de preuve', async ({ page }) => {
+    await page.goto('/lieux/fourasse');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Fourasse');
+    for (const h of ['Aujourd’hui', 'Ce que disent les sources', 'Archives et sources']) {
+      await expect(page.getByRole('heading', { name: h, exact: true })).toBeVisible();
+    }
+    await expect(page.getByRole('link', { name: /Géoportail/ }).first()).toHaveAttribute('href', /geoportail\.gouv\.fr/);
+    await noHorizontalOverflow(page);
+    await shot(page, '04-dossier-fourasse');
+  });
+
+  test('la charte de 1156 est affichée comme rejetée', async ({ page }) => {
+    await page.goto('/lieux/champigneulles');
+    await expect(page.locator('.timeline li.rejected').filter({ hasText: '1156' })).toHaveCount(1);
+  });
+
+  test('restitutions : mention IA, visionneuse et notice', async ({ page }) => {
+    await page.goto('/lieux/chateau-de-bas');
+    await expect(page.locator('.dossier-cover .ai-notice')).toContainText('Restitution IA');
+    await page.getByRole('button', { name: /images en plein écran/ }).click();
+    const viewer = page.getByRole('dialog', { name: /Visionneuse/ });
+    await expect(viewer).toBeVisible();
+    await expect(viewer).toContainText('Restitution IA');
+    await page.keyboard.press('ArrowRight');
+    await expect(viewer.locator('.viewer-count')).toContainText('2 /');
+    await page.keyboard.press('Escape');
+    await expect(viewer).toBeHidden();
+  });
+
+  test('index des lieux filtrable et partageable', async ({ page }) => {
+    await page.goto('/lieux');
+    await page.getByRole('group', { name: 'Thèmes' }).getByRole('button', { name: /Industrie/ }).click();
+    await expect(page).toHaveURL(/theme=industrie/);
+    await expect(page.locator('.index li')).not.toHaveCount(0);
+    await page.getByRole('searchbox').fill('papeterie');
+    await expect(page.locator('.index li')).toHaveCount(1);
+  });
+});
+
+test.describe('époques, archives, recherche', () => {
+  test('chapitre d’époque : silences assumés, lien vers la carte', async ({ page }) => {
+    await page.goto('/epoques/haut-moyen-age');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Haut Moyen Âge');
+    await page.getByRole('link', { name: /La carte à cette époque/ }).first().click();
+    await expect(page).toHaveURL(/\/explorer\?periode=haut-moyen-age/);
+  });
+
+  test('cartes anciennes : notice et ouverture sur la carte', async ({ page }) => {
+    await page.goto('/archives/cartes');
+    await expect(page.getByText('Carte de Cassini (exemplaire BnF)').first()).toBeVisible();
+    await page.locator('li').filter({ hasText: 'Photographies aériennes 1950–1965' }).first().getByRole('link', { name: /Ouvrir sur la carte/ }).click();
+    await expect(page).toHaveURL(/couches=ortho-1950-1965/);
+  });
+
+  test('recherche globale au clavier', async ({ page, isMobile }) => {
+    await page.goto('/lieux');
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    if (isMobile) await page.getByRole('button', { name: 'Rechercher' }).click();
+    else await page.keyboard.press('Control+k');
+    const dialog = page.getByRole('dialog', { name: 'Rechercher' });
+    await dialog.getByRole('combobox').fill('gare');
+    await expect(dialog.getByRole('option').first()).toContainText('Gare');
+    await page.keyboard.press('Enter');
+    await expect(page).toHaveURL(/\/lieux\/gare$/);
+  });
+});
+
+test('l’API publique ne divulgue rien de privé', async ({ request }) => {
+  const body = await (await request.get('/api/atlas')).text();
+  expect(body).not.toContain('privateNotes');
+  expect(body).not.toContain('fourasse-rempart-hypothese');
+  expect((await request.get('/api/admin/corpus')).status()).toBe(401);
+  const atlas = JSON.parse(body) as { media: { aiGenerated: boolean; status?: string; url: string }[] };
+  for (const m of atlas.media.filter((x) => x.aiGenerated && x.url.startsWith('/media/'))) {
+    expect((await request.get(m.url)).status(), m.url).toBe(200);
+  }
+});
+
+test('aucun débordement horizontal aux largeurs courantes', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'Balayage de largeurs fait sur le projet bureau');
+  for (const width of [360, 768, 1000, 1920]) {
+    await page.setViewportSize({ width, height: 800 });
+    for (const url of ['/', '/lieux/chateau-de-bas', '/epoques/xixe', '/lieux', '/archives/sources', '/explorer?lieu=gare']) {
+      await page.goto(url);
+      await page.waitForTimeout(200);
+      await noHorizontalOverflow(page);
+    }
+  }
+});

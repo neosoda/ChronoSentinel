@@ -1,32 +1,17 @@
 import { useMemo, useState } from 'react';
 import type { Place } from '../../shared/schema';
-import { CATEGORY_LABELS, CERTAINTY_LABELS, PRECISION_LABELS } from '../../shared/logic';
-
-/** Regroupement des catégories en thèmes lisibles pour le visiteur. */
-export const THEMES: { id: string; label: string; categories: string[] }[] = [
-  { id: 'monuments', label: 'Châteaux et monuments', categories: ['batiment_ancien', 'monument', 'quartier'] },
-  { id: 'religieux', label: 'Églises et mémoire', categories: ['patrimoine_religieux', 'village_disparu'] },
-  { id: 'industrie', label: 'Industrie et transports', categories: ['patrimoine_industriel', 'ancien_commerce'] },
-  { id: 'nature', label: 'Nature et eau', categories: ['patrimoine_naturel'] },
-  { id: 'archeologie', label: 'Archéologie', categories: ['site_archeologique', 'decouverte_archeologique', 'reconstitution'] },
-  { id: 'balades', label: 'Balades et repères', categories: ['itineraire', 'ancien_chemin', 'repere_contemporain', 'lieu_dit', 'commune'] },
-];
-
-export function themeOf(p: Place): string {
-  return THEMES.find((t) => t.categories.includes(p.category))?.id ?? 'balades';
-}
-
-/** Normalisation pour une recherche insensible aux accents et à la casse. */
-const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+import { CATEGORY_LABELS } from '../../shared/logic';
+import { THEMES, placeSpan, themeOf } from '../app/content';
+import { norm } from '../app/useCorpus';
+import { CertaintyMark } from '../ui/Certainty';
 
 /** Alternative accessible à la carte : liste des lieux visibles, filtrable par thème et par mot. */
-export function PlaceList({ places, total, selected, onSelect, label, showPresent, onShowPresent }: {
-  places: Place[]; total: number; selected: string | null; onSelect: (id: string) => void; label: string;
+export function PlaceList({ places, total, selected, onSelect, showPresent, onShowPresent }: {
+  places: Place[]; total: number; selected: string | null; onSelect: (id: string) => void;
   showPresent: boolean; onShowPresent: (b: boolean) => void;
 }) {
   const [query, setQuery] = useState('');
   const [theme, setTheme] = useState<string | null>(null);
-
   const counts = useMemo(() => {
     const c: Record<string, number> = {};
     for (const p of places) c[themeOf(p)] = (c[themeOf(p)] ?? 0) + 1;
@@ -42,22 +27,25 @@ export function PlaceList({ places, total, selected, onSelect, label, showPresen
 
   return (
     <div className="place-list">
-      <label className="pl-search">
+      <label className="field-search">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" className="icon"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4" /></svg>
         <span className="sr-only">Filtrer les lieux</span>
-        <input type="search" placeholder="Filtrer : château, moulin, 1711…" value={query} onChange={(e) => setQuery(e.target.value)} />
+        <input type="search" placeholder="Filtrer : château, moulin…" value={query} onChange={(e) => setQuery(e.target.value)} />
       </label>
-      <div className="pl-themes" role="group" aria-label="Thèmes">
-        <button aria-pressed={theme === null} onClick={() => setTheme(null)}>Tout <span>{places.length}</span></button>
+      <div className="chips" role="group" aria-label="Thèmes">
+        <button className="chip" aria-pressed={theme === null} onClick={() => setTheme(null)}>Tous <span className="chip-n">{places.length}</span></button>
         {THEMES.filter((t) => counts[t.id]).map((t) => (
-          <button key={t.id} aria-pressed={theme === t.id} onClick={() => setTheme(theme === t.id ? null : t.id)}>
-            {t.label} <span>{counts[t.id]}</span>
+          <button key={t.id} className="chip" aria-pressed={theme === t.id} onClick={() => setTheme(theme === t.id ? null : t.id)}>
+            {t.label} <span className="chip-n">{counts[t.id]}</span>
           </button>
         ))}
       </div>
-      <p className="muted small">{filtered.length} lieu(x) sur {total} · {label}</p>
-      <label className="present">
-        <input type="checkbox" checked={showPresent} onChange={(e) => onShowPresent(e.target.checked)} /> Toujours montrer les repères actuels
-      </label>
+      <div className="pl-meta">
+        <span>{filtered.length} sur {total}</span>
+        <label className="check">
+          <input type="checkbox" checked={showPresent} onChange={(e) => onShowPresent(e.target.checked)} /> Garder les repères actuels
+        </label>
+      </div>
       {groups.length === 0 && <p className="muted">Aucun lieu ne correspond.</p>}
       {groups.map((g) => (
         <section key={g.id} aria-label={g.label}>
@@ -65,14 +53,10 @@ export function PlaceList({ places, total, selected, onSelect, label, showPresen
           <ul>
             {g.items.map((p) => (
               <li key={p.id}>
-                <button className={selected === p.id ? 'on' : ''} onClick={() => onSelect(p.id)} aria-current={selected === p.id}>
-                  <span className={`cert cert-${p.certainty}`} aria-hidden="true" />
+                <button className={selected === p.id ? 'pl-item is-on' : 'pl-item'} onClick={() => onSelect(p.id)} aria-current={selected === p.id}>
+                  <CertaintyMark value={p.certainty} />
                   <span className="pl-name">{p.name}</span>
-                  {p.summary && <span className="pl-sum">{p.summary}</span>}
-                  <small>
-                    {CATEGORY_LABELS[p.category]} · {CERTAINTY_LABELS[p.certainty]}
-                    {p.geometry ? ` · ${PRECISION_LABELS[p.location.precision]}` : ' · non localisé sur la carte'}
-                  </small>
+                  <small>{CATEGORY_LABELS[p.category]}{placeSpan(p) && ` · ${placeSpan(p)}`}{!p.geometry && ' · non localisé'}</small>
                 </button>
               </li>
             ))}

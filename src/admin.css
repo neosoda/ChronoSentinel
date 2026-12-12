@@ -1,3 +1,42 @@
+:where(.admin, .login) {
+  /* Administration : palette d'origine conservée, isolée du site public (design system v3). */
+  --ink: #131b17; --panel: #1b2821; --panel-2: #24342b; --line: #ffffff17; --line-strong: #ffffff2b;
+  --paper: #f5eee0; --linen: #e8e1d2; --muted: #b5bdb0; --gold: #e4bb79; --gold-2: #b88a4e; --moss: #8fb07a; --danger: #e59a86;
+  --serif: var(--font-serif); --sans: var(--font-sans); --r: 8px; --r-lg: 16px; --ease: cubic-bezier(.2, .8, .2, 1);
+  color-scheme: dark;
+}
+.admin, .login { min-height: 100dvh; }
+:where(.admin, .login) { background: var(--ink); color: var(--paper); font: 15px/1.55 var(--sans); -webkit-font-smoothing: antialiased; font-feature-settings: 'ss01'; }
+:where(.admin, .login) a { color: var(--gold); text-underline-offset: 3px; }
+:where(.admin, .login) a:hover { color: #f3d29c; }
+:where(.admin, .login) button, :where(.admin, .login) input, :where(.admin, .login) select, :where(.admin, .login) textarea { font: inherit; color: inherit; }
+:where(.admin, .login) button {
+  cursor: pointer; background: var(--panel-2); border: 1px solid var(--line-strong); border-radius: var(--r); padding: 7px 14px; color: var(--paper);
+  transition: background-color .16s var(--ease), border-color .16s var(--ease), color .16s var(--ease), transform .12s var(--ease);
+}
+:where(.admin, .login) button:hover { border-color: #ffffff4d; background: #2c3e33; }
+:where(.admin, .login) button:active:not(:disabled) { transform: scale(.97); }
+:where(.admin, .login) button:disabled { opacity: .45; cursor: default; }
+:where(.admin, .login) button[aria-pressed='true'], :where(.admin, .login) button.on { border-color: var(--gold); color: var(--gold); background: #e4bb7914; }
+:where(.admin, .login) button.primary { background: var(--gold); color: var(--ink); border-color: var(--gold); font-weight: 600; }
+:where(.admin, .login) button.primary:hover { background: #f0cd93; }
+:where(.admin, .login) button.link { background: none; border: 0; padding: 0 6px 0 0; color: var(--gold); text-decoration: underline; }
+:where(.admin, .login) :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+:where(.admin, .login) input[type='search'], :where(.admin, .login) input[type='text'], :where(.admin, .login) input[type='number'], :where(.admin, .login) input[type='password'], :where(.admin, .login) select, :where(.admin, .login) textarea {
+  background: #0d1310; border: 1px solid var(--line-strong); border-radius: var(--r); padding: 8px 11px;
+  transition: border-color .16s var(--ease), background-color .16s var(--ease);
+}
+:where(.admin, .login) input:focus, :where(.admin, .login) select:focus, :where(.admin, .login) textarea:focus { border-color: var(--gold-2); outline: none; }
+:where(.admin, .login) input:focus-visible, :where(.admin, .login) select:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+:where(.admin, .login) input[type='range'] { accent-color: var(--gold); width: 100%; }
+:where(.admin, .login) input[type='checkbox'], :where(.admin, .login) input[type='radio'] { accent-color: var(--gold); }
+:where(.admin, .login) h1, :where(.admin, .login) h2, :where(.admin, .login) h3 { font-family: var(--serif); font-weight: 420; font-optical-sizing: auto; letter-spacing: -.01em; overflow-wrap: break-word; min-width: 0; }
+:where(.admin, .login) .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:where(.admin, .login) .muted { color: var(--muted); }
+:where(.admin, .login) .small, :where(.admin, .login) small { font-size: 12.5px; }
+:where(.admin, .login) .loading { position: absolute; inset: 50% auto auto 50%; transform: translate(-50%, -50%); font-family: var(--serif); color: var(--muted); }
+:where(.admin, .login) .fatal { padding: 48px; font-family: var(--serif); }
+:where(.admin, .login) .warn { color: var(--gold); }
 .admin { height: 100%; display: grid; grid-template-columns: 250px minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); grid-template-areas: 'top top' 'nav main'; }
 .admin-top { grid-area: top; display: flex; align-items: center; gap: 16px; padding: 10px 16px; border-bottom: 1px solid #3b3423; background: var(--panel); flex-wrap: wrap; }
 .admin-top strong { font-family: var(--serif); font-weight: 400; font-size: 18px; color: var(--gold); }

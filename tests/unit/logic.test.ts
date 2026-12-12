@@ -23,14 +23,24 @@ describe('corpus initial', () => {
       expect(l.verification.length).toBeGreaterThan(3);
     }
   });
-  it('les images IA sont marquées et non publiées sans revue', () => {
-    for (const m of seed.media.filter((x) => x.kind === 'reconstitution_ia')) {
+  it('les images IA sont marquées ; seule la sélection revue par Neo est publiée', () => {
+    // Liste fermée validée le 12/12/2026 (refonte v3, décision D-24). Toute nouvelle image IA
+    // reste « À vérifier » tant qu'elle n'est pas ajoutée ici après revue humaine.
+    const lot = (name: string, n: number) => Array.from({ length: n }, (_, i) => `ia-${name}-${String(i + 1).padStart(2, '0')}`);
+    const reviewed = new Set(['ia-bellefontaine-1350', 'ia-fourasse', ...lot('lot-complementaire', 16), ...lot('lot-huit', 8)]);
+    expect(seed.media.filter((m) => m.aiGenerated && m.status === 'publie')).toHaveLength(reviewed.size);
+    for (const m of seed.media.filter((x) => x.kind === 'reconstitution_ia' || x.aiGenerated)) {
       expect(m.aiGenerated).toBe(true);
-      if (!m.id.startsWith('ia-lot-complementaire-') && !m.id.startsWith('ia-lot-huit-')) expect(m.status).not.toBe('publie');
+      expect(m.kind).toBe('reconstitution_ia');
+      if (m.status === 'publie') {
+        expect(reviewed.has(m.id), m.id).toBe(true);
+        expect(m.url.startsWith('/media/'), m.id).toBe(true);
+        expect(m.alt, m.id).toMatch(/hypoth|évocation|restitution|générée par IA/i);
+      }
     }
-    for (const r of seed.reconstructions.filter((x) => !x.id.startsWith('rec-lot-complementaire-') && !x.id.startsWith('rec-lot-huit-'))) expect(r.status).not.toBe('publie');
-    expect(seed.media.filter((m) => m.id.startsWith('ia-lot-complementaire-') && m.status === 'publie')).toHaveLength(16);
-    expect(seed.media.filter((m) => m.id.startsWith('ia-lot-huit-') && m.status === 'publie')).toHaveLength(8);
+    for (const r of seed.reconstructions.filter((x) => x.status === 'publie')) {
+      expect(r.hypotheses.length, r.id).toBeGreaterThan(0);
+    }
   });
   it('la charte de 1156 est un jalon rejeté, jamais un fait', () => {
     const e = seed.events.find((x) => x.date.start === 1156)!;

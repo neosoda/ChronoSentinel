@@ -109,8 +109,7 @@ export function LayerPanel(props: {
                 <div key={l.id} className="layer-row">
                   <label>
                     <input type="checkbox" checked={Boolean(o)} onChange={() => toggle(l)} />
-                    {l.title}
-                    {l.dateLabel && <small>{l.dateLabel}</small>}
+                    <span>{l.title}{l.dateLabel && <small>{l.dateLabel}</small>}</span>
                   </label>
                   <InfoBtn l={l} />
                   {o && l.kind !== 'raster-dem' && (

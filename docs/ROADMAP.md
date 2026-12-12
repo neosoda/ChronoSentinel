@@ -80,3 +80,8 @@ Neo a validé les 16 restitutions et confirmé les droits de diffusion. Médias 
 ## Huit illustrations supplémentaires — 12/12/2026
 
 Neo a validé les huit images et confirmé les droits de diffusion. Elles sont associées aux lieux existants et à leurs périodes, avec limites explicites ; la villa romaine est une évocation communale sans attribution au Sarrazin, la vue vers 940 n’atteste aucun village, les étangs et intérieurs ne créent aucun emplacement historique. Originaux et empreintes dans `resources/reconstitutions/lot-huit-2026-12-12/` ; WebP servis par le site. Aucun appariement avec une photographie actuelle n’est établi.
+
+## Refonte v3 « Atlas documentaire » — 12/12/2026
+
+Accueil « porte du temps », carte plein écran, 11 chapitres d'époque, index et dossiers muséaux des lieux, archives (cartes, documents, sources, méthode), recherche globale, design system centralisé. Restitutions : les 24 images des lots complémentaire et « huit » (publiées sur main) et les deux concepts Bellefontaine 1350 et Fourasse (D-24) sont servies en WebP 640/1280/plein. Typecheck, lint, 55 tests unitaires, 56 tests Playwright dont contrôle axe-core WCAG AA réussis le 12/12/2026 dans le conteneur. Rapport, mesures et limites : [REFONTE_V3.md](REFONTE_V3.md). Suites : recette visuelle en production (photos Wikimedia, fonds IGN), lot `revue-2026-12-12`, performance de la carte sur mobile, test avec des visiteurs.
+

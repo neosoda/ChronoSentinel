@@ -5,6 +5,8 @@ import { defineConfig, devices } from '@playwright/test';
  * Le mot de passe de test n'est utilisé que pour ce serveur éphémère.
  */
 const PORT = 8123;
+// Navigateur préinstallé d'un environnement dont la version diffère de @playwright/test (facultatif).
+const executablePath = process.env.PW_CHROMIUM_PATH || undefined;
 export default defineConfig({
   testDir: 'tests/e2e',
   timeout: 60_000,
@@ -14,8 +16,8 @@ export default defineConfig({
   reporter: [['list']],
   use: { baseURL: `http://127.0.0.1:${PORT}`, screenshot: 'only-on-failure', trace: 'off' },
   projects: [
-    { name: 'desktop', use: { ...devices['Desktop Chrome'], viewport: { width: 1440, height: 900 }, launchOptions: { args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] } } },
-    { name: 'mobile', use: { ...devices['Pixel 7'], launchOptions: { args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] } } },
+    { name: 'desktop', use: { ...devices['Desktop Chrome'], viewport: { width: 1440, height: 900 }, launchOptions: { executablePath, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] } } },
+    { name: 'mobile', use: { ...devices['Pixel 7'], launchOptions: { executablePath, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] } } },
   ],
   webServer: {
     command: `rm -rf var/e2e && node dist/server/index.mjs`,

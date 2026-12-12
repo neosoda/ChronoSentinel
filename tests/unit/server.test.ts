@@ -80,8 +80,11 @@ describe('API publique', () => {
     expect(body).not.toContain('privateNotes');
     expect(c.researchNotes).toEqual([]);
     expect(c.places.some((p: { id: string }) => p.id === 'fourasse-rempart-hypothese')).toBe(false);
-    expect(c.media.filter((m: { aiGenerated: boolean }) => m.aiGenerated)).toHaveLength(24);
-    expect(c.media.filter((m: { aiGenerated: boolean; id: string }) => m.aiGenerated && !m.id.startsWith('ia-lot-complementaire-') && !m.id.startsWith('ia-lot-huit-'))).toHaveLength(0);
+    // Les restitutions publiées restent toutes marquées comme générées par IA.
+    for (const m of c.media as { kind: string; aiGenerated: boolean }[]) {
+      if (m.kind === 'reconstitution_ia') expect(m.aiGenerated).toBe(true);
+    }
+    expect(c.media.filter((m: { aiGenerated: boolean }) => m.aiGenerated)).toHaveLength(26);
   });
 });
 

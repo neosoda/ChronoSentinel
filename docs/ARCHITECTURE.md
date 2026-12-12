@@ -24,7 +24,11 @@ Aucune base de données, aucune API payante, aucune IA au runtime. Les tuiles ne
 | `shared/logic.ts` | Filtrage public, contrôles d'intégrité, export GeoJSON, logique temporelle. |
 | `server/` | `app.ts` (routes, sécurité), `store.ts` (fichier JSON + journal), `auth.ts` (scrypt, sessions). |
 | `src/map/atlasMap.ts` | Moteur cartographique MapLibre : fonds, superpositions, masque communal, lieux, relief 3D, repli. |
-| `src/atlas/` | Atlas public : couches, frise, fiches, recherche, comparaison, catalogue ChronoMap. |
+| `src/app/` | Routeur, chargement du corpus, époque active partagée, sélections éditoriales (`content.ts`). |
+| `src/pages/` | Pages publiques : accueil, carte (`map/`), époques, lieux et dossiers, archives. |
+| `src/ui/` | Composants partagés : coquille, recherche, figures et mention IA, visionneuse, plan de situation, niveaux de preuve. |
+| `src/styles/` | Design system : `tokens.css` (jetons), `base.css`, `components.css`, `pages.css`, `map.css`. Voir [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md). |
+| `src/atlas/` | Briques de la carte réutilisées : couches, liste des lieux, comparaison, logique temporelle. |
 | `src/admin/` | Administration : listes, éditeur, dessin de géométries, statuts, import/export, historique. |
 | `data/geo/` | Limite communale officielle et géométries sources vérifiées (OSM, cadastre, BD TOPO). |
 | `data/seed/` | `curation.json` (éditorial) → `corpus.json` (généré par `npm run seed`). |

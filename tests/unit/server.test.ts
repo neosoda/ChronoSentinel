@@ -80,7 +80,10 @@ describe('API publique', () => {
     expect(body).not.toContain('privateNotes');
     expect(c.researchNotes).toEqual([]);
     expect(c.places.some((p: { id: string }) => p.id === 'fourasse-rempart-hypothese')).toBe(false);
-    expect(c.media.some((m: { aiGenerated: boolean }) => m.aiGenerated)).toBe(false);
+    // Les restitutions publiées restent toutes marquées comme générées par IA.
+    for (const m of c.media as { kind: string; aiGenerated: boolean }[]) {
+      if (m.kind === 'reconstitution_ia') expect(m.aiGenerated).toBe(true);
+    }
   });
 });
 

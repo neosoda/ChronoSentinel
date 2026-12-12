@@ -1,5 +1,7 @@
 # Espace d’exploration modulable
 
+> **Remplacé le 12/12/2026** par la carte plein écran de la refonte v3 (décision D-25, [REFONTE_V3.md](REFONTE_V3.md)). Document conservé pour mémoire ; le code correspondant a été retiré.
+
 ## Choix d’architecture
 
 Le frontend actif est `src/` (Dockerfile racine). Le frontend historique `frontend/` n'est pas modifié. L'espace `/explorer` utilise un arbre binaire de divisions horizontales et verticales et une géométrie normalisée. Les six panneaux sont des frères React à clés stables, afin que le changement de rectangle, d'ancrage ou de visibilité ne recrée pas l'instance MapLibre. Aucun paquet supplémentaire, aucun changement de données, de publication ou d'API.

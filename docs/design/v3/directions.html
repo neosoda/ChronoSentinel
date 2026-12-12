@@ -1,0 +1,54 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>ChronoSentinel v3 — trois directions</title>
+<style>
+@font-face{font-family:News;src:url(../../../node_modules/@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:News;font-style:italic;src:url(../../../node_modules/@fontsource-variable/newsreader/files/newsreader-latin-opsz-italic.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:Inst;src:url(../../../node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2) format('woff2');font-weight:400 700}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 Inst,sans-serif;background:#ddd6c8;padding:32px;display:grid;gap:28px}
+h1{font:400 34px News;margin:0 0 4px}.board>p{margin:0 0 8px;max-width:80ch}
+.d{display:grid;grid-template-columns:1.6fr 1fr;min-height:520px;overflow:hidden}
+.d .hero{position:relative;background-size:cover;background-position:center}
+.d .side{padding:32px;display:flex;flex-direction:column;gap:14px}
+.tag{font:600 11px Inst;letter-spacing:.14em;text-transform:uppercase}
+.sw{display:flex;gap:6px}.sw i{width:44px;height:44px;display:block}
+.verdict{margin-top:auto;font-size:13px}
+/* A musée */
+.a{background:#F4EFE6;color:#1F211D}.a .hero{margin:28px 0 28px 28px}
+.a h2{font:300 64px/0.95 News;letter-spacing:-.02em;margin:0}.a h2 em{font-style:italic;color:#7C4626}
+.a .tag{color:#7C4626}
+/* B atlas */
+.b{background:#1F3329;color:#EDE6D6}.b .side{border-left:1px solid #3d5649}
+.b h2{font:500 46px/1 News;margin:0;font-variant:small-caps;letter-spacing:.04em}.b .tag{color:#C99366}
+.b .hero:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 59px,rgba(237,230,214,.18) 59px 60px),repeating-linear-gradient(90deg,transparent 0 59px,rgba(237,230,214,.18) 59px 60px)}
+/* C documentaire */
+.c{background:#121411;color:#EEE9DF;grid-template-columns:1fr}.c .hero{min-height:520px}
+.c .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,20,17,.1) 40%,rgba(18,20,17,.92))}
+.c .over{position:absolute;left:40px;bottom:36px;right:40px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.c h2{font:300 92px/.9 News;letter-spacing:-.03em;margin:0}.c .tag{color:#D49A6A}
+.ruler{display:flex;gap:0;margin-top:18px;border-top:1px solid rgba(238,233,223,.35)}.ruler span{flex:1;padding-top:8px;font-size:12px;opacity:.75}.ruler span.on{opacity:1;border-top:2px solid #D49A6A;margin-top:-1.5px}
+.cap{font-size:12px;opacity:.8;max-width:34ch;text-align:right}
+.s{background:#F4EFE6;padding:32px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+.s h2{font:400 36px News;margin:0 0 8px}
+</style>
+<div class="board"><h1>Trois directions artistiques</h1><p>Mêmes contenus réels (restitutions du dépôt, statut « à vérifier »), trois partis pris. Planche de travail, non publiée.</p></div>
+
+<section class="d a"><div class="hero" style="background-image:url(../../../resources/reconstitutions/lot-complementaire-2026-12-12/image-07.webp)"></div>
+<div class="side"><span class="tag">A · Musée contemporain</span><h2>Champigneulles,<br><em>à travers</em> les siècles</h2>
+<p>Fond ivoire, serif éditoriale fine, images encadrées comme des cimaises. Lecture longue confortable.</p>
+<div class="sw"><i style="background:#F4EFE6;outline:1px solid #ccc"></i><i style="background:#E4DACA"></i><i style="background:#7C4626"></i><i style="background:#1F211D"></i></div>
+<p class="verdict"><b>+</b> lisibilité, sérieux, idéal pour les fiches. <b>−</b> la carte et les restitutions perdent leur force sur fond clair ; manque d'immersion à l'entrée.</p></div></section>
+
+<section class="d b"><div class="hero" style="background-image:url(../../../resources/reconstitutions/revue-2026-12-12/Fourasse-500-av-JC/fourasse-vers-500-av-jc-vue-aerienne-oblique-v01.webp)"></div>
+<div class="side"><span class="tag">B · Atlas historique</span><h2>Atlas de<br>Champigneulles</h2>
+<p>Vert forêt, cuivre patiné, carroyage discret, petites capitales. Évoque les atlas anciens.</p>
+<div class="sw"><i style="background:#1F3329"></i><i style="background:#2F4B3C"></i><i style="background:#C99366"></i><i style="background:#EDE6D6"></i></div>
+<p class="verdict"><b>+</b> identité forte, cartographique. <b>−</b> vite pastiche (carroyage, capitales) ; le vert sombre partout fatigue et rappelle la v2 jugée datée.</p></div></section>
+
+<section class="d c"><div class="hero" style="background-image:url(../../../resources/reconstitutions/lot-complementaire-2026-12-12/image-11.webp)">
+<div class="over"><div><span class="tag">C · Immersion documentaire</span><h2>Champigneulles</h2><p style="font:italic 300 26px News;margin:6px 0 0">Explorez les lieux. Traversez les siècles.</p>
+<div class="ruler"><span>Préhistoire</span><span>Antiquité</span><span class="on">Moyen Âge</span><span>Ép. moderne</span><span>XIXe</span><span>XXe</span><span>Aujourd'hui</span></div></div>
+<p class="cap">Saint-Barthélemy vers 1130 · Restitution IA, hypothèse — ni plan ni architecture attestés.</p></div></div></section>
+
+<section class="s"><div><span class="tag" style="color:#7C4626">Synthèse retenue · « Atlas documentaire »</span><h2>Immersion à l'entrée, musée pour la lecture</h2>
+<p>Charbon profond et pleine image pour les surfaces d'exploration (accueil, carte, visionneuse) ; ivoire pierre et serif éditoriale pour les dossiers ; cuivre patiné comme unique accent ; forêt réservée aux états « attesté » et à la carte. Aucune texture vieillie, aucun carroyage décoratif.</p></div>
+<div><p><b>Typographie</b><br><span style="font:300 40px/1 News">Newsreader</span><br>titres, récits, citations (axe optique)<br><span style="font:500 22px Inst">Instrument Sans</span><br>interface, légendes, chiffres tabulaires</p></div>
+<div><p><b>Palette</b></p><div class="sw"><i style="background:#121411"></i><i style="background:#F4EFE6;outline:1px solid #ccc"></i><i style="background:#E4DACA"></i><i style="background:#A4643A"></i><i style="background:#2F4B3C"></i><i style="background:#6F8F86"></i></div><p style="font-size:13px">charbon · ivoire · pierre · cuivre · forêt · vert-de-gris</p></div></section>

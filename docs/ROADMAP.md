@@ -72,3 +72,8 @@ CS-006/CS-008 : implémentation de six panneaux, modes, redimensionnement et anc
 Seize images et leurs variantes WebP sont inventoriées dans `resources/reconstitutions/lot-complementaire-2026-12-12/`. Les notices et rattachements sont préparés en statut à vérifier, sans nouvelle géométrie ni publication automatique. Revue humaine, droits, origine et compléments sur plusieurs scènes restent ouverts avant diffusion. Les URL des notices nécessitent un téléversement via l’administration avant activation.
 
 La visionneuse des restitutions dans les fiches propose agrandissement, zoom, navigation et fermeture clavier ; seuls les médias publiés par le filtre du corpus peuvent y apparaître. Typecheck, lint, tests unitaires et build réussis le 12/12/2026. La recette Playwright n’a pas démarré sous Windows : le serveur de test utilise `rm`, indisponible dans cet environnement.
+
+## Refonte v3 « Atlas documentaire » — 12/12/2026
+
+Accueil « porte du temps », carte plein écran, 11 chapitres d'époque, index et dossiers muséaux des lieux, archives (cartes, documents, sources, méthode), recherche globale, design system centralisé. Les 18 restitutions sélectionnées sont publiées sur décision de Neo (D-24). Typecheck, lint, 53 tests unitaires, 56 tests Playwright dont contrôle axe-core WCAG AA réussis le 12/12/2026 dans le conteneur. Rapport, mesures et limites : [REFONTE_V3.md](REFONTE_V3.md). Suites : recette visuelle en production (photos Wikimedia, fonds IGN), lot `revue-2026-12-12`, performance de la carte sur mobile, test avec des visiteurs.
+

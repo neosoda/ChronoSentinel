@@ -1,0 +1,60 @@
+name: CI
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validation:
+    name: Tests, lint, typecheck et builds
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      CI: "true"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Node.js 26
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: "26"
+          package-manager-cache: false
+      - name: Installation racine
+        run: npm ci --no-audit --no-fund
+      - name: Validation du corpus
+        run: npm run validate:data
+      - name: Typecheck racine
+        run: npm run typecheck
+      - name: Lint
+        run: npm run lint
+      - name: Tests racine
+        run: npm test
+      - name: Build racine
+        run: npm run build
+      - name: Installation frontend
+        working-directory: frontend
+        run: npm ci --no-audit --no-fund
+      - name: Typecheck frontend
+        working-directory: frontend
+        run: npm run typecheck
+      - name: Tests frontend
+        working-directory: frontend
+        run: npm test
+      - name: Build frontend
+        working-directory: frontend
+        run: npm run build
+      - name: Build Docker production
+        run: docker build -t chronosentinel:ci .
+      - name: Build Docker statique
+        run: docker build -f frontend/Dockerfile -t chronosentinel-static:ci .

@@ -4,6 +4,9 @@
   "version": "0.1.0",
   "type": "module",
   "description": "ChronoSentinel — musée numérique de Champigneulles à travers les siècles",
+  "engines": {
+    "node": ">=26"
+  },
   "scripts": {
     "sync-data": "node scripts/sync-data.mjs",
     "validate": "node scripts/sync-data.mjs && node scripts/validate-data.mjs",

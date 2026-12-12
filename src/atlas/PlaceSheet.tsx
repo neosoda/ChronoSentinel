@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Corpus, Media, Place } from '../../shared/schema';
 import { CATEGORY_LABELS, CERTAINTY_LABELS, PRECISION_LABELS, geometryCenter } from '../../shared/logic';
 import type { CompareState } from './CompareView';
@@ -26,13 +26,11 @@ function SourceRefs({ ids, corpus }: { ids: string[]; corpus: Corpus }) {
   );
 }
 
-function MediaFigure({ m }: { m: Media }) {
+function MediaFigure({ m, onOpen }: { m: Media; onOpen?: () => void }) {
   return (
     <figure className={m.aiGenerated ? 'media ai' : 'media'}>
       {m.aiGenerated && <p className="ai-flag">Illustration générée par IA — hypothèse, pas une preuve</p>}
-      <a href={m.pageUrl ?? m.url} target="_blank" rel="noreferrer">
-        <img src={m.thumbUrl ?? m.url} alt={m.alt} loading="lazy" referrerPolicy="no-referrer" />
-      </a>
+      {onOpen ? <button className="media-open" onClick={onOpen} aria-label={`Agrandir : ${m.title}`}><img src={m.thumbUrl ?? m.url} alt={m.alt} loading="lazy" referrerPolicy="no-referrer" /></button> : <a href={m.pageUrl ?? m.url} target="_blank" rel="noreferrer"><img src={m.thumbUrl ?? m.url} alt={m.alt} loading="lazy" referrerPolicy="no-referrer" /></a>}
       <figcaption>
         <strong>{m.title}</strong>
         {m.caption && <span> {m.caption}</span>}
@@ -43,6 +41,29 @@ function MediaFigure({ m }: { m: Media }) {
       </figcaption>
     </figure>
   );
+}
+
+function ImageViewer({ images, index, onChange, onClose }: { images: Media[]; index: number; onChange: (i: number) => void; onClose: () => void }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [zoom, setZoom] = useState(false);
+  const image = images[index];
+  useEffect(() => { dialog.current?.showModal(); }, []);
+  useEffect(() => { setZoom(false); }, [index]);
+  if (!image) return null;
+  return <dialog ref={dialog} className="image-viewer" aria-label="Visionneuse d’images" onClose={onClose} onKeyDown={(e) => {
+    if (e.key === 'ArrowLeft') onChange((index + images.length - 1) % images.length);
+    if (e.key === 'ArrowRight') onChange((index + 1) % images.length);
+  }}>
+    <header><strong>{image.title}</strong><button onClick={onClose}>Fermer</button></header>
+    <div className="image-viewer-stage"><img className={zoom ? 'zoomed' : ''} src={image.url} alt={image.alt} /></div>
+    <div className="image-viewer-controls">
+      <button onClick={() => onChange((index + images.length - 1) % images.length)} disabled={images.length < 2}>Précédente</button>
+      <span>{index + 1} / {images.length}</span>
+      <button onClick={() => onChange((index + 1) % images.length)} disabled={images.length < 2}>Suivante</button>
+      <button onClick={() => setZoom(!zoom)} aria-pressed={zoom}>{zoom ? 'Réduire' : 'Zoomer'}</button>
+    </div>
+    <p>Illustration générée par IA — hypothèse, pas une preuve. {image.caption}</p>
+  </dialog>;
 }
 
 function externalLinks(lon: number, lat: number) {
@@ -67,9 +88,11 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
   separateArchives?: boolean;
 }) {
   const ref = useRef<HTMLElement>(null);
+  const [imageIndex, setImageIndex] = useState<number | null>(null);
   useEffect(() => {
     if (view === 'all' && ref.current?.getClientRects().length) ref.current.focus();
     ref.current?.scrollTo?.({ top: 0 });
+    setImageIndex(null);
   }, [p.id, view]);
   const full = view === 'all';
   const showImages = view === 'images' || (full && !separateImages);
@@ -240,7 +263,8 @@ export function PlaceSheet({ place: p, corpus, onClose, onSelectPlace, onCompare
               <ul className="small">{r.hypotheses.map((h, i) => <li key={i}>{h}</li>)}</ul>
             </div>
           ))}
-          <div className="gallery">{ai.map((m) => <MediaFigure key={m.id} m={m} />)}</div>
+          <div className="gallery">{ai.map((m, i) => <MediaFigure key={m.id} m={m} onOpen={() => setImageIndex(i)} />)}</div>
+          {imageIndex !== null && <ImageViewer images={ai} index={imageIndex} onChange={setImageIndex} onClose={() => setImageIndex(null)} />}
         </section>
       )}
 

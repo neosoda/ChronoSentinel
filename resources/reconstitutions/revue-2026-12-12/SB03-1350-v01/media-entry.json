@@ -1,0 +1,26 @@
+{
+  "id": "ia-saint-barthelemy-1350-coeur-hameau-v01",
+  "status": "a_verifier",
+  "kind": "reconstitution_ia",
+  "title": "Saint-Barthélemy vers 1350 — au cœur du hameau",
+  "url": "/media/reconstitutions/bas-moyen-age/saint-barthelemy/saint-barthelemy-1350-coeur-du-hameau-v01.webp",
+  "alt": "Illustration IA d’un chemin de terre bordé de maisons médiévales, de villageois et d’une église au loin.",
+  "caption": "Concept IA hypothétique, non géoréférencé, en attente de revue humaine. Le plan du hameau, l’architecture et le point de vue ne sont pas attestés. WebP conservé hors public jusqu’à validation.",
+  "dateLabel": "12 décembre 2026 (création IA)",
+  "year": 2026,
+  "author": "ChronoSentinel — ChatGPT / OpenAI",
+  "licence": "À définir avant diffusion",
+  "credit": "ChronoSentinel — image générée par IA",
+  "aiGenerated": true,
+  "viewpoint": null,
+  "placeIds": [
+    "saint-barthelemy"
+  ],
+  "sourceIds": [
+    "src-r01",
+    "src-s01",
+    "src-s02",
+    "src-a02",
+    "src-a05"
+  ]
+}

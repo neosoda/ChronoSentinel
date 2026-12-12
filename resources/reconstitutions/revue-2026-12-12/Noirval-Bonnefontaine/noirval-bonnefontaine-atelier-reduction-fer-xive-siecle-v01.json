@@ -1,0 +1,85 @@
+{
+  "id": "ia-noirval-bonnefontaine-fer-xive",
+  "version": 1,
+  "title": "Noirval-Bonnefontaine — atelier de réduction du fer au XIVe siècle",
+  "placeId": "noirval-bonnefontaine",
+  "place": "Noirval-Bonnefontaine, Champigneulles, Meurthe-et-Moselle, France",
+  "period": "Moyen Âge — XIVe siècle",
+  "description": "Restitution hypothétique générée par IA d’un atelier de réduction du fer au XIVe siècle. Activité archéologiquement documentée ; fourneaux, abris, gestes et disposition conjecturaux. Non géoréférencée, à vérifier.",
+  "alt": "Dans une clairière boisée, des artisans travaillent près de fourneaux, de paniers de minerai et de charbon, et d’un abri en bois.",
+  "status": "a_verifier",
+  "certainty": "hypothetique",
+  "location": {
+    "precision": "zone",
+    "coordinates": null,
+    "viewpoint": null,
+    "note": "Pas de localisation fine ni de correspondance avec une photographie actuelle."
+  },
+  "sources": [
+    {
+      "id": "src-r27",
+      "reference": "Dohr et Leroy, notice de fouille, Archéologie médiévale, 2014",
+      "url": "https://doi.org/10.4000/archeomed.9460",
+      "access": "Notice consultée selon le dossier historique du dépôt ; non relue dans cette opération.",
+      "contribution": "Emplacements de réduction, fourneaux superposés, foyers plats et crassier."
+    },
+    {
+      "id": "src-r04",
+      "reference": "Rémy Jeannot, Marc Leroy, Olivier Girardclos, communication dendro-anthracologique, 2025, HAL hal-05532640v1",
+      "url": "https://productionfer.sciencesconf.org/data/pages/book_productionfer_fr.pdf#page=66",
+      "access": "Résumé référencé dans le dossier du dépôt ; non relu dans cette opération.",
+      "contribution": "Charbons majoritairement de hêtre."
+    },
+    {
+      "id": "src-s07",
+      "reference": "Marc Leroy et Paul Merluzzo, Ateliers de production du fer et savoir-faire techniques en Lorraine, chapitre 3",
+      "url": "https://editions.univ-lorraine.fr/edul/catalog/book/b9782384512263",
+      "access": "Chapitre intégral non obtenu ; annonce 2026, fiche bibliographique 2027 selon le dossier.",
+      "contribution": "Contexte régional ; détails locaux non vérifiés."
+    },
+    {
+      "id": "src-r11",
+      "reference": "Myriam Dohr, Marc Leroy et al., Un établissement sidérurgique médiéval : une forge de l’abbaye Saint-Arnould de Metz ?, Inrap, 2015, 353 p.",
+      "access": "Rapport non obtenu.",
+      "contribution": "Référence de fouille à consulter ; attribution à l’abbaye non établie."
+    }
+  ],
+  "sourceDossier": "docs/histoire/NOIRVAL_BONNEFONTAINE.md",
+  "hypotheses": [
+    "Formes, dimensions, nombre de fourneaux en service simultanément et organisation spatiale conjecturaux ; la fouille signale plusieurs emplacements de réduction et des phases successives.",
+    "Soufflets manuels, gestes de post-réduction, outils, vêtements, minerai figuré et abri en bois sont des choix d'illustration, non attestés dans cette configuration. Aucun bâtiment identifié dans la notice R27.",
+    "Le lien direct avec Saint-Barthélemy et une date précise dans le XIVe siècle restent incertains. Aucune roue hydraulique ni position de caméra réelle n'est affirmée.",
+    "La scène évoque une forêt feuillue ; les charbons étudiés sont presque exclusivement de hêtre, sans prouver une forêt exclusivement de hêtres."
+  ],
+  "origin": {
+    "aiGenerated": true,
+    "tool": "ChatGPT / OpenAI Image Generation",
+    "generatedAt": "2026-12-12",
+    "generationId": "32cb5d66-0582-46d2-84cd-52f841e3340c",
+    "licence": "À définir ; revue humaine et droits à vérifier avant publication",
+    "promptUser": "Génère une photographie historique hyperréaliste d’un atelier médiéval de production du fer dans le secteur de Noirval-Bonnefontaine, près de Saint-Barthélemy, à Champigneulles, au XIVe siècle. Dans un environnement forestier lorrain, représente des artisans travaillant autour d’installations de réduction du minerai de fer historiquement plausibles, avec des structures artisanales modestes, du charbon de bois, des outils, des résidus métallurgiques et des abris en bois. Appuie-toi sur les connaissances archéologiques relatives aux ateliers de production du fer en Lorraine aux XIIIe et XIVe siècles. L’activité métallurgique est documentée, mais l’organisation précise de l’atelier et sa position par rapport au village restent incertaines. Ne les présente pas comme établies. Atmosphère chaleureuse et enfumée, rayons de lumière traversant les arbres, artisans concentrés sur leur travail, textures réalistes de terre, de bois, de charbon et de métal. Photographie documentaire immersive, objectif 35 mm, résolution 4K, format 16:9. Vérifie les procédés techniques, les équipements et les vêtements, puis élimine tout anachronisme industriel."
+  },
+  "files": {
+    "original": {
+      "path": "docs/illustrations/moyen-age/noirval-bonnefontaine/noirval-bonnefontaine-atelier-reduction-fer-xive-siecle-v01.png",
+      "sha256": "72fb257ffd5a92bd7cb3455bb286995bd2372cdd37925208511360e1acf57f22",
+      "bytes": 3000625,
+      "width": 1672,
+      "height": 941
+    },
+    "webp": {
+      "path": "prototype/media/illustrations/moyen-age/noirval-bonnefontaine/noirval-bonnefontaine-atelier-reduction-fer-xive-siecle-v01.webp",
+      "sha256": "c2ba410c55309c52ebbd4accfd6ff363270b94ec71d0a0389a35bbc3703cfaca",
+      "bytes": 300050,
+      "width": 1672,
+      "height": 941,
+      "quality": 84,
+      "method": 6
+    }
+  },
+  "limitations": [
+    "Résolution native 1672 × 941, non 4K ; aucun agrandissement artificiel.",
+    "L’image ne constitue pas une preuve historique. Revue technique des fourneaux, soufflets, minerai et gestes encore nécessaire.",
+    "WebP conservé hors public/ conformément à scripts/build-seed.ts ; URL destinée à une publication ultérieure après validation."
+  ]
+}

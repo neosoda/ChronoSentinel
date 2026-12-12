@@ -1,0 +1,152 @@
+{
+  "id": "champigneulles-brasserie-vers-1900-vue-rue-v01",
+  "title": "La brasserie de Champigneulles vers 1900 — vue depuis une rue",
+  "kind": "illustration_ia",
+  "status": "a_verifier",
+  "certainty": "hypothetique",
+  "periodIds": [
+    "xxe"
+  ],
+  "placeIds": [
+    "brasserie"
+  ],
+  "year": 1900,
+  "dateLabel": "Vers 1900 (cadre narratif, Belle Époque)",
+  "createdAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "location": {
+    "commune": "Champigneulles (Meurthe-et-Moselle, 54115)",
+    "description": "Secteur de la brasserie, entre gare et canal ; rue Gabriel-Bour évoquée comme piste uniquement.",
+    "precision": "zone",
+    "certainty": "hypothetique",
+    "cameraCoordinates": null,
+    "cameraHeading": null,
+    "sameViewTodayVerified": false,
+    "presentReference": {
+      "mediaId": "photo-brasserie-2022",
+      "url": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307323.jpg",
+      "note": "Photo contemporaine répertoriée dans le corpus ; non appariée au cadrage généré."
+    }
+  },
+  "description": "Vue à hauteur humaine d’une rue bordée de maisons et d’un ensemble brassicole : ouvriers, fûts de bois, attelage hippomobile, façades de pierre et de brique, cheminée et coteau boisé. Simulation photographique couleur, non photographie ancienne.",
+  "alt": "Restitution IA hypothétique de la brasserie vers 1900, avec ouvriers, tonneaux et charrette à cheval dans une rue de Champigneulles.",
+  "caption": "Restitution hypothétique générée par IA — Champigneulles, vers 1900. Architecture et point de vue non authentifiés.",
+  "sources": [
+    {
+      "title": "Brasseries (Champigneulles)",
+      "institution": "IMAGE’EST",
+      "author": "Anonyme",
+      "date": "1900 environ",
+      "reference": "FI-0125-0011",
+      "url": "https://www.image-est.fr/fiche-documentaire-brasseries-champigneulles-1284-7436-2-0.html",
+      "access": "Notice HTML consultée le 2026-12-12 ; fichier image inaccessible.",
+      "contribution": "Existence d’une vue extérieure contemporaine et raison sociale initiale ; ne valide ni le plan ni le cadrage.",
+      "rights": "Ayant droit IMAGE’EST selon la notice ; aucune reproduction importée."
+    },
+    {
+      "title": "La brasserie",
+      "institution": "Ville de Champigneulles",
+      "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/patrimoine/la-brasserie",
+      "access": "Texte consulté le 2026-12-12.",
+      "contribution": "Fondation en 1897, production et distribution en fûts, développement industriel ; seconde malterie et cité du Beausoleil datées de 1924.",
+      "rights": "Texte référencé uniquement."
+    },
+    {
+      "title": "Attestation de la Grande Brasserie (Champigneulles)",
+      "institution": "IMAGE’EST",
+      "date": "1900-11-03",
+      "url": "https://www.image-est.fr/fiche-documentaire-attestation-de-la-grande-brasserie-champigneulles-1442-7026-2-0.html",
+      "access": "Notice indexée ; page inaccessible à l’ouverture.",
+      "contribution": "Piste concernant les liens avec la tonnellerie nancéienne ; original non examiné.",
+      "rights": "À vérifier."
+    },
+    {
+      "title": "Champigneulles - Gare et Brasserie",
+      "institution": "Limédia Galeries",
+      "reference": "FIC KAR 06 127 / FP-20261209-004",
+      "date": "1900–1920",
+      "url": "https://galeries.limedia.fr/ark:/79345/djx76ct8kh6t33bq/",
+      "access": "Notice recensée dans docs/histoire/archives/INDEX-2026-12-09.md ; image non examinée dans cette passe.",
+      "contribution": "Piste de comparaison ; intervalle trop large pour valider un état de 1900.",
+      "rights": "Domaine public / Licence ouverte Etalab selon le catalogue du projet."
+    },
+    {
+      "title": "Les brasseries",
+      "institution": "Office de tourisme du Bassin de Pompey",
+      "sourceId": "src-ot-brasseries",
+      "url": "https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature/les-brasseries",
+      "access": "Référence existante dans data/seed/curation.json ; extrait indexé consulté le 2026-12-12.",
+      "contribution": "Contexte de fondation ; pas de plan architectural."
+    }
+  ],
+  "hypotheses": {
+    "atteste": [
+      "Fondation en 1897 ; appellation d’origine Grande Brasserie de la Moselle de Champigneulles-Nancy, selon les notices et le récit municipal."
+    ],
+    "plausible": [
+      "Livraison et manutention de fûts ; vêtements et attelages compatibles avec la période à un niveau général."
+    ],
+    "hypothetique": [
+      "Organisation de la rue, bâtiments, volumes, cheminée, portail, inscription peinte, maisons, revêtement, relief visible et activités représentées.",
+      "Emplacement et orientation du photographe."
+    ],
+    "inconnu": [
+      "Plans de construction et cadastre précisément datés autour de 1900 ; comparaison architecturale de la photographie FI-0125-0011 ; date de construction des bâtiments représentés."
+    ],
+    "exclusions": [
+      "Ne pas assimiler les constructions figurées aux agrandissements documentés de 1924.",
+      "Ne pas utiliser les vues de 1929 ou 1957 pour authentifier l’état de 1900."
+    ]
+  },
+  "origin": {
+    "type": "generated_ai",
+    "tool": "OpenAI ChatGPT — génération d’image",
+    "generationId": "7a46335a-aba4-433a-8a15-a0574be6b61c",
+    "version": "v01",
+    "createdDate": "2026-12-12",
+    "originalFileName": "a_wide_realistic_historical_street_scene_in_dayli.png",
+    "prompt": "Générer une photographie couleur hyperréaliste de Champigneulles vers 1900, au début du développement brassicole après 1897. Rue publique à hauteur humaine, bâtiments industriels, habitations, ouvriers et attelages, architecture lorraine et vêtements Belle Époque, lumière naturelle, objectif 35 mm, format 16:9, sans sépia ; vérifier les archives et signaler les hypothèses.",
+    "promptType": "Résumé de la demande utilisateur ; prompt interne non disponible.",
+    "requestedResolution": "4K",
+    "actualResolution": "1672 × 941",
+    "referenceImagesVerified": false,
+    "rights": "Production IA pour ChronoSentinel ; revue des droits et conditions de diffusion avant publication."
+  },
+  "assets": [
+    {
+      "role": "original",
+      "path": "docs/illustrations/reconstitutions/xxe/brasserie/champigneulles-brasserie-vers-1900-vue-rue-v01.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3222219,
+      "sha256": "3809dd8503407000809fc81cabe251646597dd491848b24ba8e8b9b4ae2c76ff"
+    },
+    {
+      "role": "web",
+      "path": "docs/illustrations/reconstitutions/xxe/brasserie/champigneulles-brasserie-vers-1900-vue-rue-v01.webp",
+      "format": "WebP",
+      "width": 1672,
+      "height": 941,
+      "bytes": 345350,
+      "sha256": "33f65f5abd3c085818d7c2651413736c73a5b1ed5c926224952366b04be60773"
+    }
+  ],
+  "webOptimization": {
+    "encoder": "Pillow WebP",
+    "quality": 84,
+    "method": 6,
+    "resized": false,
+    "psnrDb": 36.56
+  },
+  "publication": {
+    "public": false,
+    "humanReviewRequired": true,
+    "appIntegration": "Préparée par les identifiants du corpus ; pas d’ajout au seed public, pas de point de vue géoréférencé, pas de comparateur aligné.",
+    "validation": [
+      "PNG original identique octet pour octet ; décodage PNG et WebP réussi ; dimensions identiques ; SHA-256 renseignés.",
+      "Revue visuelle : pas d’anachronisme évident relevé, mais conformité architecturale et exactitude du point de vue non démontrées.",
+      "Avant publication : acquérir et comparer FI-0125-0011, vérifier plan/cadastre et droits ; revue humaine historique et artistique."
+    ]
+  }
+}

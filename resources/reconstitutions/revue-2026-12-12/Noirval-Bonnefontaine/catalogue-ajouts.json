@@ -1,0 +1,64 @@
+{
+  "media": [
+    {
+      "id": "ia-noirval-bonnefontaine-fer-xive",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Noirval-Bonnefontaine — atelier de réduction du fer au XIVe siècle",
+      "url": "/media/illustrations/moyen-age/noirval-bonnefontaine/noirval-bonnefontaine-atelier-reduction-fer-xive-siecle-v01.webp",
+      "alt": "Dans une clairière boisée, des artisans travaillent près de fourneaux, de paniers de minerai et de charbon, et d’un abri en bois.",
+      "caption": "Restitution hypothétique générée par IA d’un atelier de réduction du fer au XIVe siècle. Activité archéologiquement documentée ; fourneaux, abris, gestes et disposition conjecturaux. Non géoréférencée, à vérifier.",
+      "dateLabel": "12 décembre 2026",
+      "year": 2026,
+      "author": "ChronoSentinel — image générée avec ChatGPT (OpenAI)",
+      "licence": "À définir",
+      "aiGenerated": true,
+      "placeIds": [
+        "noirval-bonnefontaine"
+      ],
+      "sourceIds": [
+        "src-r27",
+        "src-r04",
+        "src-s07",
+        "src-r11"
+      ]
+    }
+  ],
+  "reconstructions": [
+    {
+      "id": "rec-noirval-bonnefontaine-fer-xive",
+      "status": "a_verifier",
+      "title": "Noirval-Bonnefontaine — atelier de réduction du fer au XIVe siècle",
+      "kind": "illustration",
+      "periodLabel": "XIVe siècle (cadre de restitution)",
+      "dates": {
+        "start": 1301,
+        "end": 1400,
+        "label": "XIVe siècle",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "noirval-bonnefontaine"
+      ],
+      "mediaIds": [
+        "ia-noirval-bonnefontaine-fer-xive"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Formes, dimensions, nombre de fourneaux en service simultanément et organisation spatiale conjecturaux ; la fouille signale plusieurs emplacements de réduction et des phases successives.",
+        "Soufflets manuels, gestes de post-réduction, outils, vêtements, minerai figuré et abri en bois sont des choix d'illustration, non attestés dans cette configuration. Aucun bâtiment identifié dans la notice R27.",
+        "Le lien direct avec Saint-Barthélemy et une date précise dans le XIVe siècle restent incertains. Aucune roue hydraulique ni position de caméra réelle n'est affirmée.",
+        "La scène évoque une forêt feuillue ; les charbons étudiés sont presque exclusivement de hêtre, sans prouver une forêt exclusivement de hêtres."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r27",
+        "src-r04",
+        "src-s07",
+        "src-r11"
+      ]
+    }
+  ]
+}

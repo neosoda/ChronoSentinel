@@ -1,0 +1,112 @@
+{
+  "id": "rec-sb-02-chemin-arrivee-v01",
+  "sceneId": "SB-02",
+  "version": 1,
+  "title": "Saint-Barthélemy vers 1350 — chemin d’arrivée",
+  "status": "a_verifier",
+  "certainty": "hypothetique",
+  "kind": "reconstitution_ia",
+  "aiGenerated": true,
+  "placeIds": [
+    "saint-barthelemy",
+    "vallon-de-bellefontaine"
+  ],
+  "periodId": "bas-moyen-age",
+  "periodLabel": "Vers 1350",
+  "year": 1350,
+  "commune": "Champigneulles",
+  "insee": "54115",
+  "description": "Vue depuis un chemin descendant vers un petit hameau rural : maisons de bois, torchis et pierre, couvertures de chaume, lieu de culte, jardins, enclos, ruisseau et habitants au travail, dans un vallon boisé au printemps.",
+  "alt": "Reconstitution IA : chemin boueux vers un hameau médiéval, maisons de chaume à gauche, jardins et ruisseau à droite, chapelle en arrière-plan.",
+  "caption": "Reconstitution hypothétique de Saint-Barthélemy vers 1350 — image générée par IA, non géoréférencée.",
+  "location": {
+    "precision": "zone",
+    "coordinates": null,
+    "viewpoint": null,
+    "bearing": null,
+    "method": "Rattachement au secteur documenté du vallon ; pas de pose caméra ni de position médiévale démontrées."
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "reference": "Mairie, Histoire",
+      "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/histoire",
+      "scope": "Tradition locale et secteur, pas de plan en 1350."
+    },
+    {
+      "id": "S02",
+      "reference": "Mairie, Vallon de Bellefontaine",
+      "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/espaces-de-nature/vallon-de-bellefontaine",
+      "scope": "Contexte paysager actuel, non preuve de son état médiéval."
+    },
+    {
+      "id": "R01",
+      "reference": "TELMA 118146, octobre 1130 ; Calmet 1728, t. II, col. 291–292",
+      "url": "https://telma.irht.cnrs.fr/chartes/118146",
+      "scope": "Mention d’une église dans la tradition éditée ; original non examiné ; architecture et état vers 1350 inconnus."
+    },
+    {
+      "id": "A02",
+      "reference": "AD54, inventaire série H, H204 (plan de 1741)",
+      "scope": "Piste documentaire ; plan original non visualisé."
+    }
+  ],
+  "sourceRegistry": "docs/histoire/SOURCES.md",
+  "historicalDossier": "docs/histoire/SAINT_BARTHELEMY.md",
+  "artDirection": "docs/illustrations/BIBLE_SAINT_BARTHELEMY.md",
+  "sourceAccess": "Références reprises du dossier et du registre du dépôt consultés pour cet import ; aucune nouvelle consultation des originaux.",
+  "hypotheses": [
+    "Nombre, implantation, orientation, dimensions et forme des bâtiments et chemins inconnus.",
+    "Église en pierre et clocher-mur : choix conjecturaux, état en 1350 non attesté. Ouvertures à revoir dans le cadre des analogies architecturales.",
+    "Matériaux, couvertures, clôtures, outils, vêtements, activités et cultures : propositions visuelles à documenter par analogies régionales.",
+    "Ruisseau, passerelle, relief, végétation et répartition des cultures : composition plausible, non relevé du terrain médiéval. Dalle LiDAR du corpus hors Bellefontaine.",
+    "Saison, lumière, habitants et animaux : scénographie, pas de données démographiques.",
+    "Aucun étang médiéval, atelier positionné ou appariement photographique actuel affirmé."
+  ],
+  "provenance": {
+    "tool": "ChatGPT — génération d’image OpenAI",
+    "generationId": "0c2c8e5b-dd57-467d-b4da-014e80d7a417",
+    "generatedAt": "2026-12-12",
+    "modelVersion": null,
+    "seed": null,
+    "referenceContext": [
+      "Quatre concepts IA du corpus : docs/illustrations/saint-barthelemy/01-hameau.png à 04-vue-immersive.png (contexte visuel, pas des preuves).",
+      "Références paysagères contemporaines évoquées au moment de la génération ; aucune pose caméra établie."
+    ],
+    "requestedRendering": "Photographie documentaire 35 mm, format 16:9, 4K demandé ; sortie réelle 1672 × 941, sans upscale.",
+    "prompt": "Génère une photographie historique d’un réalisme exceptionnel représentant le village médiéval disparu de Saint-Barthélemy, situé dans le vallon de Bellefontaine, sur le territoire actuel de Champigneulles, vers 1350. Le spectateur découvre le village depuis un chemin descendant dans le vallon. Un petit ensemble d’habitations rurales en bois, torchis et pierre calcaire, des toitures de chaume, une modeste église médiévale de tradition romane, des jardins, des enclos, des cultures et un ruisseau composent le paysage. Des habitants travaillent, discutent, transportent du bois et s’occupent des animaux. La vie quotidienne doit paraître spontanée et authentique. Respecte le relief réel du vallon de Bellefontaine, ses versants, son hydrologie et son environnement naturel. Utilise les cartes et photographies contemporaines fournies comme références topographiques, sans reproduire les aménagements modernes. Ne considère pas la position exacte du village, de l’église ou des étangs comme attestée. Ambiance printanière, lumière douce du matin, fumée discrète des foyers, chemins légèrement humides. Rendu photographique 4K, format 16:9, objectif 35 mm. Aucun château imaginaire, aucune architecture monumentale, aucun anachronisme, aucune esthétique de fantasy médiévale. Analyse, génère, vérifie et corrige la scène jusqu’à obtenir une restitution historiquement plausible et visuellement crédible."
+  },
+  "rights": {
+    "credit": "Projet ChronoSentinel — image générée par IA (OpenAI)",
+    "licence": "À définir",
+    "publicationApproved": false
+  },
+  "review": {
+    "technical": "Original conservé à l’octet ; PNG et WebP décodables, dimensions identiques, SHA-256 vérifiés.",
+    "historical": "Revue humaine nécessaire. Cohérence avec image maîtresse et relief exact non validés.",
+    "publication": "Non autorisée avant revue humaine et vérification des droits."
+  },
+  "files": {
+    "original": {
+      "path": "resources/reconstitutions/bas-moyen-age/saint-barthelemy/saint-barthelemy-1350-sb-02-chemin-arrivee-v01.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3678382,
+      "sha256": "cd088ea321fcf0435249d6153cfa92d06c37cab2340d47271d8b2ed7e74bf61b"
+    },
+    "web": {
+      "path": "resources/reconstitutions/bas-moyen-age/saint-barthelemy/saint-barthelemy-1350-sb-02-chemin-arrivee-v01.webp",
+      "format": "WEBP",
+      "width": 1672,
+      "height": 941,
+      "bytes": 488514,
+      "sha256": "e665a8653f2d1340615e8780a111e1bbf9635cd25f76e5b7112dc0c5a7bfccc6",
+      "encoding": {
+        "quality": 85,
+        "method": 6,
+        "resized": false
+      }
+    }
+  }
+}

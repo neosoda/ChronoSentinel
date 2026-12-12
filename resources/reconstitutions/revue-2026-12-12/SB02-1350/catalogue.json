@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "scope": "Champigneulles (54115)",
+  "note": "Inventaire de travail des restitutions IA, non public ; distinct des archives originales. Les chemins sont relatifs à la racine du dépôt.",
+  "resources": [
+    {
+      "id": "rec-sb-02-chemin-arrivee-v01",
+      "sceneId": "SB-02",
+      "title": "Saint-Barthélemy vers 1350 — chemin d’arrivée",
+      "status": "a_verifier",
+      "certainty": "hypothetique",
+      "kind": "reconstitution_ia",
+      "aiGenerated": true,
+      "placeIds": [
+        "saint-barthelemy",
+        "vallon-de-bellefontaine"
+      ],
+      "periodId": "bas-moyen-age",
+      "periodLabel": "Vers 1350",
+      "year": 1350,
+      "alt": "Reconstitution IA : chemin boueux vers un hameau médiéval, maisons de chaume à gauche, jardins et ruisseau à droite, chapelle en arrière-plan.",
+      "caption": "Reconstitution hypothétique de Saint-Barthélemy vers 1350 — image générée par IA, non géoréférencée.",
+      "location": {
+        "precision": "zone",
+        "coordinates": null,
+        "viewpoint": null,
+        "bearing": null,
+        "method": "Rattachement au secteur documenté du vallon ; pas de pose caméra ni de position médiévale démontrées."
+      },
+      "metadata": "resources/reconstitutions/bas-moyen-age/saint-barthelemy/saint-barthelemy-1350-sb-02-chemin-arrivee-v01.json",
+      "original": "resources/reconstitutions/bas-moyen-age/saint-barthelemy/saint-barthelemy-1350-sb-02-chemin-arrivee-v01.png",
+      "web": "resources/reconstitutions/bas-moyen-age/saint-barthelemy/saint-barthelemy-1350-sb-02-chemin-arrivee-v01.webp",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "R01",
+        "A02"
+      ]
+    }
+  ]
+}

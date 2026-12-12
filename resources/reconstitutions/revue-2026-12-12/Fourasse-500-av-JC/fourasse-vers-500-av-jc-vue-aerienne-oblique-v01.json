@@ -1,0 +1,104 @@
+{
+  "id": "ia-fourasse-500-av-jc-aerienne-v01",
+  "placeId": "fourasse",
+  "lieu": "Enceinte de la Fourasse, Champigneulles, Meurthe-et-Moselle, Lorraine, France",
+  "periodId": "protohistoire",
+  "galleryPeriodId": "age-du-fer",
+  "periode": "Premier âge du Fer, Hallstatt final (cadre de restitution)",
+  "dateCible": {
+    "year": -500,
+    "label": "Vers 500 av. J.-C.",
+    "certainty": "hypothetique"
+  },
+  "title": "La Fourasse vers 500 av. J.-C. — vue aérienne oblique",
+  "description": "Évocation d’un promontoire boisé avec un talus de barrage, une entrée en bois, quelques habitations en bois, torchis et chaume et des activités domestiques, par une matinée automnale brumeuse.",
+  "alt": "Vue aérienne illustrative d’un habitat hypothétique sur un promontoire boisé, derrière un talus et une clôture en bois.",
+  "status": "a_verifier",
+  "certainty": "hypothetique",
+  "publication": {
+    "allowed": false,
+    "reason": "Revue humaine historique et artistique et vérification des droits nécessaires."
+  },
+  "aiGenerated": true,
+  "generation": {
+    "outil": "ChatGPT / génération d’images OpenAI (DALL-E indiqué dans les métadonnées de génération)",
+    "modelExact": null,
+    "date": "2026-12-12",
+    "generationId": "2e5b6539-db0e-4dd8-9484-a4c186ba4832",
+    "originalName": "village_médiéval_brumeux_sur_la_colline.png",
+    "promptUtilisateur": "Génère une photographie historique hyperréaliste représentant l’enceinte fortifiée celtique de la Fourasse, à Champigneulles, en Lorraine, vers 500 avant J.-C., durant le premier âge du Fer. Vue aérienne oblique à faible altitude, permettant d’apprécier le plateau naturellement défensif, ses versants boisés et une restitution hypothétique du rempart fermant l’accès au plateau. Quelques habitations celtiques modestes en bois, torchis et chaume, activités domestiques, foyers et habitants en vêtements historiquement plausibles. Respecte impérativement la topographie réelle du site à partir des données LiDAR fournies, si disponibles. Le tracé du rempart, les habitations et les aménagements défensifs doivent rester des hypothèses archéologiquement plausibles. Lumière naturelle d’une matinée automnale, légère brume dans les vallées, végétation réaliste, matériaux irréguliers et patinés. Photographie documentaire immersive, résolution 4K, format 16:9, couleurs naturelles, aucun élément moderne, aucune esthétique fantastique ou jeu vidéo. Vérifie la cohérence historique, géographique et architecturale de la scène, puis corrige les anomalies avant le rendu final."
+  },
+  "credit": "ChronoSentinel — image générée par IA (OpenAI)",
+  "licence": "À définir ; droits à vérifier avant publication",
+  "sources": [
+    {
+      "id": "S11",
+      "corpusId": "src-s11",
+      "title": "POP Mérimée PA00106007 — Enceinte préhistorique de la Fourasse",
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00106007",
+      "apport": "Classement du 16 septembre 1923 et attribution générale à l’âge du Fer ; ne date pas la scène."
+    },
+    {
+      "id": "R05",
+      "corpusId": "src-r05",
+      "title": "Les fortifications du premier âge du Fer dans l’Est de la Gaule, fiche 8, p. 35–36",
+      "url": "https://www.academia.edu/165208215/Les_fortifications_du_premier_%C3%A2ge_du_Fer_dans_lEst_de_la_Gaule",
+      "apport": "Promontoire d’environ 6 ha et rempart à noyau de chaux ; datation incertaine ; copie universitaire référencée, auteur et édition institutionnelle à préciser."
+    }
+  ],
+  "referencesProjet": [
+    "docs/histoire/FOURASSE.md",
+    "docs/histoire/SOURCES.md",
+    "docs/illustrations/README.md",
+    "docs/DIRECTION_ARTISTIQUE.md"
+  ],
+  "claims": [
+    "F-01",
+    "F-02",
+    "F-03",
+    "F-04"
+  ],
+  "hypotheses": [
+    "Le cadre vers 500 av. J.-C. est conventionnel ; contemporanéité du rempart et des habitants non démontrée.",
+    "Talus, palissade tressée, porte, implantation, nombre et architecture des maisons, activités, vêtements, végétation et saison sont conjecturaux. Le noyau de chaux rapporté n’est pas identifiable visuellement.",
+    "Occupation permanente, fonction et emprise exactes non établies. La représentation ne constitue ni relevé, ni photographie historique.",
+    "Le relief et les proportions de la vue ne sont pas validés par confrontation géométrique au MNT ; la génération n’a pas utilisé la dalle en référence directe."
+  ],
+  "georeferencing": {
+    "validated": false,
+    "viewpoint": null,
+    "bearing": null,
+    "footprint": null,
+    "lidarAvailableInProject": true,
+    "lidarUsedForGeneration": false,
+    "comparisonMode": "documentary"
+  },
+  "files": {
+    "original": {
+      "path": "docs/illustrations/reconstitutions/age-du-fer/fourasse/fourasse-vers-500-av-jc-vue-aerienne-oblique-v01.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3277215,
+      "sha256": "91c03b9c22317e78395a9fbb633f6033104229a1eccfb20a1db23fe73279b70c"
+    },
+    "web": {
+      "path": "docs/illustrations/reconstitutions/age-du-fer/fourasse/fourasse-vers-500-av-jc-vue-aerienne-oblique-v01.webp",
+      "format": "WebP",
+      "quality": 84,
+      "width": 1672,
+      "height": 941,
+      "bytes": 371524,
+      "sha256": "0ad1539f94cacc2c88cba1734bdf79e138fde8aafc73d46d2546942664982c45"
+    }
+  },
+  "validation": {
+    "imageDecode": true,
+    "originalIdentical": true,
+    "dimensionsPreserved": true,
+    "historicalHumanReview": false,
+    "geographicReview": false,
+    "requested4K": false,
+    "notes": "Résolution native conservée, sans agrandissement artificiel. Le rendu est visuellement plausible, mais la fidélité archéologique et topographique n’est pas démontrée."
+  }
+}

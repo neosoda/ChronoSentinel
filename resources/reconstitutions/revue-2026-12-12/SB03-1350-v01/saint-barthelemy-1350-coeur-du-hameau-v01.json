@@ -1,0 +1,119 @@
+{
+  "id": "ia-saint-barthelemy-1350-coeur-hameau-v01",
+  "sceneId": "SB-03",
+  "version": 1,
+  "placeId": "saint-barthelemy",
+  "place": "Saint-Barthélemy, vallon de Bellefontaine, Champigneulles (54)",
+  "periodId": "bas-moyen-age",
+  "periodLabel": "Vers 1350 — XIVe siècle",
+  "representedYear": 1350,
+  "createdAt": "2026-12-12",
+  "status": "a_verifier",
+  "certainty": "hypothetique",
+  "aiGenerated": true,
+  "origin": {
+    "tool": "ChatGPT — génération d’image OpenAI",
+    "generationId": "dc343b39-8bbf-4a5d-a0e5-5c2ec18750eb",
+    "credit": "ChronoSentinel — image générée par IA",
+    "rights": "À vérifier avant diffusion"
+  },
+  "description": "Vue immersive au niveau du chemin : maisons rurales en pierre et pan de bois, torchis, chaume et bardeaux, outils, linge, habitants, poules, ruisseau et église conjecturale en arrière-plan.",
+  "camera": {
+    "requestedHeightM": 1.7,
+    "requestedFocalLengthMm": 28,
+    "requestedAspectRatio": "16:9",
+    "requestedResolution": "4K",
+    "viewpoint": null,
+    "note": "Intentions de génération, pas des mesures optiques ni une pose géoréférencée. Résolution native conservée, sans agrandissement."
+  },
+  "sources": [
+    {
+      "id": "R01",
+      "reference": "TELMA 118146, acte d’octobre 1130, édition Calmet 1728 t. II col. 291–292",
+      "url": "https://telma.irht.cnrs.fr/chartes/118146",
+      "scope": "Mention du lieu de culte ; architecture et état en 1350 inconnus. Original non examiné."
+    },
+    {
+      "id": "S01",
+      "reference": "Mairie de Champigneulles, Histoire",
+      "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/histoire",
+      "scope": "Contexte du hameau, pas de plan précis."
+    },
+    {
+      "id": "S02",
+      "reference": "Mairie de Champigneulles, Vallon de Bellefontaine",
+      "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/espaces-de-nature/vallon-de-bellefontaine",
+      "scope": "Secteur et cadre naturel actuel ; non transposable directement en 1350."
+    },
+    {
+      "id": "A02",
+      "reference": "AD54, série H, H204 (1741)",
+      "scope": "Plan signalé dans inventaire ; original non visualisé, ne prouve pas l’implantation en 1350."
+    },
+    {
+      "id": "A05",
+      "reference": "BM Nancy, Ms. 820 (113), Notice sur la commune de Champigneulles, 1888, vue 0014 G–D",
+      "scope": "Fouilles de 1887 rapportées ; rapports et plans manquants."
+    }
+  ],
+  "sourceAccess": "Références reprises du dossier actif et du registre du dépôt consultés pour cette intégration ; pas de nouvelle consultation des originaux.",
+  "projectDocuments": [
+    "docs/histoire/SAINT_BARTHELEMY.md",
+    "docs/histoire/SOURCES.md",
+    "docs/illustrations/BIBLE_SAINT_BARTHELEMY.md"
+  ],
+  "visualReferences": [
+    "docs/illustrations/saint-barthelemy/01-hameau.png",
+    "docs/illustrations/saint-barthelemy/02-vers-1350.png",
+    "docs/illustrations/saint-barthelemy/03-vue-annotee.png",
+    "docs/illustrations/saint-barthelemy/04-vue-immersive.png"
+  ],
+  "hypotheses": [
+    "Nombre, plan, disposition et élévation des bâtiments inconnus.",
+    "Église, clocher, couvertures, ouvertures et matériaux proposés à titre conjectural ; analogies régionales à documenter.",
+    "Chemin, ruisseau, clôtures, outils, vêtements, activités, végétation et saison : choix scénographiques, non attestés localement.",
+    "Topographie non contrôlée par MNT propre à Bellefontaine ; dalle locale Fourasse hors emprise."
+  ],
+  "location": {
+    "precision": "zone",
+    "georeferenced": false,
+    "coordinates": null,
+    "bearing": null,
+    "note": "Rattachement au lieu existant ; aucune coordonnée de caméra ni emprise du village créée."
+  },
+  "review": {
+    "humanRequired": true,
+    "publicationAllowed": false,
+    "observations": [
+      "Cohérence d’ambiance et église en retrait à droite, comme certaines vues de référence.",
+      "Continuité exacte des bâtiments et du tracé de l’eau non démontrée : les vues de référence divergent et l’original généré ne montre pas le même aménagement hydraulique au premier plan.",
+      "Aucun anachronisme évident repéré à l’examen visuel, mais outils, habits et architecture non expertisés.",
+      "Pas de preuve archéologique produite."
+    ]
+  },
+  "files": {
+    "original": {
+      "path": "resources/reconstitutions/bas-moyen-age/saint-barthelemy/saint-barthelemy-1350-coeur-du-hameau-v01.png",
+      "format": "png",
+      "bytes": 3795204,
+      "sha256": "0d31a112f2616d532a8cfcdc410381e3a22d9841ecb13ee35b2d8a21c6c0af77",
+      "width": 1672,
+      "height": 941
+    },
+    "web": {
+      "path": "resources/reconstitutions/bas-moyen-age/saint-barthelemy/saint-barthelemy-1350-coeur-du-hameau-v01.webp",
+      "format": "webp",
+      "bytes": 522942,
+      "sha256": "eb0af388545f790b138019691d72a2b1210612fec71d77ca4be1d305b183e9f1",
+      "width": 1672,
+      "height": 941
+    }
+  },
+  "webEncoding": {
+    "quality": 86,
+    "method": 6,
+    "resized": false
+  },
+  "futurePublicUrl": "/media/reconstitutions/bas-moyen-age/saint-barthelemy/saint-barthelemy-1350-coeur-du-hameau-v01.webp",
+  "prompt": "Transporter le spectateur en 1350, au cœur du village disparu de Saint-Barthélemy, dans le vallon de Bellefontaine à Champigneulles. Créer une photographie immersive à la première personne, caméra placée à 1,70 mètre du sol, comme si le spectateur marchait réellement dans le village. Un chemin de terre irrégulier passe entre des maisons médiévales modestes. Des outils agricoles sont appuyés contre les murs, du linge sèche, des poules circulent librement, des habitants travaillent devant leurs habitations. Une petite église apparaît au loin, avec les versants boisés du vallon en arrière-plan. Les matériaux doivent présenter des imperfections naturelles : bois usé, torchis fissuré, pierre irrégulière, chaume vieilli, traces de boue et d’humidité. Utilise la vue générale du village fournie en référence pour conserver exactement la même organisation spatiale, les mêmes bâtiments et la même direction artistique. Photographie ultra-photoréaliste, objectif 28 mm, résolution 4K, format 16:9, lumière naturelle, profondeur de champ réaliste. Évite toute idéalisation romantique du Moyen Âge. Vérifie la cohérence avec les autres vues du village et corrige chaque incohérence architecturale ou historique."
+}

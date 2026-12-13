@@ -212,7 +212,7 @@ function Explorer({ data }: { data: AtlasData }) {
   };
 
   const notice = !noWebgl && !compare && !noticeHidden && (bm.state === 'fallback' || bm.state === 'offline')
-    ? bm.state === 'fallback' ? 'Fond IGN indisponible : fond OpenStreetMap de secours.' : 'Fonds cartographiques injoignables : rendu hors ligne (limite communale et lieux).'
+    ? bm.state === 'fallback' ? 'Carte OpenStreetMap affichée à la place de l’IGN.' : 'La carte est temporairement indisponible. Les lieux restent visibles.'
     : null;
   const activeLayers = overlays.length;
 

@@ -280,9 +280,37 @@
     {
       "url": "https://commons.wikimedia.org/wiki/File:Gare_Champigneulles_1307333.jpg",
       "checked": "2026-12-13",
-      "status": "blocked",
-      "files": [],
-      "reason": "Format image non pris en charge"
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Gare Champigneulles 1307333.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Gare_Champigneulles_1307333.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/4/49/Gare_Champigneulles_1307333.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "G.Garitan",
+          "credit": "Own work",
+          "date": "2022-02-24 11:40:34",
+          "description": "gare de Champigneulles.",
+          "expected_mime": "image/jpeg",
+          "expected_size": 8912896,
+          "expected_dimensions": [
+            3984,
+            2656
+          ],
+          "expected_sha1": "bbda2b5ac691f86e6f834102a54e634713c02f4b",
+          "kind": "original_commons",
+          "path": "docs/histoire/archives/acquisition/medias/gare-champigneulles-1307333-9e1562f8570b.jpg",
+          "sha256": "9e1562f8570bada7532c818aa8dd7e03cf673e74a64a0dd9dcaa2f764f78bd2f",
+          "bytes": 8912896,
+          "dimensions": [
+            3984,
+            2656
+          ],
+          "status": "downloaded",
+          "similar_images": []
+        }
+      ]
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:Champigneulles_mairie_157.JPG",
@@ -685,16 +713,68 @@
     {
       "url": "https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg",
       "checked": "2026-12-13",
-      "status": "blocked",
+      "status": "review_required",
       "files": [],
-      "reason": "Licence non confirmée : CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "review": [
+        {
+          "title": "Carte postale, Entrepôt des Grandes Brasseries de Champigneulles.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/d/da/Carte_postale%2C_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Testart, Paul (Epinal). Editeur",
+          "credit": "Limédia galeries",
+          "date": "between 1880 and 1945 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1880-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9",
+          "description": "Carte postale publicitaire représentant l'entrepôt des Grandes Brasseries de Champigneulles, situé au 19 de la rue Cour Billot à Epinal",
+          "expected_mime": "image/jpeg",
+          "expected_size": 397428,
+          "expected_dimensions": [
+            1632,
+            1074
+          ],
+          "expected_sha1": "b035d9382a16b95bd56e3399c1c9b5642b73e649",
+          "kind": "original_commons",
+          "sha256": "aa57b4851def5f6e7ca17e2e48290b70422cc635791f57d16d534bd05c353ac0",
+          "similar_images": [
+            "docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-de-champigneulles-btv1b10675046j-0037de7e4eae.jpg",
+            "docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-de-champigneulles-btv1b10675046j-0037de7e4eae.jpg"
+          ],
+          "reason": "Doublon perceptuel possible ; fichier non publié"
+        }
+      ]
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles.jpg",
       "checked": "2026-12-13",
-      "status": "blocked",
+      "status": "review_required",
       "files": [],
-      "reason": "Licence non confirmée : CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "review": [
+        {
+          "title": "Carte postale, Entrepôt des Grandes Brasseries et Malteries de Champigneulles.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/6/66/Carte_postale%2C_Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Hans. Photographe",
+          "credit": "Limédia galeries",
+          "date": "between 1880 and 1945 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1880-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9",
+          "description": "Carte postale représentant l'entrepôt des Grandes Brasseries et Malteries de Champigneulles situé au 19 rue de la Cour Billot à Epinal",
+          "expected_mime": "image/jpeg",
+          "expected_size": 417598,
+          "expected_dimensions": [
+            1658,
+            1067
+          ],
+          "expected_sha1": "8e6ecaaa183f701886300e0a6deaf9a4e9eb4678",
+          "kind": "original_commons",
+          "sha256": "f9c687aa02e15de6447f4ff72ccb54ad6a991cfd3215ffe64c923473bfeffedc",
+          "similar_images": [
+            "docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-et-malteries-de-champigneulles-btv1b106748645-7fbb15637f45.jpg",
+            "docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-et-malteries-de-champigneulles-btv1b106748645-7fbb15637f45.jpg"
+          ],
+          "reason": "Doublon perceptuel possible ; fichier non publié"
+        }
+      ]
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles_-_btv1b10675046j.jpg",
@@ -801,30 +881,114 @@
     {
       "url": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307323.jpg",
       "checked": "2026-12-13",
-      "status": "blocked",
-      "files": [],
-      "reason": "Format image non pris en charge"
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Brasserie Champigneulles 1307323.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307323.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Brasserie_Champigneulles_1307323.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "G.Garitan",
+          "credit": "Own work",
+          "date": "2022-02-24 11:40:34",
+          "description": "brasserie de Champigneulles.",
+          "expected_mime": "image/jpeg",
+          "expected_size": 11403264,
+          "expected_dimensions": [
+            3984,
+            2656
+          ],
+          "expected_sha1": "8038634b8f0ed8c306db2339a63a0950ca81ba7f",
+          "kind": "original_commons",
+          "path": "docs/histoire/archives/acquisition/medias/brasserie-champigneulles-1307323-0c86208cb4f5.jpg",
+          "sha256": "0c86208cb4f51a5ab2b8b06ee3dcae849ba60d69467156112516cd4b1a0d1c22",
+          "bytes": 11403264,
+          "dimensions": [
+            3984,
+            2656
+          ],
+          "status": "downloaded",
+          "similar_images": []
+        }
+      ]
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307332.jpg",
       "checked": "2026-12-13",
-      "status": "blocked",
-      "files": [],
-      "reason": "Format image non pris en charge"
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Brasserie Champigneulles 1307332.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307332.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/0/09/Brasserie_Champigneulles_1307332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "G.Garitan",
+          "credit": "Own work",
+          "date": "2022-02-24 11:40:34",
+          "description": "brasserie de Champigneulles.",
+          "expected_mime": "image/jpeg",
+          "expected_size": 9895936,
+          "expected_dimensions": [
+            3984,
+            2656
+          ],
+          "expected_sha1": "0867400699e2686f0b1a941e48049fef33effdd5",
+          "kind": "original_commons",
+          "path": "docs/histoire/archives/acquisition/medias/brasserie-champigneulles-1307332-cdc0401f7fb8.jpg",
+          "sha256": "cdc0401f7fb8bd0693dd1bde19631e8435521a0172e30f26dec9f6cba192757b",
+          "bytes": 9895936,
+          "dimensions": [
+            3984,
+            2656
+          ],
+          "status": "downloaded",
+          "similar_images": []
+        }
+      ]
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307328.jpg",
       "checked": "2026-12-13",
-      "status": "blocked",
-      "files": [],
-      "reason": "Format image non pris en charge"
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Brasserie Champigneulles 1307328.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307328.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Brasserie_Champigneulles_1307328.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "G.Garitan",
+          "credit": "Own work",
+          "date": "2022-02-24 10:36:08",
+          "description": "de la ville de Champigneulles.",
+          "expected_mime": "image/jpeg",
+          "expected_size": 7110656,
+          "expected_dimensions": [
+            3984,
+            2656
+          ],
+          "expected_sha1": "5252f2bb5b5de77c96ee225421c9c6a344a6524b",
+          "kind": "original_commons",
+          "path": "docs/histoire/archives/acquisition/medias/brasserie-champigneulles-1307328-757f2d56b763.jpg",
+          "sha256": "757f2d56b7632af7b170f76c8b11e7ac3475e68aa67fdd4d5ffda52f6501ab20",
+          "bytes": 7110656,
+          "dimensions": [
+            3984,
+            2656
+          ],
+          "status": "downloaded",
+          "similar_images": []
+        }
+      ]
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:Premium_Pils_Bier_%28Brasserie_Champigneulles%29.jpg",
       "checked": "2026-12-13",
       "status": "blocked",
       "files": [],
-      "reason": "Licence non confirmée : CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "reason": "Dimensions différentes de la source pleine définition"
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:Brasserie_de_Champigneulles,_vue_g%C3%A9n%C3%A9rale_d%27ensemble,_photo.jpg",
@@ -899,7 +1063,7 @@
       "checked": "2026-12-13",
       "status": "blocked",
       "files": [],
-      "reason": "Licence non confirmée : CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "reason": "Restrictions ou attribution à vérifier"
     }
   ]
 }

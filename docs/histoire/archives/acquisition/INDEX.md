@@ -29,7 +29,8 @@ Métadonnées de source ; interprétation historique et localisation à valider.
   - resources/phototheque/cartes-postales/B543956101_P-FG-CP-01891.jpg | Public domain () | Daniel Delboy | https://galeries.limedia.fr/ark:/31124/dk1wpcjv8swrtr3w/ | SHA-256 `08029d4fd7c03047053feee609ceb4601224d26a077e5c6a398493f0a6cb9e6b` | https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne,_Champigneulles,_rue_de_Bellefontaine.jpg
 - acquired — https://commons.wikimedia.org/wiki/File:Gare_de_Champigneulles.jpg
   - docs/histoire/archives/acquisition/medias/gare-de-champigneulles-1a8eccc24f75.jpg | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | Baudetpi | Own work | SHA-256 `1a8eccc24f75a9ad60dc4feb0f7eac429f944f4fbd063d63cb4cb28de865a75c` | https://commons.wikimedia.org/wiki/File:Gare_de_Champigneulles.jpg
-- blocked — https://commons.wikimedia.org/wiki/File:Gare_Champigneulles_1307333.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Gare_Champigneulles_1307333.jpg
+  - docs/histoire/archives/acquisition/medias/gare-champigneulles-1307333-9e1562f8570b.jpg | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | G.Garitan | Own work | SHA-256 `9e1562f8570bada7532c818aa8dd7e03cf673e74a64a0dd9dcaa2f764f78bd2f` | https://commons.wikimedia.org/wiki/File:Gare_Champigneulles_1307333.jpg
 - acquired — https://commons.wikimedia.org/wiki/File:Champigneulles_mairie_157.JPG
   - docs/histoire/archives/acquisition/medias/champigneulles-mairie-157-962c022c77c4.jpg | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | G.Garitan | Own work | SHA-256 `962c022c77c4a79a7b35ea679f65d15a1b4279f79048ee87b222477e401e47b3` | https://commons.wikimedia.org/wiki/File:Champigneulles_mairie_157.JPG
 - reference_only — https://www.geneanet.org/cartes-postales/view/7774704
@@ -84,17 +85,20 @@ Métadonnées de source ; interprétation historique et localisation à valider.
 - reference_only — https://www.persee.fr/doc/galia_0016-4119_1972_num_30_2_2615?pageId=T1_350
 - reference_only — https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature/les-brasseries
 - reference_only — https://www.dailymotion.com/video/x6h9rx2
-- blocked — https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg
-- blocked — https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles.jpg
+- review_required — https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg
+- review_required — https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles.jpg
 - acquired — https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles_-_btv1b10675046j.jpg
   - docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-de-champigneulles-btv1b10675046j-0037de7e4eae.jpg | Public domain () |  | Bibliothèque nationale de France | SHA-256 `0037de7e4eae681af87000ce9b5447bb57304a456f6f4c7ff4cc1d3644ae76dc` | https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles_-_btv1b10675046j.jpg
 - acquired — https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles_-_btv1b106748645.jpg
   - docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-et-malteries-de-champigneulles-btv1b106748645-7fbb15637f45.jpg | Public domain () |  | Bibliothèque nationale de France | SHA-256 `7fbb15637f45e94254c076089b35c58b5cee7becef2097f31919940196533ec9` | https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles_-_btv1b106748645.jpg
 - acquired — https://commons.wikimedia.org/wiki/File:Champigneulles_-_espace_paysager_de_bellefontaine_-_bo%C3%AEte_%C3%A0_livres.jpg
   - docs/histoire/archives/acquisition/medias/champigneulles-espace-paysager-de-bellefontaine-boite-a-livres-7c37f2ccf236.jpg | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | Pojiloï_Elf | https://www.boites-a-livres.fr | SHA-256 `7c37f2ccf23653ceabf8ee1b75f2e1f4c46d72c0ac9918022235c9abe2f2e3ad` | https://commons.wikimedia.org/wiki/File:Champigneulles_-_espace_paysager_de_bellefontaine_-_bo%C3%AEte_%C3%A0_livres.jpg
-- blocked — https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307323.jpg
-- blocked — https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307332.jpg
-- blocked — https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307328.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307323.jpg
+  - docs/histoire/archives/acquisition/medias/brasserie-champigneulles-1307323-0c86208cb4f5.jpg | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | G.Garitan | Own work | SHA-256 `0c86208cb4f51a5ab2b8b06ee3dcae849ba60d69467156112516cd4b1a0d1c22` | https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307323.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307332.jpg
+  - docs/histoire/archives/acquisition/medias/brasserie-champigneulles-1307332-cdc0401f7fb8.jpg | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | G.Garitan | Own work | SHA-256 `cdc0401f7fb8bd0693dd1bde19631e8435521a0172e30f26dec9f6cba192757b` | https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307332.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307328.jpg
+  - docs/histoire/archives/acquisition/medias/brasserie-champigneulles-1307328-757f2d56b763.jpg | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | G.Garitan | Own work | SHA-256 `757f2d56b7632af7b170f76c8b11e7ac3475e68aa67fdd4d5ffda52f6501ab20` | https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307328.jpg
 - blocked — https://commons.wikimedia.org/wiki/File:Premium_Pils_Bier_%28Brasserie_Champigneulles%29.jpg
 - acquired — https://commons.wikimedia.org/wiki/File:Brasserie_de_Champigneulles,_vue_g%C3%A9n%C3%A9rale_d%27ensemble,_photo.jpg
   - docs/histoire/archives/acquisition/medias/brasserie-de-champigneulles-vue-generale-d-ensemble-photo-f13d9b0c2323.jpg | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | unbekannt, historische Aufnahme | Koledar Mohorjeve družbe, 2010 | SHA-256 `f13d9b0c2323f1747d6e42f70b4f86b5de2ed64bd3aaa065c673dd9a207b3a32` | https://commons.wikimedia.org/wiki/File:Brasserie_de_Champigneulles,_vue_g%C3%A9n%C3%A9rale_d%27ensemble,_photo.jpg

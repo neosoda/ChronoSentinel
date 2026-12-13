@@ -91,7 +91,7 @@ export function ArchiveReading({ document: item, corpus }: { document: DocumentI
         <p className="archive-reading-date-note">{reading.dateNote}</p>
       </section>}
       <footer className="archive-reading-sources"><h2>Où est conservé le document ?</h2><p>{item.holder} · {item.reference}</p>
-                <h3>Pour aller plus loin</h3>
+        <h3>Pour aller plus loin</h3>
         <ul className="plain-list">{sources.map(s => <li key={s.id}>{s.url ? <a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> : s.title}</li>)}</ul>
       </footer>
     </div>

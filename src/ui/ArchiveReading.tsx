@@ -6,26 +6,24 @@ import './archive-reading.css';
 const TABS = ['Explorer', 'Transcription', 'Traduction', 'Contexte'] as const;
 type Tab = (typeof TABS)[number];
 
-/** La photographie n'est jamais recréée. Une copie locale reste dans le navigateur. */
+/** La photographie authentique est chargée depuis le corpus publié. */
 export function ArchiveReading({ document: item, corpus }: { document: DocumentItem; corpus: Corpus }) {
   const reading = item.reading;
   const media = reading?.imageMediaId ? corpus.media.find(m => m.id === reading.imageMediaId && !m.aiGenerated && m.status === 'publie') : undefined;
-  const [local, setLocal] = useState<{ url: string; name: string } | null>(null);
   const [size, setSize] = useState<{ w: number; h: number } | null>(null);
   const [failed, setFailed] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [tab, setTab] = useState<Tab>('Explorer');
   const [highlight, setHighlight] = useState(true);
   const [focusRequest, setFocusRequest] = useState(0);
-  const [message, setMessage] = useState('');
   const [fit, setFit] = useState(0);
   const stage = useRef<HTMLDivElement>(null);
   const sheet = useRef<HTMLDivElement>(null);
   const image = useRef<HTMLImageElement>(null);
   const drag = useRef<{ x: number; y: number; left: number; top: number } | null>(null);
-  const url = local?.url ?? media?.url;
+  const url = media?.url;
   const calibrated = !!reading && !!size && size.w === reading.imageWidth && size.h === reading.imageHeight &&
-    (local ? local.name === reading.imageFilename : !!media);
+    !!media;
   const region = reading?.region;
   useEffect(() => {
     const node = stage.current;
@@ -36,10 +34,6 @@ export function ArchiveReading({ document: item, corpus }: { document: DocumentI
     observer.observe(node);
     return () => observer.disconnect();
   }, [reading]);
-  useEffect(() => {
-    const u = local?.url;
-    return () => { if (u) URL.revokeObjectURL(u); };
-  }, [local]);
   useEffect(() => {
     if (!focusRequest || !calibrated || !region || !sheet.current || !stage.current) return;
     const s = stage.current, p = sheet.current;
@@ -69,7 +63,7 @@ export function ArchiveReading({ document: item, corpus }: { document: DocumentI
         onPointerMove={e => { const d = drag.current; if (d) { e.currentTarget.scrollLeft = d.left + d.x - e.clientX; e.currentTarget.scrollTop = d.top + d.y - e.clientY; } }}
         onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }} onLostPointerCapture={() => { drag.current = null; }}>
         {url && !failed ? <div className="archive-reading-sheet" ref={sheet} style={{ width: fit ? fit * zoom : 'auto' }}>
-          <img ref={image} src={url} alt={media?.alt ?? 'Photographie du parchemin, copie locale fournie pour consultation'} draggable={false}
+          <img ref={image} src={url} alt={media?.alt ?? 'Photographie du parchemin'} draggable={false}
             onLoad={e => { setSize({ w: e.currentTarget.naturalWidth, h: e.currentTarget.naturalHeight }); }}
             onError={() => { setFailed(true); setSize(null); }} />
           {calibrated && highlight && region && <button className="archive-reading-region" style={{ left: region.x * 100 + '%', top: region.y * 100 + '%', width: region.width * 100 + '%', height: region.height * 100 + '%' }}
@@ -77,22 +71,11 @@ export function ArchiveReading({ document: item, corpus }: { document: DocumentI
         </div> : <div className="archive-reading-empty">
           <Icon name="archive" size={32} />
           <h2>{failed ? 'Photographie indisponible' : 'Consulter le parchemin'}</h2>
-          <p>La copie publique n’est pas encore disponible. Ouvrez la reproduction originale sur votre appareil ou consultez la source ci-contre.</p>
+          <p>La photographie ne peut pas être affichée pour le moment. Consultez la source ci-contre.</p>
         </div>}
       </div>
       <div className="archive-reading-credit">
-        <label className="small">Ouvrir une copie locale (aucun transfert)
-          <input type="file" accept="image/webp,image/png,image/jpeg" onChange={e => {
-            const file = e.target.files?.[0];
-            if (!file) return;
-            if (!['image/webp', 'image/png', 'image/jpeg'].includes(file.type) || file.size > 20 * 1024 * 1024) { setMessage('Choisir une image WebP, PNG ou JPEG de 20 Mo maximum.'); return; }
-            setLocal({ url: URL.createObjectURL(file), name: file.name }); setFailed(false); setSize(null); setZoom(1); setMessage('');
-          }} />
-        </label>
-        {local && <button className="btn btn-quiet" onClick={() => { setLocal(null); setFailed(false); setSize(null); setZoom(1); setMessage(''); }}>Fermer la copie locale</button>}
-        {message && <p role="status">{message}</p>}
-        {size && !calibrated && <p className="small">Repère désactivé : la géométrie de cette copie n’a pas été vérifiée.</p>}
-        <p className="small">{reading.imageCredit} · {media?.licence ?? 'Droits de diffusion de cette reproduction à confirmer.'}</p>
+        <p className="small">{reading.imageCredit}</p>
       </div>
     </div>
     <div className="archive-reading-panel">

@@ -62,7 +62,7 @@ function Index({ corpus }: { corpus: Corpus }) {
       <header className="page-head wrap">
         <p className="eyebrow">Les lieux</p>
         <h1>{places.length} lieux, chacun avec son dossier</h1>
-        <p className="page-lede">Monuments, ateliers disparus, sites archéologiques, sentiers : chaque dossier relie le lieu d’aujourd’hui à son histoire et à ses sources.</p>
+        <p className="page-lede">Monuments, ateliers disparus, sites archéologiques et sentiers : consultez leur histoire et les sources disponibles.</p>
       </header>
 
       <div className="filters-bar">

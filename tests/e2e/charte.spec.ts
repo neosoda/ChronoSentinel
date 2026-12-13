@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('la charte de 938 est accessible dans les archives et lisible sans image publiée', async ({ page }) => {
+test('la charte de 938 est accessible dans les archives et affiche la photographie authentique sans chargement manuel', async ({ page }) => {
   await page.goto('/archives/documents');
   await page.getByRole('link', { name: /Charte de Gauzelin — Explorer/ }).click();
   await expect(page.getByRole('heading', { name: 'Charte de Gauzelin' })).toBeVisible();
@@ -12,21 +12,19 @@ test('la charte de 938 est accessible dans les archives et lisible sans image pu
   await page.getByRole('button', { name: 'Contexte', exact: true }).click();
   await expect(page.getByText(/date de fondation du village/)).toBeVisible();
   await page.getByRole('button', { name: 'Explorer', exact: true }).click();
-  // Image synthétique de test uniquement : jamais publiée comme document historique.
-  const data = await page.evaluate(() => {
-    const canvas = document.createElement('canvas');
-    canvas.width = 773; canvas.height = 2020;
-    return canvas.toDataURL('image/webp').split(',')[1];
-  });
-  await page.locator('input[type=file]').setInputFiles({ name: 'charte-gauzelin-938.webp', mimeType: 'image/webp', buffer: Buffer.from(data, 'base64') });
+  const photo = page.locator('.archive-reading-sheet img');
+  await expect(photo).toHaveAttribute('src', '/media/archives/charte-gauzelin-938.webp');
   await expect(page.getByRole('button', { name: 'Voir le passage', exact: true })).toBeEnabled();
+  expect(await photo.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])).toEqual([773, 2020]);
+  await expect(page.locator('input[type=file]')).toHaveCount(0);
+  await expect(page.locator('.archive-reading-credit')).toHaveText('Österreichische Nationalbibliothek · Vanderputten, 2021, p. 46, ill. 3');
   await page.getByRole('button', { name: 'Voir le passage', exact: true }).click();
   await expect(page.getByText('300 % de la vue entière')).toBeVisible();
   await page.getByRole('button', { name: 'Repère', exact: true }).click();
   await expect(page.getByRole('button', { name: /Passage mentionnant Campiniola/ })).toHaveCount(0);
   await page.getByRole('button', { name: 'Vue entière' }).click();
   await expect(page.getByText('100 % de la vue entière')).toBeVisible();
-  await page.getByRole('button', { name: 'Fermer la copie locale' }).click();
-  await expect(page.getByRole('heading', { name: 'Consulter le parchemin' })).toBeVisible();
+  await expect(photo).toHaveAttribute('src', '/media/archives/charte-gauzelin-938.webp');
+  await expect(page.getByRole('button', { name: 'Voir le passage', exact: true })).toBeEnabled();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
 });

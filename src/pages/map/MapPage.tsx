@@ -309,7 +309,7 @@ function Explorer({ data }: { data: AtlasData }) {
   );
 }
 
-/** Carte du lieu sélectionné : l'essentiel, puis le dossier complet en un geste. */
+/** Résumé du lieu sélectionné et lien vers son dossier. */
 function PlaceCard({ corpus, p, onClose, onCompare }: { corpus: Corpus; p: Place; onClose: () => void; onCompare?: (c: CompareState) => void }) {
   const cover = coverOf(corpus, p);
   const aligned = p.comparisons.find((c) => c.mode === 'aligned' && c.before.layerId && c.after.layerId);

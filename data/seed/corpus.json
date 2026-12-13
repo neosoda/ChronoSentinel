@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-13T16:16:43.240Z",
+ "generatedAt": "2026-12-13T16:20:21.846Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -3100,7 +3100,8 @@
     "ia-lot-complementaire-12",
     "ia-lot-complementaire-14",
     "ia-lot-huit-02",
-    "ia-lot-huit-03"
+    "ia-lot-huit-03",
+    "media-charte-gauzelin-938"
    ],
    "documentIds": [
     "doc-cadastre-napoleonien",
@@ -3707,7 +3708,7 @@
    ],
    "category": "village_disparu",
    "summary": "Hameau disparu du vallon de Bellefontaine, présenté par la mairie comme le berceau de Champigneulles. Son église est attestée en 1130 ; son emplacement exact et son plan restent inconnus.",
-   "history": "L'acte d'octobre 1130 mentionne une église Saint-Barthélemy dans la forêt de Haye, consacrée par Henri de Lorraine et exonérée de certaines charges. Il atteste le lieu de culte, pas un village structuré. Les formes « Vaulx de Saint-Bertremeu » (1526), « Étang et ruisseau Saint-Bertheleme » (1560), « Val Saint-Barthelemy » (1590) et « Saint-Bartholomey » (1594) sont relevées par Lepage (1862) d'après les comptes des archives de Lorraine ; les pièces originales restent à contrôler.\n\nSelon la mairie, le hameau disparaît au XVIIe siècle, en lien avec les guerres ; la chronologie exacte est ouverte. Un plan de 1741 (AD54, H 204) indiquerait les vestiges des fondations de la chapelle : il n'a pas encore été vu. Le nombre de maisons, la population, le tracé des chemins et la position des bâtiments sont inconnus. Vers 1350 n'est qu'un cadre de restitution.\n\n**Une piste archéologique de 1887.** La notice communale de 1888 (vue 0014 G–D) rapporte des fouilles du Génie militaire, des fondations de l’église, un cimetière et des objets remis au musée de Nancy. Le rapport, les plans et l’inventaire manquent. Elle propose une disparition au XVe siècle par la peste, mais évoque ailleurs une épidémie au XVIe siècle, en divergence avec le XVIIe siècle selon la mairie. Son acte daté de 1350 paraît confondu avec la confirmation de 1130 ; cette date ne prouve pas l’état du village.",
+   "history": "L'acte d'octobre 1130 mentionne une église Saint-Barthélemy dans la forêt de Haye, consacrée par Henri de Lorraine et exonérée de certaines charges. Il atteste le lieu de culte, pas un village structuré. Les formes « Vaulx de Saint-Bertremeu » (1526), « Étang et ruisseau Saint-Bertheleme » (1560), « Val Saint-Barthelemy » (1590) et « Saint-Bartholomey » (1594) sont relevées par Lepage (1862) d'après les comptes des archives de Lorraine ; les pièces originales restent à contrôler.\n\nSelon la mairie, le hameau disparaît au XVIIe siècle, en lien avec les guerres ; la date de disparition reste incertaine. Un plan de 1741 (AD54, H 204) indiquerait les vestiges des fondations de la chapelle : il n'a pas encore été vu. Le nombre de maisons, la population, le tracé des chemins et la position des bâtiments sont inconnus. Vers 1350 n'est qu'un cadre de restitution.\n\n**Une piste archéologique de 1887.** La notice communale de 1888 (vue 0014 G–D) rapporte des fouilles du Génie militaire, des fondations de l’église, un cimetière et des objets remis au musée de Nancy. Le rapport, les plans et l’inventaire manquent. Elle propose une disparition au XVe siècle par la peste, mais évoque ailleurs une épidémie au XVIe siècle, en divergence avec le XVIIe siècle selon la mairie. Son acte daté de 1350 paraît confondu avec la confirmation de 1130 ; cette date ne prouve pas l’état du village.",
    "dates": [
     {
      "start": 1130,
@@ -4015,7 +4016,7 @@
    "altNames": [],
    "category": "patrimoine_naturel",
    "summary": "Vallon forestier parcouru par le ruisseau de Bellefontaine, secteur de l'ancien village de Saint-Barthélemy selon la mairie.",
-   "history": "Le plan de gestion du site signale des étangs dont trois aménagés au XVIe siècle ; affirmer cinq étangs en 1350 n'est pas démontré. Un étang à truites est cité en 1626 par Lepage (pièce à contrôler). Le paysage hydraulique médiéval reste inconnu.\n\n**Un paysage productif.** La notice de 1888 (vues 0004–0007) décrit une cartonnerie, une scierie, un moulin, un étang et l’ancienne papeterie ; elle mentionne également les fontaines de Noirvald et la source près du monument de Lorentz. Ces descriptions concernent le XIXe siècle, pas le Moyen Âge. Les positions des installations disparues restent à établir.",
+   "history": "Le plan de gestion du site signale des étangs dont trois aménagés au XVIe siècle ; affirmer cinq étangs en 1350 n'est pas démontré. Un étang à truites est cité en 1626 par Lepage (pièce à contrôler). Le paysage hydraulique médiéval reste inconnu.\n\n**Les activités du XIXe siècle.** La notice de 1888 (vues 0004–0007) décrit une cartonnerie, une scierie, un moulin, un étang et l’ancienne papeterie ; elle mentionne également les fontaines de Noirvald et la source près du monument de Lorentz. Ces descriptions concernent le XIXe siècle, pas le Moyen Âge. Les positions des installations disparues restent à établir.",
    "dates": [
     {
      "start": 2000,
@@ -4395,7 +4396,7 @@
    "altNames": [],
    "category": "repere_contemporain",
    "summary": "Repère moderne du vallon. Ce n'est pas l'emplacement de la chapelle ni du village de Saint-Barthélemy.",
-   "history": "La maison a été construite en 1863 pour la pépinière qui servait aux travaux pratiques de l'École forestière de Nancy (Association Forêt de Haye ; AgroParisTech date aussi la pépinière de Bellefontaine de 1863). Elle est postérieure de plusieurs siècles au village de Saint-Barthélemy, dont elle ne marque pas l'emplacement.\n\n**Un site d’enseignement et de recherche.** La pépinière accueille les travaux pratiques des élèves et les observations météorologiques d’Auguste Mathieu dès sa création en 1863, selon l’histoire institutionnelle d’AgroParisTech. Une station de recherches forestières est créée le 27 février 1882 et poursuit notamment les études à Bellefontaine. La notice IMAGE’EST d’un cliché de Victor Riston daté de 1896 documente l’existence de la maison à cette date. La construction en 1863 reste rapportée par les sources secondaires : l’acte de construction n’est pas retrouvé.\n\n**Le patrimoine au XXIe siècle.** La maison figure dans la liste des biens pouvant être aliénés du décret de 2013 (ce n’est pas un acte de vente). Le 8 décembre 2026, L’Est Républicain rapporte une acquisition privée et un projet associatif de restauration. La maison et le parc ne doivent pas être confondus ; l’accès à la propriété n’est pas présumé public. Les travaux achevés ne sont pas établis.",
+   "history": "Selon l'Association Forêt de Haye, la maison a été construite en 1863 pour la pépinière qui servait aux travaux pratiques de l'École forestière de Nancy (Association Forêt de Haye ; AgroParisTech date aussi la pépinière de Bellefontaine de 1863). Elle est postérieure de plusieurs siècles au village de Saint-Barthélemy, dont elle ne marque pas l'emplacement.\n\n**Un site d’enseignement et de recherche.** La pépinière accueille les travaux pratiques des élèves et les observations météorologiques d’Auguste Mathieu dès sa création en 1863, selon l’histoire institutionnelle d’AgroParisTech. Une station de recherches forestières est créée le 27 février 1882 et poursuit notamment les études à Bellefontaine. La notice IMAGE’EST d’un cliché de Victor Riston daté de 1896 documente l’existence de la maison à cette date. La construction en 1863 reste rapportée par les sources secondaires : l’acte de construction n’est pas retrouvé.\n\n**Le patrimoine au XXIe siècle.** La maison figure dans la liste des biens pouvant être aliénés du décret de 2013 (ce n’est pas un acte de vente). Le 8 décembre 2026, L’Est Républicain rapporte une acquisition privée et un projet associatif de restauration. La maison et le parc ne doivent pas être confondus ; l’accès à la propriété n’est pas présumé public. Les travaux achevés ne sont pas établis.",
    "dates": [
     {
      "start": 1863,
@@ -6091,7 +6092,7 @@
    ],
    "category": "batiment_ancien",
    "summary": "Château construit en 1711 pour le comte de Fontenoy, au cœur d'un vaste domaine. Voltaire voulut l'acheter en 1758. Le château et son parc sont un site classé depuis 1955.",
-   "history": "**Un domaine seigneurial.** Selon Lepage (cité par Wikipédia), la famille de Mengin possédait déjà en 1525 à Champigneulles le domaine de la Grande Maison, hérité de la famille de Rémerville, seigneurs du lieu au XVe siècle. Leur héritier, François Christophe Le Prud'homme, comte de Fontenoy, fait bâtir le château en 1711 (date donnée par la DREAL et l'office de tourisme).\n\n**Le temps du faste.** L'office de tourisme décrit des jardins à la française avec bassins, jets d'eau, statues, bosquets et orangerie, un duc Léopold venant y goûter le vin du comte (un cépage champenois dit « Plante de Reims »), et un domaine presque autonome avec papeterie, tuilerie, briqueterie, faïencerie, moulin, potager et bergerie. À l'intérieur, un double escalier monumental est coiffé d'un plafond peint en trompe-l'œil attribué à Giacomo Barilli, proche de celui de l'hôtel Ferraris à Nancy (attribution non sourcée ici). La notice communale de 1888 mentionne une chapelle édifiée en 1715 et bénie en 1716, un parc clos d'environ 11 ha traversé par le ruisseau, puis la succession du comte de Verdun (vers 1780) et de la comtesse de Sommariva ; le rattachement exact de ces mentions au Château de Bas reste à vérifier.\n\n**Voltaire éconduit.** En 1758, Voltaire demande au duc Stanislas l'autorisation d'acheter le château ; Louis XV, gendre de Stanislas, l'en dissuade selon l'office de tourisme. La mairie rapporte le même projet ; aucune lettre n'est encore citée dans le corpus.\n\n**Aujourd'hui.** Le château, son parc et l'ancien moulin forment un site classé depuis le 5 mai 1955 (11,6 ha). Le château abrite une école.",
+   "history": "**Un domaine seigneurial.** Selon Lepage (cité par Wikipédia), la famille de Mengin possédait déjà en 1525 à Champigneulles le domaine de la Grande Maison, hérité de la famille de Rémerville, seigneurs du lieu au XVe siècle. Leur héritier, François Christophe Le Prud'homme, comte de Fontenoy, fait bâtir le château en 1711 (date donnée par la DREAL et l'office de tourisme).\n\n**Le château et ses jardins.** L'office de tourisme décrit des jardins à la française avec bassins, jets d'eau, statues, bosquets et orangerie, un duc Léopold venant y goûter le vin du comte (un cépage champenois dit « Plante de Reims »), et un domaine presque autonome avec papeterie, tuilerie, briqueterie, faïencerie, moulin, potager et bergerie. À l'intérieur, un double escalier monumental est coiffé d'un plafond peint en trompe-l'œil attribué à Giacomo Barilli, proche de celui de l'hôtel Ferraris à Nancy (attribution non sourcée ici). La notice communale de 1888 mentionne une chapelle édifiée en 1715 et bénie en 1716, un parc clos d'environ 11 ha traversé par le ruisseau, puis la succession du comte de Verdun (vers 1780) et de la comtesse de Sommariva ; le rattachement exact de ces mentions au Château de Bas reste à vérifier.\n\n**Le projet d’achat de Voltaire.** En 1758, Voltaire demande au duc Stanislas l'autorisation d'acheter le château ; Louis XV, gendre de Stanislas, l'en dissuade selon l'office de tourisme. La mairie rapporte le même projet ; aucune lettre n'est encore citée dans le corpus.\n\n**Aujourd'hui.** Le château, son parc et l'ancien moulin forment un site classé depuis le 5 mai 1955 (11,6 ha). Le château abrite une école.",
    "dates": [
     {
      "start": 1525,
@@ -9481,7 +9482,7 @@
    "altNames": [],
    "category": "patrimoine_industriel",
    "summary": "Canal ouvert vers 1851–1853 entre la Marne et le Rhin, qui traverse la commune par un pont-canal et dessert un port de plaisance.",
-   "history": "Commencé en 1838 et mis en service entre 1851 (Vitry–Nancy) et 1853 (Nancy–Strasbourg) selon Wikipédia, le canal de la Marne au Rhin devient l'épine dorsale de l'industrie lorraine. En 1888, l'instituteur cite le canal avec la route nationale et les chemins de fer de l'Est parmi les voies qui desservent la commune ; il favorise les usines qui s'installent près de la gare.\n\nÀ Champigneulles, le canal franchit le ruisseau par un pont-canal (nommé « Pont Canal de Champigneulles » dans OpenStreetMap) et accueille aujourd'hui un port fluvial.",
+   "history": "Commencé en 1838 et mis en service entre 1851 (Vitry–Nancy) et 1853 (Nancy–Strasbourg) selon Wikipédia, le canal de la Marne au Rhin devient une voie de transport importante pour l'industrie lorraine. En 1888, l'instituteur cite le canal avec la route nationale et les chemins de fer de l'Est parmi les voies qui desservent la commune ; il favorise les usines qui s'installent près de la gare.\n\nÀ Champigneulles, le canal franchit le ruisseau par un pont-canal (nommé « Pont Canal de Champigneulles » dans OpenStreetMap) et accueille aujourd'hui un port fluvial.",
    "dates": [
     {
      "start": 1853,
@@ -9998,7 +9999,7 @@
    "altNames": [],
    "category": "patrimoine_naturel",
    "summary": "Ancienne pépinière de l'École forestière de Nancy (1863), devenue arboretum ; bassins de pisciculture aménagés vers 1902–1903.",
-   "history": "**La pépinière des forestiers.** En 1863, l'École forestière de Nancy installe à Bellefontaine, en lisière de la forêt de Haye, une pépinière pour les travaux pratiques des élèves et les recherches météorologiques d'Auguste Mathieu (AgroParisTech). La maison forestière est bâtie la même année. En 1888, l'instituteur note que Belle-Fontaine est « une dépendance de l'École forestière ».\n\n**L'arboretum.** Les plantations qui suivent forment un arboretum : on y trouve notamment un ginkgo, des hêtres tortillards, des ifs et des cormiers (Association Forêt de Haye). Wikipédia lui attribue 13 ha.\n\n**Les bassins.** L’ASP Forêt de Haye situe l’aménagement de la pisciculture en 1902 et mentionne quatorze bassins. Une notice IMAGE’EST de la pépinière indique 1903 ; l’écart reste à résoudre. Une photographie référencée en 1904 établit l’existence de l’établissement à cette date. Le nombre de bassins selon les périodes reste à préciser. Les installations servaient notamment à la production d’alevins. Fleuris de nénuphars en été, ils font aujourd'hui l'objet d'un projet d'aménagement (CAUE 54).",
+   "history": "**La pépinière des forestiers.** En 1863, l'École forestière de Nancy installe à Bellefontaine, en lisière de la forêt de Haye, une pépinière pour les travaux pratiques des élèves et les recherches météorologiques d'Auguste Mathieu (AgroParisTech). La maison forestière serait bâtie la même année (sources secondaires, acte non retrouvé). En 1888, l'instituteur note que Belle-Fontaine est « une dépendance de l'École forestière ».\n\n**L'arboretum.** Les plantations qui suivent forment un arboretum : on y trouve notamment un ginkgo, des hêtres tortillards, des ifs et des cormiers (Association Forêt de Haye). Wikipédia lui attribue 13 ha.\n\n**Les bassins.** L’ASP Forêt de Haye situe l’aménagement de la pisciculture en 1902 et mentionne quatorze bassins. Une notice IMAGE’EST de la pépinière indique 1903 ; l’écart reste à résoudre. Une photographie référencée en 1904 établit l’existence de l’établissement à cette date. Le nombre de bassins selon les périodes reste à préciser. Les installations servaient notamment à la production d’alevins. Fleuris de nénuphars en été, ils font aujourd'hui l'objet d'un projet d'aménagement (CAUE 54).",
    "dates": [
     {
      "start": 1863,
@@ -10093,7 +10094,7 @@
    "name": "Faïencerie de Champigneulles (disparue)",
    "altNames": [],
    "category": "patrimoine_industriel",
-   "summary": "Faïencerie du début du XVIIIe siècle, dont des pots à pharmacie sont conservés dans des musées lorrains. Emplacement non localisé.",
+   "summary": "Faïencerie du début du XVIIIe siècle, dont des pots à pharmacie sont conservés dans des musées lorrains. Emplacement inconnu.",
    "history": "La notice communale de 1888 mentionne l'ancienne faïencerie de Bonfils au « château Guignon », vers 1700 sur une page et vers 1711 sur une autre (divergence conservée). L'office de tourisme compte une faïencerie parmi les activités du domaine du comte de Fontenoy.\n\nDes pièces subsistent : selon la légende d'une photographie prise au musée Henri-Mathieu de Bruyères, des pots à pharmacie de la faïencerie de Champigneulles y ont été achetés en 1730 pour l'hôpital Saint-Jean ; d'autres pièces sont photographiées au Musée lorrain et au musée de Commercy. Le château Guignon et l'atelier ne sont pas localisés.",
    "dates": [
     {
@@ -12998,7 +12999,7 @@
    "start": 2000,
    "end": 2026,
    "order": 11,
-   "description": "Champigneulles aujourd'hui, point d'ancrage de chaque visite.",
+   "description": "Champigneulles aujourd'hui.",
    "convention": "XXIe siècle, jusqu'à l'année courante."
   }
  ],
@@ -13063,7 +13064,7 @@
    "createdAt": "2026-12-13",
    "title": "Le nom de Saint-Barthélemy dans la ville d'aujourd'hui",
    "kind": "recit",
-   "body": "Le hameau a disparu, mais son nom survit : ruisseau de Saint-Barthélemy, allée Saint-Barthélémy, circuit du Val Saint-Barthélémy. Ces noms actuels témoignent d'une mémoire locale ; ils ne localisent pas le village.",
+   "body": "Le nom du hameau disparu est encore utilisé : ruisseau de Saint-Barthélemy, allée Saint-Barthélémy, circuit du Val Saint-Barthélémy. Ces noms actuels perpétuent le souvenir du village, sans en établir l'emplacement.",
    "dates": null,
    "certainty": "atteste",
    "placeIds": [
@@ -13978,7 +13979,7 @@
    "title": "Steven Vanderputten, Dismantling the Medieval (2021), p. 35, 45–47, ill. 3",
    "url": "https://doi.org/10.1484/M.STMH-EB.5.122603",
    "kind": "site_web",
-   "access": "PDF fourni et p. 46 consultée : photographie du parchemin, crédit Österreichische Nationalbibliothek. P. 35 : date du 13 janvier 938 ; p. 45–47 : redécouverte et authentification, limites des copies anciennes. Livre CC BY-NC-ND 4.0 ; droits propres de la reproduction à confirmer.",
+   "access": "PDF fourni et p. 46 consultée : photographie du parchemin, crédit Österreichische Nationalbibliothek. P. 35 : date du 13 janvier 938 ; p. 45–47 : redécouverte et authentification, limites des copies anciennes. Livre CC BY-NC-ND 4.0 ; diffusion de la reproduction confirmée par le porteur du projet le 13/12/2026.",
    "legacyId": "R35",
    "superseded": false,
    "rights": ""
@@ -15750,6 +15751,7 @@
     "imageFilename": "charte-gauzelin-938.webp",
     "imageWidth": 773,
     "imageHeight": 2020,
+    "imageMediaId": "media-charte-gauzelin-938",
     "region": {
      "x": 0.045,
      "y": 0.345,
@@ -15773,7 +15775,7 @@
    "holder": "Bibliothèque nationale d’Autriche (ÖNB), Vienne",
    "reference": "Cod. Ser. nov. 12672",
    "availability": "consulte",
-   "rights": "Original du Xe siècle ; photographie créditée à l’ÖNB dans Vanderputten (2021), ill. 3. Autorisation de diffusion de cette copie à confirmer ; consultation locale seulement tant que non vérifiée.",
+   "rights": "Diffusion de cette reproduction autorisée selon confirmation du porteur du projet le 13/12/2026. Crédit : Österreichische Nationalbibliothek, via Steven Vanderputten (2021), ill. 3, p. 46. Aucune licence ouverte supplémentaire revendiquée.",
    "placeIds": [
     "champigneulles"
    ],
@@ -17616,6 +17618,32 @@
    ],
    "sourceIds": [
     "src-mf-morius"
+   ]
+  },
+  {
+   "id": "media-charte-gauzelin-938",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "document",
+   "title": "Charte de Gauzelin — photographie du parchemin original",
+   "url": "/media/archives/charte-gauzelin-938.webp",
+   "pageUrl": "https://backoffice.biblio.ugent.be/download/8687322/8726656#page=46",
+   "alt": "Photographie intégrale du parchemin de la charte de Gauzelin, datée du 13 janvier 938",
+   "caption": "Reproduction photographique de l’original conservé à Vienne, Cod. Ser. nov. 12672. WebP fourni, 773 × 2020 pixels, sans restitution IA.",
+   "dateLabel": "Date de prise de vue inconnue ; publiée en 2021",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion autorisée selon confirmation du porteur du projet (13/12/2026).",
+   "credit": "Österreichische Nationalbibliothek · Vanderputten, 2021, p. 46, ill. 3",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r34",
+    "src-r35"
    ]
   }
  ],

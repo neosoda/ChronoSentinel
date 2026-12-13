@@ -90,10 +90,10 @@ export function ArchivesPage({ section }: { section: string | null }) {
         <div className="archives">
           <header className="page-head wrap">
             <p className="eyebrow">Archives et méthode</p>
-            <h1>Les preuves derrière chaque récit</h1>
+            <h1>Archives et sources historiques</h1>
             <p className="page-lede">
-              Cartes anciennes, documents d’archives, bibliographie et règles de preuve : tout ce qui fonde le musée est consultable,
-              avec ses limites et ses contradictions.
+              Retrouvez les cartes anciennes, les documents d’archives, la bibliographie et les indications sur leur fiabilité.
+              Certains documents sont identifiés mais restent à consulter.
             </p>
           </header>
           <nav className="subnav" aria-label="Rubriques des archives">
@@ -135,7 +135,7 @@ function Phototheque({ corpus }: { corpus: Corpus }) {
   ];
   return (
     <section aria-labelledby="h-phototheque">
-      <h2 id="h-phototheque">Photothèque patrimoniale</h2>
+      <h2 id="h-phototheque">Photothèque historique</h2>
       <p className="read">Documents authentiques, photographies datées et cartes postales. Les légendes distinguent les dates connues des estimations. Les restitutions IA ne figurent pas dans cette collection.</p>
       <div className="filters filters-inline">
         <label className="field-search">
@@ -170,8 +170,8 @@ function Maps({ corpus }: { corpus: Corpus }) {
     <>
       <h2 className="sr-only">Cartes anciennes</h2>
       <p className="read">
-        Catalogue des cartes et couches réellement disponibles sur la commune, avec leur date, leur source, leur licence et leur précision.
-        Chaque couche a été testée sur Champigneulles ; aucune tuile n’est copiée ni téléchargée en masse.
+        Cartes disponibles sur la commune, avec leur date, leur source, leur licence et leur précision.
+        Leur couverture a été vérifiée sur Champigneulles.
       </p>
       {Object.keys(GROUP_TITLES).map((g) => {
         const list = sorted.filter((l) => l.group === g);
@@ -337,8 +337,7 @@ function Method({ corpus }: { corpus: Corpus }) {
         <h2 id="h-ai">Restitutions générées par IA</h2>
         <div className="read prose">
           <p>
-            Les restitutions sont des évocations visuelles produites hors du site, à partir des dossiers historiques. Elles aident à imaginer un lieu ;
-            elles ne prouvent rien. Bâtiments, personnages, végétation et cadrages restent hypothétiques, et aucune n’est superposée à une photographie
+            Les restitutions sont des images générées par IA à partir des dossiers historiques. Elles ne constituent pas des preuves. Bâtiments, personnages, végétation et cadrages restent hypothétiques, et aucune n’est superposée à une photographie
             actuelle tant que le point de vue n’est pas établi.
           </p>
           <p>Elles portent partout la mention « Restitution IA » et leurs hypothèses sont détaillées dans chaque dossier. {CERTAINTY_HELP.hypothetique}</p>
@@ -356,7 +355,7 @@ function Method({ corpus }: { corpus: Corpus }) {
       {rejected.length > 0 && (
         <section aria-labelledby="h-rej">
           <h2 id="h-rej">Dates écartées</h2>
-          <p className="read">La critique des sources fait aussi tomber des dates souvent citées. Elles restent visibles, barrées, pour éviter qu’elles ne reviennent.</p>
+          <p className="read">Les dates écartées après examen des sources sont conservées et barrées pour expliquer pourquoi elles ne sont plus retenues.</p>
           <ul className="plain-list">
             {rejected.map((e) => <li key={e.id}><s>{e.date.label}</s> {e.title}</li>)}
           </ul>

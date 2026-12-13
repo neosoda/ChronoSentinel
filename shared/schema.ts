@@ -264,7 +264,22 @@ export const Story = z.object({
 });
 export type Story = z.infer<typeof Story>;
 
+const ArchiveReading = z.object({
+  transcription: Text(40000),
+  transcriptionNote: Text(2000),
+  translation: Text(40000),
+  notes: z.array(Text(2000)),
+  dateNote: Text(2000),
+  imageCredit: Text(500),
+  imageFilename: Text(200),
+  imageWidth: z.number().int().positive(),
+  imageHeight: z.number().int().positive(),
+  imageMediaId: Id.optional(),
+  region: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), width: z.number().positive().max(1), height: z.number().positive().max(1) })
+    .refine(r => r.x + r.width <= 1 && r.y + r.height <= 1, 'Repère hors de la photographie'),
+});
 export const DocumentItem = z.object({
+  reading: ArchiveReading.optional(),
   ...Base,
   title: Text(400),
   kind: z.enum(['archive', 'plan', 'pdf', 'rapport', 'acte', 'autre']).default('autre'),

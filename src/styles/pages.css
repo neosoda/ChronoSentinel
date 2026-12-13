@@ -114,6 +114,7 @@
 .ages-band li:last-child { border-right: var(--hairline) solid var(--line); }
 .ages-band a { display: grid; grid-template-rows: auto auto; gap: var(--s-1); padding: var(--s-3); height: 100%; text-decoration: none; color: var(--text); transition: background var(--dur-2); }
 .ages-band a:hover { background: var(--surface); }
+.ages-name { font: 400 var(--fs-lg) / 1.15 var(--font-serif); min-height: 2.3em; hyphens: auto; overflow-wrap: anywhere; }
 .ages-range { font-size: var(--fs-2xs); color: var(--text-2); font-variant-numeric: tabular-nums; }
 
 /* Ce qui a disparu */

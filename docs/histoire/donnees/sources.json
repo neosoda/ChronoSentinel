@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026. Ajout R21–R24 : recherche de sources anciennes du 08/12/2026. Ajout A05 : monographie de 1888 et deux plans transmis, consultés le 08/12/2026. Ajout 08/12/2026 : Archives oubliées (Gemini, pistes) et consolidation critique (MGH, Dohr/Leroy, Getty). Ajout R33 : Fortif’Séré, fort de Frouard, page consultée le 12/12/2026.",
+  "provenance": "Rapports deep-research-report.md et deep-research-report (1).md, 07/12/2026 ; seconde passe prioritaire en cas de contradiction. Données recomposées, identifiants stables. Ajout R17 : PDF Lionnois transmis et consulté le 08/12/2026. Ajout R18 : PDF Lepage (1838) transmis et consulté le 08/12/2026. Ajout R19 : Journal d'archéologie 1856–1857, PDF transmis et consulté le 08/12/2026. Ajout R20 : panorama industriel, notice Limédia et image transmise consultées le 08/12/2026. Ajout R21–R24 : recherche de sources anciennes du 08/12/2026. Ajout A05 : monographie de 1888 et deux plans transmis, consultés le 08/12/2026. Ajout 08/12/2026 : Archives oubliées (Gemini, pistes) et consolidation critique (MGH, Dohr/Leroy, Getty). Ajout R33 : Fortif’Séré, fort de Frouard, page consultée le 12/12/2026. Ajout R36–R39 et vérification directe R06 le 13/12/2026 : faune tardiglaciaire et mobilier paléolithique.",
   "sources": [
     {
       "id": "R01",
@@ -67,7 +67,7 @@
       "id": "R06",
       "title": "Les Pestiférés (lotissement de la Talinthe), catalogue Céramique Lorraine, site 25, APRAB",
       "url": "https://aprab.org/supplements/CeramiqueLorraine/catalogue/07-CHAMPIGNEULLES%20-%2025/07-CHAMPIGNEULLES%20-%2025.pdf",
-      "access": "Notice APRAB, site 25, consultée selon rapport ciblé ; surfaces, ensemble E1, chiffres céramiques et divergence 214/217 documentés."
+      "access": "Notice APRAB, site 25, consultée selon rapport ciblé ; surfaces, ensemble E1, chiffres céramiques et divergence 214/217 documentés. Texte de la notice PDF, p. 1, consulté directement le 13/12/2026 : niveaux contenant des artefacts du Paléolithique supérieur, sans datation fine ni inventaire faunique paléolithique. Capture PDF indisponible."
     },
     {
       "id": "R07",
@@ -278,6 +278,30 @@
       "title": "Steven Vanderputten, Dismantling the Medieval (2021), p. 35, 45–47, ill. 3",
       "url": "https://doi.org/10.1484/M.STMH-EB.5.122603",
       "access": "PDF fourni et p. 46 consultée : photographie du parchemin, crédit Österreichische Nationalbibliothek. P. 35 : date du 13 janvier 938 ; p. 45–47 : redécouverte et authentification, limites des copies anciennes. Livre CC BY-NC-ND 4.0 ; diffusion de la reproduction confirmée par le porteur du projet le 13/12/2026."
+    },
+    {
+      "id": "R36",
+      "title": "Stocker, Cordy, Patou-Mathis et Thévenin, Le gisement magdalénien de la Roche Plate à Saint-Mihiel (Meuse, France), Bulletin de la Société préhistorique luxembourgeoise 25 (2003), p. 23–41",
+      "url": "https://www.prehistoire.lu/wp-content/uploads/2024/01/BSPL-25_2003.pdf",
+      "access": "Texte du PDF original consulté le 13/12/2026, résumé et §3.4.1–3.4.2, §4, p. 35–36 environ. Faune identifiée : renne dominant, cheval (au moins trois individus), bison (un individu), saïga, bouquetin, isatis, ours brun, pika, lemming à collier ; 13160 ± 110 BP (Lv 2096) sur bois de renne. Date non calibrée ; inventaire agrégé, pas de contemporanéité exacte démontrée pour chaque taxon. Détermination spécifique du bison à vérifier. Droits non vérifiés ; capture PDF indisponible."
+    },
+    {
+      "id": "R37",
+      "title": "Société des sciences de Nancy, Bulletin 1896, séance de janvier, communication de G. Bleicher sur le renne quaternaire (p. XII)",
+      "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1896_14_31.pdf#page=9",
+      "access": "Texte numérisé de la communication consulté le 13/12/2026 : deux dents trouvées dans des fissures d'anciennes carrières au-dessus de Laxou ; identification de la dent présentée confirmée par Gaudry et Boule. Datation précise inconnue. Capture PDF indisponible ; droits non vérifiés."
+    },
+    {
+      "id": "R38",
+      "title": "Musée national de Préhistoire, Les faunes de la fin du Würm",
+      "url": "https://musee-prehistoire-eyzies.fr/musees-napoleonien-africain/collection/periode/les-faunes-de-la-fin-du-wurm",
+      "access": "Notice institutionnelle consultée le 13/12/2026 : renne, cheval et bison des steppes dans les faunes françaises de la fin du Würm ; contexte national, non preuve communale. Droits de reproduction non vérifiés."
+    },
+    {
+      "id": "R39",
+      "title": "Académie de Nancy-Metz, Les Roches de Saint-Mihiel — Description",
+      "url": "https://sites.ac-nancy-metz.fr/base-geol/fiche.php?dossier=005&p=3descrip",
+      "access": "Notice pédagogique consultée le 13/12/2026, §4 Roche Plate ; reprise de Stocker et al. (2003) et Hilly/Haguenauer (1979), non confirmation indépendante de R36."
     }
   ]
 }

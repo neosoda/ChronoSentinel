@@ -87,6 +87,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
   const allSources = [...new Set([...p.sourceIds, ...p.location.sourceIds, ...p.present.sourceIds, ...claims.flatMap((c) => c.sourceIds)])]
     .map((id) => corpus.sources.find((s) => s.id === id)).filter((s) => s !== undefined);
   const center = p.geometry ? geometryCenter(p.geometry) : null;
+  const hasPresent = Boolean(p.present.description || p.present.landmarks.length || media.present.length || (center && p.sensitivity === 'public'));
   const back = previousPath();
   const fromMap = back?.startsWith('/explorer');
 
@@ -95,13 +96,13 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
     .filter((g) => g.items.length);
 
   const toc = [
-    ['aujourdhui', 'Aujourd’hui'],
+    hasPresent && ['aujourdhui', 'Aujourd’hui'],
     gallery.length > media.present.length && ['images', 'Autrefois'],
     p.comparisons.length > 0 && ['comparer', 'Passé et présent'],
     p.history && ['recit', 'Histoire'],
     stories.length > 0 && ['saviez', 'Le saviez-vous ?'],
     events.length > 0 && ['chronologie', 'Chronologie'],
-    claims.length > 0 && ['preuves', 'Preuves'],
+    claims.length > 0 && ['preuves', 'Ce que l’on sait'],
     (docs.length > 0 || allSources.length > 0) && ['sources', 'Sources'],
   ].filter(Boolean) as [string, string][];
 
@@ -167,29 +168,28 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
         </aside>
 
         <div className="dossier-main">
-          <section id="aujourdhui" className="d-section" aria-labelledby="h-aujourdhui">
+          {hasPresent && <section id="aujourdhui" className="d-section" aria-labelledby="h-aujourdhui">
             <h2 id="h-aujourdhui">Aujourd’hui</h2>
-            {p.present.description ? <p className="read">{p.present.description}</p> : <p className="read muted">Aucune description actuelle disponible.</p>}
+            {p.present.description && <p className="read">{p.present.description}</p>}
             {p.present.landmarks.length > 0 && (
               <div className="landmarks">
                 <p className="eyebrow">Repères pour le retrouver</p>
                 <ul>{p.present.landmarks.map((l) => <li key={l}>{l}</li>)}</ul>
               </div>
             )}
-            {media.present.length > 0 ? (
+            {media.present.length > 0 && (
               <div className={`gallery n-${Math.min(media.present.length, 3)}`}>
                 {media.present.map((m) => <Figure key={m.id} m={m} corpus={corpus} onOpen={() => open(m)} sizes="(min-width: 1100px) 34vw, 100vw" />)}
               </div>
-            ) : <p className="muted small">Aucune photographie actuelle datée et dont les droits de diffusion sont établis n’est encore associée à ce lieu.</p>}
-            {(p.present.observedAt || center) && (
+            )}
+            {center && p.sensitivity === 'public' && (
               <p className="small muted meta-line">
-                {p.present.observedAt && <>Vérifié : {p.present.observedAt} <SourceRefs ids={p.present.sourceIds} corpus={corpus} /> · </>}
                 {center && p.sensitivity === 'public' && externalLinks(center[0], center[1]).map((l, i) => (
                   <span key={l.label}>{i > 0 && ' · '}<a href={l.href} target="_blank" rel="noreferrer">{l.label}</a></span>
                 ))}
               </p>
             )}
-          </section>
+          </section>}
 
           {gallery.length > media.present.length && (
             <section id="images" className="d-section" aria-labelledby="h-images">
@@ -202,15 +202,14 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
               {media.restitutions.length > 0 && (
                 <div className="restitutions">
                   <p className="callout">
-                    <strong>Restitutions générées par IA.</strong> Ces images proposent une apparence possible du lieu :
-                    elles ne constituent pas des documents d’époque. Les bâtiments, personnages et cadrages restent hypothétiques.
+                    Ces images réalisées avec l’IA permettent d’imaginer le lieu autrefois, à partir des connaissances historiques.
                   </p>
                   <div className={`gallery n-${Math.min(media.restitutions.length, 2)}`}>
                     {media.restitutions.map((m) => <Figure key={m.id} m={m} corpus={corpus} onOpen={() => open(m)} sizes="(min-width: 1100px) 45vw, 100vw" />)}
                   </div>
                   {recs.some((r) => r.hypotheses.length) && (
                     <details className="disclosure">
-                      <summary>Hypothèses de restitution</summary>
+                      <summary>Comment ces images ont-elles été réalisées ?</summary>
                       {recs.map((r) => (
                         <div key={r.id} className="hyp">
                           <p><strong>{r.title}</strong> · {r.periodLabel}</p>
@@ -234,8 +233,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
                   return (
                     <li key={c.id}>
                       <h3>{c.title}</h3>
-                      <p>{c.justification}</p>
-                      {c.limits && <p className="small muted">Limites : {c.limits}</p>}
+                      <details className="disclosure"><summary>À propos de cette comparaison</summary><p>{c.justification}</p>{c.limits && <p>{c.limits}</p>}</details>
                       {c.mode === 'aligned' && c.before.layerId && c.after.layerId ? (
                         <a className="btn" {...linkProps(paths.map({ lieu: p.id, comparer: `${c.before.layerId},${c.after.layerId}` }))}>
                           <Icon name="compare" size={18} /> Comparer {c.before.label} et {c.after.label}
@@ -248,7 +246,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
                               <Icon name="layers" size={18} /> Afficher {corpus.mapLayers.find((l) => l.id === c.after.layerId)?.title ?? c.after.label} sur la carte
                             </a>
                           )}
-                          <p className="small muted">Comparaison documentaire : superposition exacte impossible.</p>
+                          <p className="small muted">Les vues ne montrent pas exactement le même point de vue.</p>
                         </div>
                       )}
                     </li>
@@ -304,15 +302,15 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
           {claims.length > 0 && (
             <section id="preuves" className="d-section" aria-labelledby="h-preuves">
               <h2 id="h-preuves">Ce que disent les sources</h2>
-              <p className="small muted">Les informations sont classées de A (attesté) à E (inconnu). X désigne les affirmations rejetées.</p>
+              
               {groups.map((g) => (
                 <div key={g.l} className={`proof proof-${LETTER[g.l].c}`}>
-                  <h3><CertaintyMark value={LETTER[g.l].c} size={16} /> {g.l} · {LETTER[g.l].label}</h3>
+                  <h3><CertaintyMark value={LETTER[g.l].c} size={16} /> {LETTER[g.l].label}</h3>
                   <ul>
                     {g.items.map((c) => (
                       <li key={c.id}>
                         <p>{c.statement} <SourceRefs ids={c.sourceIds} corpus={corpus} /></p>
-                        {c.limits && <p className="small muted">Limites : {c.limits}</p>}
+                        {c.limits && <details className="disclosure"><summary>En savoir plus</summary><p className="small muted">{c.limits}</p></details>}
                       </li>
                     ))}
                   </ul>
@@ -339,7 +337,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
                 {p.dates.map((d, i) => <li key={i}><CertaintyLabel value={d.certainty} /> <span>{d.label}</span></li>)}
               </ul>
               <p className="small">{PRECISION_LABELS[p.location.precision]} · certitude de l’emplacement : {CERTAINTY_LABELS[p.location.certainty].toLowerCase()}</p>
-              {p.location.method && <p className="small muted">{p.location.method} <SourceRefs ids={p.location.sourceIds} corpus={corpus} /></p>}
+              {p.location.method && <details className="disclosure"><summary>Comment le lieu a-t-il été situé ?</summary><p className="small muted">{p.location.method} <SourceRefs ids={p.location.sourceIds} corpus={corpus} /></p></details>}
             </section>
           )}
 
@@ -364,7 +362,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
                       <li key={s.id}>
                         {s.legacyId && <code>{s.legacyId}</code>}{' '}
                         {s.url ? <a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> : s.title}
-                        {s.superseded && <strong className="warn"> Contredite : ne pas utiliser comme preuve.</strong>}
+                        {s.superseded && <strong className="warn"> Remise en question par des recherches ultérieures.</strong>}
                         {s.access && <span className="muted"> {s.access}</span>}
                       </li>
                     ))}

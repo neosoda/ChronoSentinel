@@ -43,7 +43,10 @@ export class Store {
     const raw = JSON.parse(await readFile(file, 'utf8'));
     this.corpus = Corpus.parse(raw);
     if (file === this.seedFile) await this.persist();
-    else await this.addApprovedIllustrations();
+    else {
+      await this.addApprovedIllustrations();
+      await this.addApprovedCharter();
+    }
   }
 
   /** Ajoute le lot validé sans remplacer les modifications du volume administré. */
@@ -64,6 +67,54 @@ export class Store {
       for (const r of recs) if (r.placeIds.includes(place.id) && !place.reconstructionIds.includes(r.id)) place.reconstructionIds.push(r.id);
     }
     if (checkIntegrity(draft).some((i) => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  /** Ajout ciblé de la charte autorisée, sans écraser un corpus administré. */
+  private async addApprovedCharter() {
+    if (!existsSync(this.seedFile)) return;
+    const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+    const id = 'doc-charte-gauzelin-938';
+    const original = seed.documents.find(d => d.id === id && d.status === 'publie');
+    const photo = seed.media.find(m => m.id === original?.reading?.imageMediaId && m.status === 'publie' && !m.aiGenerated);
+    if (!original || !photo || !this.corpus.places.some(p => p.id === 'champigneulles')) return;
+    const draft = structuredClone(this.corpus);
+    const existing = draft.documents.find(d => d.id === id);
+    if (existing && (existing.status !== 'publie' || !existing.reading || existing.reading.imageMediaId)) return;
+    // Seules les références de cette nouvelle pièce sont ajoutées ; aucun
+    // document, média ou récit modifié dans l'administration n'est remplacé.
+    const add = <T extends { id: string }>(list: T[], item: T) => {
+      if (!list.some(x => x.id === item.id)) list.push(item);
+    };
+    for (const source of seed.sources.filter(s => original.sourceIds.includes(s.id) || photo.sourceIds.includes(s.id))) add(draft.sources, source);
+    add(draft.media, photo);
+    if (existing?.reading) {
+      existing.reading.imageMediaId = photo.id;
+      existing.rights = original.rights;
+    } else add(draft.documents, original);
+    const claim = seed.claims.find(c => c.id === 'claim-ch-14');
+    const event = seed.events.find(e => e.id === 'evt-charte-gauzelin-938');
+    if (claim) add(draft.claims, claim);
+    if (event) add(draft.events, event);
+    const place = draft.places.find(p => p.id === 'champigneulles')!;
+    const union = (list: string[], ids: string[]) => [...new Set([...list, ...ids])];
+    place.documentIds = union(place.documentIds, [original.id]);
+    place.mediaIds = union(place.mediaIds, [photo.id]);
+    place.sourceIds = union(place.sourceIds, original.sourceIds);
+    if (claim) place.claimIds = union(place.claimIds, [claim.id]);
+    if (event) place.eventIds = union(place.eventIds, [event.id]);
+    const reference = seed.places.find(p => p.id === place.id);
+    const name = reference?.altNames.find(n => n.name === 'Campiniola');
+    if (name && !place.altNames.some(n => n.name === name.name)) place.altNames.push(name);
+    // Corriger uniquement le texte ancien connu, pas un récit édité.
+    const old = "La plus ancienne mention identifiée du nom figure dans un acte d'octobre 1130 (TELMA 118146), qui cite Saint-Epvre à Champigneulles.";
+    if (place.history.includes(old)) {
+      const replacement = reference?.history.split('\n\n')[0]?.split(' Une donation vers 940')[0];
+      if (replacement) place.history = place.history.replace(old, replacement);
+      place.dates = place.dates.map(d => d.start === 1130 && d.label === 'Nom attesté depuis octobre 1130' ? { ...d, start: 938, label: 'Nom attesté depuis le 13 janvier 938' } : d);
+    }
+    if (checkIntegrity(draft).some(i => i.level === 'error')) return;
     this.corpus = draft;
     await this.persist();
   }

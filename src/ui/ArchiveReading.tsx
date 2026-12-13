@@ -77,7 +77,7 @@ export function ArchiveReading({ document: item, corpus }: { document: DocumentI
         </div> : <div className="archive-reading-empty">
           <Icon name="archive" size={32} />
           <h2>{failed ? 'Photographie indisponible' : 'Consulter le parchemin'}</h2>
-          <p>La copie publique n’est pas encore disponible. Ouvrez la reproduction originale sur votre appareil ou consultez la source ci-contre.</p>
+          <p>La photographie ne peut pas être affichée pour le moment. Ouvrez une copie locale ou consultez la source ci-contre.</p>
         </div>}
       </div>
       <div className="archive-reading-credit">
@@ -92,7 +92,7 @@ export function ArchiveReading({ document: item, corpus }: { document: DocumentI
         {local && <button className="btn btn-quiet" onClick={() => { setLocal(null); setFailed(false); setSize(null); setZoom(1); setMessage(''); }}>Fermer la copie locale</button>}
         {message && <p role="status">{message}</p>}
         {size && !calibrated && <p className="small">Repère désactivé : la géométrie de cette copie n’a pas été vérifiée.</p>}
-        <p className="small">{reading.imageCredit} · {media?.licence ?? 'Droits de diffusion de cette reproduction à confirmer.'}</p>
+        <p className="small">{reading.imageCredit} · {media?.licence ?? 'Voir les conditions de diffusion dans la notice.'}</p>
       </div>
     </div>
     <div className="archive-reading-panel">

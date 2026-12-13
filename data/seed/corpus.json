@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-13T15:20:30.085Z",
+ "generatedAt": "2026-12-13T16:07:00.000Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -3100,7 +3100,8 @@
     "ia-lot-complementaire-12",
     "ia-lot-complementaire-14",
     "ia-lot-huit-02",
-    "ia-lot-huit-03"
+    "ia-lot-huit-03",
+    "media-charte-gauzelin-938"
    ],
    "documentIds": [
     "doc-cadastre-napoleonien",
@@ -14353,7 +14354,7 @@
    "title": "Steven Vanderputten, Dismantling the Medieval (2021), p. 35, 45–47, ill. 3",
    "url": "https://doi.org/10.1484/M.STMH-EB.5.122603",
    "kind": "site_web",
-   "access": "PDF fourni et p. 46 consultée : photographie du parchemin, crédit Österreichische Nationalbibliothek. P. 35 : date du 13 janvier 938 ; p. 45–47 : redécouverte et authentification, limites des copies anciennes. Livre CC BY-NC-ND 4.0 ; droits propres de la reproduction à confirmer.",
+   "access": "PDF fourni et p. 46 consultée : photographie du parchemin, crédit Österreichische Nationalbibliothek. P. 35 : date du 13 janvier 938 ; p. 45–47 : redécouverte et authentification, limites des copies anciennes. Livre CC BY-NC-ND 4.0 ; diffusion de la reproduction confirmée par le porteur du projet le 13/12/2026.",
    "superseded": false,
    "rights": ""
   }
@@ -15481,7 +15482,7 @@
    "holder": "Bibliothèque nationale d’Autriche (ÖNB), Vienne",
    "reference": "Cod. Ser. nov. 12672",
    "availability": "consulte",
-   "rights": "Original du Xe siècle ; photographie créditée à l’ÖNB dans Vanderputten (2021), ill. 3. Autorisation de diffusion de cette copie à confirmer ; consultation locale seulement tant que non vérifiée.",
+   "rights": "Diffusion de cette reproduction autorisée selon confirmation du porteur du projet le 13/12/2026. Crédit : Österreichische Nationalbibliothek, via Steven Vanderputten (2021), ill. 3, p. 46. Aucune licence ouverte supplémentaire revendiquée.",
    "placeIds": [
     "champigneulles"
    ],
@@ -15510,7 +15511,8 @@
      "y": 0.345,
      "width": 0.91,
      "height": 0.026
-    }
+    },
+    "imageMediaId": "media-charte-gauzelin-938"
    }
   }
  ],
@@ -16929,6 +16931,32 @@
    "sourceIds": [
     "src-commons"
    ]
+  },
+  {
+   "id": "media-charte-gauzelin-938",
+   "status": "publie",
+   "kind": "document",
+   "title": "Charte de Gauzelin — photographie du parchemin original",
+   "url": "/media/archives/charte-gauzelin-938.webp",
+   "pageUrl": "https://backoffice.biblio.ugent.be/download/8687322/8726656#page=46",
+   "alt": "Photographie intégrale du parchemin de la charte de Gauzelin, datée du 13 janvier 938",
+   "caption": "Reproduction photographique de l’original conservé à Vienne, Cod. Ser. nov. 12672. WebP fourni, 773 × 2020 pixels, sans restitution IA.",
+   "dateLabel": "Date de prise de vue inconnue ; publiée en 2021",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion autorisée selon confirmation du porteur du projet (13/12/2026).",
+   "credit": "Österreichische Nationalbibliothek · Vanderputten, 2021, p. 46, ill. 3",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r34",
+    "src-r35"
+   ],
+   "createdAt": "2026-12-13",
+   "updatedAt": "2026-12-13"
   }
  ],
  "reconstructions": [

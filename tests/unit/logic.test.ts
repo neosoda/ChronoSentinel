@@ -170,7 +170,11 @@ describe('charte de Gauzelin', () => {
     expect(p.documentIds).toContain(doc.id);
     expect(doc.reading?.transcription).toContain('Campiniola');
     expect(doc.date?.start).toBe(938);
-    expect(doc.reading?.imageMediaId).toBeUndefined();
+    expect(doc.reading?.imageMediaId).toBe('media-charte-gauzelin-938');
+    const photo = seed.media.find(x => x.id === doc.reading?.imageMediaId)!;
+    expect(photo.aiGenerated).toBe(false);
+    expect(photo.status).toBe('publie');
+    expect(readFileSync('public' + photo.url).subarray(0, 4).toString()).toBe('RIFF');
     expect(toPublicCorpus(seed).documents.find(x => x.id === doc.id)?.reading).toBeDefined();
   });
   it('ne divulgue pas un média de lecture non publié', () => {

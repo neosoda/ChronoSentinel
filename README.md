@@ -2,16 +2,16 @@
   <img src="assets/branding/chronosentinel.webp" alt="ChronoSentinel — Explorez les lieux. Traversez les siècles." width="100%">
 </p>
 
-<p align="center"><strong>Champigneulles à travers les siècles. Le musée numérique immersif de toute la commune.</strong><br>
-De la Préhistoire à nos jours, redécouvrir les paysages et lieux disparus grâce à des reconstitutions illustrées photoréalistes, des cartes et des visites interactives.</p>
+<p align="center"><strong>Musée numérique consacré à l’histoire de Champigneulles.</strong><br>
+De la Préhistoire à nos jours : cartes anciennes, documents d’archives, photographies et restitutions historiques.</p>
 
 ## Une ville, plusieurs siècles
 
-ChronoSentinel est exclusivement consacré à Champigneulles (Meurthe-et-Moselle). L'ambition : un documentaire historique interactif, accessible dans un navigateur, plutôt qu'un jeu vidéo. Le projet est conçu pour être réalisable en vibe coding, sans expertise manuelle en modélisation 3D.
+ChronoSentinel est exclusivement consacré à Champigneulles (Meurthe-et-Moselle). Le site est accessible depuis un navigateur. Les visites reposent sur des images et des cartes ; elles ne nécessitent pas de modélisation 3D manuelle.
 
-Le portail, l'atlas, la chronologie et les archives présentent l'ensemble de Champigneulles. Chaque lieu est un chapitre du musée, et non son sujet exclusif.
+L’atlas, la chronologie et les archives couvrent l’ensemble de la commune.
 
-Premier voyage : **Saint-Barthélemy, vers 1350**, dans le vallon de Bellefontaine. Cette date est un cadre de restitution ; l'emplacement précis et l'architecture des bâtiments restent à établir.
+Premier parcours historique : **Saint-Barthélemy, vers 1350**, dans le vallon de Bellefontaine. Cette date est un cadre de restitution ; l'emplacement précis et l'architecture des bâtiments restent à établir.
 
 | Période | Lieux et thèmes envisagés |
 |---|---|
@@ -21,9 +21,9 @@ Premier voyage : **Saint-Barthélemy, vers 1350**, dans le vallon de Bellefontai
 | Époque moderne | Châteaux, transformations du vallon |
 | XIXe–XXIe siècles | Brasserie, canal, chemin de fer, évolution urbaine |
 
-## Le présent comme point d'ancrage
+## Du présent vers le passé
 
-**Le présent est notre point d'ancrage, le passé notre destination.** Chaque lieu historique doit permettre de reconnaître Champigneulles aujourd'hui : carte aérienne contemporaine, repères actuels, photographie réelle datée et restitution historique au même point de vue lorsque possible, avec comparateur avant/après et frise. Si le cadrage ou l'emplacement reste incertain, montrer les vues séparément et expliquer les limites. [Principe fondateur et méthode](docs/PRESENT_PASSE.md).
+Les dossiers situent les lieux historiques dans Champigneulles aujourd'hui, lorsque les sources le permettent : carte aérienne contemporaine, repères actuels, photographie réelle datée et restitution historique au même point de vue lorsque possible, avec comparateur avant/après et frise. Si le cadrage ou l'emplacement reste incertain, montrer les vues séparément et expliquer les limites. [Principe fondateur et méthode](docs/PRESENT_PASSE.md).
 
 ## Feuille de route
 
@@ -57,7 +57,7 @@ Distinguer **attesté**, **hypothèse plausible**, **inconnu**. Une image géné
 
 ## Atlas historique interactif (V1)
 
-Une carte réellement interactive de toute la commune : limite officielle, fonds IGN actuels, cartes de Cassini et d'état-major, carte de 1950, photographies aériennes de 1950 à 2022, ombrage LiDAR HD, relief 3D, cadastre et lieux-dits, OpenHistoricalMap. Frise de 11 périodes (ou une année, ou une plage), fiches sourcées avec statut attesté / plausible / hypothétique / inconnu et précision de localisation, ancrage actuel (photos réelles datées, liens Géoportail, Remonter le temps, Street View), comparaison avant/après en rideau ou fondu. Depuis la refonte v3 « Atlas documentaire » : accueil « porte du temps » (`/`), carte plein écran (`/explorer`), chapitres d'époque (`/epoques`), index et dossiers des lieux (`/lieux`), archives et méthode (`/archives`), recherche globale (`/` ou `Ctrl+K`) et administration privée (`/admin`). Voir [REFONTE_V3.md](docs/REFONTE_V3.md) et [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md).
+La carte interactive de la commune propose : limite officielle, fonds IGN actuels, cartes de Cassini et d'état-major, carte de 1950, photographies aériennes de 1950 à 2022, ombrage LiDAR HD, relief 3D, cadastre et lieux-dits, OpenHistoricalMap. Frise de 11 périodes (ou une année, ou une plage), fiches sourcées avec statut attesté / plausible / hypothétique / inconnu et précision de localisation, ancrage actuel (photos réelles datées, liens Géoportail, Remonter le temps, Street View), comparaison avant/après en rideau ou fondu. Depuis la refonte v3 « Atlas documentaire » : accueil illustré (`/`), carte plein écran (`/explorer`), dossiers par époque (`/epoques`), index et dossiers des lieux (`/lieux`), archives et méthode (`/archives`), recherche globale (`/` ou `Ctrl+K`) et administration privée (`/admin`). Voir [REFONTE_V3.md](docs/REFONTE_V3.md) et [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md).
 
 <p align="center"><img src="docs/captures/v1/desktop-00-accueil.png" alt="Capture de l'accueil : restitution du Néolithique en plein cadre, signalée comme hypothèse (mode hors ligne de l'environnement de test)" width="80%"></p>
 
@@ -78,8 +78,8 @@ Production : `npm run build && npm start`, ou Docker (`docker compose up -d`). V
 
 ## Application muséale modulaire (`frontend/`)
 
-Une seconde application, statique et modulaire, vit dans [`frontend/`](frontend/) : accueil immersif, atlas avec frise, chronologie, fiches de lieux, visite illustrée de Saint-Barthélemy vers 1350, comparateur passé/présent documentaire, galerie, histoires, archives et recherche (voir [docs/APPLICATION.md](docs/APPLICATION.md)). Sa carte passe par une interface d'intégration unique (`frontend/src/features/map/MapViewport.tsx`) : le moteur MapLibre de l'application racine (`src/map/atlasMap.ts`, classe `AtlasMap`) peut s'y enregistrer via `frontend/src/features/map/engines/registry.ts` sans modifier les pages. L'image de production reste celle du Dockerfile racine ; une image statique alternative est fournie (`frontend/Dockerfile`).
+Une seconde application statique se trouve dans [`frontend/`](frontend/) : accueil illustré, atlas avec frise, chronologie, fiches de lieux, visite illustrée de Saint-Barthélemy vers 1350, comparateur passé/présent documentaire, galerie, histoires, archives et recherche (voir [docs/APPLICATION.md](docs/APPLICATION.md)). Sa carte passe par une interface d'intégration unique (`frontend/src/features/map/MapViewport.tsx`) : le moteur MapLibre de l'application racine (`src/map/atlasMap.ts`, classe `AtlasMap`) peut s'y enregistrer via `frontend/src/features/map/engines/registry.ts` sans modifier les pages. L'image de production reste celle du Dockerfile racine ; une image statique alternative est fournie (`frontend/Dockerfile`).
 
-**État : socle cartographique V1 réalisé et testé localement** (31 tests unitaires et de sécurité, 18 tests Playwright desktop et mobile, image Docker). En ligne sur https://chrono.techsentinel.fr depuis le 2026-12-08 (déploiement Coolify automatique depuis `main`, autorisé par Neo). L'administration reste désactivée tant que `ADMIN_PASSWORD_HASH` n'est pas défini. Les illustrations IA restent des concepts « à vérifier », non publiés. Recherche historique ouverte (H 204, MNT Bellefontaine, Lepage, Geindre).
+**État : socle cartographique V1 réalisé et testé localement** (31 tests unitaires et de sécurité, 18 tests Playwright desktop et mobile, image Docker). En ligne sur https://chrono.techsentinel.fr depuis le 2026-12-08 (déploiement Coolify automatique depuis `main`, autorisé par Neo). L'administration reste désactivée tant que `ADMIN_PASSWORD_HASH` n'est pas défini. Les restitutions IA publiées sont signalées ; les nouvelles illustrations restent soumises à validation (voir AGENTS.md, décision D-24). Recherche historique ouverte (H 204, MNT Bellefontaine, Lepage, Geindre).
 
 <p align="center"><em>Explorez les lieux. Traversez les siècles.</em></p>

@@ -20,7 +20,7 @@ export default defineConfig({
     { name: 'mobile', use: { ...devices['Pixel 7'], launchOptions: { executablePath, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] } } },
   ],
   webServer: {
-    command: `rm -rf var/e2e && node dist/server/index.mjs`,
+    command: `node -e "require('node:fs').rmSync('var/e2e', { recursive: true, force: true })" && node dist/server/index.mjs`,
     url: `http://127.0.0.1:${PORT}/api/health`,
     reuseExistingServer: false,
     env: {

@@ -19,7 +19,7 @@ export default function StoriesPage() {
     <>
       <section className="section" aria-labelledby="titre-histoires" style={{ paddingBottom: 20 }}>
         <p className="eyebrow">Histoires & événements</p>
-        <h1 id="titre-histoires">La mémoire de Champigneulles, datée et graduée</h1>
+        <h1 id="titre-histoires">Récits et événements de Champigneulles</h1>
         <p className="subtle" style={{ maxWidth: 760 }}>
           Chaque récit est relié à ses affirmations (niveau A–X) et à ses sources. Le faux de 1580 y figure comme
           document falsifié, jamais comme fait de 1156.

@@ -3,6 +3,17 @@ import { appendFile, mkdir, readFile, rename, writeFile } from 'node:fs/promises
 import { join } from 'node:path';
 import { Corpus } from '../shared/schema';
 import { checkIntegrity, type IntegrityIssue } from '../shared/logic';
+import { refreshEditorialCaptions } from './editorialCaptions';
+
+/** Lots de restitutions IA validés par Neo (D-24) : `ia-<lot>` et `rec-<lot>`. */
+const APPROVED_LOTS = ['lot-complementaire-', 'lot-huit-'];
+/** Fonds documentaire de la maison forestière de Bellefontaine (13/12/2026). */
+const DOCUMENTARY_LOTS = {
+  media: ['photo-mf-'],
+  documents: ['doc-mf-'],
+  events: ['evt-mf-'],
+  comparisons: ['cmp-mf-'],
+};
 
 export class IntegrityError extends Error {
   constructor(readonly issues: IntegrityIssue[]) {
@@ -43,27 +54,180 @@ export class Store {
     const raw = JSON.parse(await readFile(file, 'utf8'));
     this.corpus = Corpus.parse(raw);
     if (file === this.seedFile) await this.persist();
-    else await this.addApprovedIllustrations();
+    else {
+      await this.addApprovedIllustrations();
+      await this.addApprovedCharter();
+      await this.addApprovedTimeline();
+      await this.refreshCaptions();
+      await this.withdrawSelectedPhotos();
+    }
   }
 
-  /** Ajoute le lot validé sans remplacer les modifications du volume administré. */
+  /**
+   * Ajoute les lots validés du corpus initial sans remplacer les modifications du
+   * volume administré : seules les entités absentes (par identifiant) sont ajoutées,
+   * avec leurs liens vers les lieux existants. Les textes des lieux restent ceux de
+   * l'administration, et une entité supprimée dans l'administration n'est pas recréée.
+   */
   private async addApprovedIllustrations() {
     if (!existsSync(this.seedFile)) return;
     const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
-    const prefixes = ['lot-complementaire-', 'lot-huit-'];
-    const media = seed.media.filter((m) => m.status === 'publie' && prefixes.some((p) => m.id.startsWith(`ia-${p}`)) && !this.corpus.media.some((x) => x.id === m.id));
-    const recs = seed.reconstructions.filter((r) => r.status === 'publie' && prefixes.some((p) => r.id.startsWith(`rec-${p}`)) && !this.corpus.reconstructions.some((x) => x.id === r.id));
-    if (!media.length && !recs.length) return;
-    const draft = structuredClone(this.corpus);
-    const sourceIds = new Set([...media, ...recs].flatMap((x) => x.sourceIds));
+    const deleted = await this.deletedIds();
+    const fresh = <T extends { id: string; status: string }>(list: T[], current: T[], lots: string[]) =>
+      list.filter((x) => x.status === 'publie' && lots.some((p) => x.id.startsWith(p)) && !deleted.has(x.id) && !current.some((y) => y.id === x.id));
+    const c = this.corpus;
+    const media = fresh(seed.media, c.media, [...APPROVED_LOTS.map((p) => `ia-${p}`), ...DOCUMENTARY_LOTS.media]);
+    const recs = fresh(seed.reconstructions, c.reconstructions, APPROVED_LOTS.map((p) => `rec-${p}`));
+    const documents = fresh(seed.documents, c.documents, DOCUMENTARY_LOTS.documents);
+    const events = fresh(seed.events, c.events, DOCUMENTARY_LOTS.events);
+    if (!media.length && !recs.length && !documents.length && !events.length) return;
+    const draft = structuredClone(c);
+    const sourceIds = new Set([...media, ...recs, ...documents, ...events].flatMap((x) => x.sourceIds));
     for (const source of seed.sources) if (sourceIds.has(source.id) && !draft.sources.some((x) => x.id === source.id)) draft.sources.push(source);
     draft.media.push(...media);
     draft.reconstructions.push(...recs);
+    draft.documents.push(...documents);
+    draft.events.push(...events);
+    const link = (ids: string[], id: string) => { if (!ids.includes(id)) ids.push(id); };
     for (const place of draft.places) {
-      for (const m of media) if (m.placeIds.includes(place.id) && !place.mediaIds.includes(m.id)) place.mediaIds.push(m.id);
-      for (const r of recs) if (r.placeIds.includes(place.id) && !place.reconstructionIds.includes(r.id)) place.reconstructionIds.push(r.id);
+      for (const m of media) if (m.placeIds.includes(place.id)) link(place.mediaIds, m.id);
+      for (const r of recs) if (r.placeIds.includes(place.id)) link(place.reconstructionIds, r.id);
+      for (const d of documents) if (d.placeIds.includes(place.id)) link(place.documentIds, d.id);
+      for (const e of events) if (e.placeIds.includes(place.id)) link(place.eventIds, e.id);
+      // Comparaison du lot : ajoutée une seule fois, avec l'arrivée de ses images
+      // (une comparaison retirée ensuite dans l'administration n'est pas recréée).
+      const seedPlace = seed.places.find((p) => p.id === place.id);
+      for (const cmp of seedPlace?.comparisons ?? []) {
+        const ids = [cmp.before.mediaId, cmp.after.mediaId].filter((id): id is string => Boolean(id));
+        const ok = DOCUMENTARY_LOTS.comparisons.some((p) => cmp.id.startsWith(p))
+          && !place.comparisons.some((x) => x.id === cmp.id)
+          && ids.some((id) => media.some((m) => m.id === id))
+          && ids.every((id) => draft.media.some((m) => m.id === id));
+        if (ok) place.comparisons.push(cmp);
+      }
     }
     if (checkIntegrity(draft).some((i) => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  /** Lot chronologique validé pour le portail : ajouts par ID, sans écraser les éditions. */
+  private async addApprovedTimeline() {
+    if (!existsSync(this.seedFile)) return;
+    const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+    const deleted = await this.deletedIds();
+    const draft = structuredClone(this.corpus);
+    let changed = false;
+    for (const event of seed.events) {
+      if (!event.id.startsWith('evt-frise-') || event.status !== 'publie'
+        || deleted.has(event.id) || draft.events.some(e => e.id === event.id)) continue;
+      // Un lieu retiré, masqué du public ou une source retirée bloque ce jalon :
+      // ne pas recréer ni republier des données volontairement retirées.
+      if (event.placeIds.some(id => deleted.has(id) || !draft.places.some(p => p.id === id && p.status === 'publie'))) continue;
+      if (event.claimIds.some(id => deleted.has(id) || !draft.claims.some(c => c.id === id && c.status === 'publie'))
+        || event.personIds.some(id => deleted.has(id) || !draft.people.some(p => p.id === id && p.status === 'publie'))) continue;
+      const available = event.sourceIds.every(id => {
+        if (deleted.has(id)) return false;
+        const existing = draft.sources.find(s => s.id === id);
+        return existing ? existing.status === 'publie' : seed.sources.some(s => s.id === id && s.status === 'publie');
+      });
+      if (!available || !event.sourceIds.length) continue;
+      for (const source of seed.sources) {
+        if (event.sourceIds.includes(source.id) && !draft.sources.some(s => s.id === source.id)) draft.sources.push(source);
+      }
+      draft.events.push(event);
+      for (const place of draft.places) {
+        if (event.placeIds.includes(place.id) && !place.eventIds.includes(event.id)) place.eventIds.push(event.id);
+      }
+      changed = true;
+    }
+    if (!changed || checkIntegrity(draft).some(i => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  /** Identifiants supprimés dans l'administration, pour ne jamais les réintroduire. */
+  private async deletedIds(): Promise<Set<string>> {
+    const ids = new Set<string>();
+    if (!existsSync(this.historyFile)) return ids;
+    for (const line of (await readFile(this.historyFile, 'utf8')).split('\n')) {
+      try {
+        const e = JSON.parse(line) as Partial<HistoryEntry>;
+        if (e.action === 'delete' && e.id) ids.add(e.id);
+      } catch { /* ligne vide ou tronquée */ }
+    }
+    return ids;
+  }
+
+  /** Ajout ciblé de la charte autorisée, sans écraser un corpus administré. */
+  private async addApprovedCharter() {
+    if (!existsSync(this.seedFile)) return;
+    const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+    const id = 'doc-charte-gauzelin-938';
+    const original = seed.documents.find(d => d.id === id && d.status === 'publie');
+    const photo = seed.media.find(m => m.id === original?.reading?.imageMediaId && m.status === 'publie' && !m.aiGenerated);
+    if (!original || !photo || !this.corpus.places.some(p => p.id === 'champigneulles')) return;
+    const draft = structuredClone(this.corpus);
+    const existing = draft.documents.find(d => d.id === id);
+    if (existing && (existing.status !== 'publie' || !existing.reading || existing.reading.imageMediaId)) return;
+    // Seules les références de cette nouvelle pièce sont ajoutées ; aucun
+    // document, média ou récit modifié dans l'administration n'est remplacé.
+    const add = <T extends { id: string }>(list: T[], item: T) => {
+      if (!list.some(x => x.id === item.id)) list.push(item);
+    };
+    for (const source of seed.sources.filter(s => original.sourceIds.includes(s.id) || photo.sourceIds.includes(s.id))) add(draft.sources, source);
+    add(draft.media, photo);
+    if (existing?.reading) {
+      existing.reading.imageMediaId = photo.id;
+      existing.rights = original.rights;
+    } else add(draft.documents, original);
+    const claim = seed.claims.find(c => c.id === 'claim-ch-14');
+    const event = seed.events.find(e => e.id === 'evt-charte-gauzelin-938');
+    if (claim) add(draft.claims, claim);
+    if (event) add(draft.events, event);
+    const place = draft.places.find(p => p.id === 'champigneulles')!;
+    const union = (list: string[], ids: string[]) => [...new Set([...list, ...ids])];
+    place.documentIds = union(place.documentIds, [original.id]);
+    place.mediaIds = union(place.mediaIds, [photo.id]);
+    place.sourceIds = union(place.sourceIds, original.sourceIds);
+    if (claim) place.claimIds = union(place.claimIds, [claim.id]);
+    if (event) place.eventIds = union(place.eventIds, [event.id]);
+    const reference = seed.places.find(p => p.id === place.id);
+    const name = reference?.altNames.find(n => n.name === 'Campiniola');
+    if (name && !place.altNames.some(n => n.name === name.name)) place.altNames.push(name);
+    // Corriger uniquement le texte ancien connu, pas un récit édité.
+    const old = "La plus ancienne mention identifiée du nom figure dans un acte d'octobre 1130 (TELMA 118146), qui cite Saint-Epvre à Champigneulles.";
+    if (place.history.includes(old)) {
+      const replacement = reference?.history.split('\n\n')[0]?.split(' Une donation vers 940')[0];
+      if (replacement) place.history = place.history.replace(old, replacement);
+      place.dates = place.dates.map(d => d.start === 1130 && d.label === 'Nom attesté depuis octobre 1130' ? { ...d, start: 938, label: 'Nom attesté depuis le 13 janvier 938' } : d);
+    }
+    if (checkIntegrity(draft).some(i => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  /** Retrait de deux photos demandé par Neo, y compris sur un volume déjà initialisé. */
+  private async withdrawSelectedPhotos() {
+    const ids = new Set(['photo-mf-lorentz-vue-2', 'photo-boite-livres-bellefontaine']);
+    const draft = structuredClone(this.corpus);
+    let changed = false;
+    for (const media of draft.media) {
+      if (!ids.has(media.id) || media.status !== 'publie') continue;
+      media.status = 'brouillon';
+      changed = true;
+    }
+    if (!changed) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  private async refreshCaptions() {
+    if (!existsSync(this.seedFile)) return;
+    const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+    const draft = structuredClone(this.corpus);
+    if (!refreshEditorialCaptions(draft, seed)) return;
+    if (checkIntegrity(draft).some(i => i.level === 'error')) return;
     this.corpus = draft;
     await this.persist();
   }

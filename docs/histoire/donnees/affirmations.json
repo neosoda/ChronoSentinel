@@ -319,11 +319,13 @@
       "id": "CH-08",
       "confidence": "X",
       "site": "Champigneulles",
-      "statement": "Acte de 935 contesté comme preuve authentique de Campineola",
+      "statement": "935 présenté comme date certaine de la charte de fondation de Bouxières",
       "sourceIds": [
-        "R25"
+        "R25",
+        "R34",
+        "R35"
       ],
-      "limits": "Rapport Gemini ; critique originale à lire, ne pas publier comme première mention."
+      "limits": "Ancienne datation corrigée en 938 ; ne pas assimiler cette correction à un rejet de l’authenticité de l’original retrouvé. Une mention indépendante de 935 reste à établir."
     },
     {
       "id": "CH-09",
@@ -415,6 +417,17 @@
         "R28"
       ],
       "limits": "Fonction initiale de la statuette et scénario du dépôt incertains."
+    },
+    {
+      "id": "CH-14",
+      "confidence": "A",
+      "site": "Champigneulles",
+      "statement": "Le 13 janvier 938, la charte de Gauzelin mentionne Campiniola et un alleu donné auparavant par Hérisende à l’Église de Toul, puis attribué à l’abbaye de Bouxières.",
+      "sourceIds": [
+        "R34",
+        "R35"
+      ],
+      "limits": "Lecture via transcription indexée recoupée avec reproduction, non transcription paléographique intégrale. Le texte atteste un domaine et un toponyme, non la fondation, le plan ni la population du village. Identification de Porchereio à confirmer."
     }
   ]
 }

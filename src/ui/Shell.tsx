@@ -66,8 +66,7 @@ export function Shell({ section, corpus, tone = 'light', overlay = false, footer
               <p className="footer-sign">Explorez les lieux. Traversez les siècles.</p>
             </div>
             <p className="footer-note">
-              Musée numérique de Champigneulles (Meurthe-et-Moselle). Chaque affirmation renvoie à ses sources ; les restitutions
-              générées par IA sont des hypothèses de travail, jamais des documents d’époque.
+              Musée numérique de Champigneulles (Meurthe-et-Moselle). Les dossiers indiquent les sources disponibles. Les restitutions générées par IA sont des hypothèses, non des documents d’époque.
             </p>
             <ul className="footer-links">
               <li><a {...linkProps(paths.archives('methode'))}>Méthode et niveaux de preuve</a></li>
@@ -96,10 +95,11 @@ export function Loading({ label = 'Chargement du musée…' }: { label?: string 
 }
 
 export function Failure({ error }: { error: string }) {
+  if (!error) return null;
   return (
     <div className="state-error wrap" role="alert">
       <h1>Le musée n’a pas pu être chargé</h1>
-      <p>{error}</p>
+      <p>Vérifiez votre connexion ou réessayez dans quelques instants.</p>
       <button className="btn" onClick={() => window.location.reload()}>Réessayer</button>
     </div>
   );

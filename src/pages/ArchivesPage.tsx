@@ -1,42 +1,46 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { Corpus, MapLayer } from '../../shared/schema';
 import { formatYear } from '../../shared/logic';
+import { eventTitle } from '../app/content';
 import { linkProps, paths } from '../app/router';
 import { norm, useCorpus } from '../app/useCorpus';
 import { LayerMeta } from '../atlas/LayerPanel';
-import { CERTAINTY_HELP, CertaintyMark } from '../ui/Certainty';
+import { CertaintyMark } from '../ui/Certainty';
 import { Icon } from '../ui/Icon';
+import { Figure } from '../ui/Figure';
+import { ArchiveReading } from '../ui/ArchiveReading';
+import { Viewer } from '../ui/Viewer';
 import { Failure, Loading, Shell } from '../ui/Shell';
 
 export const EXTERNAL = [
   {
     title: 'IGN — Remonter le temps',
     href: 'https://remonterletemps.ign.fr/',
-    note: 'Comparateur officiel des cartes et photographies aériennes de l’IGN. Les couches Cassini, état-major, SCAN 50 type 1950 et orthophotographies historiques de l’atlas proviennent des mêmes services (Géoplateforme).',
-    status: 'Intégré (couches IGN) + lien',
+    note: 'Comparez les cartes anciennes et les photographies aériennes de l’IGN.',
+    status: 'Cartes et photos',
   },
   {
     title: 'OpenHistoricalMap',
     href: 'https://www.openhistoricalmap.org/#map=14/48.7330/6.1500',
-    note: 'Données vectorielles datées (CC0). Objets présents sur Champigneulles : canal de la Marne au Rhin, voies ferrées, village. Filtrage par année dans l’atlas.',
-    status: 'Intégré (tuiles vectorielles)',
+    note: 'Retrouvez le canal de la Marne au Rhin, les voies ferrées et le village sur une carte historique.',
+    status: 'Carte historique',
   },
   {
     title: 'Allmaps',
     href: 'https://allmaps.org/',
-    note: 'Géoréférencement d’images IIIF (Gallica, bibliothèques). Aucune carte géoréférencée de Champigneulles n’a été trouvée : piste pour géoréférencer le plan H 204 ou le cadastre napoléonien une fois les images obtenues.',
+    note: 'Un outil pour situer les cartes anciennes sur une carte actuelle.',
     status: 'À explorer',
   },
   {
     title: 'Gallica (BnF) — cartes et plans',
     href: 'https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&version=1.2&query=%28gallica%20all%20%22Champigneulles%22%29',
-    note: 'Recherche de cartes, plans et cartes postales anciennes. Chaque document retenu doit être référencé avec sa cote et ses conditions de réutilisation.',
+    note: 'Découvrez les cartes, plans et cartes postales conservés par la Bibliothèque nationale de France.',
     status: 'Recherche documentaire',
   },
   {
     title: 'Archives départementales de Meurthe-et-Moselle',
     href: 'https://archives.meurthe-et-moselle.fr/',
-    note: 'Plan de 1741 (H 204, non encore vu), comptes des séries B, cadastre napoléonien (numérisations 2 Num 162 importées dans le dépôt, à géoréférencer ; dates à établir).',
+    note: 'Retrouvez les plans anciens, les registres et le cadastre napoléonien dans les fonds départementaux.',
     status: 'Originaux à consulter',
   },
 ];
@@ -52,6 +56,7 @@ const GROUP_TITLES: Record<string, string> = {
 
 const SECTIONS = [
   { id: 'cartes', label: 'Cartes anciennes' },
+  { id: 'photos', label: 'Photothèque' },
   { id: 'documents', label: 'Documents' },
   { id: 'sources', label: 'Sources' },
   { id: 'methode', label: 'Méthode' },
@@ -71,16 +76,24 @@ export function ArchivesPage({ section }: { section: string | null }) {
   const { data, error } = useCorpus();
   const current: SectionId = (SECTIONS.find((s) => s.id === section)?.id ?? 'cartes') as SectionId;
   useEffect(() => { document.title = 'Archives et méthode — ChronoSentinel'; }, []);
+  if (section === 'charte-gauzelin') {
+    const charter = data?.corpus.documents.find(d => d.id === 'doc-charte-gauzelin-938' && d.reading);
+    return <Shell section="archives" corpus={data?.corpus ?? null}>
+      <div className="wrap archives-body">
+        <p><a className="btn btn-quiet" {...linkProps(paths.archives('documents'))}>← Documents d’archives</a></p>
+        {error ? <Failure error={error} /> : !data ? <Loading /> : charter ? <ArchiveReading document={charter} corpus={data.corpus} /> : <p className="empty-note">Document non publié ou indisponible.</p>}
+      </div>
+    </Shell>;
+  }
   return (
     <Shell section="archives" corpus={data?.corpus ?? null}>
       {error ? <Failure error={error} /> : !data ? <Loading /> : (
         <div className="archives">
           <header className="page-head wrap">
-            <p className="eyebrow">Archives et méthode</p>
-            <h1>Les preuves derrière chaque récit</h1>
+            <h1>Archives et sources historiques</h1>
             <p className="page-lede">
-              Cartes anciennes, documents d’archives, bibliographie et règles de preuve : tout ce qui fonde le musée est consultable,
-              avec ses limites et ses contradictions.
+              Retrouvez les cartes anciennes, les documents d’archives, la bibliographie et les indications sur leur fiabilité.
+              Certains documents sont identifiés mais restent à consulter.
             </p>
           </header>
           <nav className="subnav" aria-label="Rubriques des archives">
@@ -92,6 +105,7 @@ export function ArchivesPage({ section }: { section: string | null }) {
           </nav>
           <div className="wrap archives-body">
             {current === 'cartes' && <Maps corpus={data.corpus} />}
+            {current === 'photos' && <Phototheque corpus={data.corpus} />}
             {current === 'documents' && <Documents corpus={data.corpus} />}
             {current === 'sources' && <Sources corpus={data.corpus} />}
             {current === 'methode' && <Method corpus={data.corpus} />}
@@ -102,6 +116,53 @@ export function ArchivesPage({ section }: { section: string | null }) {
   );
 }
 
+
+function Phototheque({ corpus }: { corpus: Corpus }) {
+  const [query, setQuery] = useState('');
+  const [kind, setKind] = useState('all');
+  const [view, setView] = useState<number | null>(null);
+  const pictures = useMemo(() => corpus.media
+    .filter((m) => !m.aiGenerated && m.status === 'publie' &&
+      ['photo_contemporaine', 'photo_ancienne', 'carte_postale'].includes(m.kind))
+    .sort((a, b) => a.title.localeCompare(b.title, 'fr')), [corpus]);
+  const normalized = norm(query.trim());
+  const shown = pictures.filter((m) => (kind === 'all' || m.kind === kind) &&
+    (!normalized || norm([m.title, m.caption, m.author, m.dateLabel,
+      ...m.placeIds.map((id) => corpus.places.find((p) => p.id === id)?.name ?? '')].join(' ')).includes(normalized)));
+  const filters = [
+    ['all', 'Toutes'], ['carte_postale', 'Cartes postales'],
+    ['photo_ancienne', 'Photographies anciennes'], ['photo_contemporaine', 'Photographies récentes'],
+  ];
+  return (
+    <section aria-labelledby="h-phototheque">
+      <h2 id="h-phototheque">Photothèque historique</h2>
+      <p className="read">Photographies et cartes postales d’époque ou récentes. Les légendes distinguent les dates connues des estimations. Cette collection ne contient pas de restitution générée par IA.</p>
+      <div className="filters filters-inline">
+        <label className="field-search">
+          <Icon name="search" size={18} />
+          <span className="sr-only">Rechercher dans la photothèque</span>
+          <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Lieu, auteur, date…" />
+        </label>
+        <div className="chips" role="group" aria-label="Types de photographies">
+          {filters.map(([id, title]) => <button key={id} className="chip" aria-pressed={kind === id}
+            onClick={() => setKind(id)}>{title} <span className="chip-n">{pictures.filter((m) => id === 'all' || m.kind === id).length}</span></button>)}
+        </div>
+      </div>
+      <p className="result-count" role="status">{shown.length} document{shown.length !== 1 ? 's' : ''}</p>
+      {shown.length ? (
+        <div className="gallery n-3">
+          {shown.map((m, i) => <div key={m.id} className="archive-photo">
+            <Figure m={m} corpus={corpus} onOpen={() => setView(i)} sizes="(min-width: 1100px) 30vw, (min-width: 700px) 45vw, 100vw" />
+            <div className="ledger-places">{m.placeIds.map((id) => corpus.places.find((p) => p.id === id))
+              .filter((p) => p !== undefined).map((p) => <a key={p.id} className="chip" {...linkProps(paths.place(p.id))}>{p.name}</a>)}</div>
+          </div>)}
+        </div>
+      ) : <p className="empty-note">Aucun document ne correspond à ces critères.</p>}
+      {view !== null && <Viewer images={shown} index={view} corpus={corpus} onChange={setView} onClose={() => setView(null)} />}
+    </section>
+  );
+}
+
 function Maps({ corpus }: { corpus: Corpus }) {
   const sorted = [...corpus.mapLayers].sort((a, b) => (a.yearStart ?? 9999) - (b.yearStart ?? 9999));
   const [info, setInfo] = useState<string | null>(null);
@@ -109,8 +170,8 @@ function Maps({ corpus }: { corpus: Corpus }) {
     <>
       <h2 className="sr-only">Cartes anciennes</h2>
       <p className="read">
-        Catalogue des cartes et couches réellement disponibles sur la commune, avec leur date, leur source, leur licence et leur précision.
-        Chaque couche a été testée sur Champigneulles ; aucune tuile n’est copiée ni téléchargée en masse.
+        Cartes disponibles sur la commune, avec leur date, leur source, leur licence et leur précision.
+        Leur couverture a été vérifiée sur Champigneulles.
       </p>
       {Object.keys(GROUP_TITLES).map((g) => {
         const list = sorted.filter((l) => l.group === g);
@@ -140,7 +201,7 @@ function Maps({ corpus }: { corpus: Corpus }) {
         );
       })}
       <section className="ledger-group" aria-labelledby="g-ext">
-        <h3 id="g-ext" className="ledger-title">Autres catalogues et fonds à exploiter</h3>
+        <h3 id="g-ext" className="ledger-title">Autres collections à découvrir</h3>
         <ul className="ledger">
           {EXTERNAL.map((e) => (
             <li key={e.title}>
@@ -155,15 +216,15 @@ function Maps({ corpus }: { corpus: Corpus }) {
           ))}
         </ul>
       </section>
-      <section className="ledger-group" aria-labelledby="g-lim">
-        <h3 id="g-lim" className="ledger-title">Limites connues</h3>
+      <details className="ledger-group disclosure">
+        <summary>À propos de la précision des cartes</summary>
         <ul className="plain-list">
-          <li>Aucune orthophotographie IGN pour 1980–1995, 2000, 2006, 2021 et 2024 sur Champigneulles (tuiles vides au test).</li>
-          <li>Le MNT LiDAR de la Fourasse ne couvre pas Bellefontaine : il n’est jamais utilisé pour représenter Saint-Barthélemy.</li>
-          <li>Les cartes de Cassini et d’état-major sont géoréférencées de façon indicative : les décalages sont signalés dans les notices.</li>
-          <li>Le cadastre napoléonien n’est pas encore géoréférencé ; ses feuilles et leurs dates restent à établir aux Archives.</li>
+          <li>Aucune orthophotographie IGN pour 1980–1995, 2000, 2006, 2021 et 2024 sur Champigneulles dans le musée.</li>
+          <li>Les relevés du relief de la Fourasse ne couvrent pas le vallon de Bellefontaine.</li>
+          <li>Les cartes de Cassini et d’état-major peuvent être décalées par rapport aux cartes actuelles.</li>
+          <li>Le cadastre napoléonien reste à situer précisément sur la carte actuelle.</li>
         </ul>
-      </section>
+      </details>
     </>
   );
 }
@@ -175,14 +236,14 @@ function Documents({ corpus }: { corpus: Corpus }) {
   return (
     <section aria-labelledby="h-docs">
       <h2 id="h-docs" className="sr-only">Documents</h2>
-      <p className="read">Pièces d’archives, plans et rapports identifiés. « À obtenir » signale un document repéré dans un inventaire mais pas encore lu.</p>
+      <p className="read">Pièces d’archives, plans et rapports. La mention « À obtenir » indique un document repéré, mais pas encore consulté.</p>
       <ul className="ledger">
         {docs.map((d) => (
           <li key={d.id}>
             <div className="ledger-row">
               <span className="ledger-date">{d.date?.label ?? '—'}</span>
               <span className="ledger-main">
-                {d.url ? <a className="ledger-name" href={d.url} target="_blank" rel="noreferrer">{d.title}</a> : <span className="ledger-name">{d.title}</span>}
+                {d.id === 'doc-charte-gauzelin-938' && d.reading ? <a className="ledger-name" {...linkProps(paths.archives('charte-gauzelin'))}>{d.title} — Explorer le document</a> : d.url ? <a className="ledger-name" href={d.url} target="_blank" rel="noreferrer">{d.title}</a> : <span className="ledger-name">{d.title}</span>}
                 <span className="ledger-meta">{[d.holder, d.reference].filter(Boolean).join(' · ')}</span>
                 {d.placeIds.length > 0 && (
                   <span className="ledger-places">
@@ -236,11 +297,12 @@ function Sources({ corpus }: { corpus: Corpus }) {
               <span className="ledger-date"><code>{s.legacyId ?? '—'}</code></span>
               <span className="ledger-main">
                 {s.url ? <a className="ledger-name" href={s.url} target="_blank" rel="noreferrer">{s.title}</a> : <span className="ledger-name">{s.title}</span>}
-                {s.access && <span className="ledger-meta">{s.access}</span>}
-                {s.superseded && <strong className="warn">Contredite : ne pas utiliser comme preuve.</strong>}
+                
+                {s.superseded && <strong className="warn">Remise en question par des recherches ultérieures.</strong>}
               </span>
               <span className="ledger-kind">{SOURCE_KINDS[s.kind] ?? s.kind}</span>
             </div>
+            {s.access && <details className="disclosure"><summary>Notice de la source</summary><p className="ledger-meta">{s.access}</p></details>}
           </li>
         ))}
       </ol>
@@ -250,19 +312,19 @@ function Sources({ corpus }: { corpus: Corpus }) {
 
 function Method({ corpus }: { corpus: Corpus }) {
   const letters = [
-    ['A', 'atteste', 'Attesté', 'Preuve identifiable consultée et adaptée à l’affirmation.'],
-    ['B', 'plausible', 'Probable', 'Indices convergents ou source secondaire sérieuse.'],
-    ['C', 'hypothetique', 'Hypothèse', 'Proposition argumentée, non démontrée.'],
-    ['D', 'hypothetique', 'Indice faible', 'Piste isolée ou tardive, à vérifier.'],
-    ['E', 'inconnu', 'Inconnu', 'Information absente ou non consultable.'],
-    ['X', 'rejete', 'Rejeté', 'Écarté par la critique (faux, confusion) ; conservé pour mémoire.'],
+    ['A', 'atteste', 'Attesté', 'Un document ou un vestige permet de l’établir.'],
+    ['B', 'plausible', 'Plausible', 'Plusieurs indices vont dans le même sens.'],
+    ['C', 'hypothetique', 'Hypothèse', 'Une explication possible, qui reste à vérifier.'],
+    ['D', 'hypothetique', 'Indice faible', 'Un indice existe, mais il est encore insuffisant.'],
+    ['E', 'inconnu', 'Inconnu', 'Les recherches ne permettent pas encore de répondre.'],
+    ['X', 'rejete', 'Rejeté', 'Les recherches ont montré que cette affirmation ne peut pas être retenue.'],
   ] as const;
   const rejected = corpus.events.filter((e) => e.kind === 'jalon_rejete');
   return (
     <div className="method-page">
       <section aria-labelledby="h-levels">
         <h2 id="h-levels">Niveaux de preuve</h2>
-        <p className="read">Chaque affirmation, date ou emplacement du musée porte un niveau. La forme du symbole est la même sur la carte et dans les dossiers ; elle est toujours accompagnée de son libellé.</p>
+        <p className="read">Comment savons-nous ce qui s’est passé ? Les archives, les vestiges et les recherches permettent de distinguer les faits établis de ce qui reste à découvrir.</p>
         <dl className="levels levels-full">
           {letters.map(([l, c, name, help]) => (
             <div key={l} className={`level cert-${c}`}>
@@ -276,11 +338,9 @@ function Method({ corpus }: { corpus: Corpus }) {
         <h2 id="h-ai">Restitutions générées par IA</h2>
         <div className="read prose">
           <p>
-            Les restitutions sont des évocations visuelles produites hors du site, à partir des dossiers historiques. Elles aident à imaginer un lieu ;
-            elles ne prouvent rien. Bâtiments, personnages, végétation et cadrages restent hypothétiques, et aucune n’est superposée à une photographie
-            actuelle tant que le point de vue n’est pas établi.
+            Les images de reconstitution nous aident à imaginer le passé. Elles sont réalisées avec l’IA à partir des recherches historiques. Les bâtiments, les personnages et les paysages proposés restent une interprétation, pas des photographies d’époque.
           </p>
-          <p>Elles portent partout la mention « Restitution IA » et leurs hypothèses sont détaillées dans chaque dossier. {CERTAINTY_HELP.hypothetique}</p>
+          <p>Elles portent partout la mention « Restitution IA » et leurs hypothèses sont détaillées dans chaque dossier.</p>
         </div>
       </section>
       <section aria-labelledby="h-present">
@@ -295,9 +355,9 @@ function Method({ corpus }: { corpus: Corpus }) {
       {rejected.length > 0 && (
         <section aria-labelledby="h-rej">
           <h2 id="h-rej">Dates écartées</h2>
-          <p className="read">La critique des sources fait aussi tomber des dates souvent citées. Elles restent visibles, barrées, pour éviter qu’elles ne reviennent.</p>
+          <p className="read">Les dates écartées après examen des sources sont conservées et barrées pour expliquer pourquoi elles ne sont plus retenues.</p>
           <ul className="plain-list">
-            {rejected.map((e) => <li key={e.id}><s>{e.date.label}</s> {e.title}</li>)}
+            {rejected.map((e) => <li key={e.id}><s>{e.date.label}</s> — {eventTitle(e)}</li>)}
           </ul>
         </section>
       )}

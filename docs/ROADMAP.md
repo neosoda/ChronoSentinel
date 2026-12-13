@@ -18,7 +18,7 @@
 | CS-015 | V4 | Évolution multi-époques enrichie | états documentés comparables, sans chronologie inventée | différé |
 | CS-013 | V5 | Exploration 3D facultative | prototype photoréaliste, coût et faisabilité validés, décision explicite | non engagé |
 
-CS-002 à 004 peuvent avancer en parallèle avec maquettes UX. Les prototypes conjecturaux ne sont pas des restitutions géoréférencées. V1 et V2 constituent un produit complet sans V3–V5. Pas de 3D ni production massive avant validation de la première collection. À chaque checkpoint : commit, preuves, captures, décisions et prochain ticket. Trois tentatives par blocage, isoler puis avancer ; arrêt lorsque critères démontrés ou blocage externe documenté. Aucun résultat applicatif n'est revendiqué à cette phase.
+CS-002 à 004 peuvent avancer en parallèle avec maquettes UX. Les prototypes conjecturaux ne sont pas des restitutions géoréférencées. V1 et V2 constituent un produit complet sans V3–V5. Pas de 3D ni production massive avant validation de la première collection. À chaque étape validée : commit, preuves, captures, décisions et prochain ticket. Trois tentatives par blocage, isoler puis avancer ; arrêt lorsque critères démontrés ou blocage externe documenté. Aucun résultat applicatif n'est revendiqué à cette phase.
 
 ## Décision produit — 2026-12-07
 Le présent devient le point d'entrée de chaque lieu. CS-014 précède la production des vues de CS-005 ; CS-012 rejoint le MVP V1 et conditionne sa recette. Adapter les maquettes existantes sans les présenter comme déjà modifiées. Premier pilote : Bellefontaine aujourd'hui, puis Saint-Barthélemy vers 1350 avec statut hypothétique explicite. Voir [PRESENT_PASSE.md](PRESENT_PASSE.md).
@@ -85,3 +85,29 @@ Neo a validé les huit images et confirmé les droits de diffusion. Elles sont a
 
 Accueil « porte du temps », carte plein écran, 11 chapitres d'époque, index et dossiers muséaux des lieux, archives (cartes, documents, sources, méthode), recherche globale, design system centralisé. Restitutions : les 24 images des lots complémentaire et « huit » (publiées sur main) et les deux concepts Bellefontaine 1350 et Fourasse (D-24) sont servies en WebP 640/1280/plein. Typecheck, lint, 55 tests unitaires, 56 tests Playwright dont contrôle axe-core WCAG AA réussis le 12/12/2026 dans le conteneur. Rapport, mesures et limites : [REFONTE_V3.md](REFONTE_V3.md). Suites : recette visuelle en production (photos Wikimedia, fonds IGN), lot `revue-2026-12-12`, performance de la carte sur mobile, test avec des visiteurs.
 
+
+
+## Correctif carte 2D — 13/12/2026
+
+CS-016/CS-008 : repli raster SVG sur les fonds et couches raster du catalogue existant, avec déplacement, zoom, limite communale et lieux publics. Aucun service ni dépendance ajoutés. Si les fonds ne répondent pas, secours OSM puis géométries locales ; relief 3D, données non raster et comparaison désactivés dans ce mode. Repli également après 12 s sans initialisation MapLibre ou perte du contexte WebGL. Tests de non-régression sans WebGL ajoutés ; validation navigateur réelle et déploiement restent requis.
+
+
+## Correctif du conteneur MapLibre — 13/12/2026
+
+CS-016/CS-008 : la capture de production montre les outils et 38 lieux, mais aucune carte ni commande native. Conflit de cascade CSS identifié : le module MapLibre chargé à la demande peut injecter `.maplibregl-map { position: relative }` après la règle de plein écran. Le conteneur, dont les enfants sont positionnés en absolu, a alors une hauteur nulle. Reproduction isolée dans Chromium : 1600 × 0 px avant, 1600 × 895 px après. Les sélecteurs des deux conteneurs (carte principale et comparaison) sont désormais plus spécifiques et imposent 100 % de largeur/hauteur. Test Playwright ajouté pour la navigation depuis l'accueil, la cascade tardive et la comparaison sur desktop/mobile. Aucun changement de données ou de fournisseur. Build complet et contrôle du site de production non exécutés dans cet environnement.
+
+## Visionneuse de la charte de Gauzelin — 13/12/2026
+
+Nouvelle fiche Archives → Documents → Charte de Gauzelin, accessible aussi depuis le dossier communal. Lecture, zoom, repère calibré sur le WebP fourni et onglets. Pas de service ajouté. Référentiel corrigé (938) avec R34/R35 et CH-14. Diffusion confirmée par Neo le 13/12/2026 : photographie WebP authentique 773 × 2020 dans `public/media/archives/charte-gauzelin-938.webp`, référencée dans le corpus ; SHA-256 `97557a77f5ff2df7a1b97eff767aff9cf37dbd6ce1cb058902d86ced763ebe89`. Crédit ÖNB/Vanderputten conservé, pas de licence ouverte revendiquée. Build, tests et déploiement restent à vérifier.
+
+## Fonds de la maison forestière de Bellefontaine — 13/12/2026
+
+Intégré dans `data/seed/curation.json` depuis le kit préparé : 11 médias (8 photographies de la galerie ASP, 2 vues de l’obélisque issues du fonds transmis, 1 dessin Morius de 1868 classé document), 32 variantes WebP dans `public/media/phototheque/`, 7 sources, 5 notices, 5 jalons, 4 fiches enrichies (maison, pisciculture, obélisque, vallon), une comparaison documentaire IA/photo réelle sans curseur, deux dossiers dans `docs/histoire/bellefontaine-fonds-2026-12-13/`. Divergence pisciculture 1902/1903 conservée ; dessin Morius non identifié avec certitude au monument de Bellefontaine. Correctifs : comparaison documentaire affichant les deux images, photo sans date libellée « date inconnue », couverture de l’obélisque sur une photographie plutôt que sur le dessin. Production : fusion additive D-27. Cause de l’EPERM du 13/12 : 26 WebP de la photothèque écrits par un compte de bac à sable avec une ACL protégée (SYSTEM, Administrateurs, droits du propriétaire) ; droits hérités rétablis par `takeown /A` et `icacls /reset`, contenu identique aux objets Git. À faire : relire les textes en production si l’administration les a modifiés, confirmer sur le terrain l’emplacement du monument.
+
+## Lecture pédagogique du musée — 13/12/2026
+
+Relecture des fiches de lieux, périodes, archives, carte, visionneuses et 36 légendes. Les champs absents ne produisent plus de messages administratifs ; le récit prime et les précisions secondaires sont repliées. Les crédits et les marques d'incertitude utiles restent visibles. Règle permanente dans AGENTS.md ; anciennes légendes conservées dans [RELECTURE_LEGENDES.md](RELECTURE_LEGENDES.md). Tests Playwright complétés ; validation réelle et déploiement à contrôler. Migration ciblée des 36 légendes : remplacement uniquement si la valeur actuelle correspond exactement à l'ancienne légende ; les corrections administratives sont préservées. Les autres textes édités dans un volume administré ne sont pas écrasés.
+
+## Frise enrichie — 2026-12-13
+
+47 jalons supplémentaires et 9 références structurées ; migration additive du corpus existant, test de non-régression et [registre de l'intégration](histoire/FRISE_INTEGRATION_2026-12-13.md). Recette npm et vérification de production à effectuer avant validation du lot.

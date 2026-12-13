@@ -5,8 +5,8 @@ import { AiNotice, Credit, KIND_LABELS } from './Figure';
 import { Icon } from './Icon';
 
 /**
- * Visionneuse immersive : image plein écran, légende repliable, zoom et
- * déplacement à la souris, au doigt ou au clavier. Échap ferme, ← → naviguent.
+ * Visionneuse plein écran : légende repliable, zoom et déplacement
+ * à la souris, au doigt ou au clavier. Échap ferme, ← → naviguent.
  */
 export function Viewer({ images, index, corpus, onChange, onClose }: {
   images: Media[]; index: number; corpus: Corpus; onChange: (i: number) => void; onClose: () => void;
@@ -63,7 +63,7 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
         <img
           key={m.id}
           src={m.url}
-          srcSet={srcSet(m)}
+          srcSet={zoom > 1 ? undefined : srcSet(m)}
           sizes="100vw"
           alt={m.alt}
           draggable={false}
@@ -93,11 +93,18 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
 
       {info && (
         <aside className="viewer-info" aria-label="Notice de l’image">
-          <p className="eyebrow">{m.aiGenerated ? 'Restitution IA · hypothèse, pas une preuve' : KIND_LABELS[m.kind]}{depictedLabel(corpus, m) && ` · ${depictedLabel(corpus, m)}`}</p>
+          <p className="eyebrow">
+            {m.aiGenerated
+              ? 'Restitution IA · évocation historique'
+              : !depictedLabel(corpus, m) && m.kind === 'photo_contemporaine'
+                ? 'Photographie, date inconnue'
+                : KIND_LABELS[m.kind]}
+            {depictedLabel(corpus, m) && ` · ${depictedLabel(corpus, m)}`}
+          </p>
           <h2>{m.title}</h2>
           {m.caption && <p>{m.caption}</p>}
           {rec && rec.hypotheses.length > 0 && (
-            <ul className="viewer-hyp">{rec.hypotheses.map((h, i) => <li key={i}>{h}</li>)}</ul>
+            <details className="disclosure"><summary>Comment cette image a-t-elle été réalisée ?</summary><ul className="viewer-hyp">{rec.hypotheses.map((h, i) => <li key={i}>{h}</li>)}</ul></details>
           )}
           <p className="small"><Credit m={m} /></p>
         </aside>

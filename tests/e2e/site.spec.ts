@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test';
+﻿import { expect, test, type Page } from '@playwright/test';
 
 /** Captures de référence (AGENTS.md : docs/captures/v1/). */
 const shot = (page: Page, name: string) =>
@@ -8,8 +8,8 @@ async function openMap(page: Page, url = '/explorer') {
   await page.goto(url);
   await expect(page.getByTestId('map').locator('canvas')).toBeVisible();
   await page.waitForFunction(() => {
-    const a = (window as unknown as { __atlas?: { map: { loaded(): boolean } } }).__atlas;
-    return a?.map.loaded();
+    const a = (window as unknown as { __atlas?: { map: { getLayer(id: string): unknown } } }).__atlas;
+    return Boolean(a?.map.getLayer("place-point"));
   });
   await page.waitForTimeout(1200);
 }
@@ -18,11 +18,11 @@ const noHorizontalOverflow = async (page: Page) =>
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
 
 test.describe('accueil', () => {
-  test('porte du temps : titre, appels à l’action, restitutions signalées', async ({ page }) => {
+  test('accueil : titre, liens principaux et mention IA', async ({ page }) => {
     await page.goto('/');
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Champigneulles');
     await expect(page.getByRole('link', { name: /Explorer la carte/ })).toBeVisible();
-    await expect(page.getByRole('link', { name: /Voyager dans le temps/ })).toBeVisible();
+    await expect(page.getByRole('link', { name: /Parcourir les époques/ })).toBeVisible();
     // Toute restitution IA visible porte sa mention.
     await expect(page.locator('.gate .ai-notice')).toContainText('Restitution IA');
     await page.getByRole('button', { name: /Mettre en pause le défilement/ }).click();
@@ -41,7 +41,16 @@ test.describe('accueil', () => {
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Saint-Barthélemy');
   });
 
-  test('les âges mènent au chapitre d’époque', async ({ page }) => {
+  test('accueil : chronologie lisible, sans statistiques décoratives', async ({ page }) => {
+    await page.goto('/');
+    const periods = page.getByRole('list', { name: 'Époques' });
+    await expect(periods.getByRole('link', { name: /XIXe siècle/ })).toBeVisible();
+    await expect(periods.locator('.ages-range').first()).not.toBeEmpty();
+    await expect(periods.locator('.ages-bar, .ages-count, .ages-n')).toHaveCount(0);
+    await noHorizontalOverflow(page);
+  });
+
+  test('la chronologie mène au dossier de l’époque', async ({ page }) => {
     await page.goto('/');
     await page.getByRole('list', { name: 'Époques' }).getByRole('link', { name: /XIXe siècle/ }).click();
     await expect(page).toHaveURL(/\/epoques\/xixe$/);
@@ -64,6 +73,35 @@ test.describe('redirections des anciens liens', () => {
 });
 
 test.describe('carte', () => {
+  test('les cartes conservent leur surface quand le CSS MapLibre arrive après le CSS du site', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('link', { name: /Explorer la carte/ }).first().click();
+    await expect(page).toHaveURL(/\/explorer/);
+    const map = page.getByTestId('map');
+    await expect(map.locator('canvas')).toBeVisible();
+
+    // Reproduit explicitement l'ordre de chargement CSS de la refonte lazy.
+    await page.addStyleTag({ content: '.maplibregl-map { position: relative; overflow: hidden; }' });
+    await expect(map).toHaveCSS('position', 'absolute');
+    const stage = page.locator('.explorer');
+    const checkSurface = async (selector: string) => {
+      const expected = await stage.boundingBox();
+      const actual = await page.locator(selector).boundingBox();
+      expect(expected).not.toBeNull();
+      expect(actual).not.toBeNull();
+      expect(actual!.width).toBeGreaterThan(200);
+      expect(actual!.height).toBeGreaterThan(200);
+      expect(Math.abs(actual!.width - expected!.width)).toBeLessThan(2);
+      expect(Math.abs(actual!.height - expected!.height)).toBeLessThan(2);
+      await expect(page.locator(selector).locator('canvas')).toBeVisible();
+    };
+    await checkSurface('.explorer-map');
+    await page.getByRole('toolbar', { name: 'Outils de la carte' }).getByRole('button', { name: /Comparer/ }).click();
+    await expect(page.getByTestId('compare')).toBeVisible();
+    await expect(page.locator('.compare-map')).toHaveCSS('position', 'absolute');
+    await checkSurface('.compare-map');
+  });
+
   test('carte plein écran, frise et tiroir des cartes anciennes', async ({ page }) => {
     await openMap(page);
     await expect(page.locator('#map-drawer')).toHaveCount(0);
@@ -139,6 +177,8 @@ test.describe('dossiers de lieux', () => {
       await expect(page.getByRole('heading', { name: h, exact: true })).toBeVisible();
     }
     await expect(page.getByRole('link', { name: /Géoportail/ }).first()).toHaveAttribute('href', /geoportail\.gouv\.fr/);
+    await expect(page.locator('article.dossier')).not.toContainText('Aucune photographie actuelle datée');
+    await expect(page.locator('article.dossier')).not.toContainText('Aucune description actuelle disponible');
     await noHorizontalOverflow(page);
     await shot(page, '04-dossier-fourasse');
   });
@@ -172,7 +212,7 @@ test.describe('dossiers de lieux', () => {
 });
 
 test.describe('époques, archives, recherche', () => {
-  test('chapitre d’époque : silences assumés, lien vers la carte', async ({ page }) => {
+  test('dossier d’époque : lien vers la carte', async ({ page }) => {
     await page.goto('/epoques/haut-moyen-age');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Haut Moyen Âge');
     await page.getByRole('link', { name: /La carte à cette époque/ }).first().click();
@@ -221,3 +261,4 @@ test('aucun débordement horizontal aux largeurs courantes', async ({ page, isMo
     }
   }
 });
+

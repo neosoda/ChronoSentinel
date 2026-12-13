@@ -41,8 +41,10 @@ export function LayerPanel(props: {
   terrain: boolean;
   onTerrain: (b: boolean) => void;
   basemapState: { state: BasemapState; active: string | null };
+  rasterOnly?: boolean;
 }) {
-  const { layers, overlays, onOverlays } = props;
+  const { overlays, onOverlays } = props;
+  const layers = props.rasterOnly ? props.layers.filter((l) => l.kind === 'raster') : props.layers;
   const [info, setInfo] = useState<string | null>(null);
   const basemaps = layers.filter((l) => l.basemap);
   const suggested = layersForWindow(layers, props.time, props.periods);
@@ -74,7 +76,7 @@ export function LayerPanel(props: {
             </ul>
           ) : (
             <p className="muted">
-              Aucune carte d’époque n’existe pour cette période. La carte actuelle, le relief et les données archéologiques servent de référence.
+              Pour cette époque, explorez les lieux sur la carte actuelle.
             </p>
           )}
         </section>
@@ -90,8 +92,8 @@ export function LayerPanel(props: {
             </label>
           ))}
         </div>
-        {props.basemapState.state === 'offline' && <p className="warn">Aucun fond joignable : rendu hors ligne.</p>}
-        {props.basemapState.state === 'fallback' && <p className="warn">Fond de secours actif (OpenStreetMap).</p>}
+        {props.basemapState.state === 'offline' && <p className="warn">Carte temporairement indisponible.</p>}
+        {props.basemapState.state === 'fallback' && <p className="warn">Carte OpenStreetMap affichée.</p>}
       </section>
 
       {GROUPS.map((g) => {
@@ -122,7 +124,7 @@ export function LayerPanel(props: {
                 </div>
               );
             })}
-            {g.id === 'relief' && (
+            {g.id === 'relief' && !props.rasterOnly && (
               <label className="layer-row">
                 <input type="checkbox" checked={props.terrain} onChange={(e) => props.onTerrain(e.target.checked)} /> Relief 3D (inclinaison)
               </label>
@@ -130,10 +132,6 @@ export function LayerPanel(props: {
           </details>
         );
       })}
-
-      <p className="muted small">
-        Tuiles servies en direct par l’IGN, OpenStreetMap, OpenHistoricalMap et AWS Open Data : aucune copie locale, aucun téléchargement massif.
-      </p>
     </div>
   );
 }

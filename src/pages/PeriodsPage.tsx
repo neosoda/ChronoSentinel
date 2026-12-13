@@ -30,11 +30,9 @@ function Chapters({ corpus }: { corpus: Corpus }) {
   return (
     <div className="periods">
       <header className="page-head wrap">
-        <p className="eyebrow">Voyager dans le temps</p>
-        <h1>Onze chapitres de l’histoire de Champigneulles</h1>
+        <h1>L’histoire de Champigneulles par époque</h1>
         <p className="page-lede">
-          Choisissez une époque pour voir les lieux qui existaient alors, les événements documentés et les cartes disponibles.
-          Les périodes encore peu documentées sont présentées comme des dossiers de recherche ouverts.
+          Les lieux, événements et cartes sont classés par période. Certaines époques restent peu documentées.
         </p>
       </header>
       <ol className="chapters wrap">
@@ -53,7 +51,7 @@ function Chapters({ corpus }: { corpus: Corpus }) {
                   <span className="chapter-desc">{p.description}</span>
                   <span className="chapter-count">
                     {places.length} lieu{places.length > 1 ? 'x' : ''} · {events.length} événement{events.length > 1 ? 's' : ''}
-                    {thin && ' · dossier de recherche ouvert'}
+                    {thin && ' · peu de lieux et d’événements documentés'}
                   </span>
                 </span>
                 <span className="chapter-img">{img && <><Picture m={img} thumb sizes="320px" /><AiNotice compact /></>}</span>
@@ -116,7 +114,7 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
         {hero && <div className="chapter-cover"><Picture m={hero} eager sizes={HERO_SIZES} /><AiNotice /></div>}
         <div className="wrap chapter-head">
           <nav className="crumbs" aria-label="Fil d’Ariane"><a {...linkProps(paths.periods)}><Icon name="left" size={16} /> Toutes les époques</a></nav>
-          <p className="eyebrow">Chapitre {String(idx + 1).padStart(2, '0')} · {periodRange(p)}</p>
+          <p className="eyebrow">{periodRange(p)}</p>
           <h1>{p.name}</h1>
           {p.description && <p className="dossier-lede">{p.description}</p>}
           <div className="dossier-actions">
@@ -130,11 +128,11 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
 
       <div className="wrap chapter-body">
         <section className="c-col" aria-labelledby="h-exist">
-          <h2 id="h-exist">Ce qui existait</h2>
+          <h2 id="h-exist">Lieux documentés</h2>
           {places.length ? (
             <ul className="rows">{places.map((x) => <PlaceRow key={x.id} corpus={corpus} p={x} />)}</ul>
           ) : (
-            <p className="empty-note">Aucun lieu de la commune n’est encore documenté pour cette période. C’est un dossier de recherche ouvert : les sources disponibles ne permettent pas d’affirmer ce qui existait.</p>
+            <p className="empty-note">Les recherches sur cette époque se poursuivent.</p>
           )}
         </section>
 
@@ -160,13 +158,13 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
                 );
               })}
             </ol>
-          ) : <p className="empty-note">Aucun événement daté n’est documenté pour cette période. Aucune date n’a été inventée pour combler ce silence.</p>}
+          ) : <p className="empty-note">Les dates de cette époque restent à préciser.</p>}
         </section>
       </div>
 
       {(appearing.length > 0 || vanished.length > 0) && (
         <section className="changes wrap" aria-labelledby="h-changes">
-          <h2 id="h-changes">Ce qui change</h2>
+          <h2 id="h-changes">Apparitions et disparitions</h2>
           <div className="changes-grid">
             {appearing.length > 0 && (
               <div>
@@ -216,7 +214,7 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
               </li>
             ))}
           </ul>
-        ) : <p className="empty-note">Aucune carte n’existe pour cette période. La carte actuelle, le relief et les données archéologiques servent de référence.</p>}
+        ) : <p className="empty-note">Explorez les lieux sur la carte actuelle.</p>}
       </section>
 
       <nav className="pager wrap" aria-label="Époques voisines">

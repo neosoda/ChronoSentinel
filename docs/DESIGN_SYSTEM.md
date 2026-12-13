@@ -7,7 +7,7 @@ L'administration (`/admin`) garde son apparence : `src/admin.css` porte ses prop
 ## 1. Principes
 
 1. **Le document d'abord.** Les images (photographies datées, cartes, restitutions) occupent le plein cadre ; l'interface se retire.
-2. **Deux ambiances, un seul système.** Sombre (charbon) pour les seuils immersifs : accueil, carte, visionneuse, couvertures. Clair (ivoire et pierre) pour la lecture : dossiers, chapitres, index, archives. Les deux se basculent par `.theme-dark` / `.theme-light`, qui redéfinissent les mêmes variables sémantiques.
+2. **Deux ambiances, un seul système.** Sombre (charbon) pour les pages dominées par les images : accueil, carte, visionneuse, couvertures. Clair (ivoire et pierre) pour la lecture : dossiers, chapitres, index, archives. Les deux se basculent par `.theme-dark` / `.theme-light`, qui redéfinissent les mêmes variables sémantiques.
 3. **Une seule couleur d'action.** Le cuivre (patine du métal ancien) marque l'action et l'actif. Le vert forêt et la patine sont réservés aux niveaux de preuve.
 4. **La preuve est un code visuel stable.** Chaque niveau a une forme (pas seulement une couleur), identique sur la carte, les listes, les dossiers et le plan de situation.
 5. **Pas d'artifice.** Ni dégradé violet, ni verre partout, ni parchemin simulé, ni police médiévale, ni émoji. Le verre dépoli est limité aux éléments flottants sur la carte ou l'image.

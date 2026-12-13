@@ -47,10 +47,15 @@ export function placeMedia(c: Corpus, p: Place) {
   };
 }
 
-/** Image de couverture : restitution, sinon document ancien, sinon photographie actuelle. */
+/**
+ * Image de couverture : restitution, sinon photographie ou carte ancienne, sinon
+ * photographie du lieu, sinon document. Un manuscrit ou une notice en couverture
+ * laisserait croire qu'il représente le lieu même quand l'identification reste à
+ * confirmer (dessin Morius pour l'obélisque Lorentz).
+ */
 export function coverOf(c: Corpus, p: Place): Media | null {
   const m = placeMedia(c, p);
-  return m.restitutions[0] ?? m.archive[0] ?? m.present[0] ?? null;
+  return m.restitutions[0] ?? m.archive.find((x) => x.kind !== 'document') ?? m.present[0] ?? m.archive[0] ?? null;
 }
 
 /** Toutes les restitutions publiées, dans l'ordre chronologique de la scène. */
@@ -114,13 +119,17 @@ export function restitutionsOfPeriod(c: Corpus, period: Period): Media[] {
   });
 }
 
-/** Repère chronologique d'un lieu : « 1130 — aujourd'hui ». */
+/** Repère chronologique d'un lieu : « 1130 – aujourd’hui ». */
 export function placeSpan(p: Place): string {
   const dated = p.dates.filter((d) => d.certainty !== 'rejete');
   if (!dated.length) return '';
   const first = Math.min(...dated.map((d) => d.start ?? Infinity));
   const last = Math.max(...dated.map((d) => d.end ?? -Infinity));
-  const a = Number.isFinite(first) ? formatYear(first) : '?';
+  if (!Number.isFinite(first)) {
+    if (!Number.isFinite(last) || last >= 2020) return '';
+    return `jusqu’en ${formatYear(last)}`;
+  }
+  const a = formatYear(first);
   // Village disparu : les dates tardives (fouilles, plans) ne bornent pas son existence.
   if (p.category === 'village_disparu') return `mentionné dès ${a}`;
   const b = !Number.isFinite(last) ? '?' : last >= 2020 ? 'aujourd’hui' : formatYear(last);
@@ -134,12 +143,19 @@ export function periodRange(p: Period): string {
 
 /** Restitutions servies localement : déclinaisons 640 / 1280 px générées hors runtime. */
 export function srcSet(m: Media): string | undefined {
+  const photo = m.url.match(/^\/media\/phototheque\/(.+)-w(\d+)\.webp$/);
+  if (photo) {
+    const width = Number(photo[2]);
+    const widths = [...new Set([Math.min(640, width), Math.min(1280, width), width])];
+    return widths.map((w) => `/media/phototheque/${photo[1]}-w${w}.webp ${w}w`).join(', ');
+  }
   if (!/^\/media\/(reconstitutions|illustrations)\/.+\.webp$/.test(m.url)) return undefined;
   const stem = m.url.replace(/\.webp$/, '');
   return `${stem}-640.webp 640w, ${stem}-1280.webp 1280w, ${m.url} 1672w`;
 }
 
 export function thumbOf(m: Media): string {
+  if (m.thumbUrl) return m.thumbUrl;
   if (srcSet(m)) return m.url.replace(/\.webp$/, '-640.webp');
   return m.thumbUrl ?? m.url;
 }

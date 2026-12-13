@@ -105,7 +105,7 @@ export default function VisitPage() {
           <div>
             <p className="eyebrow">Étape {index + 1} / {scenes.length}</p>
             <h3>{scene.titre}</h3>
-            <span className="fine">Séquence illustrative · les repères dans l'image ne sont pas des coordonnées</span>
+            <span className="fine">Illustration : les repères ne correspondent pas à des coordonnées géographiques</span>
           </div>
           <div className="stepper">
             <button type="button" onClick={() => go(index - 1)} disabled={index === 0} aria-label="Vue précédente">←</button>
@@ -123,7 +123,7 @@ export default function VisitPage() {
               ))}
             </div>
             <button type="button" onClick={() => setPlanOpen(true)}>Plan du parcours / notices</button>
-            <p className="fine">Schéma narratif · non géoréférencé</p>
+            <p className="fine">Schéma du parcours · non géoréférencé</p>
           </div>
         </div>
       </section>
@@ -152,7 +152,7 @@ export default function VisitPage() {
               </div>
             )}
             <SourceChips ids={poi.sourceIds} sources={sources} />
-            <p className="fine">Cette notice est narrative : sa position dans l'image n'est pas une coordonnée géographique.</p>
+            <p className="fine">Le repère dans l'image est indicatif, sans coordonnées géographiques.</p>
           </>
         )}
       </Dialog>

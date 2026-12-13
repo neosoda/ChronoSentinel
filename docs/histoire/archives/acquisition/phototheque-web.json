@@ -1,0 +1,248 @@
+{
+  "format": "chronosentinel-phototheque-web",
+  "images": [
+    {
+      "id": "photo-cpa-champigneulles-1904",
+      "original": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01888.jpg",
+      "sha256": "6d895a519f1e62e5066de33c02af9106ea6184fa1b89bd7f33ee38f89dbbf588",
+      "source": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_de_Champigneulles.jpg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "width": 640,
+          "url": "/media/phototheque/photo-cpa-champigneulles-1904-w640.webp",
+          "bytes": 78652,
+          "sha256": "296f1292a0055152547cdb705c213f93373ff47a1a7f258ab17975e8176656ae"
+        },
+        {
+          "width": 1280,
+          "url": "/media/phototheque/photo-cpa-champigneulles-1904-w1280.webp",
+          "bytes": 348432,
+          "sha256": "c0b98626e7b019c2fb72fac5bf595f455d175d08ffb353671e60dd51e0811455"
+        },
+        {
+          "width": 2560,
+          "url": "/media/phototheque/photo-cpa-champigneulles-1904-w2560.webp",
+          "bytes": 1713710,
+          "sha256": "1b6c175cc7e1121781f113e0c5f58d19c9f2c63bbd7065671748e9549bb95785"
+        }
+      ]
+    },
+    {
+      "id": "photo-cpa-rue-charlemagne",
+      "original": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01890.jpg",
+      "sha256": "6327650b10b09eaff8ba2e751cbe2ef477e1d478946d85ae401709e04c2e0504",
+      "source": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_Champigneulles,_rue_Charlemagne.jpg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "width": 640,
+          "url": "/media/phototheque/photo-cpa-rue-charlemagne-w640.webp",
+          "bytes": 60832,
+          "sha256": "2c22fbb9e89fc0d20804c7b5e82a8094443053bb1b31ca913e069d574988690f"
+        },
+        {
+          "width": 1280,
+          "url": "/media/phototheque/photo-cpa-rue-charlemagne-w1280.webp",
+          "bytes": 259862,
+          "sha256": "6ebaf8c9f760aced12eb91227d11395eaf5ffd9a110ac9dd70cfc17a16879310"
+        },
+        {
+          "width": 2560,
+          "url": "/media/phototheque/photo-cpa-rue-charlemagne-w2560.webp",
+          "bytes": 1446438,
+          "sha256": "0c87344af9987799b980749fa17bff9bec77bd990f96baf29648314c6e73423e"
+        }
+      ]
+    },
+    {
+      "id": "photo-cpa-rue-bellefontaine",
+      "original": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01891.jpg",
+      "sha256": "08029d4fd7c03047053feee609ceb4601224d26a077e5c6a398493f0a6cb9e6b",
+      "source": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne,_Champigneulles,_rue_de_Bellefontaine.jpg",
+      "license": "Public domain",
+      "variants": [
+        {
+          "width": 640,
+          "url": "/media/phototheque/photo-cpa-rue-bellefontaine-w640.webp",
+          "bytes": 54530,
+          "sha256": "187c5ca424ff9395f6923ab7e6fb731c076e1499b8ce91080abbcad3177fc48c"
+        },
+        {
+          "width": 1280,
+          "url": "/media/phototheque/photo-cpa-rue-bellefontaine-w1280.webp",
+          "bytes": 241424,
+          "sha256": "e4c0edcdbb2309f802da28cdb891a57b55a56a6ac85f7b30d4d2848a6bf9a562"
+        },
+        {
+          "width": 2560,
+          "url": "/media/phototheque/photo-cpa-rue-bellefontaine-w2560.webp",
+          "bytes": 1247826,
+          "sha256": "e5fcdc1b92194aa9449877293e09142a3ec9a30c63f57160138ae7b4c4437232"
+        }
+      ]
+    },
+    {
+      "id": "photo-gare-2009",
+      "original": "docs/histoire/archives/acquisition/medias/gare-de-champigneulles-1a8eccc24f75.jpg",
+      "sha256": "1a8eccc24f75a9ad60dc4feb0f7eac429f944f4fbd063d63cb4cb28de865a75c",
+      "source": "https://commons.wikimedia.org/wiki/File:Gare_de_Champigneulles.jpg",
+      "license": "CC BY-SA 3.0",
+      "variants": [
+        {
+          "width": 640,
+          "url": "/media/phototheque/photo-gare-2009-w640.webp",
+          "bytes": 28572,
+          "sha256": "6c2321b1c92c4048f150fd4178146ea9e307bbc39a755de3f0849fa7f1fb0551"
+        },
+        {
+          "width": 1280,
+          "url": "/media/phototheque/photo-gare-2009-w1280.webp",
+          "bytes": 92106,
+          "sha256": "fdcdd75f1f9302942b83364a77b3daeb0df93e6e00971f7778c3abecb0ac39d2"
+        },
+        {
+          "width": 2560,
+          "url": "/media/phototheque/photo-gare-2009-w2560.webp",
+          "bytes": 323506,
+          "sha256": "6cfe748090b1842f1ee532f9f7929245e109f3af0442cf59ac4a5f7e09131810"
+        }
+      ]
+    },
+    {
+      "id": "photo-gare-2022",
+      "original": "docs/histoire/archives/acquisition/medias/gare-champigneulles-1307333-9e1562f8570b.jpg",
+      "sha256": "9e1562f8570bada7532c818aa8dd7e03cf673e74a64a0dd9dcaa2f764f78bd2f",
+      "source": "https://commons.wikimedia.org/wiki/File:Gare_Champigneulles_1307333.jpg",
+      "license": "CC BY-SA 4.0",
+      "variants": [
+        {
+          "width": 640,
+          "url": "/media/phototheque/photo-gare-2022-w640.webp",
+          "bytes": 45328,
+          "sha256": "a1fbd47a4e06f970cc51a0302f5ff6278ace85b8efb003b4ab36e9133ec44af9"
+        },
+        {
+          "width": 1280,
+          "url": "/media/phototheque/photo-gare-2022-w1280.webp",
+          "bytes": 166738,
+          "sha256": "7f2c5b300dd311aef9a205b967eb149c3ceceef7dba7f1b8d3bc13e0266c9ad3"
+        },
+        {
+          "width": 2560,
+          "url": "/media/phototheque/photo-gare-2022-w2560.webp",
+          "bytes": 740930,
+          "sha256": "e038a1899442a93d33bd7477351f4bcf9dc79a74b36b8ca9ef7f7f3ff9178e4a"
+        }
+      ]
+    },
+    {
+      "id": "photo-mairie-arriere-2010",
+      "original": "docs/histoire/archives/acquisition/medias/champigneulles-mairie-157-962c022c77c4.jpg",
+      "sha256": "962c022c77c4a79a7b35ea679f65d15a1b4279f79048ee87b222477e401e47b3",
+      "source": "https://commons.wikimedia.org/wiki/File:Champigneulles_mairie_157.JPG",
+      "license": "CC BY-SA 3.0",
+      "variants": [
+        {
+          "width": 640,
+          "url": "/media/phototheque/photo-mairie-arriere-2010-w640.webp",
+          "bytes": 55842,
+          "sha256": "523b9aae74044a0a3a3a33d6b731d1b50f27d594c026a492b663db8e10bfddc1"
+        },
+        {
+          "width": 1280,
+          "url": "/media/phototheque/photo-mairie-arriere-2010-w1280.webp",
+          "bytes": 154480,
+          "sha256": "b9e54903af38ae80780ce6d1cb764495a40004306ebb491d71f6a0cd5bf679f7"
+        },
+        {
+          "width": 2560,
+          "url": "/media/phototheque/photo-mairie-arriere-2010-w2560.webp",
+          "bytes": 531700,
+          "sha256": "a3570a66223217569b3d9f844bd54907a2a6c5b426feddb2ef61cfec20c63b30"
+        }
+      ]
+    },
+    {
+      "id": "photo-boite-livres-bellefontaine",
+      "original": "docs/histoire/archives/acquisition/medias/champigneulles-espace-paysager-de-bellefontaine-boite-a-livres-7c37f2ccf236.jpg",
+      "sha256": "7c37f2ccf23653ceabf8ee1b75f2e1f4c46d72c0ac9918022235c9abe2f2e3ad",
+      "source": "https://commons.wikimedia.org/wiki/File:Champigneulles_-_espace_paysager_de_bellefontaine_-_bo%C3%AEte_%C3%A0_livres.jpg",
+      "license": "CC BY-SA 4.0",
+      "variants": [
+        {
+          "width": 640,
+          "url": "/media/phototheque/photo-boite-livres-bellefontaine-w640.webp",
+          "bytes": 127452,
+          "sha256": "dc576330d9738f2dc3522a779e38224db01efe1ea9b9ba0a270629829488993f"
+        },
+        {
+          "width": 960,
+          "url": "/media/phototheque/photo-boite-livres-bellefontaine-w960.webp",
+          "bytes": 320198,
+          "sha256": "bb3aa708b57eeb4bacecacfd584599ab834cdd65b78376d17bff81b58afb5005"
+        }
+      ]
+    },
+    {
+      "id": "photo-brasserie-2022",
+      "original": "docs/histoire/archives/acquisition/medias/brasserie-champigneulles-1307323-0c86208cb4f5.jpg",
+      "sha256": "0c86208cb4f51a5ab2b8b06ee3dcae849ba60d69467156112516cd4b1a0d1c22",
+      "source": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307323.jpg",
+      "license": "CC BY-SA 4.0",
+      "variants": [
+        {
+          "width": 640,
+          "url": "/media/phototheque/photo-brasserie-2022-w640.webp",
+          "bytes": 60306,
+          "sha256": "bc109d86e8b096fb9e0da2c2e3f507176f12f43c4731d053ca3a940792c7982d"
+        },
+        {
+          "width": 1280,
+          "url": "/media/phototheque/photo-brasserie-2022-w1280.webp",
+          "bytes": 238774,
+          "sha256": "762266448873eadc0c0e4e538d992f554af2e18ec6b33b2a3fde38c3c4176203"
+        },
+        {
+          "width": 2560,
+          "url": "/media/phototheque/photo-brasserie-2022-w2560.webp",
+          "bytes": 1139202,
+          "sha256": "dcc8dee1ae35f0a80061b79981412629044b6cc03f8cb0a7c8534a24162b4144"
+        }
+      ]
+    },
+    {
+      "id": "photo-gambrinus-2007",
+      "original": "docs/histoire/archives/acquisition/medias/alfred-finot-champigneulles-75b99ca7f0d1.jpg",
+      "sha256": "75b99ca7f0d124d2b7d06219b0ce320fa17333cc3a76c697f241f60f0ff1a2ca",
+      "source": "https://commons.wikimedia.org/wiki/File:Alfred_Finot_Champigneulles.JPG",
+      "license": "CC BY 3.0",
+      "variants": [
+        {
+          "width": 640,
+          "url": "/media/phototheque/photo-gambrinus-2007-w640.webp",
+          "bytes": 48396,
+          "sha256": "e4b25a02816249b6a1106f04f8ca876766547b2ea28d5c68fb258d9e1ff968b3"
+        },
+        {
+          "width": 1280,
+          "url": "/media/phototheque/photo-gambrinus-2007-w1280.webp",
+          "bytes": 147980,
+          "sha256": "bb38158470d272b9949b9eb1d6f4a1e4705805293ca035c61e95c554d2f7ef50"
+        },
+        {
+          "width": 2272,
+          "url": "/media/phototheque/photo-gambrinus-2007-w2272.webp",
+          "bytes": 460024,
+          "sha256": "6f24861c225a1bd69a5a553b217117aeec7a48fa0b082aa11e9991b25febe214"
+        }
+      ]
+    }
+  ],
+  "review": [
+    "photo-brasserie-2022-1307332",
+    "photo-brasserie-2022-1307328",
+    "photo-brasserie-aerienne-non-datee"
+  ],
+  "context": "Deux scans BnF d'entrepôts à Épinal conservés comme contexte, pas comme vues locales."
+}

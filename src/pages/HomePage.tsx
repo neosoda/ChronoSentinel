@@ -2,8 +2,8 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Corpus, Media, Place } from '../../shared/schema';
 import { CATEGORY_LABELS } from '../../shared/logic';
 import {
-  HERO_SIZES, coverOf, depictedLabel, depictedYear, eventsOfPeriod, isVanished, periodOfYear, periodRange, placeMedia,
-  placeSpan, placesOfPeriod, restitutions, sortedPeriods,
+  HERO_SIZES, coverOf, depictedLabel, depictedYear, isVanished, periodOfYear, periodRange, placeMedia,
+  placeSpan, restitutions, sortedPeriods,
 } from '../app/content';
 import { setActivePeriod } from '../app/period';
 import { linkProps, paths } from '../app/router';
@@ -43,8 +43,8 @@ function Home({ corpus }: { corpus: Corpus }) {
   }, [corpus]);
   return (
     <>
-      {stops.length > 0 ? <TimeGate corpus={corpus} stops={stops} /> : <PlainHero corpus={corpus} />}
-      <Perspectives corpus={corpus} />
+      {stops.length > 0 ? <TimeGate corpus={corpus} stops={stops} /> : <PlainHero />}
+      <Perspectives />
       <Featured corpus={corpus} />
       <Diptychs corpus={corpus} />
       <Ages corpus={corpus} />
@@ -99,7 +99,7 @@ function TimeGate({ corpus, stops }: { corpus: Corpus; stops: Media[] }) {
         <p className="gate-sign">Explorez les lieux. Traversez les siècles.</p>
         <div className="gate-actions">
           <a className="btn btn-primary btn-lg" {...linkProps(paths.map())}>Explorer la carte <Icon name="right" size={18} /></a>
-          <a className="btn btn-ghost btn-lg" {...linkProps(paths.periods)}>Voyager dans le temps</a>
+          <a className="btn btn-ghost btn-lg" {...linkProps(paths.periods)}>Parcourir les époques</a>
         </div>
       </div>
 
@@ -129,16 +129,16 @@ function TimeGate({ corpus, stops }: { corpus: Corpus; stops: Media[] }) {
   );
 }
 
-function PlainHero({ corpus }: { corpus: Corpus }) {
+function PlainHero() {
   return (
     <section className="gate gate-plain" aria-labelledby="gate-title">
       <div className="gate-content wrap-wide">
-        <p className="eyebrow">Musée numérique · {corpus.places.length} lieux documentés</p>
+        <p className="eyebrow">Musée numérique · de la Préhistoire à nos jours</p>
         <h1 id="gate-title" className="gate-title">Champigneulles</h1>
         <p className="gate-sign">Explorez les lieux. Traversez les siècles.</p>
         <div className="gate-actions">
           <a className="btn btn-primary btn-lg" {...linkProps(paths.map())}>Explorer la carte <Icon name="right" size={18} /></a>
-          <a className="btn btn-ghost btn-lg" {...linkProps(paths.periods)}>Voyager dans le temps</a>
+          <a className="btn btn-ghost btn-lg" {...linkProps(paths.periods)}>Parcourir les époques</a>
         </div>
       </div>
     </section>
@@ -147,42 +147,36 @@ function PlainHero({ corpus }: { corpus: Corpus }) {
 
 /* -------------------------------------------------------------- Perspectives */
 
-function Perspectives({ corpus }: { corpus: Corpus }) {
-  const docs = corpus.media.filter((m) => !m.aiGenerated).length;
-  const recs = corpus.media.filter((m) => m.aiGenerated).length;
+function Perspectives() {
   return (
     <section className="intro theme-light" aria-labelledby="intro-title">
       <div className="wrap intro-grid">
         <h2 id="intro-title" className="intro-statement">
-          Une même rue, un même vallon, <em>à des siècles d’écart.</em>
+          L’histoire de Champigneulles
         </h2>
         <div className="intro-body">
           <p className="lede">
-            ChronoSentinel part de la ville que vous connaissez pour remonter le temps : chaque lieu est situé sur la carte
-            d’aujourd’hui, raconté à partir des archives, et chaque restitution dit clairement ce qui est prouvé et ce qui est supposé.
+            Le vieux bourg, les étangs de Bellefontaine, les usines et les sites archéologiques ont chacun leur histoire. Retrouvez-les dans les archives et sur la carte actuelle, lorsque leur emplacement est connu.
           </p>
           <ol className="ways">
             <li>
               <a {...linkProps(paths.map())}>
-                <span className="ways-n">01</span>
                 <span className="ways-t">La carte</span>
-                <span className="ways-d">{corpus.places.length} lieux, {corpus.mapLayers.filter((l) => l.group === 'historique').length} cartes et vues aériennes anciennes à superposer.</span>
+                <span className="ways-d">Situer les lieux et superposer les cartes et vues aériennes anciennes.</span>
                 <Icon name="right" />
               </a>
             </li>
             <li>
               <a {...linkProps(paths.periods)}>
-                <span className="ways-n">02</span>
                 <span className="ways-t">Les époques</span>
-                <span className="ways-d">{corpus.periods.length} chapitres, de la Préhistoire à aujourd’hui : ce qui existait, ce qui a changé, ce qui a disparu.</span>
+                <span className="ways-d">Retrouver les lieux et événements de chaque période.</span>
                 <Icon name="right" />
               </a>
             </li>
             <li>
               <a {...linkProps(paths.places)}>
-                <span className="ways-n">03</span>
                 <span className="ways-t">Les lieux</span>
-                <span className="ways-d">Des dossiers complets : récit, {docs} photographies et documents, {recs} restitutions, sources.</span>
+                <span className="ways-d">Lire les dossiers, consulter les photographies et leurs sources.</span>
                 <Icon name="right" />
               </a>
             </li>
@@ -226,9 +220,8 @@ function Featured({ corpus }: { corpus: Corpus }) {
     <section className="featured theme-light" aria-labelledby="featured-title">
       <div className="wrap">
         <header className="section-head">
-          <p className="eyebrow">Salle 1</p>
           <h2 id="featured-title">Lieux remarquables</h2>
-          <a className="link-arrow" {...linkProps(paths.places)}>Les {corpus.places.length} lieux <Icon name="right" size={16} /></a>
+          <a className="link-arrow" {...linkProps(paths.places)}>Tous les lieux <Icon name="right" size={16} /></a>
         </header>
         <div className="featured-grid">
           <PlaceTeaser corpus={corpus} p={first} size="xl" />
@@ -270,7 +263,6 @@ function Diptychs({ corpus }: { corpus: Corpus }) {
     <section className="diptych theme-dark" aria-labelledby="diptych-title">
       <div className="wrap-wide">
         <header className="section-head">
-          <p className="eyebrow">Salle 2</p>
           <h2 id="diptych-title">Hier et aujourd’hui</h2>
           <div className="seg" role="tablist" aria-label="Choisir un lieu">
             {items.map((x, n) => (
@@ -285,11 +277,11 @@ function Diptychs({ corpus }: { corpus: Corpus }) {
           </figure>
           <figure>
             <div className="diptych-img"><Picture m={now} sizes="(min-width: 900px) 50vw, 100vw" /></div>
-            <figcaption><span className="diptych-when">Aujourd’hui{now.dateLabel && ` · ${now.dateLabel}`}</span>{now.title} — <Credit m={now} /></figcaption>
+            <figcaption><span className="diptych-when">{now.dateLabel ? `Photographie · ${now.dateLabel}` : 'Aujourd’hui'}</span>{now.title} — <Credit m={now} /></figcaption>
           </figure>
         </div>
         <p className="diptych-note">
-          Comparaison documentaire : les deux points de vue ne sont pas superposables, aucun curseur n’est proposé.
+          Les deux points de vue ne permettent pas de superposer les images.
           <a {...linkProps(paths.place(cur.p.id))}> Lire le dossier {cur.p.name} <Icon name="right" size={16} /></a>
         </p>
       </div>
@@ -301,26 +293,19 @@ function Diptychs({ corpus }: { corpus: Corpus }) {
 
 function Ages({ corpus }: { corpus: Corpus }) {
   const periods = sortedPeriods(corpus.periods);
-  const stats = periods.map((p) => ({ p, places: placesOfPeriod(corpus, p).length, events: eventsOfPeriod(corpus, p).length }));
-  const max = Math.max(1, ...stats.map((s) => s.places + s.events));
   return (
     <section className="ages theme-light" aria-labelledby="ages-title">
       <div className="wrap">
         <header className="section-head">
-          <p className="eyebrow">Salle 3</p>
-          <h2 id="ages-title">Les âges de Champigneulles</h2>
-          <p className="section-lede">La hauteur de chaque trait indique la quantité de lieux et d’événements documentés : les silences de l’histoire restent visibles.</p>
+          <h2 id="ages-title">Les périodes historiques</h2>
         </header>
       </div>
       <ol className="ages-band wrap" aria-label="Époques">
-        {stats.map(({ p, places, events }, n) => (
+        {periods.map((p) => (
           <li key={p.id}>
             <a {...linkProps(paths.period(p.id), () => setActivePeriod(p.id))}>
-              <span className="ages-bar" aria-hidden="true"><span style={{ height: `${Math.max(4, ((places + events) / max) * 100)}%` }} /></span>
-              <span className="ages-n">{String(n + 1).padStart(2, '0')}</span>
               <span className="ages-name">{p.name}</span>
               <span className="ages-range">{periodRange(p)}</span>
-              <span className="ages-count">{places} lieu{places > 1 ? 'x' : ''} · {events} évén.</span>
             </a>
           </li>
         ))}
@@ -338,9 +323,8 @@ function Vanished({ corpus }: { corpus: Corpus }) {
     <section className="vanished theme-dark" aria-labelledby="vanished-title">
       <div className="wrap vanished-grid">
         <header>
-          <p className="eyebrow">Salle 4</p>
-          <h2 id="vanished-title">Ce qui a disparu</h2>
-          <p className="section-lede">Un village, une chapelle, des ateliers : leurs noms survivent dans les rues et les archives.</p>
+          <h2 id="vanished-title">Les lieux disparus</h2>
+          <p className="section-lede">Retrouvez les villages, chapelles et ateliers disparus dans les dossiers historiques.</p>
         </header>
         <ol className="vanished-list">
           {list.map((p) => (
@@ -367,11 +351,9 @@ function Method() {
     <section className="method theme-light" aria-labelledby="method-title">
       <div className="wrap method-grid">
         <header>
-          <p className="eyebrow">La méthode</p>
-          <h2 id="method-title">Ce que l’on sait, ce que l’on suppose</h2>
+          <h2 id="method-title">Les sources et les restitutions</h2>
           <p className="section-lede">
-            Chaque date, chaque emplacement et chaque image porte son niveau de preuve. Les restitutions générées par IA sont signalées
-            partout comme des hypothèses de travail.
+            Les dates et les emplacements sont accompagnés d’un niveau de preuve. Les images générées par IA sont signalées comme des restitutions hypothétiques.
           </p>
           <a className="link-arrow" {...linkProps(paths.archives('methode'))}>La méthode en détail <Icon name="right" size={16} /></a>
         </header>

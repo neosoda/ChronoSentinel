@@ -4,7 +4,9 @@
 .section-map .page { position: relative; flex: 1; min-height: 0; }
 .explorer { position: absolute; inset: 0; overflow: hidden; background: var(--c-stone-2); }
 .explorer:fullscreen { background: var(--c-charcoal-1); }
-.explorer-map { position: absolute; inset: 0; }
+/* Le CSS MapLibre arrive avec le module chargé à la demande : sa classe
+ * .maplibregl-map (position: relative) ne doit jamais annuler le plein écran. */
+.explorer > .explorer-map { position: absolute; inset: 0; width: 100%; height: 100%; }
 
 /* Contrôles MapLibre accordés à l'interface */
 .maplibregl-ctrl-group { background: rgb(20 23 18 / 0.88) !important; border-radius: var(--r-pill) !important; box-shadow: var(--sh-float) !important; overflow: hidden; backdrop-filter: blur(8px); }
@@ -179,7 +181,7 @@
 
 /* Comparaison (rideau / fondu) */
 .compare { position: absolute; inset: 0; z-index: var(--z-sheet); pointer-events: none; }
-.compare-map { position: absolute; inset: 0; }
+.compare > .compare-map { position: absolute; inset: 0; width: 100%; height: 100%; }
 .compare-handle { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: var(--c-paper-1); box-shadow: 0 0 0 1px rgb(0 0 0 / 0.3); }
 .compare-labels { position: absolute; top: calc(var(--s-3) + var(--target) + var(--s-3)); left: var(--s-3); right: 4rem; display: flex; justify-content: space-between; }
 .compare-labels .tag { padding: var(--s-1) var(--s-3); border-radius: var(--r-pill); background: rgb(20 23 18 / 0.88); color: var(--c-paper-1); font-size: var(--fs-xs); }
@@ -213,3 +215,20 @@
   .explorer.has-drawer .map-notice { left: calc(min(24rem, 100%) + (100% - min(24rem, 100%)) / 2); }
 }
 .map-loading { min-height: 100svh; background: var(--c-charcoal-0); color: var(--c-paper-2); display: grid; place-items: center; }
+/* Repli sans WebGL : plan statique de la commune */
+.dock-btn:disabled { opacity: 0.45; pointer-events: none; }
+
+
+/* Carte 2D de secours : même territoire, mêmes couches raster, aucun WebGL. */
+.raster-fallback { position: absolute; inset: 0; overflow: hidden; background: var(--c-stone-2); }
+.raster-canvas { width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.raster-canvas:active { cursor: grabbing; }
+.raster-paper { fill: var(--c-stone-2); }
+.raster-commune { fill: none; stroke: var(--c-copper-ink); stroke-width: 3; pointer-events: none; }
+.raster-place { stroke: var(--c-copper-ink); stroke-width: 2; cursor: pointer; fill-rule: evenodd; }
+.raster-marker { fill: var(--c-copper-light); stroke: var(--c-charcoal-0); stroke-width: 2; cursor: pointer; }
+.raster-place.is-uncertain, .raster-marker.is-uncertain { stroke-dasharray: 4 3; }
+.raster-place.is-selected, .raster-marker.is-selected { stroke: var(--c-ivory); stroke-width: 4; }
+.raster-tools { position: absolute; top: var(--s-3); right: var(--s-3); display: grid; background: var(--c-charcoal-1); color: var(--c-paper-1); border-radius: var(--r-pill); box-shadow: var(--sh-float); }
+.raster-notice { position: absolute; top: calc(var(--target) + var(--s-5)); left: var(--s-3); max-width: min(32rem, calc(100% - 5rem)); padding: var(--s-2); background: var(--c-charcoal-1); color: var(--c-paper-1); font-size: var(--fs-xs); border-radius: var(--r-2); pointer-events: none; }
+.raster-credits { position: absolute; bottom: calc(var(--timebar-h) + var(--s-2)); right: var(--s-2); max-width: 75%; background: var(--c-ivory); color: var(--c-ink-1); font-size: var(--fs-2xs); padding: var(--s-1); pointer-events: none; }

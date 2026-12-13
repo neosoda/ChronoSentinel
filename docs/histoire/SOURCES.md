@@ -1,5 +1,32 @@
 # Registre de sources et preuves
 
+## Acquisition du 13 décembre 2026 — Préhistoire et faune tardiglaciaire
+
+| ID | Référence | Apport et limites |
+|---|---|---|
+| R36 | [Stocker, Cordy, Patou-Mathis et Thévenin, *Le gisement magdalénien de la Roche Plate à Saint-Mihiel*, 2003, p. 23–41](https://www.prehistoire.lu/wp-content/uploads/2024/01/BSPL-25_2003.pdf) | Publication originale, résumé, §3.4 et §4 consultés. Renne dominant, cheval et bison confirmés par ossements ; autres taxons froids. |
+| R37 | [Bulletin de la Société des sciences de Nancy, 1896, communication de Bleicher, p. XII](https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1896_14_31.pdf#page=9) | Compte rendu original : dents de renne de Laxou ; datation précise inconnue. |
+| R38 | [Musée national de Préhistoire, Les faunes de la fin du Würm](https://musee-prehistoire-eyzies.fr/musees-napoleonien-africain/collection/periode/les-faunes-de-la-fin-du-wurm) | Synthèse nationale, non preuve locale. |
+| R39 | [Académie de Nancy-Metz, Les Roches de Saint-Mihiel, §4](https://sites.ac-nancy-metz.fr/base-geol/fiche.php?dossier=005&p=3descrip) | Notice secondaire reprenant R36 ; non indépendante. |
+
+**Assertions et arbitrages (13/12/2026).**
+
+- P-01, mobilier des Pestiférés : R06, notice site 25, p. 1, vérifiée directement. Fouille de F. Boura en 1986 (1 200 m²) ; artefacts du Paléolithique supérieur attestés (A), occupation précisément datée à 15 000 ans calendaires inconnue (E). La notice ne donne pas de faune paléolithique locale. R10, rapport de fouille, reste à obtenir.
+- Faune régionale (A pour les identifications rapportées à Saint-Mihiel, R36) : renne dominant ; au moins trois chevaux et un bison représentés ; saïga, bouquetin, renard polaire, ours brun, pika et lemming à collier. L'inventaire agrégé ne garantit pas la contemporanéité exacte de chaque taxon. Bison priscus est cohérent avec le contexte national (R38), identification spécifique du bison de Saint-Mihiel à contrôler.
+- Chronologie (A pour la mesure publiée, R36 §4) : bois de renne datés 13 160 ± 110 BP (Lv 2096), attribués à la fin du Dryas I par les auteurs. BP radiocarbone non calibré ≠ années calendaires ; ordre de grandeur d'environ 16 000 cal BP, sans calibration formelle ni intervalle calculé ici. Ne pas transformer la date en occupation attestée à Champigneulles.
+- Laxou (A pour le signalement historique, R37) : deux dents attribuées au renne, dont une identification confirmée par Gaudry et Boule ; pas de datation fine. La mention ne concerne pas Champigneulles.
+- Restitution Champigneulles vers 15 000 cal BP (B, analogie régionale) : paysage ouvert froid, renne, cheval et bison des steppes plausibles ; autres taxons possibles selon le milieu. Présence communale et configuration du campement inconnues (E), aucun effectif ou emplacement de troupeau attesté. Pas de nouvelle géométrie, pas de publication de restitution.
+
+Journal : recherche exacte des titres et lieux, consultation des textes PDF R06/R36/R37 et notices R38/R39 ; bibliographie IKARE confirme le signalement Bleicher. Les captures des pages PDF ont échoué ; texte exploitable, contrôle visuel restant à effectuer. Droits de reproduction non vérifiés. Pistes : rapport Boura 1986, examen taxonomique et stratigraphique détaillé, calibration IntCal20 de Lv 2096.
+
+
+## Acquisition du 13 décembre 2026 — Charte de Gauzelin
+
+- **R34** — [TELMA / ARTEM-CMJS 5023](https://telma.irht.cnrs.fr/outils/originaux/charte5023/), original non suspecté, 13 janvier 938, Cod. Ser. nov. 12672, Vienne. Transcription indexée consultée ; accès direct temporairement indisponible. Édition : Klaus Oschema, *Zur Gründung des Benediktinerinnenklosters Notre-Dame de Bouxières*, 2002, p. 182–190.
+- **R35** — [Steven Vanderputten, *Dismantling the Medieval*](https://doi.org/10.1484/M.STMH-EB.5.122603), 2021, p. 35, 45–47 et ill. 3 p. 46. PDF fourni ; photographie originale consultée (773 × 2020 px), © Österreichische Nationalbibliothek. Diffusion de cette copie confirmée par le porteur du projet le 13/12/2026 ; crédit ÖNB conservé, aucune licence ouverte supplémentaire revendiquée.
+- **CH-14 (A)** : Campiniola est mentionné le 13 janvier 938, avec un alleu donné par Hérisende à l’Église, ensuite attribué à l’abbaye de Bouxières. L’attestation concerne le toponyme et le domaine, non la date de fondation, le plan ou le peuplement. CH-08 : 935 est l’ancienne datation de la charte ; une éventuelle mention indépendante en 935 reste à établir. 1130 demeure une attestation distincte de Saint-Epvre. Porchereio : identification moderne à vérifier.
+
+
 ## Acquisition du 8 décembre 2026
 
 | ID | Référence | Accès et limites |
@@ -198,3 +225,7 @@ Voir [audit et recherche complémentaire](RECHERCHE_COMPLEMENTAIRE_2026-12-12.md
 ## R33 — Fort de Frouard / fort Drouot (12 décembre 2026)
 
 [Cédric et Julie Vaubourg, Fortif’Séré, Le fort de Frouard ou fort Drouot](https://fortifsere.fr/fortiffsere/troueedecharmes/index_fichiers/Page4575.html). Page HTML consultée le 12/12/2026, date de publication non indiquée. Source secondaire spécialisée : construction du 12/05/1879 au 15/10/1883 selon les auteurs, chronologie des modernisations de 1887 à 1914, descriptions architecturales et légendes de photographies historiques (dont une vue aérienne de 1942 et une vue de l’entrée vers 1890). Les originaux du Génie militaire et les images individuelles n’ont pas été contrôlés ; ne pas projeter les états tardifs sur 1883. Crédits et copyright indiqués sur le site ; aucune reproduction autorisée présumée.
+
+## Fonds de la maison forestière de Bellefontaine — 13 décembre 2026
+
+Voir [dossier d'intégration](bellefontaine-fonds-2026-12-13/README.md), [dossier maison forestière](bellefontaine-fonds-2026-12-13/ChronoSentinel-maison-forestiere-bellefontaine.md), [dossier obélisque Lorentz](bellefontaine-fonds-2026-12-13/ChronoSentinel-obelisque-bernard-lorentz.md) et [inventaire des médias](bellefontaine-fonds-2026-12-13/inventaire-medias.json). Sept sources ajoutées dans `data/seed/curation.json` : `src-mf-fonds-local` (deux vues du monument, provenance initiale non établie), `src-mf-morius` (IMAGE’EST, manuscrit Morius 84, 1868), `src-mf-riston-1896` (IMAGE’EST, Victor Riston, FI-0607-1360, notice consultée le 13/12/2026 : « Bellefontaine. La maison forestière. » en marge de la plaque), `src-mf-pisciculture-1904`, `src-mf-pepiniere-1925`, `src-mf-restauration-2026` (L’Est Républicain, 8/12/2026, titre consulté, article réservé aux abonnés) et `src-mf-decret-2013` (Légifrance). Les notices IMAGE’EST sont des notices consultées, pas des originaux acquis. Divergence conservée : pisciculture 1902 (ASP) ou 1903 (notice IMAGE’EST). Huit photographies de la galerie ASP, non datées et sans photographe identifié ; diffusion accordée par Neo le 13/12/2026, licence d’origine non documentée.

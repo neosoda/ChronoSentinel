@@ -8,7 +8,7 @@ export default function AboutPage() {
     <>
       <section className="section" aria-labelledby="titre-apropos" style={{ paddingBottom: 20 }}>
         <p className="eyebrow">À propos</p>
-        <h1 id="titre-apropos">Un musée numérique, une méthode exigeante</h1>
+        <h1 id="titre-apropos">À propos de ChronoSentinel</h1>
       </section>
 
       <section className="section" style={{ paddingTop: 0 }} aria-labelledby="methode">
@@ -23,7 +23,7 @@ export default function AboutPage() {
         <p style={{ maxWidth: 820 }}>
           Chaque affirmation est graduée (A attesté, B probable, C hypothèse, E inconnu, X rejeté) et reliée à ses
           sources. Les illustrations générées par IA sont des reconstitutions hypothétiques : elles ne sont jamais
-          présentées comme des preuves, et leur revue humaine est bloquante avant publication. Aucune localisation
+          présentées comme des preuves, et une validation humaine est requise avant publication. Aucune localisation
           archéologique fine n'est publiée.
         </p>
         <p><a href={`${REPO}/docs/PRESENT_PASSE.md`} target="_blank" rel="noopener">Lire le principe « du présent vers le passé » ↗</a></p>

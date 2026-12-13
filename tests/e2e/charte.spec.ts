@@ -6,6 +6,9 @@ test('la charte de 938 est accessible dans les archives et affiche la photograph
   await expect(page.getByRole('heading', { name: 'Charte de Gauzelin' })).toBeVisible();
   await expect(page.getByText('13 janvier 938', { exact: true })).toBeVisible();
   await expect(page.getByText(/Quemdam etiam alodem/)).toBeVisible();
+  await expect(page.getByText(/Un alleu est un bien foncier/)).toBeVisible();
+  await expect(page.locator('.archive-reading')).not.toContainText('Aucune licence ouverte supplémentaire revendiquée');
+  await expect(page.locator('.archive-reading')).not.toContainText('pas une transcription diplomatique autonome');
   await page.getByRole('button', { name: 'Traduction', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Traduction française' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Passage original' })).toHaveCount(0);

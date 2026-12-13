@@ -1,5 +1,25 @@
 # Registre de sources et preuves
 
+## Acquisition du 13 décembre 2026 — Préhistoire et faune tardiglaciaire
+
+| ID | Référence | Apport et limites |
+|---|---|---|
+| R36 | [Stocker, Cordy, Patou-Mathis et Thévenin, *Le gisement magdalénien de la Roche Plate à Saint-Mihiel*, 2003, p. 23–41](https://www.prehistoire.lu/wp-content/uploads/2024/01/BSPL-25_2003.pdf) | Publication originale, résumé, §3.4 et §4 consultés. Renne dominant, cheval et bison confirmés par ossements ; autres taxons froids. |
+| R37 | [Bulletin de la Société des sciences de Nancy, 1896, communication de Bleicher, p. XII](https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1896_14_31.pdf#page=9) | Compte rendu original : dents de renne de Laxou ; datation précise inconnue. |
+| R38 | [Musée national de Préhistoire, Les faunes de la fin du Würm](https://musee-prehistoire-eyzies.fr/musees-napoleonien-africain/collection/periode/les-faunes-de-la-fin-du-wurm) | Synthèse nationale, non preuve locale. |
+| R39 | [Académie de Nancy-Metz, Les Roches de Saint-Mihiel, §4](https://sites.ac-nancy-metz.fr/base-geol/fiche.php?dossier=005&p=3descrip) | Notice secondaire reprenant R36 ; non indépendante. |
+
+**Assertions et arbitrages (13/12/2026).**
+
+- P-01, mobilier des Pestiférés : R06, notice site 25, p. 1, vérifiée directement. Fouille de F. Boura en 1986 (1 200 m²) ; artefacts du Paléolithique supérieur attestés (A), occupation précisément datée à 15 000 ans calendaires inconnue (E). La notice ne donne pas de faune paléolithique locale. R10, rapport de fouille, reste à obtenir.
+- Faune régionale (A pour les identifications rapportées à Saint-Mihiel, R36) : renne dominant ; au moins trois chevaux et un bison représentés ; saïga, bouquetin, renard polaire, ours brun, pika et lemming à collier. L'inventaire agrégé ne garantit pas la contemporanéité exacte de chaque taxon. Bison priscus est cohérent avec le contexte national (R38), identification spécifique du bison de Saint-Mihiel à contrôler.
+- Chronologie (A pour la mesure publiée, R36 §4) : bois de renne datés 13 160 ± 110 BP (Lv 2096), attribués à la fin du Dryas I par les auteurs. BP radiocarbone non calibré ≠ années calendaires ; ordre de grandeur d'environ 16 000 cal BP, sans calibration formelle ni intervalle calculé ici. Ne pas transformer la date en occupation attestée à Champigneulles.
+- Laxou (A pour le signalement historique, R37) : deux dents attribuées au renne, dont une identification confirmée par Gaudry et Boule ; pas de datation fine. La mention ne concerne pas Champigneulles.
+- Restitution Champigneulles vers 15 000 cal BP (B, analogie régionale) : paysage ouvert froid, renne, cheval et bison des steppes plausibles ; autres taxons possibles selon le milieu. Présence communale et configuration du campement inconnues (E), aucun effectif ou emplacement de troupeau attesté. Pas de nouvelle géométrie, pas de publication de restitution.
+
+Journal : recherche exacte des titres et lieux, consultation des textes PDF R06/R36/R37 et notices R38/R39 ; bibliographie IKARE confirme le signalement Bleicher. Les captures des pages PDF ont échoué ; texte exploitable, contrôle visuel restant à effectuer. Droits de reproduction non vérifiés. Pistes : rapport Boura 1986, examen taxonomique et stratigraphique détaillé, calibration IntCal20 de Lv 2096.
+
+
 ## Acquisition du 13 décembre 2026 — Charte de Gauzelin
 
 - **R34** — [TELMA / ARTEM-CMJS 5023](https://telma.irht.cnrs.fr/outils/originaux/charte5023/), original non suspecté, 13 janvier 938, Cod. Ser. nov. 12672, Vienne. Transcription indexée consultée ; accès direct temporairement indisponible. Édition : Klaus Oschema, *Zur Gründung des Benediktinerinnenklosters Notre-Dame de Bouxières*, 2002, p. 182–190.

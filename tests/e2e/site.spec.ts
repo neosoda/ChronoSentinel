@@ -64,6 +64,35 @@ test.describe('redirections des anciens liens', () => {
 });
 
 test.describe('carte', () => {
+  test('les cartes conservent leur surface quand le CSS MapLibre arrive après le CSS du site', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('link', { name: /Explorer la carte/ }).first().click();
+    await expect(page).toHaveURL(/\/explorer/);
+    const map = page.getByTestId('map');
+    await expect(map.locator('canvas')).toBeVisible();
+
+    // Reproduit explicitement l'ordre de chargement CSS de la refonte lazy.
+    await page.addStyleTag({ content: '.maplibregl-map { position: relative; overflow: hidden; }' });
+    await expect(map).toHaveCSS('position', 'absolute');
+    const stage = page.locator('.explorer');
+    const checkSurface = async (selector: string) => {
+      const expected = await stage.boundingBox();
+      const actual = await page.locator(selector).boundingBox();
+      expect(expected).not.toBeNull();
+      expect(actual).not.toBeNull();
+      expect(actual!.width).toBeGreaterThan(200);
+      expect(actual!.height).toBeGreaterThan(200);
+      expect(Math.abs(actual!.width - expected!.width)).toBeLessThan(2);
+      expect(Math.abs(actual!.height - expected!.height)).toBeLessThan(2);
+      await expect(page.locator(selector).locator('canvas')).toBeVisible();
+    };
+    await checkSurface('.explorer-map');
+    await page.getByRole('toolbar', { name: 'Outils de la carte' }).getByRole('button', { name: /Comparer/ }).click();
+    await expect(page.getByTestId('compare')).toBeVisible();
+    await expect(page.locator('.compare-map')).toHaveCSS('position', 'absolute');
+    await checkSurface('.compare-map');
+  });
+
   test('carte plein écran, frise et tiroir des cartes anciennes', async ({ page }) => {
     await openMap(page);
     await expect(page.locator('#map-drawer')).toHaveCount(0);

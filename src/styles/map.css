@@ -4,7 +4,9 @@
 .section-map .page { position: relative; flex: 1; min-height: 0; }
 .explorer { position: absolute; inset: 0; overflow: hidden; background: var(--c-stone-2); }
 .explorer:fullscreen { background: var(--c-charcoal-1); }
-.explorer-map { position: absolute; inset: 0; }
+/* Le CSS MapLibre arrive avec le module chargé à la demande : sa classe
+ * .maplibregl-map (position: relative) ne doit jamais annuler le plein écran. */
+.explorer > .explorer-map { position: absolute; inset: 0; width: 100%; height: 100%; }
 
 /* Contrôles MapLibre accordés à l'interface */
 .maplibregl-ctrl-group { background: rgb(20 23 18 / 0.88) !important; border-radius: var(--r-pill) !important; box-shadow: var(--sh-float) !important; overflow: hidden; backdrop-filter: blur(8px); }
@@ -179,7 +181,7 @@
 
 /* Comparaison (rideau / fondu) */
 .compare { position: absolute; inset: 0; z-index: var(--z-sheet); pointer-events: none; }
-.compare-map { position: absolute; inset: 0; }
+.compare > .compare-map { position: absolute; inset: 0; width: 100%; height: 100%; }
 .compare-handle { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: var(--c-paper-1); box-shadow: 0 0 0 1px rgb(0 0 0 / 0.3); }
 .compare-labels { position: absolute; top: calc(var(--s-3) + var(--target) + var(--s-3)); left: var(--s-3); right: 4rem; display: flex; justify-content: space-between; }
 .compare-labels .tag { padding: var(--s-1) var(--s-3); border-radius: var(--r-pill); background: rgb(20 23 18 / 0.88); color: var(--c-paper-1); font-size: var(--fs-xs); }

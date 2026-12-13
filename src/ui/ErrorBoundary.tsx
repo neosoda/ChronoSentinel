@@ -11,7 +11,7 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, { error: s
     return (
       <div className="state-error wrap" role="alert">
         <h1>Cette page n’a pas pu s’afficher</h1>
-        <p>{this.state.error}</p>
+        <p>Vous pouvez réessayer ou revenir à l’accueil.</p>
         <p><a className="btn" href="/">Retour à l’accueil</a> <button className="btn" onClick={() => window.location.reload()}>Réessayer</button></p>
       </div>
     );

@@ -41,6 +41,15 @@ test.describe('accueil', () => {
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Saint-Barthélemy');
   });
 
+  test('accueil : chronologie lisible, sans statistiques décoratives', async ({ page }) => {
+    await page.goto('/');
+    const periods = page.getByRole('list', { name: 'Époques' });
+    await expect(periods.getByRole('link', { name: /XIXe siècle/ })).toBeVisible();
+    await expect(periods.locator('.ages-range').first()).not.toBeEmpty();
+    await expect(periods.locator('.ages-bar, .ages-count, .ages-n')).toHaveCount(0);
+    await noHorizontalOverflow(page);
+  });
+
   test('la chronologie mène au dossier de l’époque', async ({ page }) => {
     await page.goto('/');
     await page.getByRole('list', { name: 'Époques' }).getByRole('link', { name: /XIXe siècle/ }).click();

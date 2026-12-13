@@ -41,12 +41,20 @@ export const previousCaptions: Readonly<Record<string, string>> = {
   "media-charte-gauzelin-938": "Reproduction photographique de l’original conservé à Vienne, Cod. Ser. nov. 12672. WebP fourni, 773 × 2020 pixels, sans restitution IA."
 };
 
+const alternatePreviousCaptions: Readonly<Record<string, string>> = {
+  "ia-lot-complementaire-01": "Restitution hypothétique générée par IA. La construction de la maison forestière vers 1863 est rapportée, mais son aspect en 1870 et le point de vue restent à vérifier.",
+  "ia-lot-complementaire-05": "Restitution hypothétique générée par IA. La disposition des usines, du canal et de la gare, ainsi que l’aspect du paysage, n’ont pas été vérifiés.",
+  "ia-lot-complementaire-10": "Restitution hypothétique générée par IA. L’édition de l’acte de 1130 mentionne une église, mais le plan du village, l’aspect de l’église et le paysage représentés ne sont pas établis.",
+  "ia-lot-huit-01": "Restitution hypothétique générée par IA. La mention de l’église en 1130 ne renseigne pas sur l’intérieur des habitations de 1350. Le foyer, les objets, la famille et l’architecture relèvent de l’hypothèse.",
+  "ia-lot-huit-05": "Restitution hypothétique générée par IA. La chapelle est documentée, mais son emplacement précis, ses abords et le point de vue de cette image restent à vérifier."
+};
+
 export function refreshEditorialCaptions(corpus: Corpus, seed: Corpus): boolean {
   const published = new Map(seed.media.map(m => [m.id, m]));
   let changed = false;
   for (const media of corpus.media) {
     const target = published.get(media.id);
-    if (!target || !Object.hasOwn(previousCaptions, media.id) || media.caption !== previousCaptions[media.id] || media.caption === target.caption) continue;
+    if (!target || !Object.hasOwn(previousCaptions, media.id) || (media.caption !== previousCaptions[media.id] && media.caption !== alternatePreviousCaptions[media.id]) || media.caption === target.caption) continue;
     media.caption = target.caption;
     changed = true;
   }

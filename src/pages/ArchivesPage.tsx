@@ -89,7 +89,6 @@ export function ArchivesPage({ section }: { section: string | null }) {
       {error ? <Failure error={error} /> : !data ? <Loading /> : (
         <div className="archives">
           <header className="page-head wrap">
-            <p className="eyebrow">Archives et méthode</p>
             <h1>Archives et sources historiques</h1>
             <p className="page-lede">
               Retrouvez les cartes anciennes, les documents d’archives, la bibliographie et les indications sur leur fiabilité.
@@ -136,7 +135,7 @@ function Phototheque({ corpus }: { corpus: Corpus }) {
   return (
     <section aria-labelledby="h-phototheque">
       <h2 id="h-phototheque">Photothèque historique</h2>
-      <p className="read">Documents authentiques, photographies datées et cartes postales. Les légendes distinguent les dates connues des estimations. Les restitutions IA ne figurent pas dans cette collection.</p>
+      <p className="read">Photographies et cartes postales d’époque ou récentes. Les légendes distinguent les dates connues des estimations. Cette collection ne contient pas de restitution générée par IA.</p>
       <div className="filters filters-inline">
         <label className="field-search">
           <Icon name="search" size={18} />
@@ -236,7 +235,7 @@ function Documents({ corpus }: { corpus: Corpus }) {
   return (
     <section aria-labelledby="h-docs">
       <h2 id="h-docs" className="sr-only">Documents</h2>
-      <p className="read">Pièces d’archives, plans et rapports identifiés. « À obtenir » signale un document repéré dans un inventaire mais pas encore lu.</p>
+      <p className="read">Pièces d’archives, plans et rapports. La mention « À obtenir » indique un document repéré, mais pas encore consulté.</p>
       <ul className="ledger">
         {docs.map((d) => (
           <li key={d.id}>

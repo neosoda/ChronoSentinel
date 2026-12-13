@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import Photo, { CertitudeBadge, SourceChips } from '../../components/Photo';
 import MapViewport from '../map/MapViewport';
 import ComparePanel from '../compare/ComparePanel';
-import Scene3DPlaceholder from '../scene3d/Scene3DPlaceholder';
+import { getScene3DRenderer } from '../scene3d/registry';
 import { useContent, useClaimsMap, useSourcesMap } from '../../data/store';
 
 /** Fiche d'un lieu historique : ancrage contemporain, preuves, comparaison, reconstitutions. */
@@ -45,6 +45,7 @@ export default function PlacePage() {
   }));
   const zones = (place.zones ?? []).map((z) => ({ id: z.id, polygon: z.polygon, kind: z.kind, label: z.label }));
   const cover = items.find((g) => g.statut === 'concept') ?? items[0];
+  const Renderer = getScene3DRenderer();
 
   return (
     <>
@@ -144,14 +145,12 @@ export default function PlacePage() {
         </section>
       )}
 
-      <section className="place-section" aria-labelledby="3d">
-        <h2 id="3d">Exploration 3D</h2>
-        <Scene3DPlaceholder
-          sceneId={place.id}
-          fallbackImage={cover?.file ?? '/media/sb-01-hameau.webp'}
-          alt={cover?.alt ?? ''}
-        />
-      </section>
+      {Renderer && (
+        <section className="place-section" aria-labelledby="3d">
+          <h2 id="3d">Exploration 3D</h2>
+          <Renderer sceneId={place.id} fallbackImage={cover?.file ?? '/media/sb-01-hameau.webp'} alt={cover?.alt ?? ''} />
+        </section>
+      )}
     </>
   );
 }

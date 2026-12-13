@@ -305,7 +305,8 @@ input[type='checkbox'], input[type='radio'] { width: 18px; height: 18px; }
   .section-head { grid-template-columns: 1fr auto; align-items: end; column-gap: var(--s-7); }
   .section-head .eyebrow { grid-column: 1 / -1; }
   .section-head .section-lede { grid-column: 1; }
-  .section-head > .link-arrow, .section-head > .seg { grid-column: 2; grid-row: 2; justify-self: end; }
+  .section-head > .link-arrow, .section-head > .seg { grid-column: 2; grid-row: 1; justify-self: end; }
+  .section-head:has(> .eyebrow) > :is(.link-arrow, .seg) { grid-row: 2; }
 }
 .page-head { padding-block: var(--s-8) var(--s-7); display: grid; gap: var(--s-4); }
 .page-head h1 { font-size: var(--fs-4xl); line-height: var(--lh-tight); letter-spacing: -0.025em; max-width: 18ch; }

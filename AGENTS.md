@@ -28,6 +28,7 @@ Lire docs/CAHIER_DES_CHARGES.md, docs/EXPERIENCE_VISITEUR.md, docs/DIRECTION_ART
 - Mettre à jour documentation, preuves, hypothèses et roadmap à chaque étape validée.
 
 ## Rédaction et interface
+- Appliquer obligatoirement la [charte éditoriale](docs/CHARTE_EDITORIALE.md) et le [skill de relecture](.agents/skills/relecture-editoriale/SKILL.md) à tout texte public, changement d'interface ou contenu éditorial. Les règles historiques et de publication restent prioritaires.
 - Employer un français naturel et précis, adapté au public d'un musée local. Nommer les actions et les rubriques selon leur fonction ; éviter les métaphores d'interface, le jargon de conception et les promesses invérifiables.
 - Éviter le remplissage, les slogans secondaires, les anglicismes gratuits, les répétitions et les oppositions artificielles. Conserver la signature officielle, les termes historiques et techniques exacts, les citations et les nuances de preuve.
 - Réviser les textes de l'interface et les données éditoriales à la source. Vérifier les libellés accessibles, les tests qui les utilisent et le corpus généré. Ne jamais modifier une affirmation historique pour la rendre plus séduisante.

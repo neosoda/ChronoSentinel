@@ -30,11 +30,9 @@ function Chapters({ corpus }: { corpus: Corpus }) {
   return (
     <div className="periods">
       <header className="page-head wrap">
-        <p className="eyebrow">Chronologie</p>
-        <h1>Les périodes de l’histoire de Champigneulles</h1>
+        <h1>L’histoire de Champigneulles par époque</h1>
         <p className="page-lede">
-          Choisissez une époque pour voir les lieux qui existaient alors, les événements documentés et les cartes disponibles.
-          Certaines périodes restent peu documentées.
+          Les lieux, événements et cartes sont classés par période. Certaines époques restent peu documentées.
         </p>
       </header>
       <ol className="chapters wrap">
@@ -53,7 +51,7 @@ function Chapters({ corpus }: { corpus: Corpus }) {
                   <span className="chapter-desc">{p.description}</span>
                   <span className="chapter-count">
                     {places.length} lieu{places.length > 1 ? 'x' : ''} · {events.length} événement{events.length > 1 ? 's' : ''}
-                    {thin && ' · dossier de recherche ouvert'}
+                    {thin && ' · peu de lieux et d’événements documentés'}
                   </span>
                 </span>
                 <span className="chapter-img">{img && <><Picture m={img} thumb sizes="320px" /><AiNotice compact /></>}</span>
@@ -116,7 +114,7 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
         {hero && <div className="chapter-cover"><Picture m={hero} eager sizes={HERO_SIZES} /><AiNotice /></div>}
         <div className="wrap chapter-head">
           <nav className="crumbs" aria-label="Fil d’Ariane"><a {...linkProps(paths.periods)}><Icon name="left" size={16} /> Toutes les époques</a></nav>
-          <p className="eyebrow">Chapitre {String(idx + 1).padStart(2, '0')} · {periodRange(p)}</p>
+          <p className="eyebrow">{periodRange(p)}</p>
           <h1>{p.name}</h1>
           {p.description && <p className="dossier-lede">{p.description}</p>}
           <div className="dossier-actions">

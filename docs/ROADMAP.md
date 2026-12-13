@@ -99,3 +99,7 @@ CS-016/CS-008 : la capture de production montre les outils et 38 lieux, mais auc
 ## Visionneuse de la charte de Gauzelin — 13/12/2026
 
 Nouvelle fiche Archives → Documents → Charte de Gauzelin, accessible aussi depuis le dossier communal. Lecture, zoom, repère calibré sur le WebP fourni et onglets. Pas de service ajouté. Référentiel corrigé (938) avec R34/R35 et CH-14. Diffusion confirmée par Neo le 13/12/2026 : photographie WebP authentique 773 × 2020 dans `public/media/archives/charte-gauzelin-938.webp`, référencée dans le corpus ; SHA-256 `97557a77f5ff2df7a1b97eff767aff9cf37dbd6ce1cb058902d86ced763ebe89`. Crédit ÖNB/Vanderputten conservé, pas de licence ouverte revendiquée. Build, tests et déploiement restent à vérifier.
+
+## Lecture pédagogique du musée — 13/12/2026
+
+Relecture des fiches de lieux, périodes, archives, carte, visionneuses et 36 légendes. Les champs absents ne produisent plus de messages administratifs ; le récit prime et les précisions secondaires sont repliées. Les crédits et les marques d'incertitude utiles restent visibles. Règle permanente dans AGENTS.md ; anciennes légendes conservées dans [RELECTURE_LEGENDES.md](RELECTURE_LEGENDES.md). Tests Playwright complétés ; validation réelle et déploiement à contrôler. Les données éditoriales modifiées dans un volume administré nécessitent une relecture distincte, sans écrasement automatique.

@@ -7513,6 +7513,25 @@
         "src-mf-pepiniere-1925",
         "src-mf-pisciculture-1904"
       ]
+    },
+    {
+      "id": "note-faune-tardiglaciaire-2026-12-13",
+      "status": "recherche",
+      "title": "Faune tardiglaciaire : preuves régionales et restitution à Champigneulles",
+      "folder": "Préhistoire",
+      "body": "Les Pestiférés : artefacts du Paléolithique supérieur attestés (R06), sans attribution à 15 000 ans calendaires ni faune locale identifiée. Roche Plate, Saint-Mihiel (R36) : renne, cheval et bison attestés dans l'inventaire régional, ainsi que saïga, bouquetin, renard polaire, ours brun, pika et lemming à collier. Bois de renne datés 13 160 ± 110 BP (Lv 2096), âge radiocarbone non calibré ; environ 16 000 ans calendaires à titre indicatif, sans calibration formelle. Laxou : dents de renne signalées en 1896 (R37), datation précise inconnue. Pour une scène à Champigneulles vers 15 000 cal BP : renne, cheval, bison des steppes (identification spécifique régionale à contrôler) plausibles par analogie, paysage ouvert froid plausible ; ne pas présenter une occupation magdalénienne, un campement, une chasse ni une espèce comme localement attestés à cette date. Rapport Boura 1986 à obtenir, calibration IntCal20 à réaliser ; aucune nouvelle géométrie ni restitution publiée.",
+      "placeIds": [
+        "pestiferes",
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r10",
+        "src-r36",
+        "src-r37",
+        "src-r38",
+        "src-r39"
+      ]
     }
   ]
 }

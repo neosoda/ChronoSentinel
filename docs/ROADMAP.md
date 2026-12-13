@@ -90,3 +90,8 @@ Accueil « porte du temps », carte plein écran, 11 chapitres d'époque, index 
 ## Correctif carte 2D — 13/12/2026
 
 CS-016/CS-008 : repli raster SVG sur les fonds et couches raster du catalogue existant, avec déplacement, zoom, limite communale et lieux publics. Aucun service ni dépendance ajoutés. Si les fonds ne répondent pas, secours OSM puis géométries locales ; relief 3D, données non raster et comparaison désactivés dans ce mode. Repli également après 12 s sans initialisation MapLibre ou perte du contexte WebGL. Tests de non-régression sans WebGL ajoutés ; validation navigateur réelle et déploiement restent requis.
+
+
+## Correctif du conteneur MapLibre — 13/12/2026
+
+CS-016/CS-008 : la capture de production montre les outils et 38 lieux, mais aucune carte ni commande native. Conflit de cascade CSS identifié : le module MapLibre chargé à la demande peut injecter `.maplibregl-map { position: relative }` après la règle de plein écran. Le conteneur, dont les enfants sont positionnés en absolu, a alors une hauteur nulle. Reproduction isolée dans Chromium : 1600 × 0 px avant, 1600 × 895 px après. Les sélecteurs des deux conteneurs (carte principale et comparaison) sont désormais plus spécifiques et imposent 100 % de largeur/hauteur. Test Playwright ajouté pour la navigation depuis l'accueil, la cascade tardive et la comparaison sur desktop/mobile. Aucun changement de données ou de fournisseur. Build complet et contrôle du site de production non exécutés dans cet environnement.

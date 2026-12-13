@@ -161,3 +161,24 @@ describe('logique temporelle et intégrité', () => {
     expect(fc.features.every((f) => f.properties.id && f.geometry)).toBe(true);
   });
 });
+
+describe('charte de Gauzelin', () => {
+  it('relie la première mention de 938 au dossier et aux sources', () => {
+    const p = seed.places.find(x => x.id === 'champigneulles')!;
+    const doc = seed.documents.find(x => x.id === 'doc-charte-gauzelin-938')!;
+    expect(p.altNames.some(x => x.name === 'Campiniola' && x.date.includes('938'))).toBe(true);
+    expect(p.documentIds).toContain(doc.id);
+    expect(doc.reading?.transcription).toContain('Campiniola');
+    expect(doc.date?.start).toBe(938);
+    expect(doc.reading?.imageMediaId).toBeUndefined();
+    expect(toPublicCorpus(seed).documents.find(x => x.id === doc.id)?.reading).toBeDefined();
+  });
+  it('ne divulgue pas un média de lecture non publié', () => {
+    const copy = structuredClone(seed);
+    const doc = copy.documents.find(x => x.id === 'doc-charte-gauzelin-938')!;
+    const m = copy.media[0];
+    m.status = 'brouillon';
+    doc.reading!.imageMediaId = m.id;
+    expect(toPublicCorpus(copy).documents.find(x => x.id === doc.id)?.reading?.imageMediaId).toBeUndefined();
+  });
+});

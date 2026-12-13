@@ -6,7 +6,7 @@ import { checkIntegrity, type IntegrityIssue } from '../shared/logic';
 import { refreshEditorialCaptions } from './editorialCaptions';
 
 /** Lots de restitutions IA validés par Neo (D-24) : `ia-<lot>` et `rec-<lot>`. */
-const APPROVED_LOTS = ['lot-complementaire-', 'lot-huit-'];
+const APPROVED_LOTS = ['lot-complementaire-', 'lot-huit-', 'pal-sup-'];
 /** Fonds documentaire de la maison forestière de Bellefontaine (13/12/2026). */
 const DOCUMENTARY_LOTS = {
   media: ['photo-mf-'],

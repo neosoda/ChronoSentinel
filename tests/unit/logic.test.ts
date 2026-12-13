@@ -27,7 +27,7 @@ describe('corpus initial', () => {
     // Liste fermée validée le 12/12/2026 (refonte v3, décision D-24). Toute nouvelle image IA
     // reste « À vérifier » tant qu'elle n'est pas ajoutée ici après revue humaine.
     const lot = (name: string, n: number) => Array.from({ length: n }, (_, i) => `ia-${name}-${String(i + 1).padStart(2, '0')}`);
-    const reviewed = new Set(['ia-bellefontaine-1350', 'ia-fourasse', ...lot('lot-complementaire', 16), ...lot('lot-huit', 8)]);
+    const reviewed = new Set(['ia-bellefontaine-1350', 'ia-fourasse', ...lot('lot-complementaire', 16), ...lot('lot-huit', 8), ...lot('pal-sup', 29)]);
     expect(seed.media.filter((m) => m.aiGenerated && m.status === 'publie')).toHaveLength(reviewed.size);
     for (const m of seed.media.filter((x) => x.kind === 'reconstitution_ia' || x.aiGenerated)) {
       expect(m.aiGenerated).toBe(true);

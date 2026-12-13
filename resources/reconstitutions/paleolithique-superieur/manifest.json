@@ -3,7 +3,7 @@
   "period": "Paléolithique supérieur",
   "periodConvention": "env. 45 000 à 12 000 av. J.-C.",
   "place": "Champigneulles (évocation communale, aucune localisation de scène attestée)",
-  "status": "a_verifier",
+  "status": "publie",
   "sources": [
     {
       "url": "https://aprab.org/supplements/CeramiqueLorraine/catalogue/07-CHAMPIGNEULLES%20-%2025/07-CHAMPIGNEULLES%20-%2025.pdf",
@@ -36,10 +36,11 @@
       "reviewNote": "Gestes précis et type de débitage non démontrés.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-taille-silex-transmission"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-taille-silex-transmission",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-02",
@@ -54,10 +55,11 @@
       "reviewNote": "Couvert boisé et construction des abris à situer dans une phase climatique.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-campement-travail-peaux"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-campement-travail-peaux",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-03",
@@ -72,10 +74,11 @@
       "reviewNote": "Saison, structure des abris et mobilier conjecturaux.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-campement-degel"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-campement-degel",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-04",
@@ -90,10 +93,11 @@
       "reviewNote": "Vêtements et aménagement du foyer hypothétiques.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-campement-aube-givree"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-campement-aube-givree",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-05",
@@ -108,10 +112,11 @@
       "reviewNote": "Armatures, armes et identification des animaux à préciser.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-affut-rennes"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-affut-rennes",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-06",
@@ -126,10 +131,11 @@
       "reviewNote": "Morphologie et robe conjecturales ; aucune domestication suggérée.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-chevaux-sauvages-course"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-chevaux-sauvages-course",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-07",
@@ -144,10 +150,11 @@
       "reviewNote": "Type d'aiguille et couture à préciser selon la phase.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-couture-peaux"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-couture-peaux",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-08",
@@ -162,10 +169,11 @@
       "reviewNote": "Ventilation du foyer et architecture à contrôler.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-abri-familial-foyer"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-abri-familial-foyer",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-09",
@@ -180,10 +188,11 @@
       "reviewNote": "Geste et chaîne opératoire à contrôler.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-taille-silex-apprentissage"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-taille-silex-apprentissage",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-10",
@@ -198,10 +207,11 @@
       "reviewNote": "Forme des pointes et montages à vérifier ; pas de localisation précise.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-chasseurs-versant"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-chasseurs-versant",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-11",
@@ -216,10 +226,11 @@
       "reviewNote": "Vannerie et forme du récipient non documentées localement.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-travail-peau-riviere"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-travail-peau-riviere",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-12",
@@ -234,10 +245,11 @@
       "reviewNote": "Montage du séchoir et organisation du camp conjecturaux.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-campement-sechage-viande"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-campement-sechage-viande",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-13",
@@ -252,10 +264,11 @@
       "reviewNote": "Architecture, végétation et accessoires hypothétiques.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-campement-foyer-collectif"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-campement-foyer-collectif",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-14",
@@ -270,10 +283,11 @@
       "reviewNote": "Hydrologie et topographie non géoréférencées.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-campement-vue-vallee"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-campement-vue-vallee",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-15",
@@ -288,10 +302,11 @@
       "reviewNote": "Végétation et composition du troupeau à préciser.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-observation-troupeau-versant"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-observation-troupeau-versant",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-16",
@@ -306,10 +321,11 @@
       "reviewNote": "Équipement de portage et itinéraire conjecturaux.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-deplacement-groupe-crepuscule"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-deplacement-groupe-crepuscule",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-17",
@@ -324,10 +340,11 @@
       "reviewNote": "Usages précis des objets et organisation sociale non démontrés.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-campement-preparation-repas"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-campement-preparation-repas",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-18",
@@ -342,10 +359,11 @@
       "reviewNote": "Structure des abris et circulation saisonnière hypothétiques.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-campement-depart-hiver"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-campement-depart-hiver",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-19",
@@ -360,10 +378,11 @@
       "reviewNote": "Hydrologie, saison et morphologie des animaux à préciser.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-rennes-traversee-eau"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-rennes-traversee-eau",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-20",
@@ -378,10 +397,11 @@
       "reviewNote": "Typologie des pointes et matière de la cordelette à vérifier.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-outillage-pierre-os"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-outillage-pierre-os",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-21",
@@ -396,10 +416,11 @@
       "reviewNote": "Couvert forestier et identification des cervidés incertains.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-vallee-automne-cervides"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-vallee-automne-cervides",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-22",
@@ -414,10 +435,11 @@
       "reviewNote": "Identification incertaine ; allure évoquant un pika, qui est un lagomorphe, non un rongeur. Revue spécialisée prioritaire.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-petit-mammifere-terrier"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-petit-mammifere-terrier",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-23",
@@ -432,10 +454,11 @@
       "reviewNote": "Morphologie et environnement à préciser.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-rennes-paysage-froid"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-rennes-paysage-froid",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-24",
@@ -450,10 +473,11 @@
       "reviewNote": "Cohabitation et saison illustratives, non attestées localement.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-rennes-chevaux-vallee"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-rennes-chevaux-vallee",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-25",
@@ -468,10 +492,11 @@
       "reviewNote": "Identification des espèces et association faunique à vérifier.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-herbivores-plaine-enneigee"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-herbivores-plaine-enneigee",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-26",
@@ -486,10 +511,11 @@
       "reviewNote": "Morphologie et ramure à vérifier selon la saison.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-rennes-paturage"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-rennes-paturage",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-27",
@@ -504,10 +530,11 @@
       "reviewNote": "Relief, régime hydrologique et végétation non vérifiés.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-vallee-brumeuse-cours-eau"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-vallee-brumeuse-cours-eau",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-28",
@@ -522,10 +549,11 @@
       "reviewNote": "Ne pas qualifier la vallée de glaciaire sans preuve géomorphologique.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-vallee-ouverte-cervides"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-vallee-ouverte-cervides",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     },
     {
       "id": "pal-sup-29",
@@ -540,10 +568,12 @@
       "reviewNote": "Topographie non appariée au paysage actuel ; date inconnue.",
       "aiGenerated": true,
       "certainty": "hypothetique",
-      "status": "a_verifier",
+      "status": "publie",
       "depictedYear": null,
-      "rights": "a_confirmer",
-      "webStem": "champigneulles-pal-sup-panorama-vallee-versants"
+      "rights": "confirme_par_auteur",
+      "webStem": "champigneulles-pal-sup-panorama-vallee-versants",
+      "rightsNote": "Droits de diffusion confirmés par l'auteur (Neo, 13/12/2026)."
     }
-  ]
+  ],
+  "reviewDecision": "Revue humaine et autorisation de publication par Neo (auteur des images), le 13/12/2026 ; les 29 images sont publiées avec mention IA."
 }

@@ -84,7 +84,8 @@ describe('API publique', () => {
     for (const m of c.media as { kind: string; aiGenerated: boolean }[]) {
       if (m.kind === 'reconstitution_ia') expect(m.aiGenerated).toBe(true);
     }
-    expect(c.media.filter((m: { aiGenerated: boolean }) => m.aiGenerated)).toHaveLength(26);
+    // 26 restitutions validées le 12/12/2026 (D-24) + 29 du lot Paléolithique supérieur validé par Neo le 13/12/2026.
+    expect(c.media.filter((m: { aiGenerated: boolean }) => m.aiGenerated)).toHaveLength(55);
   });
 });
 

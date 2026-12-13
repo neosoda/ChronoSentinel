@@ -9,3 +9,5 @@ Revue prioritaire : identification du petit mammifère (image 22), objets et con
 ## Prévisualisations
 
 Depuis la racine : `python scripts/prepare-paleolithique-web.py` (Pillow requis). Les 87 dérivés sont générés sous `assets-source/paleolithique-superieur/` (ignoré par Git, hors diffusion). Les originaux ne sont jamais modifiés. Après revue humaine explicite, intégrer les seuls médias retenus au corpus, adapter `scripts/restitutions-web.py`, puis exécuter les validations habituelles.
+
+**Décision du 13/12/2026** : Neo, auteur des 29 images, a validé le lot et autorisé la publication intégrale (mention IA conservée). Les statuts du manifeste et du corpus sont passés à `publie`.

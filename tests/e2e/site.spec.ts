@@ -18,11 +18,11 @@ const noHorizontalOverflow = async (page: Page) =>
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
 
 test.describe('accueil', () => {
-  test('porte du temps : titre, appels à l’action, restitutions signalées', async ({ page }) => {
+  test('accueil : titre, liens principaux et mention IA', async ({ page }) => {
     await page.goto('/');
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Champigneulles');
     await expect(page.getByRole('link', { name: /Explorer la carte/ })).toBeVisible();
-    await expect(page.getByRole('link', { name: /Voyager dans le temps/ })).toBeVisible();
+    await expect(page.getByRole('link', { name: /Parcourir les époques/ })).toBeVisible();
     // Toute restitution IA visible porte sa mention.
     await expect(page.locator('.gate .ai-notice')).toContainText('Restitution IA');
     await page.getByRole('button', { name: /Mettre en pause le défilement/ }).click();
@@ -41,7 +41,7 @@ test.describe('accueil', () => {
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Saint-Barthélemy');
   });
 
-  test('les âges mènent au chapitre d’époque', async ({ page }) => {
+  test('la chronologie mène au dossier de l’époque', async ({ page }) => {
     await page.goto('/');
     await page.getByRole('list', { name: 'Époques' }).getByRole('link', { name: /XIXe siècle/ }).click();
     await expect(page).toHaveURL(/\/epoques\/xixe$/);
@@ -201,7 +201,7 @@ test.describe('dossiers de lieux', () => {
 });
 
 test.describe('époques, archives, recherche', () => {
-  test('chapitre d’époque : silences assumés, lien vers la carte', async ({ page }) => {
+  test('dossier d’époque : lien vers la carte', async ({ page }) => {
     await page.goto('/epoques/haut-moyen-age');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Haut Moyen Âge');
     await page.getByRole('link', { name: /La carte à cette époque/ }).first().click();

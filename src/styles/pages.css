@@ -196,6 +196,10 @@
 .comparisons p { max-width: var(--measure); line-height: 1.6; }
 .doc-compare { display: grid; gap: var(--s-3); justify-items: start; width: 100%; max-width: 40rem; }
 .doc-compare .figure { width: 100%; }
+.doc-compare:has(.doc-compare-pair) { max-width: none; }
+.doc-compare-pair { display: grid; gap: var(--s-4); width: 100%; }
+.doc-compare-label { margin-bottom: var(--s-2); font-size: var(--fs-sm); color: var(--text-2); }
+@media (min-width: 640px) { .doc-compare-pair { grid-template-columns: 1fr 1fr; align-items: start; } }
 .story { display: grid; gap: var(--s-3); padding: var(--s-5) 0; border-bottom: var(--hairline) solid var(--line); }
 .story:first-of-type { padding-top: 0; }
 .story h3 { font-size: var(--fs-xl); }

@@ -134,7 +134,7 @@ export function LayerPanel(props: {
       })}
 
       <p className="muted small">
-        Tuiles servies en direct par l’IGN, OpenStreetMap, OpenHistoricalMap et AWS Open Data : aucune copie locale, aucun téléchargement massif.
+        Fonds et cartes fournis en direct par l’IGN, OpenStreetMap, OpenHistoricalMap et AWS Open Data.
       </p>
     </div>
   );

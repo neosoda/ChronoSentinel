@@ -119,13 +119,17 @@ export function restitutionsOfPeriod(c: Corpus, period: Period): Media[] {
   });
 }
 
-/** Repère chronologique d'un lieu : « 1130 — aujourd'hui ». */
+/** Repère chronologique d'un lieu : « 1130 – aujourd’hui ». */
 export function placeSpan(p: Place): string {
   const dated = p.dates.filter((d) => d.certainty !== 'rejete');
   if (!dated.length) return '';
   const first = Math.min(...dated.map((d) => d.start ?? Infinity));
   const last = Math.max(...dated.map((d) => d.end ?? -Infinity));
-  const a = Number.isFinite(first) ? formatYear(first) : '?';
+  if (!Number.isFinite(first)) {
+    if (!Number.isFinite(last) || last >= 2020) return '';
+    return `jusqu’en ${formatYear(last)}`;
+  }
+  const a = formatYear(first);
   // Village disparu : les dates tardives (fouilles, plans) ne bornent pas son existence.
   if (p.category === 'village_disparu') return `mentionné dès ${a}`;
   const b = !Number.isFinite(last) ? '?' : last >= 2020 ? 'aujourd’hui' : formatYear(last);

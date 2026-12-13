@@ -113,7 +113,7 @@ function Index({ corpus }: { corpus: Corpus }) {
                         <span className="eyebrow">{CATEGORY_LABELS[p.category]}{placeSpan(p) && ` · ${placeSpan(p)}`}</span>
                         <span className="index-name">{p.name}</span>
                         {p.summary && <span className="index-sum">{p.summary}</span>}
-                        <span className="index-meta"><CertaintyLabel value={p.certainty} prefix="Existence :" />{!p.geometry && <span className="muted"> · non localisé</span>}</span>
+                        <span className="index-meta"><CertaintyLabel value={p.certainty} />{!p.geometry && <span className="muted"> · non localisé</span>}</span>
                       </span>
                     </a>
                   </li>

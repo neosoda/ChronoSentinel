@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { Corpus, MapLayer } from '../../shared/schema';
 import { formatYear } from '../../shared/logic';
+import { eventTitle } from '../app/content';
 import { linkProps, paths } from '../app/router';
 import { norm, useCorpus } from '../app/useCorpus';
 import { LayerMeta } from '../atlas/LayerPanel';
-import { CERTAINTY_HELP, CertaintyMark } from '../ui/Certainty';
+import { CertaintyMark } from '../ui/Certainty';
 import { Icon } from '../ui/Icon';
 import { Figure } from '../ui/Figure';
 import { ArchiveReading } from '../ui/ArchiveReading';
@@ -15,13 +16,13 @@ export const EXTERNAL = [
   {
     title: 'IGN — Remonter le temps',
     href: 'https://remonterletemps.ign.fr/',
-    note: 'Comparateur officiel des cartes et photographies aériennes de l’IGN. Les couches Cassini, état-major, SCAN 50 type 1950 et orthophotographies historiques de l’atlas proviennent des mêmes services (Géoplateforme).',
+    note: 'Comparateur officiel des cartes et photographies aériennes de l’IGN. Les couches Cassini, état-major, SCAN 50 type 1950 et orthophotographies historiques proviennent des mêmes services (Géoplateforme).',
     status: 'Intégré (couches IGN) + lien',
   },
   {
     title: 'OpenHistoricalMap',
     href: 'https://www.openhistoricalmap.org/#map=14/48.7330/6.1500',
-    note: 'Données vectorielles datées (CC0). Objets présents sur Champigneulles : canal de la Marne au Rhin, voies ferrées, village. Filtrage par année dans l’atlas.',
+    note: 'Données vectorielles datées (CC0). Objets présents sur Champigneulles : canal de la Marne au Rhin, voies ferrées, village. Filtrage par année sur la carte.',
     status: 'Intégré (tuiles vectorielles)',
   },
   {
@@ -39,7 +40,7 @@ export const EXTERNAL = [
   {
     title: 'Archives départementales de Meurthe-et-Moselle',
     href: 'https://archives.meurthe-et-moselle.fr/',
-    note: 'Plan de 1741 (H 204, non encore vu), comptes des séries B, cadastre napoléonien (numérisations 2 Num 162 importées dans le dépôt, à géoréférencer ; dates à établir).',
+    note: 'Plan de 1741 (H 204, non encore consulté), comptes des séries B, cadastre napoléonien (feuilles 2 Num 162 à géoréférencer ; dates à établir).',
     status: 'Originaux à consulter',
   },
 ];
@@ -311,7 +312,7 @@ function Sources({ corpus }: { corpus: Corpus }) {
 function Method({ corpus }: { corpus: Corpus }) {
   const letters = [
     ['A', 'atteste', 'Attesté', 'Preuve identifiable consultée et adaptée à l’affirmation.'],
-    ['B', 'plausible', 'Probable', 'Indices convergents ou source secondaire sérieuse.'],
+    ['B', 'plausible', 'Plausible', 'Indices convergents ou source secondaire sérieuse.'],
     ['C', 'hypothetique', 'Hypothèse', 'Proposition argumentée, non démontrée.'],
     ['D', 'hypothetique', 'Indice faible', 'Piste isolée ou tardive, à vérifier.'],
     ['E', 'inconnu', 'Inconnu', 'Information absente ou non consultable.'],
@@ -339,7 +340,7 @@ function Method({ corpus }: { corpus: Corpus }) {
             Les restitutions sont des images générées par IA à partir des dossiers historiques. Elles ne constituent pas des preuves. Bâtiments, personnages, végétation et cadrages restent hypothétiques, et aucune n’est superposée à une photographie
             actuelle tant que le point de vue n’est pas établi.
           </p>
-          <p>Elles portent partout la mention « Restitution IA » et leurs hypothèses sont détaillées dans chaque dossier. {CERTAINTY_HELP.hypothetique}</p>
+          <p>Elles portent partout la mention « Restitution IA » et leurs hypothèses sont détaillées dans chaque dossier.</p>
         </div>
       </section>
       <section aria-labelledby="h-present">
@@ -356,7 +357,7 @@ function Method({ corpus }: { corpus: Corpus }) {
           <h2 id="h-rej">Dates écartées</h2>
           <p className="read">Les dates écartées après examen des sources sont conservées et barrées pour expliquer pourquoi elles ne sont plus retenues.</p>
           <ul className="plain-list">
-            {rejected.map((e) => <li key={e.id}><s>{e.date.label}</s> {e.title}</li>)}
+            {rejected.map((e) => <li key={e.id}><s>{e.date.label}</s> — {eventTitle(e)}</li>)}
           </ul>
         </section>
       )}

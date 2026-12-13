@@ -8,7 +8,7 @@ interface TimelineBandProps {
 const STATUT_LABEL: Record<string, string> = {
   visite: 'Visite disponible',
   dossier: 'Dossier de recherche',
-  ancrage: "Point d'ancrage",
+  ancrage: 'Repère actuel',
 };
 
 /** Frise des sept périodes du portail (docs/EXPERIENCE_VISITEUR.md). */

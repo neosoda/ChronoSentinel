@@ -21,7 +21,7 @@ Premier parcours historique : **Saint-Barthélemy, vers 1350**, dans le vallon d
 | Époque moderne | Châteaux, transformations du vallon |
 | XIXe–XXIe siècles | Brasserie, canal, chemin de fer, évolution urbaine |
 
-## Le présent comme point d'ancrage
+## Du présent vers le passé
 
 Les dossiers situent les lieux historiques dans Champigneulles aujourd'hui, lorsque les sources le permettent : carte aérienne contemporaine, repères actuels, photographie réelle datée et restitution historique au même point de vue lorsque possible, avec comparateur avant/après et frise. Si le cadrage ou l'emplacement reste incertain, montrer les vues séparément et expliquer les limites. [Principe fondateur et méthode](docs/PRESENT_PASSE.md).
 
@@ -78,7 +78,7 @@ Production : `npm run build && npm start`, ou Docker (`docker compose up -d`). V
 
 ## Application muséale modulaire (`frontend/`)
 
-Une seconde application statique se trouve dans [`frontend/`](frontend/) : accueil immersif, atlas avec frise, chronologie, fiches de lieux, visite illustrée de Saint-Barthélemy vers 1350, comparateur passé/présent documentaire, galerie, histoires, archives et recherche (voir [docs/APPLICATION.md](docs/APPLICATION.md)). Sa carte passe par une interface d'intégration unique (`frontend/src/features/map/MapViewport.tsx`) : le moteur MapLibre de l'application racine (`src/map/atlasMap.ts`, classe `AtlasMap`) peut s'y enregistrer via `frontend/src/features/map/engines/registry.ts` sans modifier les pages. L'image de production reste celle du Dockerfile racine ; une image statique alternative est fournie (`frontend/Dockerfile`).
+Une seconde application statique se trouve dans [`frontend/`](frontend/) : accueil illustré, atlas avec frise, chronologie, fiches de lieux, visite illustrée de Saint-Barthélemy vers 1350, comparateur passé/présent documentaire, galerie, histoires, archives et recherche (voir [docs/APPLICATION.md](docs/APPLICATION.md)). Sa carte passe par une interface d'intégration unique (`frontend/src/features/map/MapViewport.tsx`) : le moteur MapLibre de l'application racine (`src/map/atlasMap.ts`, classe `AtlasMap`) peut s'y enregistrer via `frontend/src/features/map/engines/registry.ts` sans modifier les pages. L'image de production reste celle du Dockerfile racine ; une image statique alternative est fournie (`frontend/Dockerfile`).
 
 **État : socle cartographique V1 réalisé et testé localement** (31 tests unitaires et de sécurité, 18 tests Playwright desktop et mobile, image Docker). En ligne sur https://chrono.techsentinel.fr depuis le 2026-12-08 (déploiement Coolify automatique depuis `main`, autorisé par Neo). L'administration reste désactivée tant que `ADMIN_PASSWORD_HASH` n'est pas défini. Les restitutions IA publiées sont signalées ; les nouvelles illustrations restent soumises à validation (voir AGENTS.md, décision D-24). Recherche historique ouverte (H 204, MNT Bellefontaine, Lepage, Geindre).
 

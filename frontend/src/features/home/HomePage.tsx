@@ -66,9 +66,9 @@ export default function HomePage() {
             Saint-Barthélemy vers 1350
           </h2>
           <p>
-            Au cœur du vallon de Bellefontaine, découvrez une évocation du hameau médiéval de Saint-Barthélemy,
-            entre histoire documentée — l'église attestée vers 1130 — et hypothèses de restitution. 1350 est un
-            date de restitution, non de relevé archéologique.
+            Dans le vallon de Bellefontaine, cette première visite rassemble les sources disponibles — notamment l’église
+            attestée en 1130 — et des hypothèses de restitution. 1350 est une date de restitution, non celle d’un relevé
+            archéologique.
           </p>
           <div className="actions">
             {visite && (
@@ -106,9 +106,9 @@ export default function HomePage() {
           <p className="eyebrow">Notre démarche</p>
           <h2>Sources et méthode</h2>
           <p style={{ maxWidth: 720 }}>
-            Le présent est notre point d'ancrage : carte contemporaine, repères vérifiés, photographies datées.
-            Les restitutions sont des propositions visuelles sourcées — jamais des preuves — et chaque fait est
-            gradué de « attesté » à « inconnu ». Les sources, les droits et les limites accompagnent chaque image.
+            Chaque lieu est d’abord situé dans Champigneulles aujourd’hui : carte contemporaine, repères vérifiés et
+            photographies datées. Les restitutions sont des hypothèses visuelles sourcées — jamais des preuves — et
+            chaque fait est gradué de « attesté » à « inconnu ». Les sources, les droits et les limites accompagnent chaque image.
           </p>
           <Link to="/a-propos">Comprendre la méthode et les limites →</Link>
         </div>

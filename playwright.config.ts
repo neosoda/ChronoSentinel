@@ -1,11 +1,11 @@
-import { defineConfig, devices } from '@playwright/test';
+﻿import { defineConfig, devices } from '@playwright/test';
 
 /**
  * Tests de bout en bout sur le build de production (serveur Fastify + client).
- * Le mot de passe de test n'est utilisé que pour ce serveur éphémère.
+ * Le mot de passe de test n'est utilisÃ© que pour ce serveur Ã©phÃ©mÃ¨re.
  */
 const PORT = 8123;
-// Navigateur préinstallé d'un environnement dont la version diffère de @playwright/test (facultatif).
+// Navigateur prÃ©installÃ© d'un environnement dont la version diffÃ¨re de @playwright/test (facultatif).
 const executablePath = process.env.PW_CHROMIUM_PATH || undefined;
 export default defineConfig({
   testDir: 'tests/e2e',
@@ -20,7 +20,7 @@ export default defineConfig({
     { name: 'mobile', use: { ...devices['Pixel 7'], launchOptions: { executablePath, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] } } },
   ],
   webServer: {
-    command: `rm -rf var/e2e && node dist/server/index.mjs`,
+    command: `node -e "require('node:fs').rmSync('var/e2e', { recursive: true, force: true })" && node dist/server/index.mjs`,
     url: `http://127.0.0.1:${PORT}/api/health`,
     reuseExistingServer: false,
     env: {
@@ -28,9 +28,10 @@ export default defineConfig({
       DATA_DIR: 'var/e2e',
       COOKIE_SECURE: 'false',
       LOG: 'false',
-      // Empreinte scrypt de « e2e-password-chronosentinel » (test uniquement).
+      // Empreinte scrypt de Â« e2e-password-chronosentinel Â» (test uniquement).
       ADMIN_PASSWORD_HASH:
         'scrypt$P+q199OsSsy/dn1d3tTVSg==$TpeLOBVPpnFvBnFN8ga65Kr9i6WFNHo8Pw9CmqLPrvrg9Q+Vn5/6Yc3kExXwgVz/fYDScY4ONyTtPEft/jtClA==',
     },
   },
 });
+

@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test';
+﻿import { expect, test, type Page } from '@playwright/test';
 
 /** Captures de référence (AGENTS.md : docs/captures/v1/). */
 const shot = (page: Page, name: string) =>
@@ -8,8 +8,8 @@ async function openMap(page: Page, url = '/explorer') {
   await page.goto(url);
   await expect(page.getByTestId('map').locator('canvas')).toBeVisible();
   await page.waitForFunction(() => {
-    const a = (window as unknown as { __atlas?: { map: { loaded(): boolean } } }).__atlas;
-    return a?.map.loaded();
+    const a = (window as unknown as { __atlas?: { map: { getLayer(id: string): unknown } } }).__atlas;
+    return Boolean(a?.map.getLayer("place-point"));
   });
   await page.waitForTimeout(1200);
 }
@@ -221,3 +221,4 @@ test('aucun débordement horizontal aux largeurs courantes', async ({ page, isMo
     }
   }
 });
+

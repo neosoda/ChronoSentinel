@@ -18,7 +18,7 @@ export function Picture({ m, sizes = '100vw', eager = false, thumb = false, clas
     <img
       onError={() => setFailed(true)}
       className={className}
-      src={thumb ? thumbOf(m) : set ? m.url.replace(/\.webp$/, '-1280.webp') : m.url}
+      src={thumb ? thumbOf(m) : m.url}
       srcSet={set}
       sizes={set ? sizes : undefined}
       alt={m.alt}
@@ -35,6 +35,7 @@ export function Credit({ m }: { m: Media }) {
     <span className="credit">
       {m.author && <>{m.author} · </>}
       {m.licenceUrl ? <a href={m.licenceUrl} target="_blank" rel="noreferrer">{m.licence}</a> : m.licence}
+      {m.credit && !m.aiGenerated && <> · {m.credit}</>}
       {m.pageUrl && <> · <a href={m.pageUrl} target="_blank" rel="noreferrer">source</a></>}
     </span>
   );

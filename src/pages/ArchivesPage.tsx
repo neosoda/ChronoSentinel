@@ -6,6 +6,8 @@ import { norm, useCorpus } from '../app/useCorpus';
 import { LayerMeta } from '../atlas/LayerPanel';
 import { CERTAINTY_HELP, CertaintyMark } from '../ui/Certainty';
 import { Icon } from '../ui/Icon';
+import { Figure } from '../ui/Figure';
+import { Viewer } from '../ui/Viewer';
 import { Failure, Loading, Shell } from '../ui/Shell';
 
 export const EXTERNAL = [
@@ -52,6 +54,7 @@ const GROUP_TITLES: Record<string, string> = {
 
 const SECTIONS = [
   { id: 'cartes', label: 'Cartes anciennes' },
+  { id: 'photos', label: 'Photothèque' },
   { id: 'documents', label: 'Documents' },
   { id: 'sources', label: 'Sources' },
   { id: 'methode', label: 'Méthode' },
@@ -92,6 +95,7 @@ export function ArchivesPage({ section }: { section: string | null }) {
           </nav>
           <div className="wrap archives-body">
             {current === 'cartes' && <Maps corpus={data.corpus} />}
+            {current === 'photos' && <Phototheque corpus={data.corpus} />}
             {current === 'documents' && <Documents corpus={data.corpus} />}
             {current === 'sources' && <Sources corpus={data.corpus} />}
             {current === 'methode' && <Method corpus={data.corpus} />}
@@ -99,6 +103,53 @@ export function ArchivesPage({ section }: { section: string | null }) {
         </div>
       )}
     </Shell>
+  );
+}
+
+
+function Phototheque({ corpus }: { corpus: Corpus }) {
+  const [query, setQuery] = useState('');
+  const [kind, setKind] = useState('all');
+  const [view, setView] = useState<number | null>(null);
+  const pictures = useMemo(() => corpus.media
+    .filter((m) => !m.aiGenerated && m.status === 'publie' &&
+      ['photo_contemporaine', 'photo_ancienne', 'carte_postale'].includes(m.kind))
+    .sort((a, b) => a.title.localeCompare(b.title, 'fr')), [corpus]);
+  const normalized = norm(query.trim());
+  const shown = pictures.filter((m) => (kind === 'all' || m.kind === kind) &&
+    (!normalized || norm([m.title, m.caption, m.author, m.dateLabel,
+      ...m.placeIds.map((id) => corpus.places.find((p) => p.id === id)?.name ?? '')].join(' ')).includes(normalized)));
+  const filters = [
+    ['all', 'Toutes'], ['carte_postale', 'Cartes postales'],
+    ['photo_ancienne', 'Photographies anciennes'], ['photo_contemporaine', 'Photographies récentes'],
+  ];
+  return (
+    <section aria-labelledby="h-phototheque">
+      <h2 id="h-phototheque">Photothèque patrimoniale</h2>
+      <p className="read">Documents authentiques, photographies datées et cartes postales. Les légendes distinguent les dates connues des estimations. Les restitutions IA ne figurent pas dans cette collection.</p>
+      <div className="filters filters-inline">
+        <label className="field-search">
+          <Icon name="search" size={18} />
+          <span className="sr-only">Rechercher dans la photothèque</span>
+          <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Lieu, auteur, date…" />
+        </label>
+        <div className="chips" role="group" aria-label="Types de photographies">
+          {filters.map(([id, title]) => <button key={id} className="chip" aria-pressed={kind === id}
+            onClick={() => setKind(id)}>{title} <span className="chip-n">{pictures.filter((m) => id === 'all' || m.kind === id).length}</span></button>)}
+        </div>
+      </div>
+      <p className="result-count" role="status">{shown.length} document{shown.length !== 1 ? 's' : ''}</p>
+      {shown.length ? (
+        <div className="gallery n-3">
+          {shown.map((m, i) => <div key={m.id} className="archive-photo">
+            <Figure m={m} corpus={corpus} onOpen={() => setView(i)} sizes="(min-width: 1100px) 30vw, (min-width: 700px) 45vw, 100vw" />
+            <div className="ledger-places">{m.placeIds.map((id) => corpus.places.find((p) => p.id === id))
+              .filter((p) => p !== undefined).map((p) => <a key={p.id} className="chip" {...linkProps(paths.place(p.id))}>{p.name}</a>)}</div>
+          </div>)}
+        </div>
+      ) : <p className="empty-note">Aucun document ne correspond à ces critères.</p>}
+      {view !== null && <Viewer images={shown} index={view} corpus={corpus} onChange={setView} onClose={() => setView(null)} />}
+    </section>
   );
 }
 

@@ -134,12 +134,19 @@ export function periodRange(p: Period): string {
 
 /** Restitutions servies localement : déclinaisons 640 / 1280 px générées hors runtime. */
 export function srcSet(m: Media): string | undefined {
+  const photo = m.url.match(/^\/media\/phototheque\/(.+)-w(\d+)\.webp$/);
+  if (photo) {
+    const width = Number(photo[2]);
+    const widths = [...new Set([Math.min(640, width), Math.min(1280, width), width])];
+    return widths.map((w) => `/media/phototheque/${photo[1]}-w${w}.webp ${w}w`).join(', ');
+  }
   if (!/^\/media\/(reconstitutions|illustrations)\/.+\.webp$/.test(m.url)) return undefined;
   const stem = m.url.replace(/\.webp$/, '');
   return `${stem}-640.webp 640w, ${stem}-1280.webp 1280w, ${m.url} 1672w`;
 }
 
 export function thumbOf(m: Media): string {
+  if (m.thumbUrl) return m.thumbUrl;
   if (srcSet(m)) return m.url.replace(/\.webp$/, '-640.webp');
   return m.thumbUrl ?? m.url;
 }

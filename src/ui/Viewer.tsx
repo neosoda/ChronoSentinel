@@ -63,7 +63,7 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
         <img
           key={m.id}
           src={m.url}
-          srcSet={srcSet(m)}
+          srcSet={zoom > 1 ? undefined : srcSet(m)}
           sizes="100vw"
           alt={m.alt}
           draggable={false}

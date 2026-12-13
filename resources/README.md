@@ -14,3 +14,6 @@ Les dix illustrations de Champigneulles sont des concepts IA. Ne pas utiliser en
 
 ## Photothèque historique
 - [Cartes postales anciennes — lot 01](phototheque/cartes-postales/README.md) : quatre fichiers JPG présents dans Git, cotes inventoriées ; manifeste historique réservé aux WebP, droits et intégration applicative à vérifier.
+
+## Catalogue iconographique centralisé
+- [catalogue-iconographique.json](catalogue-iconographique.json) : inventaire automatique de **tous** les fichiers image du dépôt, classés par statut (`publie`, `en_attente_validation`, `archive_documentaire`, `interne_projet`, `orphelin`). Régénérer avec `npm run audit:iconographie` (`scripts/audit-iconographie.py`) ; le test `tests/unit/iconographie-catalog.test.ts` garantit la couverture à 100 %, l'absence d'orphelin et l'absence de diffusion des lots en attente de validation humaine (Paléolithique supérieur, revue du 12/12/2026).

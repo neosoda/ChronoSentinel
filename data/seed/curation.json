@@ -7,7 +7,7 @@
       "start": -500000,
       "end": -2201,
       "order": 1,
-      "description": "Du Paléolithique au Néolithique.",
+      "description": "Du Paléolithique au Néolithique. À Champigneulles, le mobilier du Paléolithique supérieur, du Néolithique et de l'âge du Bronze provient des Pestiférés (attesté) ; aucune preuve mésolithique locale n'est identifiée, sans que cela démontre une absence.",
       "convention": "Bornes de navigation ; la fin de la Préhistoire est fixée conventionnellement au début de l'âge du Bronze (vers 2200 av. J.-C.)."
     },
     {
@@ -16,7 +16,7 @@
       "start": -2200,
       "end": -53,
       "order": 2,
-      "description": "Âges du Bronze et du Fer.",
+      "description": "Âges du Bronze et du Fer. Mobilier des Pestiférés (attesté) ; la Fourasse livre un indice d'occupation à la fin de Hallstatt (plausible), son rempart n'étant pas daté.",
       "convention": "Jusqu'à la conquête romaine (52 av. J.-C.)."
     },
     {
@@ -25,7 +25,7 @@
       "start": -52,
       "end": 475,
       "order": 3,
-      "description": "Époque gallo-romaine.",
+      "description": "Époque gallo-romaine. Un établissement rural est attesté « Au Sarrazin » ; des monnaies de l'empereur Gallien ont été trouvées à Magnence.",
       "convention": "De la conquête à la fin de l'Empire d'Occident (476)."
     },
     {
@@ -34,7 +34,7 @@
       "start": 476,
       "end": 986,
       "order": 4,
-      "description": "Mérovingiens et Carolingiens.",
+      "description": "Mérovingiens et Carolingiens. Des sépultures mérovingiennes sont signalées dans le vallon (plausible) ; une donation vers 940 attribuée à Albolfe repose sur une copie tardive (hypothèse).",
       "convention": "476–987."
     },
     {
@@ -43,7 +43,7 @@
       "start": 987,
       "end": 1249,
       "order": 5,
-      "description": "Essor seigneurial et monastique.",
+      "description": "Essor seigneurial et monastique. L'acte d'octobre 1130 atteste Saint-Epvre à Champigneulles et la consécration de l'église Saint-Barthélemy.",
       "convention": "Bornes conventionnelles 987–1250."
     },
     {
@@ -52,7 +52,7 @@
       "start": 1250,
       "end": 1479,
       "order": 6,
-      "description": "Forges du vallon de Bellefontaine, bois de Haye, bataille de 1407 et village de Saint-Barthélemy.",
+      "description": "Forges du vallon de Bellefontaine, bois de Haye, bataille de 1407 et village de Saint-Barthélemy. L'atelier sidérurgique de Noirval-Bonnefontaine et le droit au bois mort de 1320 sont attestés ; la bataille de 1407 reste plausible.",
       "convention": "Bornes conventionnelles 1250–1480."
     },
     {
@@ -61,7 +61,7 @@
       "start": 1480,
       "end": 1609,
       "order": 7,
-      "description": "Duché de Lorraine à la Renaissance.",
+      "description": "Duché de Lorraine à la Renaissance. Le faux de 1580 fabriqué sous Mathieu Ier est attesté ; Voltaire envisage l'achat du Château de Bas en 1758 selon la mairie.",
       "convention": "Bornes conventionnelles 1480–1610."
     },
     {
@@ -70,7 +70,7 @@
       "start": 1610,
       "end": 1788,
       "order": 8,
-      "description": "Guerres du XVIIe siècle, rattachement de la Lorraine à la France (1766).",
+      "description": "Guerres du XVIIe siècle, rattachement de la Lorraine à la France (1766). Disparition du village de Saint-Barthélemy au XVIIe siècle, chronologie exacte ouverte.",
       "convention": "1610–1789."
     },
     {
@@ -79,7 +79,7 @@
       "start": 1789,
       "end": 1899,
       "order": 9,
-      "description": "Révolution, canal, chemin de fer, industrialisation.",
+      "description": "Révolution, canal de la Marne au Rhin, chemin de fer, industrialisation. La brasserie est fondée en 1897 (date plausible selon la mairie).",
       "convention": "1789–1899."
     },
     {
@@ -88,7 +88,7 @@
       "start": 1900,
       "end": 1999,
       "order": 10,
-      "description": "Guerres mondiales, habitat ouvrier, urbanisation.",
+      "description": "Guerres mondiales, habitat ouvrier, urbanisation. La mairie s'installe au Château de Haut en 1931 ; la Libération a lieu le 15 septembre 1944 selon la mairie.",
       "convention": "1900–1999."
     },
     {
@@ -97,7 +97,7 @@
       "start": 2000,
       "end": 2026,
       "order": 11,
-      "description": "Champigneulles aujourd'hui.",
+      "description": "Champigneulles aujourd'hui : paysage et patrimoine contemporains documentés par cartes et photographies datées, dont les vues de Bellefontaine.",
       "convention": "XXIe siècle, jusqu'à l'année courante."
     }
   ],
@@ -568,7 +568,8 @@
         "pestiferes",
         "au-sarrazin",
         "noirval-bonnefontaine",
-        "lieu-dit-la-ville"
+        "lieu-dit-la-ville",
+        "fort-de-frouard"
       ],
       "comparisons": [
         {
@@ -1916,7 +1917,10 @@
         "src-wp-fort-frouard",
         "src-a05"
       ],
-      "mediaIds": []
+      "mediaIds": [],
+      "relatedPlaceIds": [
+        "champigneulles"
+      ]
     },
     {
       "id": "anciens-moulins",
@@ -2138,6 +2142,11 @@
       ],
       "periodIds": [
         "xxe"
+      ],
+      "relatedPlaceIds": [
+        "monument-aux-morts",
+        "monument-resistance",
+        "paves-memoire-dago"
       ]
     },
     {
@@ -3362,7 +3371,7 @@
         "label": "1897 selon la mairie",
         "certainty": "plausible"
       },
-      "summary": "",
+      "summary": "Le 20 juin 1897, Antoine Trampitsch et Victor Hinzelin posent la première pierre d'une brasserie conçue d'emblée comme une usine, desservie par le chemin de fer (office de tourisme, Wikipédia).",
       "kind": "evenement",
       "certainty": "plausible",
       "placeIds": [
@@ -3710,7 +3719,7 @@
         "label": "Vote en février 1930, ouverture en 1931",
         "certainty": "atteste"
       },
-      "summary": "",
+      "summary": "En février 1930, le conseil municipal vote l'achat du Château de Haut, l'ancienne mairie étant devenue trop petite ; l'hôtel de ville y ouvre en 1931 (office de tourisme, mairie).",
       "kind": "evenement",
       "certainty": "atteste",
       "placeIds": [
@@ -3793,7 +3802,7 @@
         "label": "1989 ou 1992 selon les sources",
         "certainty": "plausible"
       },
-      "summary": "",
+      "summary": "Les statues des apôtres saint Pierre et saint Paul, déposées au Musée lorrain lors de la démolition de la chapelle Notre-Dame-de-Pitié, regagnent l'église Saint-Epvre — en 1989 selon l'office de tourisme, en 1992 selon la notice Palissy.",
       "kind": "evenement",
       "certainty": "plausible",
       "placeIds": [
@@ -3874,7 +3883,7 @@
         "label": "30 avril 2023",
         "certainty": "atteste"
       },
-      "summary": "",
+      "summary": "Quatre Stolpersteine sont posés pour Tranquillo, Florian, Mario et Virgilio Dago, arrêtés en 1942 et 1944 et déportés (inscriptions relevées dans OpenStreetMap).",
       "kind": "evenement",
       "certainty": "atteste",
       "placeIds": [

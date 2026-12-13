@@ -1,0 +1,1583 @@
+{
+  "format": "chronosentinel-catalogue-iconographique",
+  "version": 1,
+  "generatedBy": "scripts/audit-iconographie.py",
+  "counts": {
+    "interne_projet": 52,
+    "archive_documentaire": 85,
+    "publie": 132,
+    "en_attente_validation": 45
+  },
+  "items": [
+    {
+      "path": "assets/branding/chronosentinel.svg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "assets/branding/chronosentinel.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/app-captures/01-accueil-1440.jpg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/app-captures/02-atlas-1440.jpg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/app-captures/03-visite-scene-1440.jpg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/app-captures/04-visite-hotspot-1440.jpg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/app-captures/05-accueil-390.jpg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/app-captures/06-atlas-390.jpg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/app-captures/07-visite-390.jpg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/app-captures/08-lieu-1440.jpg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/app-captures/09-chronologie-1440.jpg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/app-captures/10-galerie-1440.jpg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/desktop-00-accueil.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/desktop-01-carte-xixe.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/desktop-02-carte-lieu.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/desktop-03-comparaison.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/desktop-04-dossier-fourasse.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/desktop-05-carte-sans-webgl.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/desktop-07-admin-liste.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/desktop-08-admin-edition.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/desktop-09-admin-import-export.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/mobile-00-accueil.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/mobile-01-carte-xixe.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/mobile-02-carte-lieu.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/mobile-03-comparaison.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/mobile-04-dossier-fourasse.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/mobile-05-carte-sans-webgl.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/mobile-14-carte-bourg-etiquettes.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/cartographie/cadastre-napoleonien/FRAD054_2_Num_162_01.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/cadastre-napoleonien/FRAD054_2_Num_162_02.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/cadastre-napoleonien/FRAD054_2_Num_162_03.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/cadastre-napoleonien/FRAD054_2_Num_162_04.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/cadastre-napoleonien/FRAD054_2_Num_162_05.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/cadastre-napoleonien/FRAD054_2_Num_162_06.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/cadastre-napoleonien/FRAD054_2_Num_162_07.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/cadastre-napoleonien/FRAD054_2_Num_162_08.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/cadastre-napoleonien/FRAD054_2_Num_162_09.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/cadastre-napoleonien/FRAD054_2_Num_162_10.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/fourasse_relief_local.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/fourasse_rempart_hypothese.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/lidar_capture_originale.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/plans-historiques/B543956101M00820_113_PL_1.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/plans-historiques/B543956101M00820_113_PL_2.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/plans-historiques/carte_ancienne_de_champigneulles_en_1832_restaurée.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/cartographie/plans-historiques/carte_cadastrale_ancienne_de_champigneulles.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/design/01-accueil.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/design/02-atlas.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/design/03-visite.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/design/v3/directions.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/donnees/lidar/LHD_FXX_0932_6852_MNT_O_0M50_LAMB93_IGN69.tif",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/histoire/archives/acquisition/medias/alfred-finot-champigneulles-75b99ca7f0d1.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/histoire/archives/acquisition/medias/brasserie-champigneulles-1307323-0c86208cb4f5.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/histoire/archives/acquisition/medias/brasserie-champigneulles-1307328-757f2d56b763.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/histoire/archives/acquisition/medias/brasserie-champigneulles-1307332-cdc0401f7fb8.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/histoire/archives/acquisition/medias/brasserie-de-champigneulles-vue-generale-d-ensemble-photo-f13d9b0c2323.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/histoire/archives/acquisition/medias/champigneulles-espace-paysager-de-bellefontaine-boite-a-livres-7c37f2ccf236.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/histoire/archives/acquisition/medias/champigneulles-mairie-157-962c022c77c4.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-de-champigneulles-btv1b10675046j-0037de7e4eae.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-et-malteries-de-champigneulles-btv1b106748645-7fbb15637f45.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/histoire/archives/acquisition/medias/gare-champigneulles-1307333-9e1562f8570b.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/histoire/archives/acquisition/medias/gare-de-champigneulles-1a8eccc24f75.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/fourasse/01-premiere-vue.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/fourasse/02-premiere-vue-oblique.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/fourasse/03-correction-orientation.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/fourasse/04-version-finale-a.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/fourasse/05-version-finale-b.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/fourasse/06-variante-archive.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/panoramas/B543956101_M-FG-ES-00148.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/reconstitutions/antiquite/au-sarrazin/champigneulles-au-sarrazin-vers-0200-vue-immersive-v01.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/saint-barthelemy/01-hameau.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/saint-barthelemy/02-vers-1350.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/saint-barthelemy/03-vue-annotee.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "docs/illustrations/saint-barthelemy/04-vue-immersive.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "frontend/public/chronosentinel.svg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/bellefontaine.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/chapelle.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/eau.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/fourasse-04-finale-a.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/fourasse-05-finale-b.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/fourasse-relief.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/fourasse-rempart-hypothese.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/fourasse.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/habitat.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/sb-01-hameau.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/sb-02-vers-1350.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/sb-03-vue-annotee.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "frontend/public/media/sb-04-vue-immersive.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "prototype/media/bellefontaine.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "prototype/media/chapelle.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "prototype/media/eau.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "prototype/media/fourasse.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "prototype/media/habitat.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "public/favicon.svg",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "public/media/archives/charte-gauzelin-938.webp",
+      "status": "publie",
+      "reference": "media-charte-gauzelin-938"
+    },
+    {
+      "path": "public/media/illustrations/bellefontaine-1350-1280.webp",
+      "status": "publie",
+      "reference": "ia-bellefontaine-1350"
+    },
+    {
+      "path": "public/media/illustrations/bellefontaine-1350-640.webp",
+      "status": "publie",
+      "reference": "ia-bellefontaine-1350"
+    },
+    {
+      "path": "public/media/illustrations/bellefontaine-1350.webp",
+      "status": "publie",
+      "reference": "ia-bellefontaine-1350"
+    },
+    {
+      "path": "public/media/illustrations/fourasse-1280.webp",
+      "status": "publie",
+      "reference": "ia-fourasse"
+    },
+    {
+      "path": "public/media/illustrations/fourasse-640.webp",
+      "status": "publie",
+      "reference": "ia-fourasse"
+    },
+    {
+      "path": "public/media/illustrations/fourasse.webp",
+      "status": "publie",
+      "reference": "ia-fourasse"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-arbre-tortueux-w1280.webp",
+      "status": "publie",
+      "reference": "photo-mf-arbre-tortueux"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-arbre-tortueux-w1600.webp",
+      "status": "publie",
+      "reference": "photo-mf-arbre-tortueux"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-arbre-tortueux-w640.webp",
+      "status": "publie",
+      "reference": "photo-mf-arbre-tortueux"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-bassin-nenuphars-w1280.webp",
+      "status": "publie",
+      "reference": "photo-mf-bassin-nenuphars"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-bassin-nenuphars-w1600.webp",
+      "status": "publie",
+      "reference": "photo-mf-bassin-nenuphars"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-bassin-nenuphars-w640.webp",
+      "status": "publie",
+      "reference": "photo-mf-bassin-nenuphars"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-bassin-vegetation-w1280.webp",
+      "status": "publie",
+      "reference": "photo-mf-bassin-vegetation"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-bassin-vegetation-w1600.webp",
+      "status": "publie",
+      "reference": "photo-mf-bassin-vegetation"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-bassin-vegetation-w640.webp",
+      "status": "publie",
+      "reference": "photo-mf-bassin-vegetation"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-bassins-ouvrages-w1280.webp",
+      "status": "publie",
+      "reference": "photo-mf-bassins-ouvrages"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-bassins-ouvrages-w1600.webp",
+      "status": "publie",
+      "reference": "photo-mf-bassins-ouvrages"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-bassins-ouvrages-w640.webp",
+      "status": "publie",
+      "reference": "photo-mf-bassins-ouvrages"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-lorentz-vue-1-w1280.webp",
+      "status": "publie",
+      "reference": "photo-mf-lorentz-vue-1"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-lorentz-vue-1-w1600.webp",
+      "status": "publie",
+      "reference": "photo-mf-lorentz-vue-1"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-lorentz-vue-1-w640.webp",
+      "status": "publie",
+      "reference": "photo-mf-lorentz-vue-1"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-lorentz-vue-2-w1280.webp",
+      "status": "en_attente_validation",
+      "reference": "photo-mf-lorentz-vue-2"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-lorentz-vue-2-w1448.webp",
+      "status": "en_attente_validation",
+      "reference": "photo-mf-lorentz-vue-2"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-lorentz-vue-2-w640.webp",
+      "status": "en_attente_validation",
+      "reference": "photo-mf-lorentz-vue-2"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-maison-reflet-bassin-w1280.webp",
+      "status": "publie",
+      "reference": "photo-mf-maison-reflet-bassin"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-maison-reflet-bassin-w1600.webp",
+      "status": "publie",
+      "reference": "photo-mf-maison-reflet-bassin"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-maison-reflet-bassin-w640.webp",
+      "status": "publie",
+      "reference": "photo-mf-maison-reflet-bassin"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-maison-vue-parc-w1280.webp",
+      "status": "publie",
+      "reference": "photo-mf-maison-vue-parc"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-maison-vue-parc-w1600.webp",
+      "status": "publie",
+      "reference": "photo-mf-maison-vue-parc"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-maison-vue-parc-w640.webp",
+      "status": "publie",
+      "reference": "photo-mf-maison-vue-parc"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-morius-1868-w1206.webp",
+      "status": "publie",
+      "reference": "photo-mf-morius-1868"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-morius-1868-w640.webp",
+      "status": "publie",
+      "reference": "photo-mf-morius-1868"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-sentier-forestier-w1280.webp",
+      "status": "publie",
+      "reference": "photo-mf-sentier-forestier"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-sentier-forestier-w1600.webp",
+      "status": "publie",
+      "reference": "photo-mf-sentier-forestier"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-sentier-forestier-w640.webp",
+      "status": "publie",
+      "reference": "photo-mf-sentier-forestier"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-vallon-pisciculture-w1280.webp",
+      "status": "publie",
+      "reference": "photo-mf-vallon-pisciculture"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-vallon-pisciculture-w1600.webp",
+      "status": "publie",
+      "reference": "photo-mf-vallon-pisciculture"
+    },
+    {
+      "path": "public/media/phototheque/bellefontaine-mf-vallon-pisciculture-w640.webp",
+      "status": "publie",
+      "reference": "photo-mf-vallon-pisciculture"
+    },
+    {
+      "path": "public/media/phototheque/photo-boite-livres-bellefontaine-w640.webp",
+      "status": "en_attente_validation",
+      "reference": "photo-boite-livres-bellefontaine"
+    },
+    {
+      "path": "public/media/phototheque/photo-boite-livres-bellefontaine-w960.webp",
+      "status": "en_attente_validation",
+      "reference": "photo-boite-livres-bellefontaine"
+    },
+    {
+      "path": "public/media/phototheque/photo-brasserie-2022-w1280.webp",
+      "status": "publie",
+      "reference": "photo-brasserie-2022"
+    },
+    {
+      "path": "public/media/phototheque/photo-brasserie-2022-w2560.webp",
+      "status": "publie",
+      "reference": "photo-brasserie-2022"
+    },
+    {
+      "path": "public/media/phototheque/photo-brasserie-2022-w640.webp",
+      "status": "publie",
+      "reference": "photo-brasserie-2022"
+    },
+    {
+      "path": "public/media/phototheque/photo-cpa-champigneulles-1904-w1280.webp",
+      "status": "publie",
+      "reference": "photo-cpa-champigneulles-1904"
+    },
+    {
+      "path": "public/media/phototheque/photo-cpa-champigneulles-1904-w2560.webp",
+      "status": "publie",
+      "reference": "photo-cpa-champigneulles-1904"
+    },
+    {
+      "path": "public/media/phototheque/photo-cpa-champigneulles-1904-w640.webp",
+      "status": "publie",
+      "reference": "photo-cpa-champigneulles-1904"
+    },
+    {
+      "path": "public/media/phototheque/photo-cpa-rue-bellefontaine-w1280.webp",
+      "status": "publie",
+      "reference": "photo-cpa-rue-bellefontaine"
+    },
+    {
+      "path": "public/media/phototheque/photo-cpa-rue-bellefontaine-w2560.webp",
+      "status": "publie",
+      "reference": "photo-cpa-rue-bellefontaine"
+    },
+    {
+      "path": "public/media/phototheque/photo-cpa-rue-bellefontaine-w640.webp",
+      "status": "publie",
+      "reference": "photo-cpa-rue-bellefontaine"
+    },
+    {
+      "path": "public/media/phototheque/photo-cpa-rue-charlemagne-w1280.webp",
+      "status": "publie",
+      "reference": "photo-cpa-rue-charlemagne"
+    },
+    {
+      "path": "public/media/phototheque/photo-cpa-rue-charlemagne-w2560.webp",
+      "status": "publie",
+      "reference": "photo-cpa-rue-charlemagne"
+    },
+    {
+      "path": "public/media/phototheque/photo-cpa-rue-charlemagne-w640.webp",
+      "status": "publie",
+      "reference": "photo-cpa-rue-charlemagne"
+    },
+    {
+      "path": "public/media/phototheque/photo-gambrinus-2007-w1280.webp",
+      "status": "publie",
+      "reference": "photo-gambrinus-2007"
+    },
+    {
+      "path": "public/media/phototheque/photo-gambrinus-2007-w2272.webp",
+      "status": "publie",
+      "reference": "photo-gambrinus-2007"
+    },
+    {
+      "path": "public/media/phototheque/photo-gambrinus-2007-w640.webp",
+      "status": "publie",
+      "reference": "photo-gambrinus-2007"
+    },
+    {
+      "path": "public/media/phototheque/photo-gare-2009-w1280.webp",
+      "status": "publie",
+      "reference": "photo-gare-2009"
+    },
+    {
+      "path": "public/media/phototheque/photo-gare-2009-w2560.webp",
+      "status": "publie",
+      "reference": "photo-gare-2009"
+    },
+    {
+      "path": "public/media/phototheque/photo-gare-2009-w640.webp",
+      "status": "publie",
+      "reference": "photo-gare-2009"
+    },
+    {
+      "path": "public/media/phototheque/photo-gare-2022-w1280.webp",
+      "status": "publie",
+      "reference": "photo-gare-2022"
+    },
+    {
+      "path": "public/media/phototheque/photo-gare-2022-w2560.webp",
+      "status": "publie",
+      "reference": "photo-gare-2022"
+    },
+    {
+      "path": "public/media/phototheque/photo-gare-2022-w640.webp",
+      "status": "publie",
+      "reference": "photo-gare-2022"
+    },
+    {
+      "path": "public/media/phototheque/photo-mairie-arriere-2010-w1280.webp",
+      "status": "publie",
+      "reference": "photo-mairie-arriere-2010"
+    },
+    {
+      "path": "public/media/phototheque/photo-mairie-arriere-2010-w2560.webp",
+      "status": "publie",
+      "reference": "photo-mairie-arriere-2010"
+    },
+    {
+      "path": "public/media/phototheque/photo-mairie-arriere-2010-w640.webp",
+      "status": "publie",
+      "reference": "photo-mairie-arriere-2010"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-01-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-01"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-01-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-01"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-01.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-01"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-02-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-02"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-02-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-02"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-02.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-02"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-03-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-03"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-03-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-03"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-03.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-03"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-04-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-04"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-04-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-04"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-04.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-04"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-05-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-05"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-05-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-05"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-05.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-05"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-06-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-06"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-06-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-06"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-06.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-06"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-07-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-07"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-07-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-07"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-07.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-07"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-08-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-08"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-08-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-08"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-08.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-08"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-09-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-09"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-09-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-09"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-09.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-09"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-10-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-10"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-10-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-10"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-10.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-10"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-11-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-11"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-11-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-11"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-11.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-11"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-12-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-12"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-12-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-12"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-12.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-12"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-13-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-13"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-13-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-13"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-13.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-13"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-14-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-14"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-14-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-14"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-14.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-14"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-15-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-15"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-15-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-15"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-15.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-15"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-16-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-16"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-16-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-16"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-complementaire-2026-12-12/image-16.webp",
+      "status": "publie",
+      "reference": "ia-lot-complementaire-16"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-01-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-01"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-01-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-01"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-01.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-01"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-02-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-02"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-02-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-02"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-02.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-02"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-03-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-03"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-03-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-03"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-03.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-03"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-04-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-04"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-04-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-04"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-04.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-04"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-05-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-05"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-05-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-05"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-05.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-05"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-06-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-06"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-06-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-06"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-06.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-06"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-07-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-07"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-07-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-07"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-07.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-07"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-08-1280.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-08"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-08-640.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-08"
+    },
+    {
+      "path": "public/media/reconstitutions/lot-huit-2026-12-12/image-08.webp",
+      "status": "publie",
+      "reference": "ia-lot-huit-08"
+    },
+    {
+      "path": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01888.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01889.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01890.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01891.jpg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-01.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-01.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-02.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-02.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-03.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-03.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-04.jpeg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-04.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-05.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-05.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-06.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-06.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-07.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-07.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-08.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-08.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-09.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-09.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-10.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-10.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-11.jpeg",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-11.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-12.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-12.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-13.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-13.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-14.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-14.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-15.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-15.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-16.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-complementaire-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-complementaire-2026-12-12/image-16.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/reconstitutions/lot-huit-2026-12-12/image-01.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-huit-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-huit-2026-12-12/image-02.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-huit-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-huit-2026-12-12/image-03.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-huit-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-huit-2026-12-12/image-04.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-huit-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-huit-2026-12-12/image-05.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-huit-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-huit-2026-12-12/image-06.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-huit-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-huit-2026-12-12/image-07.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-huit-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/lot-huit-2026-12-12/image-08.png",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README); couvert par resources/reconstitutions/lot-huit-2026-12-12/manifest.json"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-abri-familial-foyer.jpeg",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-affut-rennes.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-aube-givree.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-degel.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-depart-hiver.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-foyer-collectif.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-preparation-repas.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-sechage-viande.jpeg",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-travail-peaux.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-vue-vallee.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chasseurs-versant.jpeg",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chevaux-sauvages-course.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-couture-peaux.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-deplacement-groupe-crepuscule.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-herbivores-plaine-enneigee.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-observation-troupeau-versant.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-outillage-pierre-os.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-panorama-vallee-versants.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-petit-mammifere-terrier.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-chevaux-vallee.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paturage.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paysage-froid.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-traversee-eau.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-apprentissage.jpeg",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-transmission.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-travail-peau-riviere.jpeg",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-automne-cervides.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-brumeuse-cours-eau.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-ouverte-cervides.png",
+      "status": "en_attente_validation",
+      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+    },
+    {
+      "path": "resources/reconstitutions/revue-2026-12-12/Fourasse-500-av-JC/fourasse-vers-500-av-jc-vue-aerienne-oblique-v01.png",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "resources/reconstitutions/revue-2026-12-12/Fourasse-500-av-JC/fourasse-vers-500-av-jc-vue-aerienne-oblique-v01.webp",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "resources/reconstitutions/revue-2026-12-12/Noirval-Bonnefontaine/noirval-bonnefontaine-atelier-reduction-fer-xive-siecle-v01.png",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "resources/reconstitutions/revue-2026-12-12/Noirval-Bonnefontaine/noirval-bonnefontaine-atelier-reduction-fer-xive-siecle-v01.webp",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "resources/reconstitutions/revue-2026-12-12/SB02-1350/saint-barthelemy-1350-sb-02-chemin-arrivee-v01.png",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "resources/reconstitutions/revue-2026-12-12/SB02-1350/saint-barthelemy-1350-sb-02-chemin-arrivee-v01.webp",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "resources/reconstitutions/revue-2026-12-12/SB03-1350-v01/saint-barthelemy-1350-coeur-du-hameau-v01.png",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "resources/reconstitutions/revue-2026-12-12/SB03-1350-v01/saint-barthelemy-1350-coeur-du-hameau-v01.webp",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "resources/reconstitutions/revue-2026-12-12/brasserie-1900/champigneulles-brasserie-vers-1900-vue-rue-v01.png",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "resources/reconstitutions/revue-2026-12-12/brasserie-1900/champigneulles-brasserie-vers-1900-vue-rue-v01.webp",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "resources/reconstitutions/revue-2026-12-12/champigneulles-au-sarrazin-vers-0200-vue-immersive-v01.png",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    }
+  ]
+}

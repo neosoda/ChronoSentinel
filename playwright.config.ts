@@ -1,11 +1,11 @@
-﻿import { defineConfig, devices } from '@playwright/test';
+import { defineConfig, devices } from '@playwright/test';
 
 /**
  * Tests de bout en bout sur le build de production (serveur Fastify + client).
- * Le mot de passe de test n'est utilisÃ© que pour ce serveur Ã©phÃ©mÃ¨re.
+ * Le mot de passe de test n'est utilisé que pour ce serveur éphémère.
  */
 const PORT = 8123;
-// Navigateur prÃ©installÃ© d'un environnement dont la version diffÃ¨re de @playwright/test (facultatif).
+// Navigateur préinstallé d'un environnement dont la version diffère de @playwright/test (facultatif).
 const executablePath = process.env.PW_CHROMIUM_PATH || undefined;
 export default defineConfig({
   testDir: 'tests/e2e',
@@ -28,10 +28,9 @@ export default defineConfig({
       DATA_DIR: 'var/e2e',
       COOKIE_SECURE: 'false',
       LOG: 'false',
-      // Empreinte scrypt de Â« e2e-password-chronosentinel Â» (test uniquement).
+      // Empreinte scrypt de « e2e-password-chronosentinel » (test uniquement).
       ADMIN_PASSWORD_HASH:
         'scrypt$P+q199OsSsy/dn1d3tTVSg==$TpeLOBVPpnFvBnFN8ga65Kr9i6WFNHo8Pw9CmqLPrvrg9Q+Vn5/6Yc3kExXwgVz/fYDScY4ONyTtPEft/jtClA==',
     },
   },
 });
-

@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-13T18:08:42.112Z",
+ "generatedAt": "2026-12-13T18:29:35.469Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -3228,7 +3228,8 @@
     "pestiferes",
     "au-sarrazin",
     "noirval-bonnefontaine",
-    "lieu-dit-la-ville"
+    "lieu-dit-la-ville",
+    "fort-de-frouard"
    ]
   },
   {
@@ -7148,7 +7149,9 @@
     "rec-lot-huit-07",
     "rec-lot-huit-08"
    ],
-   "relatedPlaceIds": []
+   "relatedPlaceIds": [
+    "champigneulles"
+   ]
   },
   {
    "id": "anciens-moulins",
@@ -8515,7 +8518,11 @@
    ],
    "personIds": [],
    "reconstructionIds": [],
-   "relatedPlaceIds": []
+   "relatedPlaceIds": [
+    "monument-aux-morts",
+    "monument-resistance",
+    "paves-memoire-dago"
+   ]
   },
   {
    "id": "parc-chateau-de-bas",
@@ -11272,7 +11279,7 @@
     "label": "1897 selon la mairie",
     "certainty": "plausible"
    },
-   "summary": "",
+   "summary": "Le 20 juin 1897, Antoine Trampitsch et Victor Hinzelin posent la première pierre d'une brasserie conçue d'emblée comme une usine, desservie par le chemin de fer (office de tourisme, Wikipédia).",
    "kind": "evenement",
    "certainty": "plausible",
    "placeIds": [
@@ -11688,7 +11695,7 @@
     "label": "Vote en février 1930, ouverture en 1931",
     "certainty": "atteste"
    },
-   "summary": "",
+   "summary": "En février 1930, le conseil municipal vote l'achat du Château de Haut, l'ancienne mairie étant devenue trop petite ; l'hôtel de ville y ouvre en 1931 (office de tourisme, mairie).",
    "kind": "evenement",
    "certainty": "atteste",
    "placeIds": [
@@ -11787,7 +11794,7 @@
     "label": "1989 ou 1992 selon les sources",
     "certainty": "plausible"
    },
-   "summary": "",
+   "summary": "Les statues des apôtres saint Pierre et saint Paul, déposées au Musée lorrain lors de la démolition de la chapelle Notre-Dame-de-Pitié, regagnent l'église Saint-Epvre — en 1989 selon l'office de tourisme, en 1992 selon la notice Palissy.",
    "kind": "evenement",
    "certainty": "plausible",
    "placeIds": [
@@ -11884,7 +11891,7 @@
     "label": "30 avril 2023",
     "certainty": "atteste"
    },
-   "summary": "",
+   "summary": "Quatre Stolpersteine sont posés pour Tranquillo, Florian, Mario et Virgilio Dago, arrêtés en 1942 et 1944 et déportés (inscriptions relevées dans OpenStreetMap).",
    "kind": "evenement",
    "certainty": "atteste",
    "placeIds": [
@@ -14177,7 +14184,7 @@
    "start": -500000,
    "end": -2201,
    "order": 1,
-   "description": "Du Paléolithique au Néolithique.",
+   "description": "Du Paléolithique au Néolithique. À Champigneulles, le mobilier du Paléolithique supérieur, du Néolithique et de l'âge du Bronze provient des Pestiférés (attesté) ; aucune preuve mésolithique locale n'est identifiée, sans que cela démontre une absence.",
    "convention": "Bornes de navigation ; la fin de la Préhistoire est fixée conventionnellement au début de l'âge du Bronze (vers 2200 av. J.-C.)."
   },
   {
@@ -14186,7 +14193,7 @@
    "start": -2200,
    "end": -53,
    "order": 2,
-   "description": "Âges du Bronze et du Fer.",
+   "description": "Âges du Bronze et du Fer. Mobilier des Pestiférés (attesté) ; la Fourasse livre un indice d'occupation à la fin de Hallstatt (plausible), son rempart n'étant pas daté.",
    "convention": "Jusqu'à la conquête romaine (52 av. J.-C.)."
   },
   {
@@ -14195,7 +14202,7 @@
    "start": -52,
    "end": 475,
    "order": 3,
-   "description": "Époque gallo-romaine.",
+   "description": "Époque gallo-romaine. Un établissement rural est attesté « Au Sarrazin » ; des monnaies de l'empereur Gallien ont été trouvées à Magnence.",
    "convention": "De la conquête à la fin de l'Empire d'Occident (476)."
   },
   {
@@ -14204,7 +14211,7 @@
    "start": 476,
    "end": 986,
    "order": 4,
-   "description": "Mérovingiens et Carolingiens.",
+   "description": "Mérovingiens et Carolingiens. Des sépultures mérovingiennes sont signalées dans le vallon (plausible) ; une donation vers 940 attribuée à Albolfe repose sur une copie tardive (hypothèse).",
    "convention": "476–987."
   },
   {
@@ -14213,7 +14220,7 @@
    "start": 987,
    "end": 1249,
    "order": 5,
-   "description": "Essor seigneurial et monastique.",
+   "description": "Essor seigneurial et monastique. L'acte d'octobre 1130 atteste Saint-Epvre à Champigneulles et la consécration de l'église Saint-Barthélemy.",
    "convention": "Bornes conventionnelles 987–1250."
   },
   {
@@ -14222,7 +14229,7 @@
    "start": 1250,
    "end": 1479,
    "order": 6,
-   "description": "Forges du vallon de Bellefontaine, bois de Haye, bataille de 1407 et village de Saint-Barthélemy.",
+   "description": "Forges du vallon de Bellefontaine, bois de Haye, bataille de 1407 et village de Saint-Barthélemy. L'atelier sidérurgique de Noirval-Bonnefontaine et le droit au bois mort de 1320 sont attestés ; la bataille de 1407 reste plausible.",
    "convention": "Bornes conventionnelles 1250–1480."
   },
   {
@@ -14231,7 +14238,7 @@
    "start": 1480,
    "end": 1609,
    "order": 7,
-   "description": "Duché de Lorraine à la Renaissance.",
+   "description": "Duché de Lorraine à la Renaissance. Le faux de 1580 fabriqué sous Mathieu Ier est attesté ; Voltaire envisage l'achat du Château de Bas en 1758 selon la mairie.",
    "convention": "Bornes conventionnelles 1480–1610."
   },
   {
@@ -14240,7 +14247,7 @@
    "start": 1610,
    "end": 1788,
    "order": 8,
-   "description": "Guerres du XVIIe siècle, rattachement de la Lorraine à la France (1766).",
+   "description": "Guerres du XVIIe siècle, rattachement de la Lorraine à la France (1766). Disparition du village de Saint-Barthélemy au XVIIe siècle, chronologie exacte ouverte.",
    "convention": "1610–1789."
   },
   {
@@ -14249,7 +14256,7 @@
    "start": 1789,
    "end": 1899,
    "order": 9,
-   "description": "Révolution, canal, chemin de fer, industrialisation.",
+   "description": "Révolution, canal de la Marne au Rhin, chemin de fer, industrialisation. La brasserie est fondée en 1897 (date plausible selon la mairie).",
    "convention": "1789–1899."
   },
   {
@@ -14258,7 +14265,7 @@
    "start": 1900,
    "end": 1999,
    "order": 10,
-   "description": "Guerres mondiales, habitat ouvrier, urbanisation.",
+   "description": "Guerres mondiales, habitat ouvrier, urbanisation. La mairie s'installe au Château de Haut en 1931 ; la Libération a lieu le 15 septembre 1944 selon la mairie.",
    "convention": "1900–1999."
   },
   {
@@ -14267,7 +14274,7 @@
    "start": 2000,
    "end": 2026,
    "order": 11,
-   "description": "Champigneulles aujourd'hui.",
+   "description": "Champigneulles aujourd'hui : paysage et patrimoine contemporains documentés par cartes et photographies datées, dont les vues de Bellefontaine.",
    "convention": "XXIe siècle, jusqu'à l'année courante."
   }
  ],
@@ -14792,7 +14799,7 @@
    "title": "Les Pestiférés (lotissement de la Talinthe), catalogue Céramique Lorraine, site 25, APRAB",
    "url": "https://aprab.org/supplements/CeramiqueLorraine/catalogue/07-CHAMPIGNEULLES%20-%2025/07-CHAMPIGNEULLES%20-%2025.pdf",
    "kind": "edition",
-   "access": "Notice APRAB, site 25, consultée selon rapport ciblé ; surfaces, ensemble E1, chiffres céramiques et divergence 214/217 documentés.",
+   "access": "Notice APRAB, site 25, consultée selon rapport ciblé ; surfaces, ensemble E1, chiffres céramiques et divergence 214/217 documentés. Texte de la notice PDF, p. 1, consulté directement le 13/12/2026 : niveaux contenant des artefacts du Paléolithique supérieur, sans datation fine ni inventaire faunique paléolithique. Capture PDF indisponible.",
    "legacyId": "R06",
    "superseded": false,
    "rights": ""
@@ -15249,6 +15256,58 @@
    "kind": "site_web",
    "access": "PDF fourni et p. 46 consultée : photographie du parchemin, crédit Österreichische Nationalbibliothek. P. 35 : date du 13 janvier 938 ; p. 45–47 : redécouverte et authentification, limites des copies anciennes. Livre CC BY-NC-ND 4.0 ; diffusion de la reproduction confirmée par le porteur du projet le 13/12/2026.",
    "legacyId": "R35",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r36",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Stocker, Cordy, Patou-Mathis et Thévenin, Le gisement magdalénien de la Roche Plate à Saint-Mihiel (Meuse, France), Bulletin de la Société préhistorique luxembourgeoise 25 (2003), p. 23–41",
+   "url": "https://www.prehistoire.lu/wp-content/uploads/2024/01/BSPL-25_2003.pdf",
+   "kind": "site_web",
+   "access": "Texte du PDF original consulté le 13/12/2026, résumé et §3.4.1–3.4.2, §4, p. 35–36 environ. Faune identifiée : renne dominant, cheval (au moins trois individus), bison (un individu), saïga, bouquetin, isatis, ours brun, pika, lemming à collier ; 13160 ± 110 BP (Lv 2096) sur bois de renne. Date non calibrée ; inventaire agrégé, pas de contemporanéité exacte démontrée pour chaque taxon. Détermination spécifique du bison à vérifier. Droits non vérifiés ; capture PDF indisponible.",
+   "legacyId": "R36",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r37",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Société des sciences de Nancy, Bulletin 1896, séance de janvier, communication de G. Bleicher sur le renne quaternaire (p. XII)",
+   "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1896_14_31.pdf#page=9",
+   "kind": "site_web",
+   "access": "Texte numérisé de la communication consulté le 13/12/2026 : deux dents trouvées dans des fissures d'anciennes carrières au-dessus de Laxou ; identification de la dent présentée confirmée par Gaudry et Boule. Datation précise inconnue. Capture PDF indisponible ; droits non vérifiés.",
+   "legacyId": "R37",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r38",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Musée national de Préhistoire, Les faunes de la fin du Würm",
+   "url": "https://musee-prehistoire-eyzies.fr/musees-napoleonien-africain/collection/periode/les-faunes-de-la-fin-du-wurm",
+   "kind": "site_web",
+   "access": "Notice institutionnelle consultée le 13/12/2026 : renne, cheval et bison des steppes dans les faunes françaises de la fin du Würm ; contexte national, non preuve communale. Droits de reproduction non vérifiés.",
+   "legacyId": "R38",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r39",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Académie de Nancy-Metz, Les Roches de Saint-Mihiel — Description",
+   "url": "https://sites.ac-nancy-metz.fr/base-geol/fiche.php?dossier=005&p=3descrip",
+   "kind": "site_web",
+   "access": "Notice pédagogique consultée le 13/12/2026, §4 Roche Plate ; reprise de Stocker et al. (2003) et Hilly/Haguenauer (1979), non confirmation indépendante de R36.",
+   "legacyId": "R39",
    "superseded": false,
    "rights": ""
   },
@@ -16002,32 +16061,6 @@
    "access": "Source recensée dans le dossier du 13/12/2026 ; indique la situation à cette date.",
    "superseded": false,
    "rights": ""
-  },
-  {
-   "id": "src-r36",
-   "status": "publie",
-   "legacyId": "R36",
-   "title": "Stocker, Cordy, Patou-Mathis et Thévenin, Le gisement magdalénien de la Roche Plate à Saint-Mihiel (Meuse, France), Bulletin de la Société préhistorique luxembourgeoise 25 (2003), p. 23–41",
-   "url": "https://www.prehistoire.lu/wp-content/uploads/2024/01/BSPL-25_2003.pdf",
-   "kind": "site_web",
-   "access": "Texte du PDF original consulté le 13/12/2026, résumé et §3.4.1–3.4.2, §4, p. 35–36 environ. Faune identifiée : renne dominant, cheval (au moins trois individus), bison (un individu), saïga, bouquetin, isatis, ours brun, pika, lemming à collier ; 13160 ± 110 BP (Lv 2096) sur bois de renne. Date non calibrée ; inventaire agrégé, pas de contemporanéité exacte démontrée pour chaque taxon. Détermination spécifique du bison à vérifier. Droits non vérifiés ; capture PDF indisponible.",
-   "superseded": false,
-   "rights": "",
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13"
-  },
-  {
-   "id": "src-r38",
-   "status": "publie",
-   "legacyId": "R38",
-   "title": "Musée national de Préhistoire, Les faunes de la fin du Würm",
-   "url": "https://musee-prehistoire-eyzies.fr/musees-napoleonien-africain/collection/periode/les-faunes-de-la-fin-du-wurm",
-   "kind": "site_web",
-   "access": "Notice institutionnelle consultée le 13/12/2026 : renne, cheval et bison des steppes dans les faunes françaises de la fin du Würm ; contexte national, non preuve communale. Droits de reproduction non vérifiés.",
-   "superseded": false,
-   "rights": "",
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13"
   }
  ],
  "claims": [
@@ -19049,10 +19082,11 @@
    ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-01",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Gestes précis et type de débitage non démontrés. · Original : champigneulles-pal-sup-taille-silex-transmission.png · Catégorie : techniques.",
    "kind": "reconstitution_ia",
    "title": "Apprendre à tailler la pierre",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-transmission.webp",
@@ -19070,14 +19104,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Gestes précis et type de débitage non démontrés. · Original : champigneulles-pal-sup-taille-silex-transmission.png · Catégorie : techniques."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-02",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Couvert boisé et construction des abris à situer dans une phase climatique. · Original : champigneulles-pal-sup-campement-travail-peaux.png · Catégorie : campements.",
    "kind": "reconstitution_ia",
    "title": "Les activités du campement",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-travail-peaux.webp",
@@ -19095,14 +19129,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Couvert boisé et construction des abris à situer dans une phase climatique. · Original : champigneulles-pal-sup-campement-travail-peaux.png · Catégorie : campements."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-03",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Saison, structure des abris et mobilier conjecturaux. · Original : champigneulles-pal-sup-campement-degel.png · Catégorie : campements.",
    "kind": "reconstitution_ia",
    "title": "Un campement au dégel",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-degel.webp",
@@ -19120,14 +19154,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Saison, structure des abris et mobilier conjecturaux. · Original : champigneulles-pal-sup-campement-degel.png · Catégorie : campements."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-04",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Vêtements et aménagement du foyer hypothétiques. · Original : champigneulles-pal-sup-campement-aube-givree.png · Catégorie : campements.",
    "kind": "reconstitution_ia",
    "title": "Auprès du feu à l'aube",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-aube-givree.webp",
@@ -19145,14 +19179,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Vêtements et aménagement du foyer hypothétiques. · Original : champigneulles-pal-sup-campement-aube-givree.png · Catégorie : campements."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-05",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Armatures, armes et identification des animaux à préciser. · Original : champigneulles-pal-sup-affut-rennes.png · Catégorie : subsistance.",
    "kind": "reconstitution_ia",
    "title": "Observer le gibier",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-affut-rennes.webp",
@@ -19172,14 +19206,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Armatures, armes et identification des animaux à préciser. · Original : champigneulles-pal-sup-affut-rennes.png · Catégorie : subsistance."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-06",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Morphologie et robe conjecturales ; aucune domestication suggérée. · Original : champigneulles-pal-sup-chevaux-sauvages-course.png · Catégorie : faune.",
    "kind": "reconstitution_ia",
    "title": "Chevaux sauvages",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chevaux-sauvages-course.webp",
@@ -19199,14 +19233,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Morphologie et robe conjecturales ; aucune domestication suggérée. · Original : champigneulles-pal-sup-chevaux-sauvages-course.png · Catégorie : faune."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-07",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Type d'aiguille et couture à préciser selon la phase. · Original : champigneulles-pal-sup-couture-peaux.png · Catégorie : techniques.",
    "kind": "reconstitution_ia",
    "title": "Coudre les peaux",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-couture-peaux.webp",
@@ -19224,14 +19258,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Type d'aiguille et couture à préciser selon la phase. · Original : champigneulles-pal-sup-couture-peaux.png · Catégorie : techniques."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-08",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Ventilation du foyer et architecture à contrôler. · Original : champigneulles-pal-sup-abri-familial-foyer.jpeg · Catégorie : campements.",
    "kind": "reconstitution_ia",
    "title": "À l'abri du froid",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-abri-familial-foyer.webp",
@@ -19249,14 +19283,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Ventilation du foyer et architecture à contrôler. · Original : champigneulles-pal-sup-abri-familial-foyer.jpeg · Catégorie : campements."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-09",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Geste et chaîne opératoire à contrôler. · Original : champigneulles-pal-sup-taille-silex-apprentissage.jpeg · Catégorie : techniques.",
    "kind": "reconstitution_ia",
    "title": "La transmission des gestes",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-apprentissage.webp",
@@ -19274,14 +19308,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Geste et chaîne opératoire à contrôler. · Original : champigneulles-pal-sup-taille-silex-apprentissage.jpeg · Catégorie : techniques."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-10",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Forme des pointes et montages à vérifier ; pas de localisation précise. · Original : champigneulles-pal-sup-chasseurs-versant.jpeg · Catégorie : subsistance.",
    "kind": "reconstitution_ia",
    "title": "Sur les traces du gibier",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chasseurs-versant.webp",
@@ -19301,14 +19335,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Forme des pointes et montages à vérifier ; pas de localisation précise. · Original : champigneulles-pal-sup-chasseurs-versant.jpeg · Catégorie : subsistance."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-11",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Vannerie et forme du récipient non documentées localement. · Original : champigneulles-pal-sup-travail-peau-riviere.jpeg · Catégorie : techniques.",
    "kind": "reconstitution_ia",
    "title": "Travailler les peaux au bord de l'eau",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-travail-peau-riviere.webp",
@@ -19326,14 +19360,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Vannerie et forme du récipient non documentées localement. · Original : champigneulles-pal-sup-travail-peau-riviere.jpeg · Catégorie : techniques."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-12",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Montage du séchoir et organisation du camp conjecturaux. · Original : champigneulles-pal-sup-campement-sechage-viande.jpeg · Catégorie : campements.",
    "kind": "reconstitution_ia",
    "title": "Préparer les ressources du camp",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-sechage-viande.webp",
@@ -19351,14 +19385,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Montage du séchoir et organisation du camp conjecturaux. · Original : champigneulles-pal-sup-campement-sechage-viande.jpeg · Catégorie : campements."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-13",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Architecture, végétation et accessoires hypothétiques. · Original : champigneulles-pal-sup-campement-foyer-collectif.png · Catégorie : campements.",
    "kind": "reconstitution_ia",
    "title": "Autour du foyer",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-foyer-collectif.webp",
@@ -19376,14 +19410,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Architecture, végétation et accessoires hypothétiques. · Original : champigneulles-pal-sup-campement-foyer-collectif.png · Catégorie : campements."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-14",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Hydrologie et topographie non géoréférencées. · Original : champigneulles-pal-sup-campement-vue-vallee.png · Catégorie : campements.",
    "kind": "reconstitution_ia",
    "title": "Un campement dans la vallée",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-vue-vallee.webp",
@@ -19401,14 +19435,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Hydrologie et topographie non géoréférencées. · Original : champigneulles-pal-sup-campement-vue-vallee.png · Catégorie : campements."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-15",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Végétation et composition du troupeau à préciser. · Original : champigneulles-pal-sup-observation-troupeau-versant.png · Catégorie : subsistance.",
    "kind": "reconstitution_ia",
    "title": "Guetter les troupeaux",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-observation-troupeau-versant.webp",
@@ -19428,14 +19462,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Végétation et composition du troupeau à préciser. · Original : champigneulles-pal-sup-observation-troupeau-versant.png · Catégorie : subsistance."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-16",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Équipement de portage et itinéraire conjecturaux. · Original : champigneulles-pal-sup-deplacement-groupe-crepuscule.png · Catégorie : subsistance.",
    "kind": "reconstitution_ia",
    "title": "Se déplacer dans la vallée",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-deplacement-groupe-crepuscule.webp",
@@ -19455,14 +19489,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Équipement de portage et itinéraire conjecturaux. · Original : champigneulles-pal-sup-deplacement-groupe-crepuscule.png · Catégorie : subsistance."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-17",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Usages précis des objets et organisation sociale non démontrés. · Original : champigneulles-pal-sup-campement-preparation-repas.png · Catégorie : campements.",
    "kind": "reconstitution_ia",
    "title": "La vie quotidienne au camp",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-preparation-repas.webp",
@@ -19480,14 +19514,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Usages précis des objets et organisation sociale non démontrés. · Original : champigneulles-pal-sup-campement-preparation-repas.png · Catégorie : campements."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-18",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Structure des abris et circulation saisonnière hypothétiques. · Original : champigneulles-pal-sup-campement-depart-hiver.png · Catégorie : campements.",
    "kind": "reconstitution_ia",
    "title": "Quitter le campement",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-depart-hiver.webp",
@@ -19505,14 +19539,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Structure des abris et circulation saisonnière hypothétiques. · Original : champigneulles-pal-sup-campement-depart-hiver.png · Catégorie : campements."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-19",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Hydrologie, saison et morphologie des animaux à préciser. · Original : champigneulles-pal-sup-rennes-traversee-eau.png · Catégorie : faune.",
    "kind": "reconstitution_ia",
    "title": "Traversée d'un cours d'eau",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-traversee-eau.webp",
@@ -19532,14 +19566,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Hydrologie, saison et morphologie des animaux à préciser. · Original : champigneulles-pal-sup-rennes-traversee-eau.png · Catégorie : faune."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-20",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Typologie des pointes et matière de la cordelette à vérifier. · Original : champigneulles-pal-sup-outillage-pierre-os.png · Catégorie : techniques.",
    "kind": "reconstitution_ia",
    "title": "Les outils du quotidien",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-outillage-pierre-os.webp",
@@ -19557,14 +19591,14 @@
    ],
    "sourceIds": [
     "src-r06"
-   ],
-   "privateNotes": "Typologie des pointes et matière de la cordelette à vérifier. · Original : champigneulles-pal-sup-outillage-pierre-os.png · Catégorie : techniques."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-21",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Couvert forestier et identification des cervidés incertains. · Original : champigneulles-pal-sup-vallee-automne-cervides.png · Catégorie : paysages.",
    "kind": "reconstitution_ia",
    "title": "Une vallée aux couleurs d'automne",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-automne-cervides.webp",
@@ -19584,14 +19618,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Couvert forestier et identification des cervidés incertains. · Original : champigneulles-pal-sup-vallee-automne-cervides.png · Catégorie : paysages."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-22",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Identification incertaine ; allure évoquant un pika, qui est un lagomorphe, non un rongeur. Revue spécialisée prioritaire. · Original : champigneulles-pal-sup-petit-mammifere-terrier.png · Catégorie : faune.",
    "kind": "reconstitution_ia",
    "title": "Un petit mammifère près de son terrier",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-petit-mammifere-terrier.webp",
@@ -19611,14 +19645,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Identification incertaine ; allure évoquant un pika, qui est un lagomorphe, non un rongeur. Revue spécialisée prioritaire. · Original : champigneulles-pal-sup-petit-mammifere-terrier.png · Catégorie : faune."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-23",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Morphologie et environnement à préciser. · Original : champigneulles-pal-sup-rennes-paysage-froid.png · Catégorie : faune.",
    "kind": "reconstitution_ia",
    "title": "Rennes dans un paysage froid",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paysage-froid.webp",
@@ -19638,14 +19672,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Morphologie et environnement à préciser. · Original : champigneulles-pal-sup-rennes-paysage-froid.png · Catégorie : faune."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-24",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Cohabitation et saison illustratives, non attestées localement. · Original : champigneulles-pal-sup-rennes-chevaux-vallee.png · Catégorie : faune.",
    "kind": "reconstitution_ia",
    "title": "Rennes et chevaux dans la vallée",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-chevaux-vallee.webp",
@@ -19665,14 +19699,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Cohabitation et saison illustratives, non attestées localement. · Original : champigneulles-pal-sup-rennes-chevaux-vallee.png · Catégorie : faune."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-25",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Identification des espèces et association faunique à vérifier. · Original : champigneulles-pal-sup-herbivores-plaine-enneigee.png · Catégorie : faune.",
    "kind": "reconstitution_ia",
    "title": "Les herbivores dans la plaine",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-herbivores-plaine-enneigee.webp",
@@ -19692,14 +19726,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Identification des espèces et association faunique à vérifier. · Original : champigneulles-pal-sup-herbivores-plaine-enneigee.png · Catégorie : faune."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-26",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Morphologie et ramure à vérifier selon la saison. · Original : champigneulles-pal-sup-rennes-paturage.png · Catégorie : faune.",
    "kind": "reconstitution_ia",
    "title": "Un troupeau de rennes au pâturage",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paturage.webp",
@@ -19719,14 +19753,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Morphologie et ramure à vérifier selon la saison. · Original : champigneulles-pal-sup-rennes-paturage.png · Catégorie : faune."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-27",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Relief, régime hydrologique et végétation non vérifiés. · Original : champigneulles-pal-sup-vallee-brumeuse-cours-eau.png · Catégorie : paysages.",
    "kind": "reconstitution_ia",
    "title": "Une vallée dans la brume",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-brumeuse-cours-eau.webp",
@@ -19746,14 +19780,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Relief, régime hydrologique et végétation non vérifiés. · Original : champigneulles-pal-sup-vallee-brumeuse-cours-eau.png · Catégorie : paysages."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-28",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Ne pas qualifier la vallée de glaciaire sans preuve géomorphologique. · Original : champigneulles-pal-sup-vallee-ouverte-cervides.png · Catégorie : paysages.",
    "kind": "reconstitution_ia",
    "title": "Une vallée ouverte aux cervidés",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-ouverte-cervides.webp",
@@ -19773,14 +19807,14 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Ne pas qualifier la vallée de glaciaire sans preuve géomorphologique. · Original : champigneulles-pal-sup-vallee-ouverte-cervides.png · Catégorie : paysages."
+   ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "ia-pal-sup-29",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Topographie non appariée au paysage actuel ; date inconnue. · Original : champigneulles-pal-sup-panorama-vallee-versants.png · Catégorie : paysages.",
    "kind": "reconstitution_ia",
    "title": "Panorama de la vallée",
    "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-panorama-vallee-versants.webp",
@@ -19800,8 +19834,7 @@
     "src-r06",
     "src-r36",
     "src-r38"
-   ],
-   "privateNotes": "Topographie non appariée au paysage actuel ; date inconnue. · Original : champigneulles-pal-sup-panorama-vallee-versants.png · Catégorie : paysages."
+   ]
   }
  ],
  "reconstructions": [
@@ -20691,12 +20724,11 @@
    "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-01",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Gestes précis et type de débitage non démontrés.",
    "title": "Apprendre à tailler la pierre",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -20712,6 +20744,7 @@
    "mediaIds": [
     "ia-pal-sup-01"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -20723,15 +20756,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Gestes précis et type de débitage non démontrés."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-02",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Couvert boisé et construction des abris à situer dans une phase climatique.",
    "title": "Les activités du campement",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -20747,6 +20779,7 @@
    "mediaIds": [
     "ia-pal-sup-02"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -20758,15 +20791,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Couvert boisé et construction des abris à situer dans une phase climatique."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-03",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Saison, structure des abris et mobilier conjecturaux.",
    "title": "Un campement au dégel",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -20782,6 +20814,7 @@
    "mediaIds": [
     "ia-pal-sup-03"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -20793,15 +20826,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Saison, structure des abris et mobilier conjecturaux."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-04",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Vêtements et aménagement du foyer hypothétiques.",
    "title": "Auprès du feu à l'aube",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -20817,6 +20849,7 @@
    "mediaIds": [
     "ia-pal-sup-04"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -20828,15 +20861,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Vêtements et aménagement du foyer hypothétiques."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-05",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Armatures, armes et identification des animaux à préciser.",
    "title": "Observer le gibier",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -20852,6 +20884,7 @@
    "mediaIds": [
     "ia-pal-sup-05"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -20866,15 +20899,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Armatures, armes et identification des animaux à préciser."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-06",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Morphologie et robe conjecturales ; aucune domestication suggérée.",
    "title": "Chevaux sauvages",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -20890,6 +20922,7 @@
    "mediaIds": [
     "ia-pal-sup-06"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -20904,15 +20937,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Morphologie et robe conjecturales ; aucune domestication suggérée."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-07",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Type d'aiguille et couture à préciser selon la phase.",
    "title": "Coudre les peaux",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -20928,6 +20960,7 @@
    "mediaIds": [
     "ia-pal-sup-07"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -20939,15 +20972,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Type d'aiguille et couture à préciser selon la phase."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-08",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Ventilation du foyer et architecture à contrôler.",
    "title": "À l'abri du froid",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -20963,6 +20995,7 @@
    "mediaIds": [
     "ia-pal-sup-08"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -20974,15 +21007,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Ventilation du foyer et architecture à contrôler."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-09",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Geste et chaîne opératoire à contrôler.",
    "title": "La transmission des gestes",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -20998,6 +21030,7 @@
    "mediaIds": [
     "ia-pal-sup-09"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21009,15 +21042,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Geste et chaîne opératoire à contrôler."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-10",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Forme des pointes et montages à vérifier ; pas de localisation précise.",
    "title": "Sur les traces du gibier",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21033,6 +21065,7 @@
    "mediaIds": [
     "ia-pal-sup-10"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21047,15 +21080,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Forme des pointes et montages à vérifier ; pas de localisation précise."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-11",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Vannerie et forme du récipient non documentées localement.",
    "title": "Travailler les peaux au bord de l'eau",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21071,6 +21103,7 @@
    "mediaIds": [
     "ia-pal-sup-11"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21082,15 +21115,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Vannerie et forme du récipient non documentées localement."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-12",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Montage du séchoir et organisation du camp conjecturaux.",
    "title": "Préparer les ressources du camp",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21106,6 +21138,7 @@
    "mediaIds": [
     "ia-pal-sup-12"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21117,15 +21150,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Montage du séchoir et organisation du camp conjecturaux."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-13",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Architecture, végétation et accessoires hypothétiques.",
    "title": "Autour du foyer",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21141,6 +21173,7 @@
    "mediaIds": [
     "ia-pal-sup-13"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21152,15 +21185,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Architecture, végétation et accessoires hypothétiques."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-14",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Hydrologie et topographie non géoréférencées.",
    "title": "Un campement dans la vallée",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21176,6 +21208,7 @@
    "mediaIds": [
     "ia-pal-sup-14"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21187,15 +21220,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Hydrologie et topographie non géoréférencées."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-15",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Végétation et composition du troupeau à préciser.",
    "title": "Guetter les troupeaux",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21211,6 +21243,7 @@
    "mediaIds": [
     "ia-pal-sup-15"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21225,15 +21258,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Végétation et composition du troupeau à préciser."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-16",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Équipement de portage et itinéraire conjecturaux.",
    "title": "Se déplacer dans la vallée",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21249,6 +21281,7 @@
    "mediaIds": [
     "ia-pal-sup-16"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21263,15 +21296,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Équipement de portage et itinéraire conjecturaux."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-17",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Usages précis des objets et organisation sociale non démontrés.",
    "title": "La vie quotidienne au camp",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21287,6 +21319,7 @@
    "mediaIds": [
     "ia-pal-sup-17"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21298,15 +21331,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Usages précis des objets et organisation sociale non démontrés."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-18",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Structure des abris et circulation saisonnière hypothétiques.",
    "title": "Quitter le campement",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21322,6 +21354,7 @@
    "mediaIds": [
     "ia-pal-sup-18"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21333,15 +21366,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Structure des abris et circulation saisonnière hypothétiques."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-19",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Hydrologie, saison et morphologie des animaux à préciser.",
    "title": "Traversée d'un cours d'eau",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21357,6 +21389,7 @@
    "mediaIds": [
     "ia-pal-sup-19"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21371,15 +21404,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Hydrologie, saison et morphologie des animaux à préciser."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-20",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Typologie des pointes et matière de la cordelette à vérifier.",
    "title": "Les outils du quotidien",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21395,6 +21427,7 @@
    "mediaIds": [
     "ia-pal-sup-20"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21406,15 +21439,14 @@
    "sourceIds": [
     "src-r06"
    ],
-   "privateNotes": "Typologie des pointes et matière de la cordelette à vérifier."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-21",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Couvert forestier et identification des cervidés incertains.",
    "title": "Une vallée aux couleurs d'automne",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21430,6 +21462,7 @@
    "mediaIds": [
     "ia-pal-sup-21"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21444,15 +21477,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Couvert forestier et identification des cervidés incertains."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-22",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Identification incertaine ; allure évoquant un pika, qui est un lagomorphe, non un rongeur. Revue spécialisée prioritaire.",
    "title": "Un petit mammifère près de son terrier",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21468,6 +21500,7 @@
    "mediaIds": [
     "ia-pal-sup-22"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21482,15 +21515,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Identification incertaine ; allure évoquant un pika, qui est un lagomorphe, non un rongeur. Revue spécialisée prioritaire."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-23",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Morphologie et environnement à préciser.",
    "title": "Rennes dans un paysage froid",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21506,6 +21538,7 @@
    "mediaIds": [
     "ia-pal-sup-23"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21520,15 +21553,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Morphologie et environnement à préciser."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-24",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Cohabitation et saison illustratives, non attestées localement.",
    "title": "Rennes et chevaux dans la vallée",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21544,6 +21576,7 @@
    "mediaIds": [
     "ia-pal-sup-24"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21558,15 +21591,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Cohabitation et saison illustratives, non attestées localement."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-25",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Identification des espèces et association faunique à vérifier.",
    "title": "Les herbivores dans la plaine",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21582,6 +21614,7 @@
    "mediaIds": [
     "ia-pal-sup-25"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21596,15 +21629,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Identification des espèces et association faunique à vérifier."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-26",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Morphologie et ramure à vérifier selon la saison.",
    "title": "Un troupeau de rennes au pâturage",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21620,6 +21652,7 @@
    "mediaIds": [
     "ia-pal-sup-26"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21634,15 +21667,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Morphologie et ramure à vérifier selon la saison."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-27",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Relief, régime hydrologique et végétation non vérifiés.",
    "title": "Une vallée dans la brume",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21658,6 +21690,7 @@
    "mediaIds": [
     "ia-pal-sup-27"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21672,15 +21705,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Relief, régime hydrologique et végétation non vérifiés."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-28",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Ne pas qualifier la vallée de glaciaire sans preuve géomorphologique.",
    "title": "Une vallée ouverte aux cervidés",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21696,6 +21728,7 @@
    "mediaIds": [
     "ia-pal-sup-28"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21710,15 +21743,14 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Ne pas qualifier la vallée de glaciaire sans preuve géomorphologique."
+   "experienceUrl": null
   },
   {
-   "model": null,
-   "experienceUrl": null,
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "rec-pal-sup-29",
    "status": "a_verifier",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "privateNotes": "Topographie non appariée au paysage actuel ; date inconnue.",
    "title": "Panorama de la vallée",
    "kind": "illustration",
    "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
@@ -21734,6 +21766,7 @@
    "mediaIds": [
     "ia-pal-sup-29"
    ],
+   "model": null,
    "placement": null,
    "footprint": null,
    "hypotheses": [
@@ -21748,7 +21781,7 @@
     "src-r36",
     "src-r38"
    ],
-   "privateNotes": "Topographie non appariée au paysage actuel ; date inconnue."
+   "experienceUrl": null
   }
  ],
  "mapLayers": [
@@ -22439,6 +22472,27 @@
     "src-mf-riston-1896",
     "src-mf-pepiniere-1925",
     "src-mf-pisciculture-1904"
+   ]
+  },
+  {
+   "id": "note-faune-tardiglaciaire-2026-12-13",
+   "status": "recherche",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Faune tardiglaciaire : preuves régionales et restitution à Champigneulles",
+   "folder": "Préhistoire",
+   "body": "Les Pestiférés : artefacts du Paléolithique supérieur attestés (R06), sans attribution à 15 000 ans calendaires ni faune locale identifiée. Roche Plate, Saint-Mihiel (R36) : renne, cheval et bison attestés dans l'inventaire régional, ainsi que saïga, bouquetin, renard polaire, ours brun, pika et lemming à collier. Bois de renne datés 13 160 ± 110 BP (Lv 2096), âge radiocarbone non calibré ; environ 16 000 ans calendaires à titre indicatif, sans calibration formelle. Laxou : dents de renne signalées en 1896 (R37), datation précise inconnue. Pour une scène à Champigneulles vers 15 000 cal BP : renne, cheval, bison des steppes (identification spécifique régionale à contrôler) plausibles par analogie, paysage ouvert froid plausible ; ne pas présenter une occupation magdalénienne, un campement, une chasse ni une espèce comme localement attestés à cette date. Rapport Boura 1986 à obtenir, calibration IntCal20 à réaliser ; aucune nouvelle géométrie ni restitution publiée.",
+   "placeIds": [
+    "pestiferes",
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r06",
+    "src-r10",
+    "src-r36",
+    "src-r37",
+    "src-r38",
+    "src-r39"
    ]
   }
  ],

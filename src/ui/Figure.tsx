@@ -47,7 +47,9 @@ export function Figure({ m, corpus, sizes, onOpen, eager, className = '' }: {
   m: Media; corpus: Corpus; sizes?: string; onOpen?: () => void; eager?: boolean; className?: string;
 }) {
   const date = depictedLabel(corpus, m);
-  const kind = m.aiGenerated ? null : KIND_LABELS[m.kind] ?? 'Document';
+  // Photo sans date de prise de vue : ne pas la présenter comme un état actuel.
+  const undatedPhoto = !date && m.kind === 'photo_contemporaine';
+  const kind = m.aiGenerated ? null : undatedPhoto ? 'Photographie, date inconnue' : KIND_LABELS[m.kind] ?? 'Document';
   return (
     <figure className={`figure ${m.aiGenerated ? 'is-ai' : ''} ${className}`}>
       <div className="figure-media">

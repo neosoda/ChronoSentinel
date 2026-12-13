@@ -1,0 +1,327 @@
+[
+  {
+    "original": "ancienne_maison_forestiere_de_Bellefontaine-1.webp",
+    "sha256": "843d2a402a095db77e66b8d4a74a6fb6fb08d9a9a9324f4db26ef4945147ff07",
+    "dimensions": [
+      1920,
+      1281
+    ],
+    "id": "photo-mf-maison-vue-parc",
+    "variants": [
+      {
+        "file": "bellefontaine-mf-maison-vue-parc-w640.webp",
+        "sha256": "1dcde6a3d50087a1b41eb865e54b8e52f2d30b8c156e70dfb5c0b9064beb3511",
+        "bytes": 94326
+      },
+      {
+        "file": "bellefontaine-mf-maison-vue-parc-w1280.webp",
+        "sha256": "3a35461934650e998c6fcb9ce60867c3b47891e3e1348bd936776b343fa6de49",
+        "bytes": 387548
+      },
+      {
+        "file": "bellefontaine-mf-maison-vue-parc-w1600.webp",
+        "sha256": "32f53ae8111461709ea005a39d74021ee8ccce118795ebe57427588b0e1ab712",
+        "bytes": 579602
+      }
+    ],
+    "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+    "source": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+    "date": null,
+    "notes": "Photographie documentaire ; date de prise de vue inconnue."
+  },
+  {
+    "original": "ancienne_maison_forestiere_de_Bellefontaine-2.webp",
+    "sha256": "e2d749f2817a77ebfce317adf6bfc3066012ff6dcb32e9e5fde5f4c7684bca15",
+    "dimensions": [
+      1920,
+      1281
+    ],
+    "id": "photo-mf-maison-reflet-bassin",
+    "variants": [
+      {
+        "file": "bellefontaine-mf-maison-reflet-bassin-w640.webp",
+        "sha256": "c36f40060019428823e99747f37b7c4e6677273c599cf5b889c17a48f44f704b",
+        "bytes": 82666
+      },
+      {
+        "file": "bellefontaine-mf-maison-reflet-bassin-w1280.webp",
+        "sha256": "20c09b0f4e9cc29eef1d64fd336acbf49698eba807c79e4fd932562f80ee4748",
+        "bytes": 327642
+      },
+      {
+        "file": "bellefontaine-mf-maison-reflet-bassin-w1600.webp",
+        "sha256": "eda5284cb937042142a471389f2d552d65aba9ba39f2439932cfb958e720419c",
+        "bytes": 486618
+      }
+    ],
+    "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+    "source": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+    "date": null,
+    "notes": "Photographie documentaire ; date de prise de vue inconnue."
+  },
+  {
+    "original": "ancienne_maison_forestiere_de_Bellefontaine-1-1.webp",
+    "sha256": "f4576d5f4d08cb7e102915acdc29866bec8b29e1ee6a8f2cc2075b3aed7ebd88",
+    "dimensions": [
+      1920,
+      1420
+    ],
+    "id": "photo-mf-bassins-ouvrages",
+    "variants": [
+      {
+        "file": "bellefontaine-mf-bassins-ouvrages-w640.webp",
+        "sha256": "930e0b558a4eac2ab3022066e4a1227f1d27ace8fcd206fe2872460a142ae944",
+        "bytes": 102236
+      },
+      {
+        "file": "bellefontaine-mf-bassins-ouvrages-w1280.webp",
+        "sha256": "ec53304d0df1b50ee4772d5e57c63488fcd999f23f12e6b5fe9a8a5747ea156d",
+        "bytes": 335824
+      },
+      {
+        "file": "bellefontaine-mf-bassins-ouvrages-w1600.webp",
+        "sha256": "8a3dc3f084b11a5625cdd82dad78704d01d17932126c5a8e1116f42a6b447378",
+        "bytes": 459460
+      }
+    ],
+    "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+    "source": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+    "date": null,
+    "notes": "Photographie documentaire ; date de prise de vue inconnue."
+  },
+  {
+    "original": "ancienne_maison_forestiere_de_Bellefontaine-2-1.webp",
+    "sha256": "40d08bd77c57dc635041fe599c3ef28eacb7501914ad9b296d3421af4b4950f7",
+    "dimensions": [
+      1920,
+      1421
+    ],
+    "id": "photo-mf-bassin-vegetation",
+    "variants": [
+      {
+        "file": "bellefontaine-mf-bassin-vegetation-w640.webp",
+        "sha256": "74cc4b3f84715b4eb51aef11dfced571d126b164e8bea1e68b1eac2071955784",
+        "bytes": 86158
+      },
+      {
+        "file": "bellefontaine-mf-bassin-vegetation-w1280.webp",
+        "sha256": "8e8b6789411f36be6e1a708668051b60921ab0674c870912d3f67d0a44ed70ac",
+        "bytes": 302414
+      },
+      {
+        "file": "bellefontaine-mf-bassin-vegetation-w1600.webp",
+        "sha256": "ea0e0d405e9bf6309262c87488c1bc6fd124f7b48f137c4b5b4a8cd5c537e4c1",
+        "bytes": 423974
+      }
+    ],
+    "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+    "source": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+    "date": null,
+    "notes": "Photographie documentaire ; date de prise de vue inconnue."
+  },
+  {
+    "original": "ancienne_maison_forestiere_de_Bellefontaine-3-1.webp",
+    "sha256": "63d71261c88d3ce1b3db8c5436fd3f829011c37a0b6f8655b7106ce09e245de5",
+    "dimensions": [
+      1920,
+      1404
+    ],
+    "id": "photo-mf-vallon-pisciculture",
+    "variants": [
+      {
+        "file": "bellefontaine-mf-vallon-pisciculture-w640.webp",
+        "sha256": "9c6e6d5310f860cb8c57f91642e0a3a8087165a1b1bc4bd0077e15a19ba66a59",
+        "bytes": 86976
+      },
+      {
+        "file": "bellefontaine-mf-vallon-pisciculture-w1280.webp",
+        "sha256": "ebbf5eb09e3b7d3bd43636201f0cbf3a46f3b57d99f424a9e7711753f36a8cef",
+        "bytes": 278128
+      },
+      {
+        "file": "bellefontaine-mf-vallon-pisciculture-w1600.webp",
+        "sha256": "884194975b38432a16b815384eb9a80f762fcb97b7cdab1bfc563a9e55dc15e3",
+        "bytes": 377282
+      }
+    ],
+    "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+    "source": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+    "date": null,
+    "notes": "Photographie documentaire ; date de prise de vue inconnue."
+  },
+  {
+    "original": "ancienne_maison_forestiere_de_Bellefontaine-3.webp",
+    "sha256": "7cd503acda6108c90127bab72d84099a687d3a79c7e011d8dfa6750119f14a0b",
+    "dimensions": [
+      1920,
+      1281
+    ],
+    "id": "photo-mf-sentier-forestier",
+    "variants": [
+      {
+        "file": "bellefontaine-mf-sentier-forestier-w640.webp",
+        "sha256": "524b7372392dba302a9f12ae1e866ee8342bdbe66cdaf84476366d7c99601515",
+        "bytes": 101132
+      },
+      {
+        "file": "bellefontaine-mf-sentier-forestier-w1280.webp",
+        "sha256": "613966b0f0a9d1e3dd99a8f788c75c2d6f4e21e91251212d3d7265877f803e19",
+        "bytes": 329696
+      },
+      {
+        "file": "bellefontaine-mf-sentier-forestier-w1600.webp",
+        "sha256": "603a93ee6029debe7339cf80935f72eccbb8ea68935d94c47e47047aba9dd549",
+        "bytes": 461428
+      }
+    ],
+    "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+    "source": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+    "date": null,
+    "notes": "Photographie documentaire ; date de prise de vue inconnue."
+  },
+  {
+    "original": "ancienne_maison_forestiere_de_Bellefontaine-4-1.webp",
+    "sha256": "8b84d2109c8a2b51e951453e311108c7ce360eb5abf9e2457db4f348ba8a34a8",
+    "dimensions": [
+      1920,
+      1429
+    ],
+    "id": "photo-mf-bassin-nenuphars",
+    "variants": [
+      {
+        "file": "bellefontaine-mf-bassin-nenuphars-w640.webp",
+        "sha256": "816c11ddf85e599857a4b833871cb0e9bf1a3272ed0241ac384ab7c2d842f1e7",
+        "bytes": 108420
+      },
+      {
+        "file": "bellefontaine-mf-bassin-nenuphars-w1280.webp",
+        "sha256": "ddab7ef174513b3247c6a3e94cd1c5d91d7af96b7e2dd8f8a2fbb96c6a1b3b38",
+        "bytes": 374700
+      },
+      {
+        "file": "bellefontaine-mf-bassin-nenuphars-w1600.webp",
+        "sha256": "ca598b990cc33128bdcb277d9860a5eff49e876474878d99ca94e55115a06c95",
+        "bytes": 529720
+      }
+    ],
+    "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+    "source": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+    "date": null,
+    "notes": "Photographie documentaire ; date de prise de vue inconnue."
+  },
+  {
+    "original": "ancienne_maison_forestiere_de_Bellefontaine-4.webp",
+    "sha256": "a62b5a85d58ea51f2ea845f42a537cd7210b993bb926c9af3fe8a4f95e770ad5",
+    "dimensions": [
+      1920,
+      1281
+    ],
+    "id": "photo-mf-arbre-tortueux",
+    "variants": [
+      {
+        "file": "bellefontaine-mf-arbre-tortueux-w640.webp",
+        "sha256": "6e3c7699d40649c5e8681718e78081892a06e9d48381140cd3a9d1997e399343",
+        "bytes": 106666
+      },
+      {
+        "file": "bellefontaine-mf-arbre-tortueux-w1280.webp",
+        "sha256": "c8cf96a50a918b6378f9e21bd30ea043da7cb2b21f895079913a0121eaac43b8",
+        "bytes": 369174
+      },
+      {
+        "file": "bellefontaine-mf-arbre-tortueux-w1600.webp",
+        "sha256": "ce95ce9136dcd43399dc94c4dfd3c507c5183aabe9b4fdbadf958ce1e1055334",
+        "bytes": 525380
+      }
+    ],
+    "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+    "source": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+    "date": null,
+    "notes": "Photographie documentaire ; date de prise de vue inconnue."
+  },
+  {
+    "original": "Obelisque1.jpeg",
+    "sha256": "5299e892143e67729158638baa1e36d90e40db67a5d30bf875d16b487def5d5c",
+    "dimensions": [
+      2336,
+      1752
+    ],
+    "id": "photo-mf-lorentz-vue-1",
+    "variants": [
+      {
+        "file": "bellefontaine-mf-lorentz-vue-1-w640.webp",
+        "sha256": "9027c165d950c6f928d3d11dc9230fcbc629f97dfefb3786800064b95e3099d3",
+        "bytes": 129686
+      },
+      {
+        "file": "bellefontaine-mf-lorentz-vue-1-w1280.webp",
+        "sha256": "1f6e7ac14c9a90347e4d2fbae16056acb6e12d24f1574b027bdf6c70b40749be",
+        "bytes": 500774
+      },
+      {
+        "file": "bellefontaine-mf-lorentz-vue-1-w1600.webp",
+        "sha256": "f474dbc0bdbefa203814af0d78d059507e95eac8306d9c0eca06b2985e44fe3b",
+        "bytes": 737666
+      }
+    ],
+    "credit": "Fonds documentaire transmis par Neo ; photographe et origine initiale non établis",
+    "source": null,
+    "date": null,
+    "notes": "Vue attribuée au monument Lorentz dans le dossier transmis ; lieu de prise de vue et date non confirmés indépendamment."
+  },
+  {
+    "original": "Monument Lorentz au cœur de la forêt.png",
+    "sha256": "983a07be6166b25be335492653dcc5911f19b8a1a2cf00109c555d7d9c407e92",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "id": "photo-mf-lorentz-vue-2",
+    "variants": [
+      {
+        "file": "bellefontaine-mf-lorentz-vue-2-w640.webp",
+        "sha256": "e6fb4db50258fed70602711a16f7b0404852534ccf7f9a54e80afedd11e55380",
+        "bytes": 138202
+      },
+      {
+        "file": "bellefontaine-mf-lorentz-vue-2-w1280.webp",
+        "sha256": "5b18fe090e4e2ab0c3c1dfcbc4b747a597ca26edfc5b866fcdf2ec6994a4cd80",
+        "bytes": 510376
+      },
+      {
+        "file": "bellefontaine-mf-lorentz-vue-2-w1448.webp",
+        "sha256": "aff6c17b62cbb44ec5bc39d7d5b96f843a4c091f168b2efd5a54cc34c946c858",
+        "bytes": 625542
+      }
+    ],
+    "credit": "Fonds documentaire transmis par Neo ; photographe et origine initiale non établis",
+    "source": null,
+    "date": null,
+    "notes": "Vue proche de la précédente, conservée comme variante documentaire. Date et localisation précise de prise de vue non confirmées."
+  },
+  {
+    "original": "obelisque.jpg",
+    "sha256": "11cf5faafaae7c27a93730b30f01ff42bdbec6f0585447fd8df9e24c2183ff05",
+    "dimensions": [
+      1206,
+      1920
+    ],
+    "id": "photo-mf-morius-1868",
+    "variants": [
+      {
+        "file": "bellefontaine-mf-morius-1868-w640.webp",
+        "sha256": "5e78ce0612959ea4e31a16dbbd36c99103fa71ec33b187f489427cd554f24d6b",
+        "bytes": 105452
+      },
+      {
+        "file": "bellefontaine-mf-morius-1868-w1206.webp",
+        "sha256": "280e8884947aada71e611525aa1636e07e85885ce3ed51702993725c7de866dd",
+        "bytes": 357864
+      }
+    ],
+    "credit": "IMAGE’EST – manuscrit Morius 84",
+    "source": "https://www.image-est.fr/fiche-documentaire-monument-a-la-memoire-de-bernard-lorentz-manuscrit-morius-84-1442-10086-2-0.html",
+    "date": 1868,
+    "notes": "Dessin daté de 1868 par la notice IMAGE’EST. L’identité du monument représenté et son éventuelle implantation à Bellefontaine restent à confirmer ; ce document ne prouve pas une érection en 1868."
+  }
+]

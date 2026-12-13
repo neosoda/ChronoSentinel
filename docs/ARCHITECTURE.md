@@ -57,6 +57,7 @@ Au premier démarrage, le corpus est initialisé depuis `data/seed/corpus.json`.
 - Superpositions avec opacité : cartes anciennes, orthophotos historiques, OpenHistoricalMap filtré par année, relief, cadastre, lieux-dits.
 - Relief 3D : `raster-dem` Terrarium (AWS Open Data) + inclinaison.
 - Comparaison : seconde carte synchronisée, découpée (rideau) ou en fondu, réservée aux couches géoréférencées.
+- Sans WebGL, après échec d’initialisation ou perte du contexte, la carte publique utilise un rendu SVG 2D avec les mêmes tuiles raster IGN/OSM et géométries publiques ; déplacement, zoom, sélection des lieux et couches raster restent disponibles. Les fonctions 3D, vectorielles et la comparaison sont désactivées dans ce mode. Si les tuiles sont injoignables, les géométries locales restent visibles.
 - La carte n'est jamais recréée en changeant d'époque : la vue est conservée. L'état (lieu, fond, couches, période) est dans l'URL partageable.
 
 ## Sécurité

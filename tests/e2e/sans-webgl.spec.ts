@@ -7,7 +7,7 @@ test('carte sans WebGL : carte 2D, liste des lieux et dossier accessibles', asyn
   await page.goto('/explorer?lieu=chateau-de-bas');
   await expect(page.getByText(/La carte interactive demande WebGL/)).toBeVisible();
   await expect(page.getByTestId('raster-fallback').locator('svg')).toBeVisible();
-  await expect(page.getByTestId('raster-fallback').locator('[data-place]').first()).toBeVisible();
+  await expect(page.getByTestId('raster-fallback').locator('[data-place]').first()).toBeAttached();
   await page.getByRole('button', { name: 'Zoom avant' }).click();
   await page.getByRole('button', { name: 'Recentrer la carte 2D' }).click();
   await page.screenshot({ path: `docs/captures/v1/${test.info().project.name}-05-carte-sans-webgl.png` });

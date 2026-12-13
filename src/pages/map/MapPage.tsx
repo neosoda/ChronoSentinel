@@ -88,7 +88,7 @@ function Explorer({ data }: { data: AtlasData }) {
 
   // Une seule instance de carte : la vue est conservée en changeant d'époque.
   // Sans WebGL (navigateur ancien, accélération désactivée), MapLibre ne peut pas démarrer :
-  // on bascule sur un plan statique cliquable plutôt que de laisser la page vide.
+  // on bascule sur une carte raster 2D indépendante de WebGL.
   const [noWebgl, setNoWebgl] = useState(false);
   useEffect(() => {
     if (!mapEl.current || noWebgl) return;

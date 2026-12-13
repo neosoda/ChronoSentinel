@@ -19,6 +19,8 @@ export function mercator(lon: number, lat: number): XY {
 const SW = mercator(6.07361, 48.692567);
 const NE = mercator(6.1799, 48.747201);
 const CENTER: XY = [(SW[0] + NE[0]) / 2, (SW[1] + NE[1]) / 2];
+const LIMIT_SW = mercator(5.6, 48.45);
+const LIMIT_NE = mercator(6.65, 48.98);
 
 function world(view: View) { return TILE * 2 ** view.zoom; }
 function project(view: View, p: GeoJSON.Position): XY {
@@ -72,6 +74,7 @@ function Background({ requested, layers, view, onState }: {
   useEffect(() => {
     loaded.current = false;
     onState({ state: id ? 'loading' : 'offline', active: id });
+    if (active === null) return;
     const timer = window.setTimeout(() => {
       if (loaded.current) return;
       if (active !== FALLBACK_BASEMAP && layers.some((l) => l.id === FALLBACK_BASEMAP && l.basemap)) {
@@ -124,7 +127,7 @@ export function RasterFallback({ commune, places, layers, basemap, overlays, sel
   const move = (e: PointerEvent<SVGSVGElement>) => {
     if (!drag.current) return;
     const { x, y, center: c } = drag.current;
-    setCenter([clamp(c[0] - (e.clientX - x) / world(view), 0, 1), clamp(c[1] - (e.clientY - y) / world(view), 0, 1)]);
+    setCenter([clamp(c[0] - (e.clientX - x) / world(view), LIMIT_SW[0], LIMIT_NE[0]), clamp(c[1] - (e.clientY - y) / world(view), LIMIT_NE[1], LIMIT_SW[1])]);
   };
   const active = layers.find((l) => l.id === status.active);
   const credits = [...new Set([active?.attribution, ...rasterLayers.map((l) => l.layer.attribution)].filter(Boolean))].join(' · ');
@@ -166,7 +169,7 @@ export function RasterFallback({ commune, places, layers, basemap, overlays, sel
         <button className="btn-icon" aria-label="Recentrer la carte 2D" onClick={() => { setCenter(CENTER); setDelta(0); }}>◎</button>
       </div>
       <p className="raster-notice" role="status">
-        La carte interactive demande WebGL pour le relief 3D. Mode 2D actif, sans accélération graphique.
+        La carte interactive demande WebGL pour le relief 3D. Mode 2D de secours actif.
         {status.state === 'loading' ? ' Chargement du fond…' : status.state === 'offline' ? ' Fonds injoignables : limite et lieux hors ligne.' : status.state === 'fallback' ? ' Fond OpenStreetMap de secours.' : ''}
       </p>
       {credits && <p className="raster-credits">{credits}</p>}

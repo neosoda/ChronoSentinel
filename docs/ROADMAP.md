@@ -18,7 +18,7 @@
 | CS-015 | V4 | Évolution multi-époques enrichie | états documentés comparables, sans chronologie inventée | différé |
 | CS-013 | V5 | Exploration 3D facultative | prototype photoréaliste, coût et faisabilité validés, décision explicite | non engagé |
 
-CS-002 à 004 peuvent avancer en parallèle avec maquettes UX. Les prototypes conjecturaux ne sont pas des restitutions géoréférencées. V1 et V2 constituent un produit complet sans V3–V5. Pas de 3D ni production massive avant validation de la première collection. À chaque checkpoint : commit, preuves, captures, décisions et prochain ticket. Trois tentatives par blocage, isoler puis avancer ; arrêt lorsque critères démontrés ou blocage externe documenté. Aucun résultat applicatif n'est revendiqué à cette phase.
+CS-002 à 004 peuvent avancer en parallèle avec maquettes UX. Les prototypes conjecturaux ne sont pas des restitutions géoréférencées. V1 et V2 constituent un produit complet sans V3–V5. Pas de 3D ni production massive avant validation de la première collection. À chaque étape validée : commit, preuves, captures, décisions et prochain ticket. Trois tentatives par blocage, isoler puis avancer ; arrêt lorsque critères démontrés ou blocage externe documenté. Aucun résultat applicatif n'est revendiqué à cette phase.
 
 ## Décision produit — 2026-12-07
 Le présent devient le point d'entrée de chaque lieu. CS-014 précède la production des vues de CS-005 ; CS-012 rejoint le MVP V1 et conditionne sa recette. Adapter les maquettes existantes sans les présenter comme déjà modifiées. Premier pilote : Bellefontaine aujourd'hui, puis Saint-Barthélemy vers 1350 avec statut hypothétique explicite. Voir [PRESENT_PASSE.md](PRESENT_PASSE.md).

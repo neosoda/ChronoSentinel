@@ -37,8 +37,7 @@ export function PlacePage({ id }: { id: string }) {
 function NotFound() {
   return (
     <div className="state-empty wrap">
-      <p className="eyebrow">Lieu introuvable</p>
-      <h1>Ce dossier n’existe pas ou n’est pas encore publié.</h1>
+      <h1>Ce dossier n’est pas disponible.</h1>
       <p><a className="btn" {...linkProps(paths.places)}>Parcourir les lieux</a></p>
     </div>
   );
@@ -99,7 +98,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
     gallery.length > media.present.length && ['images', 'Autrefois'],
     p.comparisons.length > 0 && ['comparer', 'Passé et présent'],
     p.history && ['recit', 'Histoire'],
-    stories.length > 0 && ['saviez', 'Le saviez-vous ?'],
+    stories.length > 0 && ['saviez', 'Récits et anecdotes'],
     events.length > 0 && ['chronologie', 'Chronologie'],
     claims.length > 0 && ['preuves', 'Preuves'],
     (docs.length > 0 || allSources.length > 0) && ['sources', 'Sources'],
@@ -172,7 +171,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
             {p.present.description ? <p className="read">{p.present.description}</p> : <p className="read muted">Aucune description actuelle disponible.</p>}
             {p.present.landmarks.length > 0 && (
               <div className="landmarks">
-                <p className="eyebrow">Repères pour le retrouver</p>
+                <p className="eyebrow">Repères actuels</p>
                 <ul>{p.present.landmarks.map((l) => <li key={l}>{l}</li>)}</ul>
               </div>
             )}
@@ -180,7 +179,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
               <div className={`gallery n-${Math.min(media.present.length, 3)}`}>
                 {media.present.map((m) => <Figure key={m.id} m={m} corpus={corpus} onOpen={() => open(m)} sizes="(min-width: 1100px) 34vw, 100vw" />)}
               </div>
-            ) : <p className="muted small">Aucune photographie actuelle datée et dont les droits de diffusion sont établis n’est encore associée à ce lieu.</p>}
+            ) : <p className="muted small">Nous ne disposons pas encore d’une photographie actuelle, datée et dont les droits de diffusion sont établis.</p>}
             {(p.present.observedAt || center) && (
               <p className="small muted meta-line">
                 {p.present.observedAt && <>Vérifié : {p.present.observedAt} <SourceRefs ids={p.present.sourceIds} corpus={corpus} /> · </>}
@@ -248,7 +247,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
                               <Icon name="layers" size={18} /> Afficher {corpus.mapLayers.find((l) => l.id === c.after.layerId)?.title ?? c.after.label} sur la carte
                             </a>
                           )}
-                          <p className="small muted">Comparaison documentaire : superposition exacte impossible.</p>
+                          <p className="small muted">Les images ne permettent pas une superposition exacte.</p>
                         </div>
                       )}
                     </li>
@@ -268,7 +267,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
 
           {stories.length > 0 && (
             <section id="saviez" className="d-section" aria-labelledby="h-saviez">
-              <h2 id="h-saviez">Le saviez-vous ?</h2>
+              <h2 id="h-saviez">Récits et anecdotes</h2>
               {stories.map((s) => (
                 <article key={s.id} className="story">
                   <p className="eyebrow">{s.kind === 'recit' ? 'Récit, légende' : s.kind === 'temoignage' ? 'Témoignage' : s.kind === 'hypothese' ? 'Hypothèse' : 'Anecdote'}{s.dates?.label && ` · ${s.dates.label}`}</p>
@@ -401,7 +400,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
       {periods.length > 0 && (
         <nav className="dossier-next wrap" aria-label="Continuer la visite">
           <a {...linkProps(paths.period(periods[0].id))}>
-            <span className="eyebrow">Remonter le temps</span>
+            <span className="eyebrow">L’époque</span>
             <span>{periods[0].name} <small>{periodRange(periods[0])}</small></span>
           </a>
           <button className="btn" onClick={() => navigate(paths.map({ lieu: p.id }))} disabled={!p.geometry}>Explorer les environs sur la carte</button>

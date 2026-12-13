@@ -95,10 +95,11 @@ export function Loading({ label = 'Chargement du musée…' }: { label?: string 
 }
 
 export function Failure({ error }: { error: string }) {
+  if (!error) return null;
   return (
     <div className="state-error wrap" role="alert">
       <h1>Le musée n’a pas pu être chargé</h1>
-      <p>{error}</p>
+      <p>Vérifiez votre connexion ou réessayez dans quelques instants.</p>
       <button className="btn" onClick={() => window.location.reload()}>Réessayer</button>
     </div>
   );

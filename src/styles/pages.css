@@ -60,11 +60,10 @@
 .intro-body { display: grid; gap: var(--s-7); align-content: start; }
 .ways { list-style: none; border-top: var(--hairline) solid var(--line-strong); }
 .ways li { border-bottom: var(--hairline) solid var(--line); }
-.ways a { display: grid; grid-template-columns: 2.5rem 1fr auto; gap: var(--s-1) var(--s-4); align-items: baseline; padding: var(--s-5) 0; text-decoration: none; }
-.ways-n { font-size: var(--fs-xs); color: var(--text-3); font-variant-numeric: tabular-nums; }
+.ways a { display: grid; grid-template-columns: 1fr auto; gap: var(--s-1) var(--s-4); align-items: baseline; padding: var(--s-5) 0; text-decoration: none; }
 .ways-t { font: 400 var(--fs-2xl) / 1.1 var(--font-serif); }
-.ways-d { grid-column: 2; color: var(--text-2); font-size: var(--fs-sm); line-height: 1.5; }
-.ways .icon { grid-row: 1; grid-column: 3; color: var(--text-3); transition: transform var(--dur-2) var(--ease-out), color var(--dur-2); }
+.ways-d { grid-column: 1; color: var(--text-2); font-size: var(--fs-sm); line-height: 1.5; }
+.ways .icon { grid-row: 1; grid-column: 2; color: var(--text-3); transition: transform var(--dur-2) var(--ease-out), color var(--dur-2); }
 .ways a:hover .icon { transform: translateX(4px); color: var(--accent-text); }
 .ways a:hover .ways-t { color: var(--accent-text); }
 @media (min-width: 1000px) { .intro-grid { grid-template-columns: 1fr 1fr; gap: var(--s-9); } }
@@ -113,15 +112,9 @@
 .ages-band { list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(7rem, 1fr); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--s-4); scrollbar-width: thin; }
 .ages-band li { scroll-snap-align: start; border-left: var(--hairline) solid var(--line); }
 .ages-band li:last-child { border-right: var(--hairline) solid var(--line); }
-.ages-band a { display: grid; grid-template-rows: 9rem auto auto auto auto; gap: var(--s-1); padding: 0 var(--s-3) var(--s-2); height: 100%; text-decoration: none; color: var(--text); transition: background var(--dur-2); }
+.ages-band a { display: grid; grid-template-rows: auto auto; gap: var(--s-1); padding: var(--s-3); height: 100%; text-decoration: none; color: var(--text); transition: background var(--dur-2); }
 .ages-band a:hover { background: var(--surface); }
-.ages-bar { display: flex; align-items: flex-end; padding-bottom: var(--s-3); }
-.ages-bar span { width: 3px; background: var(--accent); border-radius: 2px; transition: width var(--dur-2) var(--ease-out); }
-.ages-band a:hover .ages-bar span { width: 6px; }
-.ages-n { font-size: var(--fs-2xs); color: var(--text-3); font-variant-numeric: tabular-nums; }
-.ages-name { font: 400 var(--fs-lg) / 1.15 var(--font-serif); min-height: 2.3em; hyphens: auto; overflow-wrap: anywhere; }
 .ages-range { font-size: var(--fs-2xs); color: var(--text-2); font-variant-numeric: tabular-nums; }
-.ages-count { font-size: var(--fs-2xs); color: var(--text-3); margin-top: var(--s-2); }
 
 /* Ce qui a disparu */
 .vanished { padding-block: var(--s-9); background: var(--c-charcoal-2); }

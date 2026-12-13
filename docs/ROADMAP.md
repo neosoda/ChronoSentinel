@@ -107,3 +107,7 @@ Intégré dans `data/seed/curation.json` depuis le kit préparé : 11 médias (8
 ## Lecture pédagogique du musée — 13/12/2026
 
 Relecture des fiches de lieux, périodes, archives, carte, visionneuses et 36 légendes. Les champs absents ne produisent plus de messages administratifs ; le récit prime et les précisions secondaires sont repliées. Les crédits et les marques d'incertitude utiles restent visibles. Règle permanente dans AGENTS.md ; anciennes légendes conservées dans [RELECTURE_LEGENDES.md](RELECTURE_LEGENDES.md). Tests Playwright complétés ; validation réelle et déploiement à contrôler. Migration ciblée des 36 légendes : remplacement uniquement si la valeur actuelle correspond exactement à l'ancienne légende ; les corrections administratives sont préservées. Les autres textes édités dans un volume administré ne sont pas écrasés.
+
+## Frise enrichie — 2026-12-13
+
+47 jalons supplémentaires et 9 références structurées ; migration additive du corpus existant, test de non-régression et [registre de l'intégration](histoire/FRISE_INTEGRATION_2026-12-13.md). Recette npm et vérification de production à effectuer avant validation du lot.

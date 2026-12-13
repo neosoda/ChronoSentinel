@@ -57,6 +57,7 @@ export class Store {
     else {
       await this.addApprovedIllustrations();
       await this.addApprovedCharter();
+      await this.addApprovedTimeline();
       await this.refreshCaptions();
       await this.withdrawSelectedPhotos();
     }
@@ -106,6 +107,41 @@ export class Store {
       }
     }
     if (checkIntegrity(draft).some((i) => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  /** Lot chronologique validé pour le portail : ajouts par ID, sans écraser les éditions. */
+  private async addApprovedTimeline() {
+    if (!existsSync(this.seedFile)) return;
+    const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+    const deleted = await this.deletedIds();
+    const draft = structuredClone(this.corpus);
+    let changed = false;
+    for (const event of seed.events) {
+      if (!event.id.startsWith('evt-frise-') || event.status !== 'publie'
+        || deleted.has(event.id) || draft.events.some(e => e.id === event.id)) continue;
+      // Un lieu retiré, masqué du public ou une source retirée bloque ce jalon :
+      // ne pas recréer ni republier des données volontairement retirées.
+      if (event.placeIds.some(id => deleted.has(id) || !draft.places.some(p => p.id === id && p.status === 'publie'))) continue;
+      if (event.claimIds.some(id => deleted.has(id) || !draft.claims.some(c => c.id === id && c.status === 'publie'))
+        || event.personIds.some(id => deleted.has(id) || !draft.people.some(p => p.id === id && p.status === 'publie'))) continue;
+      const available = event.sourceIds.every(id => {
+        if (deleted.has(id)) return false;
+        const existing = draft.sources.find(s => s.id === id);
+        return existing ? existing.status === 'publie' : seed.sources.some(s => s.id === id && s.status === 'publie');
+      });
+      if (!available || !event.sourceIds.length) continue;
+      for (const source of seed.sources) {
+        if (event.sourceIds.includes(source.id) && !draft.sources.some(s => s.id === source.id)) draft.sources.push(source);
+      }
+      draft.events.push(event);
+      for (const place of draft.places) {
+        if (event.placeIds.includes(place.id) && !place.eventIds.includes(event.id)) place.eventIds.push(event.id);
+      }
+      changed = true;
+    }
+    if (!changed || checkIntegrity(draft).some(i => i.level === 'error')) return;
     this.corpus = draft;
     await this.persist();
   }

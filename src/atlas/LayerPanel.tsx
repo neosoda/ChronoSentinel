@@ -132,7 +132,6 @@ export function LayerPanel(props: {
           </details>
         );
       })}
-
     </div>
   );
 }

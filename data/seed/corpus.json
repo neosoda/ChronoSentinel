@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-13T16:20:21.846Z",
+ "generatedAt": "2026-12-13T17:09:04.721Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -3180,7 +3180,7 @@
     }
    ],
    "category": "quartier",
-   "summary": "Le quartier que la BD TOPO nomme « Vieux Champigneulles », autour de l'église Saint-Epvre et des châteaux de Haut et de Bas.",
+   "summary": "Le cœur ancien du bourg (« Vieux Champigneulles »), autour de l’église Saint-Epvre et des châteaux de Haut et de Bas.",
    "history": "Saint-Epvre de Champigneulles est mentionnée dès octobre 1130. L'ancienneté du noyau bâti actuel, son plan ancien et l'emplacement du sanctuaire de 1130 ne sont pas établis par le corpus : les plans anciens (cadastre napoléonien, archives) restent à exploiter. La carte d'état-major (1820–1866) et les photographies aériennes de 1950–1965 permettent déjà de suivre l'extension du bourg.\n\n**Deux plans à lire.** Le manuscrit Ms. 820 (113) conserve le plan du bourg daté 1888 (PL_1) et le plan du territoire « en 1832 » (PL_2). Le premier indique notamment les châteaux, l’église, les installations industrielles et les gares. Le second annonce une échelle 1:10 000. Ces documents ne sont pas encore géoréférencés ; leur comparaison avec le cadastre et les repères modernes doit précéder toute superposition.",
    "dates": [
     {
@@ -3408,7 +3408,7 @@
       "label": "Photographie aérienne actuelle"
      },
      "justification": "Orthophotographies IGN géoréférencées, même système de coordonnées.",
-     "limits": "La date exacte de la mission couvrant Champigneulles est à relever sur Remonter le temps."
+     "limits": "Date exacte de la mission aérienne sur Champigneulles non précisée (période 1950–1965)."
     },
     {
      "id": "cmp-centre-etat-major",
@@ -3924,7 +3924,7 @@
       "layerId": "ortho-ign",
       "label": "Photographie aérienne actuelle"
      },
-     "justification": "Le MNT LiDAR HD de l'IGN couvre le vallon via le service d'ombrage ; il diffère de la dalle locale du dépôt, qui ne couvre que la Fourasse.",
+     "justification": "Le modèle numérique de terrain LiDAR HD de l’IGN couvre le vallon via le service d’ombrage.",
      "limits": "Le relief actuel ne date aucune forme ; aucune anomalie n'est interprétée ici."
     },
     {
@@ -3940,7 +3940,7 @@
       "label": "Le vallon aujourd'hui"
      },
      "justification": "Comparaison documentaire uniquement : la pose de l'illustration n'est pas appariée à un point de vue réel.",
-     "limits": "Illustration conceptuelle en attente de revue humaine ; ni le plan ni l'emplacement du village ne sont connus."
+     "limits": "Restitution hypothétique : ni le plan ni l’emplacement du village ne sont connus."
     }
    ],
    "claimIds": [
@@ -4462,7 +4462,7 @@
    },
    "sensitivity": "public",
    "present": {
-    "description": "Bâtiment forestier au cœur du vallon, point de départ des sentiers.\n\nLa presse locale du 8 décembre 2026 rapporte que le bâtiment est désormais une propriété privée et qu’un projet de restauration est envisagé. Les photos de la galerie ASP sont des vues documentaires non datées, pas un relevé de l’état du bâtiment en décembre 2026.",
+    "description": "Bâtiment forestier dans le vallon de Bellefontaine, point de départ des sentiers.\n\nLa presse locale du 8 décembre 2026 rapporte que le bâtiment est désormais une propriété privée et qu’un projet de restauration est envisagé. Les photographies disponibles ne sont pas datées et ne reflètent pas nécessairement l’état actuel du bâtiment.",
     "landmarks": [
      "Arrêt « Bellefontaine »",
      "Étangs"
@@ -4488,7 +4488,7 @@
       "label": "Photographie réelle ASP — date inconnue"
      },
      "justification": "Rapprochement thématique du même secteur, sans point de vue apparié.",
-     "limits": "Ni la date de la photographie ni la pose de la restitution ne sont établies. Aucun alignement ou curseur géométrique ne doit être déduit."
+     "limits": "La date de la photographie et le point de vue de la restitution ne sont pas établis : les deux images ne peuvent pas être superposées."
     }
    ],
    "claimIds": [],
@@ -4549,7 +4549,7 @@
    ],
    "category": "site_archeologique",
    "summary": "Éperon barré classé monument historique le 16 septembre 1923. Occupation probable au premier âge du Fer ; le rempart n'est pas daté avec certitude.",
-   "history": "Le promontoire d'environ 6 ha, vers 310 m d'altitude, est barré par un rempart à noyau de chaux observé par Bleicher (1883) puis Louis (1967). Le mobilier des fouilles anciennes est difficile à dater ; une fibule à timbale, signalée mais non publiée, constitue l'indice principal d'une occupation à la fin du Hallstatt. Un prolongement à La Tène ancienne est possible. La datation du rempart actuel reste ouverte, comme ses portes, fossés, la fonction du site et son occupation permanente.\n\nLa dalle LiDAR du dépôt couvre ce secteur ; les points et la ligne de rempart qui en ont été tirés sont des hypothèses non expertisées et ne sont pas publiés.\n\n**Les fouilles anciennes.** La notice de 1888 (vues 0006 et 0015) évoque des fouilles de la faculté de Nancy en 1885–1886, dont les inventaires n’auraient pas été laissés à la mairie. Elle interprète l’enceinte comme romaine, une attribution ancienne non validée. Les rapports et inventaires sont à retrouver ; aucun nouveau tracé de rempart n’en est déduit.",
+   "history": "Le promontoire d'environ 6 ha, vers 310 m d'altitude, est barré par un rempart à noyau de chaux observé par Bleicher (1883) puis Louis (1967). Le mobilier des fouilles anciennes est difficile à dater ; une fibule à timbale, signalée mais non publiée, constitue l'indice principal d'une occupation à la fin du Hallstatt. Un prolongement à La Tène ancienne est possible. La datation du rempart actuel reste ouverte, comme ses portes, fossés, la fonction du site et son occupation permanente.\n\nUn relevé LiDAR couvre ce secteur, mais les tracés de rempart qui en ont été tirés restent des hypothèses non expertisées et ne sont pas publiés.\n\n**Les fouilles anciennes.** La notice de 1888 (vues 0006 et 0015) évoque des fouilles de la faculté de Nancy en 1885–1886, dont les inventaires n’auraient pas été laissés à la mairie. Elle interprète l’enceinte comme romaine, une attribution ancienne non validée. Les rapports et inventaires sont à retrouver ; aucun nouveau tracé de rempart n’en est déduit.",
    "dates": [
     {
      "start": -620,
@@ -6092,7 +6092,7 @@
    ],
    "category": "batiment_ancien",
    "summary": "Château construit en 1711 pour le comte de Fontenoy, au sein d'un vaste domaine. Voltaire voulut l'acheter en 1758. Le château et son parc sont un site classé depuis 1955.",
-   "history": "**Un domaine seigneurial.** Selon Lepage (cité par Wikipédia), la famille de Mengin possédait déjà en 1525 à Champigneulles le domaine de la Grande Maison, hérité de la famille de Rémerville, seigneurs du lieu au XVe siècle. Leur héritier, François Christophe Le Prud'homme, comte de Fontenoy, fait bâtir le château en 1711 (date donnée par la DREAL et l'office de tourisme).\n\n**Le château et ses jardins.** L'office de tourisme décrit des jardins à la française avec bassins, jets d'eau, statues, bosquets et orangerie, un duc Léopold venant y goûter le vin du comte (un cépage champenois dit « Plante de Reims »), et un domaine presque autonome avec papeterie, tuilerie, briqueterie, faïencerie, moulin, potager et bergerie. À l'intérieur, un double escalier monumental est coiffé d'un plafond peint en trompe-l'œil attribué à Giacomo Barilli, proche de celui de l'hôtel Ferraris à Nancy (attribution non sourcée ici). La notice communale de 1888 mentionne une chapelle édifiée en 1715 et bénie en 1716, un parc clos d'environ 11 ha traversé par le ruisseau, puis la succession du comte de Verdun (vers 1780) et de la comtesse de Sommariva ; le rattachement exact de ces mentions au Château de Bas reste à vérifier.\n\n**Le projet d’achat de Voltaire.** En 1758, Voltaire demande au duc Stanislas l'autorisation d'acheter le château ; Louis XV, gendre de Stanislas, l'en dissuade selon l'office de tourisme. La mairie rapporte le même projet ; aucune lettre n'est encore citée dans le corpus.\n\n**Aujourd'hui.** Le château, son parc et l'ancien moulin forment un site classé depuis le 5 mai 1955 (11,6 ha). Le château abrite une école.",
+   "history": "**Un domaine seigneurial.** Selon Lepage (cité par Wikipédia), la famille de Mengin possédait déjà en 1525 à Champigneulles le domaine de la Grande Maison, hérité de la famille de Rémerville, seigneurs du lieu au XVe siècle. Leur héritier, François Christophe Le Prud'homme, comte de Fontenoy, fait bâtir le château en 1711 (date donnée par la DREAL et l'office de tourisme).\n\n**Le château et ses jardins.** L'office de tourisme décrit des jardins à la française avec bassins, jets d'eau, statues, bosquets et orangerie, un duc Léopold venant y goûter le vin du comte (un cépage champenois dit « Plante de Reims »), et un domaine presque autonome avec papeterie, tuilerie, briqueterie, faïencerie, moulin, potager et bergerie. À l'intérieur, un double escalier monumental est coiffé d'un plafond peint en trompe-l'œil attribué à Giacomo Barilli, proche de celui de l'hôtel Ferraris à Nancy (attribution traditionnelle, sans preuve d’archive établie). La notice communale de 1888 mentionne une chapelle édifiée en 1715 et bénie en 1716, un parc clos d'environ 11 ha traversé par le ruisseau, puis la succession du comte de Verdun (vers 1780) et de la comtesse de Sommariva ; le rattachement exact de ces mentions au Château de Bas reste à vérifier.\n\n**Le projet d’achat de Voltaire.** En 1758, Voltaire demande au duc Stanislas l'autorisation d'acheter le château ; Louis XV, gendre de Stanislas, l'en dissuade selon l'office de tourisme. La mairie rapporte le même projet ; aucune lettre de Voltaire confirmant ce projet n’a encore été consultée.\n\n**Aujourd'hui.** Le château, son parc et l'ancien moulin forment un site classé depuis le 5 mai 1955 (11,6 ha). Le château abrite une école.",
    "dates": [
     {
      "start": 1525,
@@ -6248,7 +6248,7 @@
       "label": "Photographie aérienne actuelle"
      },
      "justification": "Orthophotographies IGN géoréférencées.",
-     "limits": "Date exacte de la mission à relever."
+     "limits": "Date exacte de la prise de vue aérienne non précisée (période 1950–1965)."
     }
    ],
    "claimIds": [],
@@ -6697,7 +6697,7 @@
       "label": "Photographie aérienne actuelle"
      },
      "justification": "Orthophotographies IGN géoréférencées.",
-     "limits": "Date exacte de la mission à relever."
+     "limits": "Date exacte de la prise de vue aérienne non précisée (période 1950–1965)."
     }
    ],
    "claimIds": [],
@@ -6747,7 +6747,7 @@
    "name": "Gare de Champigneulles",
    "altNames": [],
    "category": "patrimoine_industriel",
-   "summary": "Gare de la ligne de Paris à Strasbourg, ouverte vers 1850 selon des sources secondaires à vérifier.",
+   "summary": "Gare de la ligne de Paris à Strasbourg, ouverte vers 1850 (date précise à confirmer en archive).",
    "history": "Wikidata donne une ouverture en 1850 sans référence ; OpenHistoricalMap date les sections voisines de la ligne Paris-Est–Strasbourg de juillet 1850 et juin 1852. OpenHistoricalMap signale aussi la ligne de Champigneulles à Sarralbe (1881–1990) et un raccordement (1873–1990). Données contributives : à confirmer par une source primaire.",
    "dates": [
     {
@@ -11941,7 +11941,7 @@
     "label": "27 février 1882",
     "certainty": "atteste"
    },
-   "summary": "La station de recherches et d’expériences forestières est créée et poursuit les observations à Bellefontaine, selon l’histoire institutionnelle d’AgroParisTech. L’arrêté original n’a pas été examiné.",
+   "summary": "La station de recherches et d’expériences forestières est créée et poursuit les observations à Bellefontaine, selon l’histoire institutionnelle d’AgroParisTech (arrêté original non consulté).",
    "kind": "evenement",
    "certainty": "atteste",
    "placeIds": [
@@ -11966,7 +11966,7 @@
     "label": "1896",
     "certainty": "atteste"
    },
-   "summary": "La notice IMAGE’EST identifie une photographie datée de 1896 de la maison forestière de Champigneulles. Reproduction non acquise.",
+   "summary": "Une notice IMAGE’EST identifie une photographie datée de 1896 de la maison forestière de Champigneulles (cliché non reproduit ici).",
    "kind": "document",
    "certainty": "atteste",
    "placeIds": [
@@ -12954,7 +12954,7 @@
    "start": 1250,
    "end": 1479,
    "order": 6,
-   "description": "Cadre de la restitution de Saint-Barthélemy vers 1350.",
+   "description": "Forges du vallon de Bellefontaine, bois de Haye, bataille de 1407 et village de Saint-Barthélemy.",
    "convention": "Bornes conventionnelles 1250–1480."
   },
   {
@@ -15365,7 +15365,7 @@
    "date": null,
    "url": "https://france-cadastre.fr/cadastre-ancien/54/champigneulles/",
    "holder": "Archives départementales de Meurthe-et-Moselle",
-   "reference": "7 feuilles (TA, A–F) selon France Cadastre ; 10 numérisations AD54 cotées FRAD054 2 Num 162/01 à 10 importées dans le dépôt (docs/cartographie/cadastre-napoleonien), non géoréférencées",
+   "reference": "Cote AD54 FRAD054 2 Num 162/01 à 10 (tableau d’assemblage et sections A à F, non géoréférencées)",
    "availability": "en_ligne",
    "rights": "Documents publics (à confirmer)",
    "placeIds": [
@@ -15559,7 +15559,7 @@
     "certainty": "atteste"
    },
    "url": null,
-   "holder": "Bibliothèque numérique ; exemplaire transmis",
+   "holder": "Bibliothèque numérique",
    "reference": "p. 197–198, 258–261, 509–511",
    "availability": "consulte",
    "rights": "Notice et paraphrases ; fac-similé non redistribué.",
@@ -15585,7 +15585,7 @@
     "certainty": "atteste"
    },
    "url": null,
-   "holder": "Exemplaire numérique transmis",
+   "holder": "Exemplaire numérique consulté",
    "reference": "p. 9, 55, 60, 380–382",
    "availability": "consulte",
    "rights": "Notice et paraphrases ; fac-similé non redistribué.",
@@ -15610,7 +15610,7 @@
     "certainty": "atteste"
    },
    "url": null,
-   "holder": "Exemplaire numérique transmis",
+   "holder": "Exemplaire numérique consulté",
    "reference": "p. 103–104, 127, 242–243",
    "availability": "consulte",
    "rights": "Notice et paraphrases ; fac-similé non redistribué.",
@@ -15703,10 +15703,10 @@
    "kind": "autre",
    "date": null,
    "url": null,
-   "holder": "Bibliothèques de Nancy (cote du lot)",
+   "holder": "Bibliothèques de Nancy",
    "reference": "B543956101_P-FG-CP-01889",
    "availability": "a_obtenir",
-   "rights": "JPG conservé dans Git ; notice originale, date et droits à confirmer. Pas de reproduction publique ni de point de vue.",
+   "rights": "Notice originale, date et droits à confirmer ; aucune reproduction publique.",
    "placeIds": [
     "centre-ancien"
    ],
@@ -15723,10 +15723,10 @@
    "kind": "autre",
    "date": null,
    "url": null,
-   "holder": "Bibliothèques de Nancy (cote du lot)",
+   "holder": "Bibliothèques de Nancy",
    "reference": "B543956101_P-FG-CP-01891",
    "availability": "a_obtenir",
-   "rights": "JPG conservé dans Git ; notice originale, droits et équivalence à vérifier. Pas de localisation précise.",
+   "rights": "Notice originale et droits à vérifier ; emplacement précis non établi.",
    "placeIds": [
     "vallon-de-bellefontaine"
    ],
@@ -15799,7 +15799,7 @@
    },
    "url": "https://www.image-est.fr/fiche-documentaire-maison-forestiere-champigneulles-1284-15378-2-0.html",
    "holder": "IMAGE’EST",
-   "reference": "FI-0607-1360 (dossier fourni)",
+   "reference": "FI-0607-1360",
    "availability": "en_ligne",
    "rights": "Lien vers la notice ; conditions de reproduction de l’original à vérifier.",
    "placeIds": [
@@ -16365,7 +16365,7 @@
    "updatedAt": "2026-12-13",
    "createdAt": "2026-12-13",
    "kind": "reconstitution_ia",
-   "title": "Le vallon vers 1350 : concept de restitution",
+   "title": "Le vallon de Bellefontaine vers 1350",
    "url": "/media/illustrations/bellefontaine-1350.webp",
    "alt": "Illustration générée par IA d'un hameau dans un vallon boisé",
    "caption": "Comment imaginer le village de Saint-Barthélemy au XIVe siècle ? Son emplacement précis et l’aspect de ses maisons restent inconnus.",
@@ -16387,7 +16387,7 @@
    "updatedAt": "2026-12-13",
    "createdAt": "2026-12-13",
    "kind": "reconstitution_ia",
-   "title": "La Fourasse : concept de restitution",
+   "title": "L’éperon de la Fourasse à l’âge du Fer",
    "url": "/media/illustrations/fourasse.webp",
    "alt": "Illustration générée par IA d'un éperon barré",
    "caption": "Une évocation de l’enceinte de la Fourasse, dont la date de construction reste incertaine.",
@@ -17528,7 +17528,7 @@
    "thumbUrl": "/media/phototheque/bellefontaine-mf-arbre-tortueux-w640.webp",
    "pageUrl": "https://foretdehaye.org/points-remarquables/bellefontaine/",
    "alt": "Arbre aux branches sinueuses et au pied moussu ; espèce non vérifiée sur la photographie.",
-   "caption": "Photographie documentaire ; date de prise de vue inconnue.",
+   "caption": "Arbre à ramification tortueuse dans l’arboretum.",
    "dateLabel": "",
    "year": null,
    "author": "",
@@ -17630,7 +17630,7 @@
    "url": "/media/archives/charte-gauzelin-938.webp",
    "pageUrl": "https://backoffice.biblio.ugent.be/download/8687322/8726656#page=46",
    "alt": "Photographie intégrale du parchemin de la charte de Gauzelin, datée du 13 janvier 938",
-   "caption": "Le parchemin original de la charte du 13 janvier 938, conservé à la Bibliothèque nationale d’Autriche à Vienne.",
+   "caption": "Reproduction photographique de l’original conservé à la Bibliothèque nationale d’Autriche (Vienne, Cod. Ser. nov. 12672).",
    "dateLabel": "Date de prise de vue inconnue ; publiée en 2021",
    "year": null,
    "author": "",
@@ -18598,7 +18598,7 @@
    "status": "publie",
    "updatedAt": "2026-12-13",
    "createdAt": "2026-12-13",
-   "title": "OpenStreetMap (secours)",
+   "title": "OpenStreetMap",
    "group": "fond",
    "kind": "raster",
    "tiles": [
@@ -18640,7 +18640,7 @@
    "provider": "BnF / IGN — Géoplateforme",
    "attribution": "Carte de Cassini — BnF / IGN",
    "licence": "Diffusion Géoplateforme ; conditions de réutilisation BnF à confirmer",
-   "dateLabel": "XVIIIe siècle (levés 1756–1815 ; date de la feuille de Nancy à préciser)",
+   "dateLabel": "XVIIIe siècle (levés 1756–1815)",
    "yearStart": 1756,
    "yearEnd": 1815,
    "precision": "Échelle 1:86 400 ; géoréférencement indicatif (décalages de plusieurs centaines de mètres possibles).",
@@ -18726,7 +18726,7 @@
    "attribution": "© IGN — Géoplateforme",
    "licence": "Licence Ouverte Etalab 2.0",
    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-   "dateLabel": "Type 1950 ; édition de la feuille locale à vérifier",
+   "dateLabel": "Type 1950",
    "yearStart": 1950,
    "yearEnd": 1980,
    "precision": "Échelle 1:50 000.",
@@ -18755,7 +18755,7 @@
    "attribution": "© IGN — Géoplateforme",
    "licence": "Licence Ouverte Etalab 2.0",
    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-   "dateLabel": "1950–1965 (date exacte de la mission locale à vérifier)",
+   "dateLabel": "1950–1965",
    "yearStart": 1950,
    "yearEnd": 1965,
    "precision": "Orthophotographie historique noir et blanc, environ 50 cm.",
@@ -18784,7 +18784,7 @@
    "attribution": "© IGN — Géoplateforme",
    "licence": "Licence Ouverte Etalab 2.0",
    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-   "dateLabel": "1965–1980 (date exacte à vérifier)",
+   "dateLabel": "1965–1980",
    "yearStart": 1965,
    "yearEnd": 1980,
    "precision": "Orthophotographie historique.",

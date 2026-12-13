@@ -326,7 +326,7 @@ function PlaceCard({ corpus, p, onClose, onCompare }: { corpus: Corpus; p: Place
       <div className="pc-body">
         <p className="eyebrow">{CATEGORY_LABELS[p.category]}{placeSpan(p) && ` · ${placeSpan(p)}`}</p>
         <h2 id="pc-title">{p.name}</h2>
-        <CertaintyLabel value={p.certainty} prefix="Existence :" />
+        <CertaintyLabel value={p.certainty} />
         {p.summary && <p className="pc-sum">{p.summary}</p>}
         <div className="pc-actions">
           <a className="btn btn-primary" {...linkProps(paths.place(p.id))}>Ouvrir le dossier <Icon name="right" size={16} /></a>

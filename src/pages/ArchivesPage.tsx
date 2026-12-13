@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { Corpus, MapLayer } from '../../shared/schema';
 import { formatYear } from '../../shared/logic';
+import { eventTitle } from '../app/content';
 import { linkProps, paths } from '../app/router';
 import { norm, useCorpus } from '../app/useCorpus';
 import { LayerMeta } from '../atlas/LayerPanel';
-import { CERTAINTY_HELP, CertaintyMark } from '../ui/Certainty';
+import { CertaintyMark } from '../ui/Certainty';
 import { Icon } from '../ui/Icon';
 import { Figure } from '../ui/Figure';
 import { ArchiveReading } from '../ui/ArchiveReading';
@@ -312,7 +313,7 @@ function Sources({ corpus }: { corpus: Corpus }) {
 function Method({ corpus }: { corpus: Corpus }) {
   const letters = [
     ['A', 'atteste', 'Attesté', 'Un document ou un vestige permet de l’établir.'],
-    ['B', 'plausible', 'Probable', 'Plusieurs indices vont dans le même sens.'],
+    ['B', 'plausible', 'Plausible', 'Plusieurs indices vont dans le même sens.'],
     ['C', 'hypothetique', 'Hypothèse', 'Une explication possible, qui reste à vérifier.'],
     ['D', 'hypothetique', 'Indice faible', 'Un indice existe, mais il est encore insuffisant.'],
     ['E', 'inconnu', 'Inconnu', 'Les recherches ne permettent pas encore de répondre.'],
@@ -339,7 +340,7 @@ function Method({ corpus }: { corpus: Corpus }) {
           <p>
             Les images de reconstitution nous aident à imaginer le passé. Elles sont réalisées avec l’IA à partir des recherches historiques. Les bâtiments, les personnages et les paysages proposés restent une interprétation, pas des photographies d’époque.
           </p>
-          <p>Elles portent partout la mention « Restitution IA » et leurs hypothèses sont détaillées dans chaque dossier. {CERTAINTY_HELP.hypothetique}</p>
+          <p>Elles portent partout la mention « Restitution IA » et leurs hypothèses sont détaillées dans chaque dossier.</p>
         </div>
       </section>
       <section aria-labelledby="h-present">
@@ -356,7 +357,7 @@ function Method({ corpus }: { corpus: Corpus }) {
           <h2 id="h-rej">Dates écartées</h2>
           <p className="read">Les dates écartées après examen des sources sont conservées et barrées pour expliquer pourquoi elles ne sont plus retenues.</p>
           <ul className="plain-list">
-            {rejected.map((e) => <li key={e.id}><s>{e.date.label}</s> {e.title}</li>)}
+            {rejected.map((e) => <li key={e.id}><s>{e.date.label}</s> — {eventTitle(e)}</li>)}
           </ul>
         </section>
       )}

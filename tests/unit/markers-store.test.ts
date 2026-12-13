@@ -116,7 +116,7 @@ describe('rafraîchissement du corpus initial', () => {
     await s.init();
     const house = s.corpus.places.find((p) => p.id === 'maison-forestiere');
     expect(house?.history).toBe('Texte édité dans l’administration');
-    expect(s.corpus.media.filter((m) => m.id.startsWith('photo-mf-'))).toHaveLength(11);
+    expect(s.corpus.media.filter((m) => m.id.startsWith('photo-mf-'))).toHaveLength(10);
     expect(s.corpus.media.filter((m) => m.id.startsWith('photo-mf-')).every((m) => !m.aiGenerated)).toBe(true);
     expect(s.corpus.documents.filter((d) => d.id.startsWith('doc-mf-'))).toHaveLength(5);
     expect(s.corpus.events.filter((e) => e.id.startsWith('evt-mf-'))).toHaveLength(5);

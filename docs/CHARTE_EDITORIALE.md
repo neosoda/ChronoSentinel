@@ -22,21 +22,32 @@ Préférer « Carte », « Époques », « Lieux », « Archives », « Sources 
 
 Éliminer les surtitres qui répètent le titre. Laisser la photographie, la carte ou le texte dominer. Un nombre, une icône ou un badge doit aider à lire, choisir ou comprendre une preuve. Ne pas supprimer les marques de certitude, les crédits, les légendes, le focus clavier ou les alternatives textuelles. Suivre le [système graphique](DESIGN_SYSTEM.md) ; tester les écrans sur mobile et ordinateur, y compris au clavier.
 
-## Exemples
+## Vocabulaire et formulations
+
+- **À privilégier** : mots simples et concrets (« Carte », « Époques », « Lieux », « Archives », « Sources », « Restitution », « Comparer », « repère actuel », « photographie datée »).
+- **À éviter hors contexte précis** : tics promotionnels ou mécaniques (« au cœur de », « immersion unique », « expérience immersive », « voyage fascinant », « véritable témoignage », « patrimoine vivant », « point d’ancrage », « socle », « brique »), oppositions artificielles (« ce n’est pas seulement X, c’est Y »), énumérations systématiques par trois.
+- **Jamais dans l’interface publique** : notes internes de traitement d’image (« Version web : redimensionnement et compression… »), chemins du dépôt Git (`docs/...`), identifiants techniques ou consignes d’édition (« à vérifier », « source primaire à obtenir », « dans le corpus ») présentés tels quels dans une phrase éditoriale.
+
+## Exemples avant / après
 
 | Avant | Après |
 |---|---|
 | 40 lieux, chacun avec son dossier | Les lieux de Champigneulles |
 | Le saviez-vous ? | Récits et anecdotes |
 | Remonter le temps | L’époque |
+| Cadre de la restitution de Saint-Barthélemy vers 1350. | Forges du vallon de Bellefontaine, bois de Haye, bataille de 1407 et village de Saint-Barthélemy. |
+| Photographie du 24 février 2022. Version web : orientation et conversion colorimétrique si nécessaires, redimensionnement et compression ; original conservé. | *(La date figure déjà dans le surtitre de la figure ; aucune mention de pipeline n’est affichée au visiteur.)* |
+| Existence : Inconnu *(sur le Centre ancien)* | Inconnu *(ou niveau de documentation sans préfixe « Existence : »)* |
 | Comparaison documentaire : superposition exacte impossible. | Les images ne permettent pas une superposition exacte. |
 | La hauteur de chaque trait représente le nombre de lieux et d’événements documentés. | Afficher les époques et leurs dates, sans graphique décoratif. |
 | Exploration 3D indisponible | Ne pas afficher cette rubrique tant qu'aucune visite 3D n'est disponible. |
 
-## Contrôle avant livraison
+## Grille de validation anti-slop
 
 - [ ] Le texte est utile, naturel, précis et compréhensible hors contexte technique.
 - [ ] Les faits, citations, références, incertitudes, droits et identifiants sont conservés.
+- [ ] Aucune note interne (pipeline image, chemin de dépôt, TODO de vérification, jargon de développement) n’est exposée au public.
+- [ ] Les mentions de restitution IA sont claires sans être répétées trois fois de suite sur la même vignette.
 - [ ] Les sources et le corpus généré concordent ; les changements factuels éventuels sont documentés.
 - [ ] Chaque titre, action et état vide a une fonction distincte ; pas de promesse non tenue.
 - [ ] Les interfaces restent lisibles sur mobile et ordinateur, au clavier et avec les technologies d'assistance.

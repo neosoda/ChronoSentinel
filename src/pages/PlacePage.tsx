@@ -14,7 +14,7 @@ import { Viewer } from '../ui/Viewer';
 
 const LETTER: Record<string, { label: string; c: Certainty }> = {
   A: { label: 'Attesté', c: 'atteste' },
-  B: { label: 'Probable', c: 'plausible' },
+  B: { label: 'Plausible', c: 'plausible' },
   C: { label: 'Hypothèse', c: 'hypothetique' },
   D: { label: 'Indice faible', c: 'hypothetique' },
   E: { label: 'Inconnu', c: 'inconnu' },
@@ -124,7 +124,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
           <h1>{p.name}</h1>
           {p.summary && <p className="dossier-lede">{p.summary}</p>}
           <div className="dossier-facts">
-            <CertaintyLabel value={p.certainty} prefix="Existence :" />
+            <CertaintyLabel value={p.certainty} />
             <span className="fact">{PRECISION_LABELS[p.location.precision]}</span>
             {p.sensitivity !== 'public' && <span className="fact fact-warn">Localisation volontairement {p.sensitivity === 'masque' ? 'non diffusée' : 'généralisée'}</span>}
           </div>

@@ -7,7 +7,7 @@ import { useContent } from '../../data/store';
 
 const DEFAULT_CAMERA: CameraState = { center: [6.1445, 48.721], zoom: 13.6, bearing: 0, pitch: 0 };
 
-/** Atlas : la carte au cœur de l'expérience, avec frise, filtres et fiches. */
+/** Carte interactive avec frise, filtres et fiches. */
 export default function AtlasPage() {
   const { places, periods, gallery, comparisons } = useContent();
   const [params, setParams] = useSearchParams();

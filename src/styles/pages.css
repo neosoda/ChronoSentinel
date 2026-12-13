@@ -107,14 +107,14 @@
 .diptych-note a { display: inline-flex; align-items: center; gap: var(--s-1); color: var(--accent-text); }
 @media (min-width: 900px) { .diptych-pair { grid-template-columns: 1fr 1fr; } }
 
-/* Les âges : densité documentaire */
+/* Les âges : frise des périodes */
 .ages { padding-block: var(--s-9) var(--s-8); background: var(--bg); }
-.ages-band { list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(7rem, 1fr); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--s-4); scrollbar-width: thin; }
+.ages-band { list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(9.5rem, 1fr); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--s-4); scrollbar-width: thin; }
 .ages-band li { scroll-snap-align: start; border-left: var(--hairline) solid var(--line); }
 .ages-band li:last-child { border-right: var(--hairline) solid var(--line); }
 .ages-band a { display: grid; grid-template-rows: auto auto; gap: var(--s-1); padding: var(--s-3); height: 100%; text-decoration: none; color: var(--text); transition: background var(--dur-2); }
 .ages-band a:hover { background: var(--surface); }
-.ages-name { font: 400 var(--fs-lg) / 1.15 var(--font-serif); min-height: 2.3em; hyphens: auto; overflow-wrap: anywhere; }
+.ages-name { font: 400 var(--fs-lg) / 1.15 var(--font-serif); min-height: 2.3em; }
 .ages-range { font-size: var(--fs-2xs); color: var(--text-2); font-variant-numeric: tabular-nums; }
 
 /* Ce qui a disparu */
@@ -299,8 +299,8 @@
 /* ================================================================ LIEUX */
 
 .filters-bar { position: sticky; top: 64px; z-index: 5; background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(8px); border-block: var(--hairline) solid var(--line); }
-@media (max-width: 899px) { .filters-bar { top: 56px; position: static; } }
-.filters { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3) var(--s-5); padding-block: var(--s-4); }
+@media (max-width: 899px), (max-height: 820px) { .filters-bar { top: 56px; position: static; } }
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-4); padding-block: var(--s-3); }
 .filters .field-search { flex: 1 1 16rem; max-width: 22rem; }
 .filters .chips { flex: 1 1 auto; }
 .filters-inline { padding-block: 0 var(--s-4); }

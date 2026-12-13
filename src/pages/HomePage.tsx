@@ -221,7 +221,7 @@ function Featured({ corpus }: { corpus: Corpus }) {
       <div className="wrap">
         <header className="section-head">
           <h2 id="featured-title">Lieux remarquables</h2>
-          <a className="link-arrow" {...linkProps(paths.places)}>Les {corpus.places.length} lieux <Icon name="right" size={16} /></a>
+          <a className="link-arrow" {...linkProps(paths.places)}>Tous les lieux <Icon name="right" size={16} /></a>
         </header>
         <div className="featured-grid">
           <PlaceTeaser corpus={corpus} p={first} size="xl" />
@@ -277,7 +277,7 @@ function Diptychs({ corpus }: { corpus: Corpus }) {
           </figure>
           <figure>
             <div className="diptych-img"><Picture m={now} sizes="(min-width: 900px) 50vw, 100vw" /></div>
-            <figcaption><span className="diptych-when">Aujourd’hui{now.dateLabel && ` · ${now.dateLabel}`}</span>{now.title} — <Credit m={now} /></figcaption>
+            <figcaption><span className="diptych-when">{now.dateLabel ? `Photographie · ${now.dateLabel}` : 'Aujourd’hui'}</span>{now.title} — <Credit m={now} /></figcaption>
           </figure>
         </div>
         <p className="diptych-note">

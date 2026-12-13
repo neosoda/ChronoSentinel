@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-13T17:09:04.721Z",
+ "generatedAt": "2026-12-13T18:08:42.112Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -3129,6 +3129,15 @@
     "evt-projet-cuivre-1598",
     "evt-haener-1790",
     "evt-charte-gauzelin-938",
+    "evt-frise-collignon-1628",
+    "evt-frise-paturage-1693",
+    "evt-frise-baraques-toul",
+    "evt-frise-lavocat-1707",
+    "evt-frise-droits-1736",
+    "evt-frise-marie-louise-1810",
+    "evt-frise-plan-1832",
+    "evt-frise-population-1875",
+    "evt-frise-mines-1893",
     "evt-t02",
     "evt-t17",
     "evt-t10",
@@ -3450,7 +3459,8 @@
     "recit-1888-commune"
    ],
    "eventIds": [
-    "evt-notice-1888"
+    "evt-notice-1888",
+    "evt-frise-ecole-1803"
    ],
    "personIds": [],
    "reconstructionIds": [],
@@ -3643,7 +3653,8 @@
     "evt-nef-1774",
     "evt-pieta-classement-1908",
     "evt-statues-retour",
-    "evt-classement-saint-paul-1996"
+    "evt-classement-saint-paul-1996",
+    "evt-frise-cloches-1835"
    ],
    "personIds": [
     "henri-de-lorraine"
@@ -3984,6 +3995,9 @@
    "eventIds": [
     "evt-plan-h204-1741",
     "evt-fouilles-sb-1887",
+    "evt-frise-disparition-sb",
+    "evt-frise-val-1526",
+    "evt-frise-val-1590",
     "evt-t11"
    ],
    "personIds": [
@@ -4369,6 +4383,12 @@
    "eventIds": [
     "evt-projet-cuivre-1598",
     "evt-cartonnerie-1888",
+    "evt-frise-disparition-sb",
+    "evt-frise-val-1526",
+    "evt-frise-etangs-xvie",
+    "evt-frise-etang-1560",
+    "evt-frise-val-1590",
+    "evt-frise-truites-1626",
     "evt-t16",
     "evt-t21"
    ],
@@ -4519,7 +4539,10 @@
     "evt-mf-alienation-2013",
     "evt-mf-restauration-2026",
     "evt-maison-forestiere-1863",
-    "evt-pepiniere-1863"
+    "evt-pepiniere-1863",
+    "evt-frise-autochrome-1908",
+    "evt-frise-arboretum-2017",
+    "evt-frise-maison-2021"
    ],
    "personIds": [],
    "reconstructionIds": [
@@ -4651,6 +4674,7 @@
    "storyIds": [],
    "eventIds": [
     "evt-classement-fourasse",
+    "evt-frise-fourasse-1885",
     "evt-t06",
     "evt-t07"
    ],
@@ -5427,6 +5451,8 @@
     "recit-bronzes-sarrazin"
    ],
    "eventIds": [
+    "evt-frise-sarrazin-1969",
+    "evt-frise-sarrazin-publications",
     "evt-t08",
     "evt-t09"
    ],
@@ -6063,6 +6089,7 @@
    ],
    "eventIds": [
     "evt-fouille-noirval",
+    "evt-frise-noirval-rapport-2015",
     "evt-t13"
    ],
    "personIds": [
@@ -6279,7 +6306,9 @@
    "eventIds": [
     "evt-voltaire-1758",
     "evt-chateau-bas-1711",
-    "evt-site-classe-1955"
+    "evt-site-classe-1955",
+    "evt-frise-faience-1711",
+    "evt-frise-chapelle-chateau"
    ],
    "personIds": [
     "voltaire",
@@ -6491,7 +6520,10 @@
    "storyIds": [],
    "eventIds": [
     "evt-lotissement-1924",
-    "evt-mairie-1931"
+    "evt-mairie-1931",
+    "evt-frise-maison-forte",
+    "evt-frise-collignon-1628",
+    "evt-frise-chateau-haut-residence"
    ],
    "personIds": [],
    "reconstructionIds": [
@@ -6722,7 +6754,14 @@
    ],
    "eventIds": [
     "evt-brasserie-1897",
-    "evt-cite-brasserie-1924"
+    "evt-cite-brasserie-1924",
+    "evt-frise-prouve-1917",
+    "evt-frise-malterie-1924",
+    "evt-frise-grande-blonde-1950",
+    "evt-frise-boissons-1959",
+    "evt-frise-brasserie-1986",
+    "evt-frise-brasserie-2006",
+    "evt-frise-bureaux-2009"
    ],
    "personIds": [
     "antoine-trampitsch",
@@ -7522,7 +7561,9 @@
    "storyIds": [
     "memoire-toponymique-saint-barthelemy"
    ],
-   "eventIds": [],
+   "eventIds": [
+    "evt-frise-etang-1560"
+   ],
    "personIds": [],
    "reconstructionIds": [],
    "relatedPlaceIds": [
@@ -8411,7 +8452,9 @@
    ],
    "documentIds": [],
    "storyIds": [],
-   "eventIds": [],
+   "eventIds": [
+    "evt-frise-malepierre-occupation"
+   ],
    "personIds": [],
    "reconstructionIds": [],
    "relatedPlaceIds": []
@@ -9130,7 +9173,8 @@
    "documentIds": [],
    "storyIds": [],
    "eventIds": [
-    "evt-monument-morts-1922"
+    "evt-monument-morts-1922",
+    "evt-frise-monument-morts-1938"
    ],
    "personIds": [
     "jules-cayette"
@@ -9464,7 +9508,8 @@
    "storyIds": [],
    "eventIds": [
     "evt-arrestations-dago-1942",
-    "evt-paves-2023"
+    "evt-paves-2023",
+    "evt-frise-dago-1944"
    ],
    "personIds": [],
    "reconstructionIds": [],
@@ -9979,7 +10024,11 @@
     "doc-mf-morius-1868"
    ],
    "storyIds": [],
-   "eventIds": [],
+   "eventIds": [
+    "evt-frise-ecole-forestiere-1824",
+    "evt-frise-lorentz-1868",
+    "evt-frise-lorentz-1888"
+   ],
    "personIds": [
     "bernard-lorentz"
    ],
@@ -10076,7 +10125,11 @@
     "evt-mf-station-1882",
     "evt-mf-pisciculture-1904",
     "evt-pepiniere-1863",
-    "evt-pisciculture-1902"
+    "evt-pisciculture-1902",
+    "evt-frise-ecole-forestiere-1824",
+    "evt-frise-pepiniere-1925",
+    "evt-frise-arboretum-2017",
+    "evt-frise-arboretum-2023"
    ],
    "personIds": [],
    "reconstructionIds": [],
@@ -10140,7 +10193,11 @@
     "doc-notice-1888"
    ],
    "storyIds": [],
-   "eventIds": [],
+   "eventIds": [
+    "evt-frise-faience-1711",
+    "evt-frise-faience-declin",
+    "evt-frise-faience-fouilles-1988"
+   ],
    "personIds": [],
    "reconstructionIds": [
     "rec-lot-complementaire-08"
@@ -10205,7 +10262,9 @@
    ],
    "storyIds": [],
    "eventIds": [
-    "evt-papeterie-1840"
+    "evt-papeterie-1840",
+    "evt-frise-papeterie-1700",
+    "evt-frise-papeterie-1830"
    ],
    "personIds": [],
    "reconstructionIds": [],
@@ -12048,6 +12107,1157 @@
    "claimIds": [],
    "sourceIds": [
     "src-mf-restauration-2026"
+   ]
+  },
+  {
+   "id": "evt-frise-maison-forte",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Une maison forte au village",
+   "date": {
+    "start": 1401,
+    "end": 1500,
+    "label": "XVe siècle (attribution à confirmer)",
+    "certainty": "plausible"
+   },
+   "summary": "Le Château de Haut est présenté comme l’héritier d’une demeure seigneuriale fortifiée. La date de construction de ses parties anciennes reste à préciser.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "chateau-de-haut"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-chateau-haut"
+   ]
+  },
+  {
+   "id": "evt-frise-disparition-sb",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "La disparition de Saint-Barthélemy",
+   "date": {
+    "start": 1401,
+    "end": 1699,
+    "label": "XVe–XVIIe siècles (date discutée)",
+    "certainty": "hypothetique"
+   },
+   "summary": "La notice communale de 1888 évoque une peste au XVe siècle, puis une épidémie au XVIe. Le récit municipal rattache la disparition aux guerres du XVIIe siècle. La date, les causes et les étapes de l’abandon ne sont pas établies.",
+   "kind": "jalon",
+   "certainty": "hypothetique",
+   "placeIds": [
+    "saint-barthelemy",
+    "vallon-de-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05",
+    "src-s01",
+    "src-r03"
+   ]
+  },
+  {
+   "id": "evt-frise-val-1526",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Le Val de Saint-Bertremeu",
+   "date": {
+    "start": 1526,
+    "end": 1526,
+    "label": "1526 (d’après Lepage)",
+    "certainty": "plausible"
+   },
+   "summary": "Le dictionnaire de Henri Lepage relève cette forme ancienne du nom du vallon, dans un acte dont la cote est B 7615.",
+   "kind": "document",
+   "certainty": "plausible",
+   "placeIds": [
+    "saint-barthelemy",
+    "vallon-de-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-r03",
+    "src-a04"
+   ]
+  },
+  {
+   "id": "evt-frise-etangs-xvie",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "De nouveaux étangs dans le vallon",
+   "date": {
+    "start": 1501,
+    "end": 1600,
+    "label": "XVIe siècle (plan de gestion)",
+    "certainty": "plausible"
+   },
+   "summary": "Le plan de gestion de Bellefontaine attribue trois aménagements d’étangs au XVIe siècle, en plus d’étangs déjà présents. Leur configuration précise à cette époque reste à établir.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-s05"
+   ]
+  },
+  {
+   "id": "evt-frise-etang-1560",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Un étang et un ruisseau nommés Saint-Bertheleme",
+   "date": {
+    "start": 1560,
+    "end": 1560,
+    "label": "1560 (d’après Lepage)",
+    "certainty": "plausible"
+   },
+   "summary": "Henri Lepage relève cette mention dans les archives (B 7622). Elle témoigne du nom employé pour le paysage hydraulique, sans fixer le tracé du ruisseau.",
+   "kind": "document",
+   "certainty": "plausible",
+   "placeIds": [
+    "vallon-de-bellefontaine",
+    "ruisseau-saint-barthelemy"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-r03",
+    "src-a04"
+   ]
+  },
+  {
+   "id": "evt-frise-val-1590",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Le nom de Saint-Barthélemy dans les archives",
+   "date": {
+    "start": 1590,
+    "end": 1594,
+    "label": "1590–1594 (d’après Lepage)",
+    "certainty": "plausible"
+   },
+   "summary": "Le dictionnaire de Lepage relève Val Saint-Barthelemy en 1590 (B 7646) et Saint-Bartholomey en 1594 (B 7651). Ces mentions ne suffisent pas à établir que le village était encore habité.",
+   "kind": "document",
+   "certainty": "plausible",
+   "placeIds": [
+    "saint-barthelemy",
+    "vallon-de-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-r03",
+    "src-a04"
+   ]
+  },
+  {
+   "id": "evt-frise-truites-1626",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Un étang à truites",
+   "date": {
+    "start": 1626,
+    "end": 1626,
+    "label": "1626 (d’après Lepage)",
+    "certainty": "plausible"
+   },
+   "summary": "Un étang à truites est signalé par Henri Lepage. Sa localisation et les modalités de son exploitation restent à préciser.",
+   "kind": "document",
+   "certainty": "plausible",
+   "placeIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-r03"
+   ]
+  },
+  {
+   "id": "evt-frise-collignon-1628",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Les droits seigneuriaux de Georges Collignon",
+   "date": {
+    "start": 1628,
+    "end": 1628,
+    "label": "1628 (tradition documentaire)",
+    "certainty": "plausible"
+   },
+   "summary": "Georges Collignon, conseiller d’État, aurait acquis du duc de Lorraine des rentes et revenus de Champigneulles. Le récit est repris dans l’histoire du Château de Haut ; l’acte reste à retrouver.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "chateau-de-haut",
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-chateau-haut",
+    "src-wp-champigneulles"
+   ]
+  },
+  {
+   "id": "evt-frise-paturage-1693",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Un long litige sur les pâturages",
+   "date": {
+    "start": 1693,
+    "end": 1774,
+    "label": "1693–1774 (d’après la notice de 1888)",
+    "certainty": "plausible"
+   },
+   "summary": "La monographie de 1888 rapporte un procès engagé en 1693 sur la vaine pâture, c’est-à-dire le droit de faire paître les animaux sur certaines terres. Le différend n’aurait pas été entièrement réglé en 1774.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-papeterie-1700",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Les débuts de la papeterie",
+   "date": {
+    "start": 1690,
+    "end": 1710,
+    "label": "Vers 1700 (d’après la notice de 1888)",
+    "certainty": "plausible"
+   },
+   "summary": "La notice communale attribue une partie de la croissance du village à l’apparition d’une papeterie vers 1700. Sa date de fondation et son implantation exacte restent à préciser.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "papeterie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-baraques-toul",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Les Baraques de Toul",
+   "date": {
+    "start": 1690,
+    "end": 1710,
+    "label": "Vers 1700 (d’après la notice de 1888)",
+    "certainty": "plausible"
+   },
+   "summary": "Selon la notice de 1888, les baraques auraient été construites pour sécuriser le passage en forêt. En 1888, l’auteur y compte 28 habitants et signale deux auberges.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-chateau-haut-residence",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "De la maison forte à la demeure",
+   "date": {
+    "start": 1701,
+    "end": 1725,
+    "label": "Début du XVIIIe siècle",
+    "certainty": "plausible"
+   },
+   "summary": "Claude-Charles de Malvoisin aurait transformé l’ancienne maison forte et son jardin en résidence seigneuriale.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "chateau-de-haut"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-chateau-haut"
+   ]
+  },
+  {
+   "id": "evt-frise-lavocat-1707",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Naissance d’Antoine Lavocat",
+   "date": {
+    "start": 1707,
+    "end": 1707,
+    "label": "17 février 1707 (d’après la notice de 1888)",
+    "certainty": "plausible"
+   },
+   "summary": "La notice communale présente Antoine Lavocat comme serrurier, inventeur et auteur de travaux sur la vigne. Elle situe sa naissance à Champigneulles en février 1707.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-faience-1711",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "La manufacture de faïence",
+   "date": {
+    "start": 1711,
+    "end": 1712,
+    "label": "1711–1712 (datation discutée)",
+    "certainty": "plausible"
+   },
+   "summary": "Une étude historique situe la création de la manufacture dans le parc du château en août 1711 ; d’autres synthèses donnent 1712. La notice de 1888 mentionne aussi une date vers 1700. L’emprise de l’atelier reste inconnue.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "faiencerie",
+    "chateau-de-bas"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-frise-faience-histoire",
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-chapelle-chateau",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "La chapelle du château",
+   "date": {
+    "start": 1715,
+    "end": 1716,
+    "label": "1715–1716 (d’après la notice de 1888)",
+    "certainty": "plausible"
+   },
+   "summary": "La monographie rapporte une construction en 1715 et une bénédiction en 1716. Les actes et les phases du bâtiment restent à examiner.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "chateau-de-bas"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-faience-declin",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Le déclin de la faïencerie",
+   "date": {
+    "start": 1728,
+    "end": 1754,
+    "label": "Après 1728, jusqu’en 1754 (étude de 1999)",
+    "certainty": "plausible"
+   },
+   "summary": "L’étude de Chantal Soudée Lacombe situe le déclin de la manufacture après 1728, jusqu’en 1754. La chronologie de la cessation d’activité reste à collationner.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "faiencerie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-frise-faience-histoire"
+   ]
+  },
+  {
+   "id": "evt-frise-droits-1736",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Rachats de droits et partage de prés",
+   "date": {
+    "start": 1736,
+    "end": 1737,
+    "label": "1736–1737 (d’après la notice de 1888)",
+    "certainty": "plausible"
+   },
+   "summary": "La notice communale rapporte des emprunts et rachats de droits en 1736, puis un partage de prés en 1737. Les actes d’origine restent à retrouver.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-ecole-1803",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Les fonctions de l’instituteur",
+   "date": {
+    "start": 1803,
+    "end": 1803,
+    "label": "25 floréal an XI (1803), copie de 1888",
+    "certainty": "plausible"
+   },
+   "summary": "La monographie reproduit une délibération fixant le traitement, le logement et les fonctions de l’instituteur, dont l’entretien de l’horloge et la sonnerie. La copie témoigne du fonctionnement scolaire rapporté pour 1803.",
+   "kind": "document",
+   "certainty": "plausible",
+   "placeIds": [
+    "centre-ancien"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-marie-louise-1810",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Préparer l’accueil de Marie-Louise",
+   "date": {
+    "start": 1810,
+    "end": 1810,
+    "label": "18 mars 1810, copie de 1888",
+    "certainty": "plausible"
+   },
+   "summary": "Une délibération reproduite en 1888 prévoit l’accueil de Marie-Louise aux Fonds de Toul, avec musique, danses et collation. Le programme écrit ne démontre pas que toutes les festivités eurent lieu.",
+   "kind": "document",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-ecole-forestiere-1824",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Création de l’École royale forestière de Nancy",
+   "date": {
+    "start": 1824,
+    "end": 1824,
+    "label": "26 août 1824",
+    "certainty": "atteste"
+   },
+   "summary": "L’institution dirigée par Bernard Lorentz est créée en 1824. Elle installera une pépinière à Bellefontaine en 1863 ; 1824 ne date pas la construction de la maison.",
+   "kind": "jalon",
+   "certainty": "atteste",
+   "placeIds": [
+    "pisciculture-bellefontaine",
+    "stele-lorentz"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-agroparistech-bellefontaine"
+   ]
+  },
+  {
+   "id": "evt-frise-papeterie-1830",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Une papeterie innovante",
+   "date": {
+    "start": 1825,
+    "end": 1835,
+    "label": "Vers 1830 (d’après la notice de 1888)",
+    "certainty": "plausible"
+   },
+   "summary": "La notice évoque des débouchés importants et le brevet de Gentil pour du papier issu notamment de paille et d’autres matières végétales.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "papeterie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-plan-1832",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Le territoire de Champigneulles en 1832",
+   "date": {
+    "start": 1832,
+    "end": 1832,
+    "label": "1832 (année représentée)",
+    "certainty": "atteste"
+   },
+   "summary": "Une planche conservée avec la monographie communale de 1888 représente le territoire en 1832, ses sections, ses chemins et ses étangs. L’année représentée ne date pas nécessairement la fabrication matérielle de la planche.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-cloches-1835",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Les cloches de Saint-Epvre",
+   "date": {
+    "start": 1835,
+    "end": 1835,
+    "label": "1835 (d’après la notice de 1888)",
+    "certainty": "plausible"
+   },
+   "summary": "La description de l’église en 1888 indique trois cloches datées de 1835, lecture à confirmer sur le manuscrit.",
+   "kind": "document",
+   "certainty": "plausible",
+   "placeIds": [
+    "eglise-saint-epvre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-lorentz-1868",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Un dessin dédié à Bernard Lorentz",
+   "date": {
+    "start": 1868,
+    "end": 1868,
+    "label": "1868 (dessin identifié, lieu incertain)",
+    "certainty": "hypothetique"
+   },
+   "summary": "Une notice IMAGE’EST attribue à Joseph Morius un dessin intitulé Monument à la mémoire de Bernard Lorentz. L’identité du monument représenté avec l’obélisque de Bellefontaine reste à vérifier.",
+   "kind": "document",
+   "certainty": "hypothetique",
+   "placeIds": [
+    "stele-lorentz"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-mf-morius"
+   ]
+  },
+  {
+   "id": "evt-frise-population-1875",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Le village atteint environ 1 530 habitants",
+   "date": {
+    "start": 1875,
+    "end": 1875,
+    "label": "1875 (estimation rapportée en 1888)",
+    "certainty": "plausible"
+   },
+   "summary": "La monographie de 1888 rapporte environ 1 530 habitants pour 1875, puis 2 573 hors garnison en 1888. Les recensements permettraient de préciser cette croissance.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-fourasse-1885",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Des fouilles anciennes à la Fourasse",
+   "date": {
+    "start": 1885,
+    "end": 1886,
+    "label": "1885–1886 (d’après la notice de 1888)",
+    "certainty": "plausible"
+   },
+   "summary": "L’instituteur rapporte des fouilles par la faculté de Nancy en 1885 et 1886. Les rapports et inventaires restent à retrouver ; leur interprétation de l’enceinte comme romaine n’est pas retenue comme une datation.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "fourasse"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05",
+    "src-r05",
+    "src-s11"
+   ]
+  },
+  {
+   "id": "evt-frise-lorentz-1888",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "L’obélisque Lorentz dans la notice communale",
+   "date": {
+    "start": 1888,
+    "end": 1888,
+    "label": "Septembre 1888",
+    "certainty": "atteste"
+   },
+   "summary": "La notice situe la source de Bellefontaine au pied du monument de Lorentz. Elle documente sa présence en 1888, sans donner sa date d’érection.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "stele-lorentz"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-a05"
+   ]
+  },
+  {
+   "id": "evt-frise-mines-1893",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Une demande de concession minière",
+   "date": {
+    "start": 1893,
+    "end": 1893,
+    "label": "1893",
+    "certainty": "atteste"
+   },
+   "summary": "La notice IMAGE’EST recense un avis relatif à une demande de Xavier Rogé qui inclut Champigneulles. L’existence de cette demande ne démontre pas son acceptation.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-frise-concession-1893"
+   ]
+  },
+  {
+   "id": "evt-frise-autochrome-1908",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Bellefontaine en couleurs",
+   "date": {
+    "start": 1908,
+    "end": 1912,
+    "label": "1908–1912",
+    "certainty": "atteste"
+   },
+   "summary": "Un autochrome de Paul Michels conservé dans le fonds IMAGE’EST est identifié comme une vue de la maison forestière. Cette technique permettait des photographies en couleurs sur plaque de verre.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "maison-forestiere"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-frise-autochrome-michels"
+   ]
+  },
+  {
+   "id": "evt-frise-prouve-1917",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Victor Prouvé et la publicité de la brasserie",
+   "date": {
+    "start": 1917,
+    "end": 1917,
+    "label": "1917 (signature)",
+    "certainty": "atteste"
+   },
+   "summary": "Une affiche liée à la brasserie de Champigneulles, conservée au musée de la bière et du pays de Stenay, porte la signature datée de Victor Prouvé.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "brasserie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-frise-prouve-1917"
+   ]
+  },
+  {
+   "id": "evt-frise-malterie-1924",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Une seconde malterie",
+   "date": {
+    "start": 1924,
+    "end": 1924,
+    "label": "1924 (selon la mairie)",
+    "certainty": "plausible"
+   },
+   "summary": "La mairie rapporte la création d’une seconde malterie en 1924, à l’époque du développement de la cité ouvrière Beausoleil.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "brasserie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-frise-brasserie-mairie"
+   ]
+  },
+  {
+   "id": "evt-frise-pepiniere-1925",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Une vue de la pépinière et de la pisciculture",
+   "date": {
+    "start": 1920,
+    "end": 1930,
+    "label": "Vers 1925",
+    "certainty": "atteste"
+   },
+   "summary": "Le fonds AgroParisTech conserve une photographie de l’ensemble de Bellefontaine, datée approximativement de 1925 par la notice IMAGE’EST.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "pisciculture-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-mf-pepiniere-1925"
+   ]
+  },
+  {
+   "id": "evt-frise-monument-morts-1938",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Déplacement du monument aux morts",
+   "date": {
+    "start": 1938,
+    "end": 1938,
+    "label": "1938 (date à confirmer)",
+    "certainty": "plausible"
+   },
+   "summary": "Le récit patrimonial rapporte le déplacement du monument en 1938. La date et les circonstances sont à confirmer par les archives municipales.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "monument-aux-morts"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-wp-champigneulles"
+   ]
+  },
+  {
+   "id": "evt-frise-malepierre-occupation",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "La mémoire des fusillés de la Malepierre",
+   "date": {
+    "start": 1940,
+    "end": 1944,
+    "label": "1940–1944",
+    "certainty": "plausible"
+   },
+   "summary": "Pendant l’Occupation, des résistants sont exécutés dans le secteur forestier. Le monument rappelle ces victimes ; les listes nominatives et les dates restent à documenter.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "monument-malepierre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-tourisme54-malpierre",
+    "src-wp-champigneulles"
+   ]
+  },
+  {
+   "id": "evt-frise-dago-1944",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Arrestation de Virgilio Dago",
+   "date": {
+    "start": 1944,
+    "end": 1944,
+    "label": "18 août 1944 (pavé de mémoire)",
+    "certainty": "plausible"
+   },
+   "summary": "L’inscription du pavé de mémoire situe son arrestation au 18 août 1944. Il est ensuite déporté et meurt en janvier 1945 à Dora-Ellrich.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "paves-memoire-dago"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-osm"
+   ]
+  },
+  {
+   "id": "evt-frise-grande-blonde-1950",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "La Grande Blonde",
+   "date": {
+    "start": 1950,
+    "end": 1950,
+    "label": "1950 (récit patrimonial)",
+    "certainty": "plausible"
+   },
+   "summary": "La brasserie commercialise sa Grande Blonde en bouteille, selon le récit de l’office de tourisme.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "brasserie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-brasseries"
+   ]
+  },
+  {
+   "id": "evt-frise-boissons-1959",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "La brasserie se diversifie",
+   "date": {
+    "start": 1959,
+    "end": 1959,
+    "label": "1959 (selon la mairie)",
+    "certainty": "plausible"
+   },
+   "summary": "La mairie date de 1959 le développement de la production de boissons sans alcool.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "brasserie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-frise-brasserie-mairie"
+   ]
+  },
+  {
+   "id": "evt-frise-sarrazin-1969",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "La villa romaine et le Dionysos mis au jour",
+   "date": {
+    "start": 1969,
+    "end": 1969,
+    "label": "1969",
+    "certainty": "atteste"
+   },
+   "summary": "Une fouille de sauvetage révèle une villa gallo-romaine et une statuette en alliage cuivreux dans un dépôt de cave. Le musée Lorrain conserve cette œuvre, inventaire 2007.0.2126.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "au-sarrazin"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-s16",
+    "src-r07"
+   ]
+  },
+  {
+   "id": "evt-frise-sarrazin-publications",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Les découvertes du Sarrazin publiées",
+   "date": {
+    "start": 1970,
+    "end": 1972,
+    "label": "1970–1972",
+    "certainty": "atteste"
+   },
+   "summary": "Les notices de Gallia de 1970 et 1972 décrivent les structures et le mobilier des fouilles. Elles sont complétées par l’article de Lucien Geindre et Philippe Schneider paru en 1972.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "au-sarrazin"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-r07",
+    "src-s15",
+    "src-r24"
+   ]
+  },
+  {
+   "id": "evt-frise-brasserie-1986",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "La brasserie rejoint Kronenbourg",
+   "date": {
+    "start": 1986,
+    "end": 1986,
+    "label": "1986 (récit secondaire)",
+    "certainty": "plausible"
+   },
+   "summary": "La chronologie industrielle rapportée dans les synthèses situe l’intégration aux Brasseries Kronenbourg en 1986. Les archives de l’entreprise restent à recouper.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "brasserie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-wp-champigneulles"
+   ]
+  },
+  {
+   "id": "evt-frise-faience-fouilles-1988",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "La faïencerie retrouvée",
+   "date": {
+    "start": 1988,
+    "end": 1988,
+    "label": "1988",
+    "certainty": "atteste"
+   },
+   "summary": "Une publication de Denise Collard-Moniotte en 1999 mentionne des fouilles de 1988 confirmant l’existence de la fabrique. Le rapport et les inventaires du mobilier restent à retrouver.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "faiencerie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-frise-faience-production"
+   ]
+  },
+  {
+   "id": "evt-frise-brasserie-2006",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Un nouveau propriétaire pour la brasserie",
+   "date": {
+    "start": 2006,
+    "end": 2006,
+    "label": "2006 (récit secondaire)",
+    "certainty": "plausible"
+   },
+   "summary": "Les synthèses rapportent la reprise de la brasserie par un groupe allemand en 2006. La chronologie juridique de l’opération reste à confirmer.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "brasserie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-wp-champigneulles"
+   ]
+  },
+  {
+   "id": "evt-frise-bureaux-2009",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Les Grands Bureaux disparaissent",
+   "date": {
+    "start": 2009,
+    "end": 2009,
+    "label": "Fin 2009 (récit patrimonial)",
+    "certainty": "plausible"
+   },
+   "summary": "Le récit historique de la brasserie signale la démolition des Grands Bureaux, ornés d’une sculpture de Gambrinus attribuée à Alfred Finot.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "brasserie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-ot-brasseries",
+    "src-wp-champigneulles"
+   ]
+  },
+  {
+   "id": "evt-frise-noirval-rapport-2015",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Le rapport de fouilles de Bonnefontaine",
+   "date": {
+    "start": 2015,
+    "end": 2015,
+    "label": "2015",
+    "certainty": "atteste"
+   },
+   "summary": "Le rapport Inrap de M. Dohr, M. Leroy et leurs collaborateurs, identifié dans la bibliographie, présente les recherches sur l’établissement sidérurgique médiéval.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "noirval-bonnefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-r11"
+   ]
+  },
+  {
+   "id": "evt-frise-arboretum-2017",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "L’arboretum acquis par le Département",
+   "date": {
+    "start": 2017,
+    "end": 2017,
+    "label": "2017",
+    "certainty": "atteste"
+   },
+   "summary": "Le dossier CAUE rapporte l’acquisition du site de l’arboretum par le Département. La maison forestière constitue un bien distinct, alors concerné par une tentative de vente.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "pisciculture-bellefontaine",
+    "maison-forestiere"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-frise-arboretum-caue",
+    "src-frise-maison-2017"
+   ]
+  },
+  {
+   "id": "evt-frise-maison-2021",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "L’avenir de la maison forestière en question",
+   "date": {
+    "start": 2021,
+    "end": 2021,
+    "label": "9 avril 2021",
+    "certainty": "plausible"
+   },
+   "summary": "La presse locale signale un nouveau risque de vente de la maison, encore propriété de l’État selon l’article. Cette indication décrit la situation de 2021.",
+   "kind": "document",
+   "certainty": "plausible",
+   "placeIds": [
+    "maison-forestiere"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-frise-maison-2021"
+   ]
+  },
+  {
+   "id": "evt-frise-arboretum-2023",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Une concertation pour l’arboretum",
+   "date": {
+    "start": 2023,
+    "end": 2023,
+    "label": "Mars–juin 2023",
+    "certainty": "atteste"
+   },
+   "summary": "Le CAUE accompagne une démarche participative de valorisation du site forestier et de l’ancienne pisciculture.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "pisciculture-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-frise-arboretum-caue"
    ]
   },
   {
@@ -14624,6 +15834,114 @@
    "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052209547/2026-05-09",
    "kind": "archive",
    "access": "Extrait officiel indexé ; maison forestière listée parmi les biens pouvant être aliénés. Ne démontre pas une vente.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-frise-faience-histoire",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Chantal Soudée Lacombe, Le renouveau de la céramique en région lorraine de 1700 à 1730, I : historique, Sèvres 8, 1999, p. 42–46",
+   "url": "https://doi.org/10.3406/sevre.1999.1382",
+   "kind": "article",
+   "access": "p. 42 consultée, p. 43–44 extraits indexés lors de la recherche du 12/12/2026 ; dates et actes à collationner.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-frise-faience-production",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Denise Collard-Moniotte, Le renouveau de la céramique en région lorraine de 1700 à 1730, II : la production, Sèvres 8, 1999, p. 47–53",
+   "url": "https://doi.org/10.3406/sevre.1999.1383",
+   "kind": "article",
+   "access": "p. 47 consultée lors de la recherche du 12/12/2026 ; mention de fouilles en 1988, rapport original non acquis.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-frise-concession-1893",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "IMAGE’EST, Demande en concession minière (Maxéville), FI-0981-0007, 1893",
+   "url": "https://www.image-est.fr/fiche-documentaire-demande-en-concession-miniere-maxeville-1442-27200-2-0.html",
+   "kind": "notice",
+   "access": "Notice consultée le 12/12/2026 ; demande incluant Champigneulles, non octroi. Affiche et dates précises à collationner.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-frise-prouve-1917",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "POP Joconde M0522073567, affiche de Victor Prouvé, musée de la bière et du pays de Stenay, inv. 2009.1.2",
+   "url": "https://pop.culture.gouv.fr/notice/joconde/M0522073567",
+   "kind": "notice",
+   "access": "Notice consultée le 12/12/2026 ; signature datée 1917.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-frise-brasserie-mairie",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Mairie de Champigneulles, La brasserie",
+   "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/patrimoine/la-brasserie",
+   "kind": "site_web",
+   "access": "Notice municipale consultée le 12/12/2026 ; dates industrielles rapportées, archives d'entreprise à recouper.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-frise-autochrome-michels",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "IMAGE’EST, Maison forestière (Champigneulles), Paul Michels, FI-0497-4346, 1908–1912",
+   "url": "https://www.image-est.fr/fiche-documentaire-maison-forestiere-champigneulles-1284-40877-2-0.html",
+   "kind": "notice",
+   "access": "Notice du fonds recensée dans le dossier du 13/12/2026 ; original non acquis, droits à vérifier.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-frise-arboretum-caue",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "CAUE 54, Démarche participative pour l’aménagement de l’arboretum-pisciculture de Bellefontaine",
+   "url": "https://www.caue54.fr/action/227-Demarche-participative-pour-l-amenagement-de-l-arboretum-pisciculture-de-Bellefontaine",
+   "kind": "rapport",
+   "access": "Dossier du 13/12/2026 : acquisition départementale de l’arboretum en 2017, concertation en 2023 ; pas de transfert automatique de la maison.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-frise-maison-2017",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "L’Est Républicain, Des squatteurs dans la maison forestière, 7 octobre 2017",
+   "url": "https://www.estrepublicain.fr/edition-de-nancy-agglomeration/2017/10/07/des-squatteurs-dans-la-maison-forestiere",
+   "kind": "article",
+   "access": "Extrait et photographies recensés dans le dossier du 13/12/2026 ; situation foncière de l’époque.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-frise-maison-2021",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "L’Est Républicain, Bellefontaine : la maison forestière risque à nouveau une mise en vente, 9 avril 2021",
+   "url": "https://www.estrepublicain.fr/environnement/2021/04/09/bellefontaine-la-maison-forestiere-risque-a-nouveau-une-mise-en-vente",
+   "kind": "article",
+   "access": "Source recensée dans le dossier du 13/12/2026 ; indique la situation à cette date.",
    "superseded": false,
    "rights": ""
   }

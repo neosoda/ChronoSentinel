@@ -184,7 +184,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
             )}
             {center && p.sensitivity === 'public' && (
               <p className="small muted meta-line">
-                {center && p.sensitivity === 'public' && externalLinks(center[0], center[1]).map((l, i) => (
+                {externalLinks(center[0], center[1]).map((l, i) => (
                   <span key={l.label}>{i > 0 && ' · '}<a href={l.href} target="_blank" rel="noreferrer">{l.label}</a></span>
                 ))}
               </p>
@@ -202,7 +202,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
               {media.restitutions.length > 0 && (
                 <div className="restitutions">
                   <p className="callout">
-                    Ces images réalisées avec l’IA permettent d’imaginer le lieu autrefois, à partir des connaissances historiques.
+                    Ces images réalisées avec l’IA proposent une vision possible du lieu autrefois.
                   </p>
                   <div className={`gallery n-${Math.min(media.restitutions.length, 2)}`}>
                     {media.restitutions.map((m) => <Figure key={m.id} m={m} corpus={corpus} onOpen={() => open(m)} sizes="(min-width: 1100px) 45vw, 100vw" />)}
@@ -246,7 +246,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
                               <Icon name="layers" size={18} /> Afficher {corpus.mapLayers.find((l) => l.id === c.after.layerId)?.title ?? c.after.label} sur la carte
                             </a>
                           )}
-                          <p className="small muted">Les vues ne montrent pas exactement le même point de vue.</p>
+                          <p className="small muted">Ces documents ne peuvent pas être superposés avec précision.</p>
                         </div>
                       )}
                     </li>
@@ -336,7 +336,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
               <ul className="dates">
                 {p.dates.map((d, i) => <li key={i}><CertaintyLabel value={d.certainty} /> <span>{d.label}</span></li>)}
               </ul>
-              <p className="small">{PRECISION_LABELS[p.location.precision]} · certitude de l’emplacement : {CERTAINTY_LABELS[p.location.certainty].toLowerCase()}</p>
+              <p className="small">{PRECISION_LABELS[p.location.precision]} · emplacement {CERTAINTY_LABELS[p.location.certainty].toLowerCase()}</p>
               {p.location.method && <details className="disclosure"><summary>Comment le lieu a-t-il été situé ?</summary><p className="small muted">{p.location.method} <SourceRefs ids={p.location.sourceIds} corpus={corpus} /></p></details>}
             </section>
           )}

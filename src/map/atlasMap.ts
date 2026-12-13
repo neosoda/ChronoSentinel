@@ -184,6 +184,7 @@ export class AtlasMap {
   private activeBasemap: string | null = null;
   private tileOk = 0;
   private tileErr = 0;
+  private tileDeadline: number | undefined;
   private overlays: OverlayState[] = [];
   private year: number | null = null;
   private hover: maplibregl.Popup;
@@ -216,8 +217,15 @@ export class AtlasMap {
       this.map.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-right');
     }
     this.hover = new maplibregl.Popup({ closeButton: false, closeOnClick: false, className: 'cs-tooltip', offset: 14 });
-    this.ready = new Promise((res) => this.map.once('load', () => res()));
-    this.map.on('load', () => this.setup());
+    this.ready = new Promise((res) => this.map.once('load', () => {
+      try {
+        this.setup();
+        res();
+      } catch (error) {
+        // La page publique détecte l'absence de disponibilité et passe en 2D.
+        console.error('Initialisation de la carte impossible', error);
+      }
+    }));
     this.map.on('error', (e) => {
       const src = (e as unknown as { sourceId?: string }).sourceId;
       if (src === 'basemap') this.onTileError();
@@ -225,7 +233,10 @@ export class AtlasMap {
     this.map.on('sourcedata', (e) => {
       if (e.sourceId === 'basemap' && e.tile && (e as unknown as { tile?: { state?: string } }).tile?.state === 'loaded') {
         this.tileOk++;
-        if (this.tileOk === 1) this.opts.onBasemapState?.(this.activeBasemap === this.wantedBasemap ? 'ok' : 'fallback', this.activeBasemap);
+        if (this.tileOk === 1) {
+          window.clearTimeout(this.tileDeadline);
+          this.opts.onBasemapState?.(this.activeBasemap === this.wantedBasemap ? 'ok' : 'fallback', this.activeBasemap);
+        }
       }
     });
     this.map.on('styleimagemissing', (e) => {
@@ -381,6 +392,7 @@ export class AtlasMap {
 
   private applyBasemap(id: string | null) {
     const m = this.map;
+    window.clearTimeout(this.tileDeadline);
     if (m.getLayer('basemap')) m.removeLayer('basemap');
     if (m.getSource('basemap')) m.removeSource('basemap');
     this.activeBasemap = id;
@@ -397,6 +409,12 @@ export class AtlasMap {
     });
     m.addLayer({ id: 'basemap', type: 'raster', source: 'basemap', paint: { 'raster-fade-duration': 150 } }, this.firstOverlayId());
     this.opts.onBasemapState?.('loading', id);
+    this.tileDeadline = window.setTimeout(() => {
+      if (this.tileOk === 0) {
+        this.tileErr = 3;
+        this.onTileError();
+      }
+    }, 10_000);
   }
 
   private onTileError() {
@@ -540,6 +558,7 @@ export class AtlasMap {
   }
 
   destroy() {
+    window.clearTimeout(this.tileDeadline);
     this.map.remove();
   }
 }

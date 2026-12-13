@@ -41,8 +41,10 @@ export function LayerPanel(props: {
   terrain: boolean;
   onTerrain: (b: boolean) => void;
   basemapState: { state: BasemapState; active: string | null };
+  rasterOnly?: boolean;
 }) {
-  const { layers, overlays, onOverlays } = props;
+  const { overlays, onOverlays } = props;
+  const layers = props.rasterOnly ? props.layers.filter((l) => l.kind === 'raster') : props.layers;
   const [info, setInfo] = useState<string | null>(null);
   const basemaps = layers.filter((l) => l.basemap);
   const suggested = layersForWindow(layers, props.time, props.periods);
@@ -122,7 +124,7 @@ export function LayerPanel(props: {
                 </div>
               );
             })}
-            {g.id === 'relief' && (
+            {g.id === 'relief' && !props.rasterOnly && (
               <label className="layer-row">
                 <input type="checkbox" checked={props.terrain} onChange={(e) => props.onTerrain(e.target.checked)} /> Relief 3D (inclinaison)
               </label>

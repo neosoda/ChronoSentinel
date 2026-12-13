@@ -13,7 +13,7 @@ import { AtlasMap, type BasemapState, type OverlayState } from '../../map/atlasM
 import { CertaintyLabel } from '../../ui/Certainty';
 import { AiNotice, Picture } from '../../ui/Figure';
 import { Icon } from '../../ui/Icon';
-import { Locator } from '../../ui/Locator';
+import { RasterFallback } from './RasterFallback';
 import { Failure, Loading, Shell } from '../../ui/Shell';
 import { TimeBar } from './TimeBar';
 
@@ -104,11 +104,31 @@ function Explorer({ data }: { data: AtlasData }) {
       });
     } catch {
       setNoWebgl(true);
+      setCompare(null);
       return;
     }
+    let alive = true;
+    const fallback = () => {
+      if (!alive) return;
+      setCompare(null);
+      setTerrain(false);
+      setNoWebgl(true);
+    };
+    const deadline = window.setTimeout(fallback, 12_000);
+    const canvas = m.map.getCanvas();
+    canvas.addEventListener('webglcontextlost', fallback);
+    void m.whenReady().then(() => window.clearTimeout(deadline));
     setAtlas(m);
     (window as unknown as { __atlas?: AtlasMap }).__atlas = m;
-    return () => { m.destroy(); setAtlas(null); };
+    return () => {
+      alive = false;
+      window.clearTimeout(deadline);
+      canvas.removeEventListener('webglcontextlost', fallback);
+      const debug = window as unknown as { __atlas?: AtlasMap };
+      if (debug.__atlas === m) delete debug.__atlas;
+      m.destroy();
+      setAtlas(null);
+    };
   }, [corpus, data.commune, noWebgl]);
 
   useEffect(() => {
@@ -191,7 +211,7 @@ function Explorer({ data }: { data: AtlasData }) {
     else stageEl.current?.requestFullscreen?.();
   };
 
-  const notice = !compare && !noticeHidden && (bm.state === 'fallback' || bm.state === 'offline')
+  const notice = !noWebgl && !compare && !noticeHidden && (bm.state === 'fallback' || bm.state === 'offline')
     ? bm.state === 'fallback' ? 'Fond IGN indisponible : fond OpenStreetMap de secours.' : 'Fonds cartographiques injoignables : rendu hors ligne (limite communale et lieux).'
     : null;
   const activeLayers = overlays.length;
@@ -201,17 +221,16 @@ function Explorer({ data }: { data: AtlasData }) {
       <h1 className="sr-only">Carte historique de Champigneulles</h1>
       <div ref={mapEl} className="explorer-map" data-testid="map" role="application" aria-label="Carte interactive. Le bouton Lieux ouvre une liste accessible des lieux." />
       {noWebgl && (
-        <div className="map-static">
-          <Locator
-            commune={data.commune}
-            marks={places.filter((p) => p.geometry).map((p) => ({ id: p.id, geometry: p.geometry!, certainty: p.location.certainty }))}
-            focus={selected}
-            title="Plan statique de la commune et des lieux"
-          />
-          <p className="map-static-note" role="status">
-            La carte interactive demande WebGL, indisponible dans ce navigateur. Plan simplifié ci-dessus ; la liste des lieux, les dossiers et les époques restent accessibles.
-          </p>
-        </div>
+        <RasterFallback
+          commune={data.commune}
+          places={places}
+          layers={corpus.mapLayers}
+          basemap={basemap}
+          overlays={overlays}
+          selected={selected}
+          onSelect={setSelected}
+          onBasemapState={setBm}
+        />
       )}
 
       <div className="map-dock" role="toolbar" aria-label="Outils de la carte">
@@ -272,6 +291,7 @@ function Explorer({ data }: { data: AtlasData }) {
                 terrain={terrain}
                 onTerrain={setTerrain}
                 basemapState={bm}
+                rasterOnly={noWebgl}
               />
             )}
           </div>

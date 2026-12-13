@@ -85,3 +85,8 @@ Neo a validé les huit images et confirmé les droits de diffusion. Elles sont a
 
 Accueil « porte du temps », carte plein écran, 11 chapitres d'époque, index et dossiers muséaux des lieux, archives (cartes, documents, sources, méthode), recherche globale, design system centralisé. Restitutions : les 24 images des lots complémentaire et « huit » (publiées sur main) et les deux concepts Bellefontaine 1350 et Fourasse (D-24) sont servies en WebP 640/1280/plein. Typecheck, lint, 55 tests unitaires, 56 tests Playwright dont contrôle axe-core WCAG AA réussis le 12/12/2026 dans le conteneur. Rapport, mesures et limites : [REFONTE_V3.md](REFONTE_V3.md). Suites : recette visuelle en production (photos Wikimedia, fonds IGN), lot `revue-2026-12-12`, performance de la carte sur mobile, test avec des visiteurs.
 
+
+
+## Correctif carte 2D — 13/12/2026
+
+CS-016/CS-008 : repli raster SVG sur les fonds et couches raster du catalogue existant, avec déplacement, zoom, limite communale et lieux publics. Aucun service ni dépendance ajoutés. Si les fonds ne répondent pas, secours OSM puis géométries locales ; relief 3D, données non raster et comparaison désactivés dans ce mode. Repli également après 12 s sans initialisation MapLibre ou perte du contexte WebGL. Tests de non-régression sans WebGL ajoutés ; validation navigateur réelle et déploiement restent requis.

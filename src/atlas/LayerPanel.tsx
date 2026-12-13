@@ -76,7 +76,7 @@ export function LayerPanel(props: {
             </ul>
           ) : (
             <p className="muted">
-              Aucune carte d’époque n’existe pour cette période. La carte actuelle, le relief et les données archéologiques servent de référence.
+              Pour cette époque, explorez les lieux sur la carte actuelle.
             </p>
           )}
         </section>
@@ -92,8 +92,8 @@ export function LayerPanel(props: {
             </label>
           ))}
         </div>
-        {props.basemapState.state === 'offline' && <p className="warn">Aucun fond joignable : rendu hors ligne.</p>}
-        {props.basemapState.state === 'fallback' && <p className="warn">Fond de secours actif (OpenStreetMap).</p>}
+        {props.basemapState.state === 'offline' && <p className="warn">Carte temporairement indisponible.</p>}
+        {props.basemapState.state === 'fallback' && <p className="warn">Carte OpenStreetMap affichée.</p>}
       </section>
 
       {GROUPS.map((g) => {
@@ -133,9 +133,6 @@ export function LayerPanel(props: {
         );
       })}
 
-      <p className="muted small">
-        Tuiles servies en direct par l’IGN, OpenStreetMap, OpenHistoricalMap et AWS Open Data : aucune copie locale, aucun téléchargement massif.
-      </p>
     </div>
   );
 }

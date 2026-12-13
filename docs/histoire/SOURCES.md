@@ -1,5 +1,12 @@
 # Registre de sources et preuves
 
+## Acquisition du 13 décembre 2026 — Charte de Gauzelin
+
+- **R34** — [TELMA / ARTEM-CMJS 5023](https://telma.irht.cnrs.fr/outils/originaux/charte5023/), original non suspecté, 13 janvier 938, Cod. Ser. nov. 12672, Vienne. Transcription indexée consultée ; accès direct temporairement indisponible. Édition : Klaus Oschema, *Zur Gründung des Benediktinerinnenklosters Notre-Dame de Bouxières*, 2002, p. 182–190.
+- **R35** — [Steven Vanderputten, *Dismantling the Medieval*](https://doi.org/10.1484/M.STMH-EB.5.122603), 2021, p. 35, 45–47 et ill. 3 p. 46. PDF fourni ; photographie originale consultée (773 × 2020 px), © Österreichische Nationalbibliothek. Diffusion de cette copie non confirmée.
+- **CH-14 (A)** : Campiniola est mentionné le 13 janvier 938, avec un alleu donné par Hérisende à l’Église, ensuite attribué à l’abbaye de Bouxières. L’attestation concerne le toponyme et le domaine, non la date de fondation, le plan ou le peuplement. CH-08 : 935 est l’ancienne datation de la charte ; une éventuelle mention indépendante en 935 reste à établir. 1130 demeure une attestation distincte de Saint-Epvre. Porchereio : identification moderne à vérifier.
+
+
 ## Acquisition du 8 décembre 2026
 
 | ID | Référence | Accès et limites |

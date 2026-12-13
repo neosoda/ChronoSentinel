@@ -20,6 +20,14 @@
    "name": "Champigneulles",
    "altNames": [
     {
+     "name": "Campiniola",
+     "date": "13 janvier 938",
+     "sourceIds": [
+      "src-r34",
+      "src-r35"
+     ]
+    },
+    {
      "name": "Campaniolas / Campaniolis",
      "date": "octobre 1130",
      "sourceIds": [
@@ -36,12 +44,12 @@
    ],
    "category": "commune",
    "summary": "Commune de Meurthe-et-Moselle (2 400 ha, 6 551 habitants en 2023), entre la forêt de Haye et la vallée de la Meurthe.",
-   "history": "La plus ancienne mention identifiée du nom figure dans un acte d'octobre 1130 (TELMA 118146), qui cite Saint-Epvre à Champigneulles. Une donation vers 940 attribuée au comte Albolfe n'est connue que par une copie tardive (tradition à vérifier). La « donation de 1156 » longtemps citée est un faux fabriqué en 1580 selon l'édition critique de Bautier : elle ne prouve ni l'événement ni la graphie.\n\nLe territoire communal porte des traces d'occupation bien plus anciennes : mobilier préhistorique et protohistorique aux Pestiférés, enceinte de la Fourasse, établissement gallo-romain Au Sarrazin, atelier sidérurgique médiéval de Noirval-Bonnefontaine. Aucune continuité de peuplement n'est démontrée.\n\n**Un portrait de 1888.** La notice communale décrit les transports, les écoles, les activités industrielles et forestières. L’instituteur indique 2 573 habitants hors garnison en 1888 ; ce chiffre et les données économiques restent à confronter aux recensements. Les ouvrages de Lionnois (1811) et Lepage (1838) rapportent aussi des épisodes concernant la commune, à distinguer de leurs sources originales.",
+   "history": "La plus ancienne mention écrite identifiée à ce jour est Campiniola, dans la charte de Gauzelin du 13 janvier 938 (TELMA 5023). Hérisende avait donné un alleu à l’Église, ensuite attribué à l’abbaye de Bouxières. L’acte d’octobre 1130 (TELMA 118146) atteste distinctement Saint-Epvre à Champigneulles. Le texte de 938 ne date pas la fondation du village. Une donation vers 940 attribuée au comte Albolfe n'est connue que par une copie tardive (tradition à vérifier). La « donation de 1156 » longtemps citée est un faux fabriqué en 1580 selon l'édition critique de Bautier : elle ne prouve ni l'événement ni la graphie.\n\nLe territoire communal porte des traces d'occupation bien plus anciennes : mobilier préhistorique et protohistorique aux Pestiférés, enceinte de la Fourasse, établissement gallo-romain Au Sarrazin, atelier sidérurgique médiéval de Noirval-Bonnefontaine. Aucune continuité de peuplement n'est démontrée.\n\n**Un portrait de 1888.** La notice communale décrit les transports, les écoles, les activités industrielles et forestières. L’instituteur indique 2 573 habitants hors garnison en 1888 ; ce chiffre et les données économiques restent à confronter aux recensements. Les ouvrages de Lionnois (1811) et Lepage (1838) rapportent aussi des épisodes concernant la commune, à distinguer de leurs sources originales.",
    "dates": [
     {
-     "start": 1130,
+     "start": 938,
      "end": 2026,
-     "label": "Nom attesté depuis octobre 1130",
+     "label": "Nom attesté depuis le 13 janvier 938",
      "certainty": "atteste"
     }
    ],
@@ -3070,7 +3078,8 @@
     "claim-ch-10",
     "claim-ch-11",
     "claim-ch-12",
-    "claim-ch-13"
+    "claim-ch-13",
+    "claim-ch-14"
    ],
    "sourceIds": [
     "src-r01",
@@ -3081,7 +3090,9 @@
     "src-a05",
     "src-r17",
     "src-r18",
-    "src-r19"
+    "src-r19",
+    "src-r34",
+    "src-r35"
    ],
    "mediaIds": [
     "photo-cpa-rue-bellefontaine",
@@ -3099,7 +3110,8 @@
     "doc-lionnois-1811",
     "doc-lepage-1838",
     "doc-journal-archeologie-1857",
-    "doc-panorama-nancy-r20"
+    "doc-panorama-nancy-r20",
+    "doc-charte-gauzelin-938"
    ],
    "storyIds": [
     "recit-faux-1580",
@@ -3125,7 +3137,8 @@
     "evt-t20",
     "evt-t14",
     "evt-t22",
-    "evt-t15"
+    "evt-t15",
+    "evt-charte-gauzelin-938"
    ],
    "personIds": [
     "henri-de-lorraine",
@@ -11825,6 +11838,33 @@
    ]
   },
   {
+   "createdAt": "2026-12-13",
+   "updatedAt": "2026-12-13",
+   "id": "evt-charte-gauzelin-938",
+   "status": "publie",
+   "title": "Campiniola dans la charte de Gauzelin",
+   "date": {
+    "start": 938,
+    "end": 938,
+    "label": "13 janvier 938",
+    "certainty": "atteste"
+   },
+   "summary": "Le 13 janvier 938, la charte de Gauzelin mentionne Campiniola et un alleu donné auparavant par Hérisende à l’Église de Toul, puis attribué à l’abbaye de Bouxières.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r34",
+    "src-r35"
+   ],
+   "claimIds": [
+    "claim-ch-14"
+   ],
+   "personIds": []
+  },
+  {
    "id": "evt-t01",
    "status": "publie",
    "updatedAt": "2026-12-13",
@@ -12096,7 +12136,7 @@
     "label": "935 (date revendiquée, contestée)",
     "certainty": "rejete"
    },
-   "summary": "Acte de 935 contesté comme preuve authentique de Campineola",
+   "summary": "935 présenté comme date certaine de la charte de fondation de Bouxières",
    "kind": "jalon_rejete",
    "certainty": "rejete",
    "placeIds": [
@@ -12107,7 +12147,9 @@
     "claim-ch-08"
    ],
    "sourceIds": [
-    "src-r25"
+    "src-r25",
+    "src-r34",
+    "src-r35"
    ]
   },
   {
@@ -14288,6 +14330,32 @@
    "access": "Légendes rédigées par les photographes d'après les cartels ; à vérifier auprès des musées.",
    "superseded": false,
    "rights": "CC BY-SA"
+  },
+  {
+   "createdAt": "2026-12-13",
+   "updatedAt": "2026-12-13",
+   "id": "src-r34",
+   "status": "publie",
+   "legacyId": "R34",
+   "title": "TELMA / ARTEM-CMJS, charte 5023 : Gauzelin, Toul, 13 janvier 938",
+   "url": "https://telma.irht.cnrs.fr/outils/originaux/charte5023/",
+   "kind": "edition",
+   "access": "Notice et transcription indexées consultées le 13/12/2026 ; original non suspecté, Vienne, Cod. Ser. nov. 12672. Site direct temporairement indisponible. Édition Klaus Oschema, Mitteilungen des Instituts für Österreichische Geschichtsforschung 110 (2002), p. 182–190, édition p. 188–190.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "createdAt": "2026-12-13",
+   "updatedAt": "2026-12-13",
+   "id": "src-r35",
+   "status": "publie",
+   "legacyId": "R35",
+   "title": "Steven Vanderputten, Dismantling the Medieval (2021), p. 35, 45–47, ill. 3",
+   "url": "https://doi.org/10.1484/M.STMH-EB.5.122603",
+   "kind": "site_web",
+   "access": "PDF fourni et p. 46 consultée : photographie du parchemin, crédit Österreichische Nationalbibliothek. P. 35 : date du 13 janvier 938 ; p. 45–47 : redécouverte et authentification, limites des copies anciennes. Livre CC BY-NC-ND 4.0 ; droits propres de la reproduction à confirmer.",
+   "superseded": false,
+   "rights": ""
   }
  ],
  "claims": [
@@ -14805,16 +14873,18 @@
    "updatedAt": "2026-12-13",
    "createdAt": "2026-12-13",
    "legacyId": "CH-08",
-   "statement": "Acte de 935 contesté comme preuve authentique de Campineola",
+   "statement": "935 présenté comme date certaine de la charte de fondation de Bouxières",
    "confidence": "X",
    "certainty": "rejete",
    "placeIds": [
     "champigneulles"
    ],
    "sourceIds": [
-    "src-r25"
+    "src-r25",
+    "src-r34",
+    "src-r35"
    ],
-   "limits": "Rapport Gemini ; critique originale à lire, ne pas publier comme première mention."
+   "limits": "Ancienne datation corrigée en 938 ; ne pas assimiler cette correction à un rejet de l’authenticité de l’original retrouvé. Une mention indépendante de 935 reste à établir."
   },
   {
    "id": "claim-ch-09",
@@ -14969,6 +15039,24 @@
     "src-r28"
    ],
    "limits": "Fonction initiale de la statuette et scénario du dépôt incertains."
+  },
+  {
+   "createdAt": "2026-12-13",
+   "updatedAt": "2026-12-13",
+   "id": "claim-ch-14",
+   "status": "publie",
+   "legacyId": "CH-14",
+   "statement": "Le 13 janvier 938, la charte de Gauzelin mentionne Campiniola et un alleu donné auparavant par Hérisende à l’Église de Toul, puis attribué à l’abbaye de Bouxières.",
+   "confidence": "A",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r34",
+    "src-r35"
+   ],
+   "limits": "Lecture via transcription indexée recoupée avec reproduction, non transcription paléographique intégrale. Le texte atteste un domaine et un toponyme, non la fondation, le plan ni la population du village. Identification de Porchereio à confirmer."
   }
  ],
  "documents": [
@@ -15375,6 +15463,55 @@
    "sourceIds": [
     "src-s23"
    ]
+  },
+  {
+   "createdAt": "2026-12-13",
+   "updatedAt": "2026-12-13",
+   "id": "doc-charte-gauzelin-938",
+   "status": "publie",
+   "title": "Charte de Gauzelin",
+   "kind": "acte",
+   "date": {
+    "start": 938,
+    "end": 938,
+    "label": "13 janvier 938",
+    "certainty": "atteste"
+   },
+   "url": "https://backoffice.biblio.ugent.be/download/8687322/8726656#page=46",
+   "holder": "Bibliothèque nationale d’Autriche (ÖNB), Vienne",
+   "reference": "Cod. Ser. nov. 12672",
+   "availability": "consulte",
+   "rights": "Original du Xe siècle ; photographie créditée à l’ÖNB dans Vanderputten (2021), ill. 3. Autorisation de diffusion de cette copie à confirmer ; consultation locale seulement tant que non vérifiée.",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-r34",
+    "src-r35"
+   ],
+   "reading": {
+    "transcription": "Quemdam etiam alodem quem Herisindis, quȩdam mulier nobilis, super fluvium Mortum in villa Campiniola et Porchereio, ad partem nostrȩ ecclesiae dederat, pari modo concessimus et ad integrum ibi destinavimus.",
+    "transcriptionNote": "Passage du parchemin recoupé avec l’édition TELMA, notice 5023 (indexation consultée). Repère indicatif couvrant les deux lignes ; pas une transcription diplomatique autonome de l’acte entier.",
+    "translation": "Nous avons également concédé et intégralement attribué à ce lieu un alleu qu’Hérisende, une femme noble, avait donné à notre Église, au bord de la Meurthe, à Champigneulles et à Porchereio.",
+    "notes": [
+     "Campiniola est une forme ancienne du nom de Champigneulles, attestée par cet acte.",
+     "Le domaine est déjà mentionné en 938 ; la date de fondation du village et sa configuration restent inconnues.",
+     "Hérisende, une femme noble, avait donné cet alleu à l’Église ; Gauzelin le concède à l’abbaye de Bouxières.",
+     "Mortum désigne la Meurthe.",
+     "L’identification moderne de Porchereio (proposée : Pixérécourt) reste à vérifier."
+    ],
+    "dateNote": "935 est une ancienne datation de la charte de fondation, corrigée en 938 après l’étude de l’original par Klaus Oschema (2002). L’acte de 1130 demeure une attestation distincte de l’église Saint-Epvre ; la donation vers 940 attribuée à Albolfe reste à vérifier.",
+    "imageCredit": "Österreichische Nationalbibliothek · Vanderputten, 2021, p. 46, ill. 3",
+    "imageFilename": "charte-gauzelin-938.webp",
+    "imageWidth": 773,
+    "imageHeight": 2020,
+    "region": {
+     "x": 0.045,
+     "y": 0.345,
+     "width": 0.91,
+     "height": 0.026
+    }
+   }
   }
  ],
  "media": [

@@ -138,7 +138,10 @@ export function toPublicCorpus(corpus: Corpus): Corpus {
     stories: lists.stories.map((x) => ({ ...x, placeIds: P(x.placeIds), sourceIds: S(x.sourceIds) })),
     sources: lists.sources,
     claims: lists.claims.map((c) => ({ ...c, placeIds: P(c.placeIds), sourceIds: S(c.sourceIds) })),
-    documents: lists.documents.map((x) => ({ ...x, placeIds: P(x.placeIds), sourceIds: S(x.sourceIds) })),
+    documents: lists.documents.map((x) => ({
+      ...x, placeIds: P(x.placeIds), sourceIds: S(x.sourceIds),
+      ...(x.reading ? { reading: { ...x.reading, imageMediaId: x.reading.imageMediaId && ok.media.has(x.reading.imageMediaId) ? x.reading.imageMediaId : undefined } } : {}),
+    })),
     media: lists.media.map((x) => ({
       ...x,
       viewpoint: touchesSensitive(x.placeIds) ? null : x.viewpoint,
@@ -238,6 +241,7 @@ export function checkIntegrity(corpus: Corpus): IntegrityIssue[] {
   for (const x of corpus.documents) {
     ref(`documents/${x.id}`, 'places', x.placeIds);
     ref(`documents/${x.id}`, 'sources', x.sourceIds);
+    if (x.reading?.imageMediaId) ref(`documents/${x.id}`, 'media', [x.reading.imageMediaId]);
   }
   for (const x of corpus.researchNotes) {
     ref(`researchNotes/${x.id}`, 'places', x.placeIds);

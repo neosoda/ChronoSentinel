@@ -351,7 +351,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
                   {docs.map((d) => (
                     <li key={d.id}>
                       <span className={`avail avail-${d.availability}`}>{d.availability === 'en_ligne' ? 'En ligne' : d.availability === 'consulte' ? 'Consulté' : d.availability === 'inaccessible' ? 'Inaccessible' : 'À obtenir'}</span>
-                      <span>{d.url ? <a href={d.url} target="_blank" rel="noreferrer">{d.title}</a> : d.title}{d.holder && <span className="muted"> — {d.holder}{d.reference && `, ${d.reference}`}</span>}</span>
+                      <span>{d.id === 'doc-charte-gauzelin-938' && d.reading ? <a {...linkProps(paths.archives('charte-gauzelin'))}>{d.title} — Explorer le document</a> : d.url ? <a href={d.url} target="_blank" rel="noreferrer">{d.title}</a> : d.title}{d.holder && <span className="muted"> — {d.holder}{d.reference && `, ${d.reference}`}</span>}</span>
                     </li>
                   ))}
                 </ul>

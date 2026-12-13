@@ -7,6 +7,7 @@ import { LayerMeta } from '../atlas/LayerPanel';
 import { CERTAINTY_HELP, CertaintyMark } from '../ui/Certainty';
 import { Icon } from '../ui/Icon';
 import { Figure } from '../ui/Figure';
+import { ArchiveReading } from '../ui/ArchiveReading';
 import { Viewer } from '../ui/Viewer';
 import { Failure, Loading, Shell } from '../ui/Shell';
 
@@ -74,6 +75,15 @@ export function ArchivesPage({ section }: { section: string | null }) {
   const { data, error } = useCorpus();
   const current: SectionId = (SECTIONS.find((s) => s.id === section)?.id ?? 'cartes') as SectionId;
   useEffect(() => { document.title = 'Archives et méthode — ChronoSentinel'; }, []);
+  if (section === 'charte-gauzelin') {
+    const charter = data?.corpus.documents.find(d => d.id === 'doc-charte-gauzelin-938' && d.reading);
+    return <Shell section="archives" corpus={data?.corpus ?? null}>
+      <div className="wrap archives-body">
+        <p><a className="btn btn-quiet" {...linkProps(paths.archives('documents'))}>← Documents d’archives</a></p>
+        {error ? <Failure error={error} /> : !data ? <Loading /> : charter ? <ArchiveReading document={charter} corpus={data.corpus} /> : <p className="empty-note">Document non publié ou indisponible.</p>}
+      </div>
+    </Shell>;
+  }
   return (
     <Shell section="archives" corpus={data?.corpus ?? null}>
       {error ? <Failure error={error} /> : !data ? <Loading /> : (
@@ -233,7 +243,7 @@ function Documents({ corpus }: { corpus: Corpus }) {
             <div className="ledger-row">
               <span className="ledger-date">{d.date?.label ?? '—'}</span>
               <span className="ledger-main">
-                {d.url ? <a className="ledger-name" href={d.url} target="_blank" rel="noreferrer">{d.title}</a> : <span className="ledger-name">{d.title}</span>}
+                {d.id === 'doc-charte-gauzelin-938' && d.reading ? <a className="ledger-name" {...linkProps(paths.archives('charte-gauzelin'))}>{d.title} — Explorer le document</a> : d.url ? <a className="ledger-name" href={d.url} target="_blank" rel="noreferrer">{d.title}</a> : <span className="ledger-name">{d.title}</span>}
                 <span className="ledger-meta">{[d.holder, d.reference].filter(Boolean).join(' · ')}</span>
                 {d.placeIds.length > 0 && (
                   <span className="ledger-places">

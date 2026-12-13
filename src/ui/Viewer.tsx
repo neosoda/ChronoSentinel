@@ -95,7 +95,7 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
         <aside className="viewer-info" aria-label="Notice de l’image">
           <p className="eyebrow">
             {m.aiGenerated
-              ? 'Restitution IA · hypothèse, pas une preuve'
+              ? 'Restitution IA · évocation historique'
               : !depictedLabel(corpus, m) && m.kind === 'photo_contemporaine'
                 ? 'Photographie, date inconnue'
                 : KIND_LABELS[m.kind]}
@@ -104,7 +104,7 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
           <h2>{m.title}</h2>
           {m.caption && <p>{m.caption}</p>}
           {rec && rec.hypotheses.length > 0 && (
-            <ul className="viewer-hyp">{rec.hypotheses.map((h, i) => <li key={i}>{h}</li>)}</ul>
+            <details className="disclosure"><summary>Comment cette image a-t-elle été réalisée ?</summary><ul className="viewer-hyp">{rec.hypotheses.map((h, i) => <li key={i}>{h}</li>)}</ul></details>
           )}
           <p className="small"><Credit m={m} /></p>
         </aside>

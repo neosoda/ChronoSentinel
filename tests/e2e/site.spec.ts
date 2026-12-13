@@ -177,6 +177,8 @@ test.describe('dossiers de lieux', () => {
       await expect(page.getByRole('heading', { name: h, exact: true })).toBeVisible();
     }
     await expect(page.getByRole('link', { name: /Géoportail/ }).first()).toHaveAttribute('href', /geoportail\.gouv\.fr/);
+    await expect(page.locator('article.dossier')).not.toContainText('Aucune photographie actuelle datée');
+    await expect(page.locator('article.dossier')).not.toContainText('Aucune description actuelle disponible');
     await noHorizontalOverflow(page);
     await shot(page, '04-dossier-fourasse');
   });

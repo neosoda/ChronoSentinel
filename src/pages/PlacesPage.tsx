@@ -60,8 +60,7 @@ function Index({ corpus }: { corpus: Corpus }) {
   return (
     <div className="places">
       <header className="page-head wrap">
-        <p className="eyebrow">Les lieux</p>
-        <h1>{places.length} lieux, chacun avec son dossier</h1>
+        <h1>Les lieux de Champigneulles</h1>
         <p className="page-lede">Monuments, ateliers disparus, sites archéologiques et sentiers : consultez leur histoire et les sources disponibles.</p>
       </header>
 
@@ -70,7 +69,7 @@ function Index({ corpus }: { corpus: Corpus }) {
           <label className="field-search">
             <Icon name="search" size={18} />
             <span className="sr-only">Filtrer les lieux</span>
-            <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Filtrer : moulin, château, 1711…" />
+            <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Moulin, château, 1711…" />
           </label>
           <div className="chips" role="group" aria-label="Thèmes">
             <button className="chip" aria-pressed={theme === null} onClick={() => setTheme(null)}>Tous</button>
@@ -93,10 +92,10 @@ function Index({ corpus }: { corpus: Corpus }) {
       </div>
 
       <div className="wrap">
-        <p className="result-count" role="status">{filtered.length} lieu{filtered.length > 1 ? 'x' : ''}</p>
+        <p className="result-count" role="status">{filtered.length} lieu{filtered.length !== 1 ? 'x' : ''}</p>
         {filtered.length === 0 && (
           <div className="state-empty-inline">
-            <p>Aucun lieu ne correspond à ces filtres.</p>
+            <p>Aucun lieu ne correspond à votre recherche.</p>
             <button className="btn" onClick={() => { setQ(''); setTheme(null); setVanished(false); }}>Effacer les filtres</button>
           </div>
         )}

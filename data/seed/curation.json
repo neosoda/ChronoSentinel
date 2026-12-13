@@ -5293,7 +5293,7 @@
     },
     {
       "id": "photo-boite-livres-bellefontaine",
-      "status": "publie",
+      "status": "brouillon",
       "kind": "photo_contemporaine",
       "title": "Espace paysager de Bellefontaine",
       "url": "/media/phototheque/photo-boite-livres-bellefontaine-w960.webp",
@@ -6575,7 +6575,7 @@
     },
     {
       "id": "photo-mf-lorentz-vue-2",
-      "status": "publie",
+      "status": "brouillon",
       "kind": "photo_contemporaine",
       "title": "L’obélisque en forêt — vue 2",
       "url": "/media/phototheque/bellefontaine-mf-lorentz-vue-2-w1448.webp",

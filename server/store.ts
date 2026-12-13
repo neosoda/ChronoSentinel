@@ -58,6 +58,7 @@ export class Store {
       await this.addApprovedIllustrations();
       await this.addApprovedCharter();
       await this.refreshCaptions();
+      await this.withdrawSelectedPhotos();
     }
   }
 
@@ -166,6 +167,21 @@ export class Store {
       place.dates = place.dates.map(d => d.start === 1130 && d.label === 'Nom attesté depuis octobre 1130' ? { ...d, start: 938, label: 'Nom attesté depuis le 13 janvier 938' } : d);
     }
     if (checkIntegrity(draft).some(i => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  /** Retrait de deux photos demandé par Neo, y compris sur un volume déjà initialisé. */
+  private async withdrawSelectedPhotos() {
+    const ids = new Set(['photo-mf-lorentz-vue-2', 'photo-boite-livres-bellefontaine']);
+    const draft = structuredClone(this.corpus);
+    let changed = false;
+    for (const media of draft.media) {
+      if (!ids.has(media.id) || media.status !== 'publie') continue;
+      media.status = 'brouillon';
+      changed = true;
+    }
+    if (!changed) return;
     this.corpus = draft;
     await this.persist();
   }

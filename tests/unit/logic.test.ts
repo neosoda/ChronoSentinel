@@ -66,6 +66,13 @@ describe('toPublicCorpus', () => {
       for (const e of pub[k] as { status: string }[]) expect(e.status).toBe('publie');
     }
   });
+  it('retire les deux photos demandées sans retirer la première vue de l’obélisque', () => {
+    for (const id of ['photo-mf-lorentz-vue-2', 'photo-boite-livres-bellefontaine']) {
+      expect(seed.media.find(m => m.id === id)?.status).toBe('brouillon');
+      expect(text).not.toContain(id);
+    }
+    expect(pub.media.some(m => m.id === 'photo-mf-lorentz-vue-1')).toBe(true);
+  });
   it('ne divulgue ni notes privées ni notes de recherche', () => {
     expect(pub.researchNotes).toEqual([]);
     expect(text).not.toContain('privateNotes');

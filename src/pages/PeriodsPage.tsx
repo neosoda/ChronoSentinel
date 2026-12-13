@@ -132,7 +132,7 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
           {places.length ? (
             <ul className="rows">{places.map((x) => <PlaceRow key={x.id} corpus={corpus} p={x} />)}</ul>
           ) : (
-            <p className="empty-note">Aucun lieu de la commune n’est encore documenté pour cette période.</p>
+            <p className="empty-note">Les recherches sur cette époque se poursuivent.</p>
           )}
         </section>
 
@@ -158,7 +158,7 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
                 );
               })}
             </ol>
-          ) : <p className="empty-note">Aucun événement daté n’est documenté pour cette période.</p>}
+          ) : <p className="empty-note">Les dates de cette époque restent à préciser.</p>}
         </section>
       </div>
 
@@ -214,7 +214,7 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
               </li>
             ))}
           </ul>
-        ) : <p className="empty-note">Aucune carte de cette période n’est disponible dans le musée. La carte actuelle, le relief et les données archéologiques servent de référence.</p>}
+        ) : <p className="empty-note">Explorez les lieux sur la carte actuelle.</p>}
       </section>
 
       <nav className="pager wrap" aria-label="Époques voisines">

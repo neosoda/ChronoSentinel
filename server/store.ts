@@ -3,6 +3,7 @@ import { appendFile, mkdir, readFile, rename, writeFile } from 'node:fs/promises
 import { join } from 'node:path';
 import { Corpus } from '../shared/schema';
 import { checkIntegrity, type IntegrityIssue } from '../shared/logic';
+import { refreshEditorialCaptions } from './editorialCaptions';
 
 /** Lots de restitutions IA validés par Neo (D-24) : `ia-<lot>` et `rec-<lot>`. */
 const APPROVED_LOTS = ['lot-complementaire-', 'lot-huit-'];
@@ -56,6 +57,7 @@ export class Store {
     else {
       await this.addApprovedIllustrations();
       await this.addApprovedCharter();
+      await this.refreshCaptions();
     }
   }
 
@@ -163,6 +165,16 @@ export class Store {
       if (replacement) place.history = place.history.replace(old, replacement);
       place.dates = place.dates.map(d => d.start === 1130 && d.label === 'Nom attesté depuis octobre 1130' ? { ...d, start: 938, label: 'Nom attesté depuis le 13 janvier 938' } : d);
     }
+    if (checkIntegrity(draft).some(i => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  private async refreshCaptions() {
+    if (!existsSync(this.seedFile)) return;
+    const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+    const draft = structuredClone(this.corpus);
+    if (!refreshEditorialCaptions(draft, seed)) return;
     if (checkIntegrity(draft).some(i => i.level === 'error')) return;
     this.corpus = draft;
     await this.persist();

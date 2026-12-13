@@ -67,7 +67,7 @@ export function ArchiveReading({ document: item, corpus }: { document: DocumentI
             onLoad={e => { setSize({ w: e.currentTarget.naturalWidth, h: e.currentTarget.naturalHeight }); }}
             onError={() => { setFailed(true); setSize(null); }} />
           {calibrated && highlight && region && <button className="archive-reading-region" style={{ left: region.x * 100 + '%', top: region.y * 100 + '%', width: region.width * 100 + '%', height: region.height * 100 + '%' }}
-            aria-label="Passage mentionnant Campiniola, repérage indicatif" onClick={focus} />}
+            aria-label="Passage mentionnant Campiniola" onClick={focus} />}
         </div> : <div className="archive-reading-empty">
           <Icon name="archive" size={32} />
           <h2>{failed ? 'Photographie indisponible' : 'Consulter le parchemin'}</h2>
@@ -83,16 +83,15 @@ export function ArchiveReading({ document: item, corpus }: { document: DocumentI
       <header><p className="eyebrow">Patrimoine écrit · Première mention connue</p><h1 id="archive-reading-title">{item.title}</h1><p className="archive-reading-date">{item.date?.label}</p></header>
       {(tab === 'Explorer' || tab === 'Transcription') && <section>
         <h2>Passage original</h2><p className="archive-reading-excerpt" lang="la">{reading.transcription}</p>
-        <p className="small muted">{reading.transcriptionNote}</p>
         {calibrated && !failed && <button className="btn btn-quiet" onClick={focus}>Localiser sur le parchemin</button>}
       </section>}
-      {(tab === 'Explorer' || tab === 'Traduction') && <section><h2>Traduction française</h2><p className="archive-reading-excerpt">{reading.translation}</p></section>}
+      {(tab === 'Explorer' || tab === 'Traduction') && <section><h2>Traduction française</h2><p className="archive-reading-excerpt">{reading.translation}</p>{item.id === 'doc-charte-gauzelin-938' && <p className="small">Un alleu est un bien foncier possédé en propre.</p>}</section>}
       {(tab === 'Explorer' || tab === 'Contexte') && <section>
         <h2>Ce que nous apprend ce document</h2><ul className="plain-list">{reading.notes.map(note => <li key={note}>{note}</li>)}</ul>
         <p className="archive-reading-date-note">{reading.dateNote}</p>
       </section>}
-      <footer className="archive-reading-sources"><h2>Sources et conservation</h2><p>{item.holder} · {item.reference}</p>
-        <p className="small">{item.rights}</p>
+      <footer className="archive-reading-sources"><h2>Où est conservé le document ?</h2><p>{item.holder} · {item.reference}</p>
+        <h3>Pour aller plus loin</h3>
         <ul className="plain-list">{sources.map(s => <li key={s.id}>{s.url ? <a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> : s.title}</li>)}</ul>
       </footer>
     </div>

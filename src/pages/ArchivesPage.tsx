@@ -15,31 +15,31 @@ export const EXTERNAL = [
   {
     title: 'IGN — Remonter le temps',
     href: 'https://remonterletemps.ign.fr/',
-    note: 'Comparateur officiel des cartes et photographies aériennes de l’IGN. Les couches Cassini, état-major, SCAN 50 type 1950 et orthophotographies historiques de l’atlas proviennent des mêmes services (Géoplateforme).',
-    status: 'Intégré (couches IGN) + lien',
+    note: 'Comparez les cartes anciennes et les photographies aériennes de l’IGN.',
+    status: 'Cartes et photos',
   },
   {
     title: 'OpenHistoricalMap',
     href: 'https://www.openhistoricalmap.org/#map=14/48.7330/6.1500',
-    note: 'Données vectorielles datées (CC0). Objets présents sur Champigneulles : canal de la Marne au Rhin, voies ferrées, village. Filtrage par année dans l’atlas.',
-    status: 'Intégré (tuiles vectorielles)',
+    note: 'Retrouvez le canal de la Marne au Rhin, les voies ferrées et le village sur une carte historique.',
+    status: 'Carte historique',
   },
   {
     title: 'Allmaps',
     href: 'https://allmaps.org/',
-    note: 'Géoréférencement d’images IIIF (Gallica, bibliothèques). Aucune carte géoréférencée de Champigneulles n’a été trouvée : piste pour géoréférencer le plan H 204 ou le cadastre napoléonien une fois les images obtenues.',
+    note: 'Un outil pour situer les cartes anciennes sur une carte actuelle.',
     status: 'À explorer',
   },
   {
     title: 'Gallica (BnF) — cartes et plans',
     href: 'https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&version=1.2&query=%28gallica%20all%20%22Champigneulles%22%29',
-    note: 'Recherche de cartes, plans et cartes postales anciennes. Chaque document retenu doit être référencé avec sa cote et ses conditions de réutilisation.',
+    note: 'Découvrez les cartes, plans et cartes postales conservés par la Bibliothèque nationale de France.',
     status: 'Recherche documentaire',
   },
   {
     title: 'Archives départementales de Meurthe-et-Moselle',
     href: 'https://archives.meurthe-et-moselle.fr/',
-    note: 'Plan de 1741 (H 204, non encore vu), comptes des séries B, cadastre napoléonien (numérisations 2 Num 162 importées dans le dépôt, à géoréférencer ; dates à établir).',
+    note: 'Retrouvez les plans anciens, les registres et le cadastre napoléonien dans les fonds départementaux.',
     status: 'Originaux à consulter',
   },
 ];
@@ -201,7 +201,7 @@ function Maps({ corpus }: { corpus: Corpus }) {
         );
       })}
       <section className="ledger-group" aria-labelledby="g-ext">
-        <h3 id="g-ext" className="ledger-title">Autres catalogues et fonds à exploiter</h3>
+        <h3 id="g-ext" className="ledger-title">Autres collections à découvrir</h3>
         <ul className="ledger">
           {EXTERNAL.map((e) => (
             <li key={e.title}>
@@ -216,15 +216,15 @@ function Maps({ corpus }: { corpus: Corpus }) {
           ))}
         </ul>
       </section>
-      <section className="ledger-group" aria-labelledby="g-lim">
-        <h3 id="g-lim" className="ledger-title">Limites connues</h3>
+      <details className="ledger-group disclosure">
+        <summary>À propos de la précision des cartes</summary>
         <ul className="plain-list">
-          <li>Aucune orthophotographie IGN pour 1980–1995, 2000, 2006, 2021 et 2024 sur Champigneulles (tuiles vides au test).</li>
-          <li>Le MNT LiDAR de la Fourasse ne couvre pas Bellefontaine : il n’est jamais utilisé pour représenter Saint-Barthélemy.</li>
-          <li>Les cartes de Cassini et d’état-major sont géoréférencées de façon indicative : les décalages sont signalés dans les notices.</li>
-          <li>Le cadastre napoléonien n’est pas encore géoréférencé ; ses feuilles et leurs dates restent à établir aux Archives.</li>
+          <li>Aucune orthophotographie IGN pour 1980–1995, 2000, 2006, 2021 et 2024 sur Champigneulles dans le musée.</li>
+          <li>Les relevés du relief de la Fourasse ne couvrent pas le vallon de Bellefontaine.</li>
+          <li>Les cartes de Cassini et d’état-major peuvent être décalées par rapport aux cartes actuelles.</li>
+          <li>Le cadastre napoléonien reste à situer précisément sur la carte actuelle.</li>
         </ul>
-      </section>
+      </details>
     </>
   );
 }
@@ -297,11 +297,12 @@ function Sources({ corpus }: { corpus: Corpus }) {
               <span className="ledger-date"><code>{s.legacyId ?? '—'}</code></span>
               <span className="ledger-main">
                 {s.url ? <a className="ledger-name" href={s.url} target="_blank" rel="noreferrer">{s.title}</a> : <span className="ledger-name">{s.title}</span>}
-                {s.access && <span className="ledger-meta">{s.access}</span>}
-                {s.superseded && <strong className="warn">Contredite : ne pas utiliser comme preuve.</strong>}
+                
+                {s.superseded && <strong className="warn">Remise en question par des recherches ultérieures.</strong>}
               </span>
               <span className="ledger-kind">{SOURCE_KINDS[s.kind] ?? s.kind}</span>
             </div>
+            {s.access && <details className="disclosure"><summary>Notice de la source</summary><p className="ledger-meta">{s.access}</p></details>}
           </li>
         ))}
       </ol>
@@ -311,19 +312,19 @@ function Sources({ corpus }: { corpus: Corpus }) {
 
 function Method({ corpus }: { corpus: Corpus }) {
   const letters = [
-    ['A', 'atteste', 'Attesté', 'Preuve identifiable consultée et adaptée à l’affirmation.'],
-    ['B', 'plausible', 'Probable', 'Indices convergents ou source secondaire sérieuse.'],
-    ['C', 'hypothetique', 'Hypothèse', 'Proposition argumentée, non démontrée.'],
-    ['D', 'hypothetique', 'Indice faible', 'Piste isolée ou tardive, à vérifier.'],
-    ['E', 'inconnu', 'Inconnu', 'Information absente ou non consultable.'],
-    ['X', 'rejete', 'Rejeté', 'Écarté par la critique (faux, confusion) ; conservé pour mémoire.'],
+    ['A', 'atteste', 'Attesté', 'Un document ou un vestige permet de l’établir.'],
+    ['B', 'plausible', 'Probable', 'Plusieurs indices vont dans le même sens.'],
+    ['C', 'hypothetique', 'Hypothèse', 'Une explication possible, qui reste à vérifier.'],
+    ['D', 'hypothetique', 'Indice faible', 'Un indice existe, mais il est encore insuffisant.'],
+    ['E', 'inconnu', 'Inconnu', 'Les recherches ne permettent pas encore de répondre.'],
+    ['X', 'rejete', 'Rejeté', 'Les recherches ont montré que cette affirmation ne peut pas être retenue.'],
   ] as const;
   const rejected = corpus.events.filter((e) => e.kind === 'jalon_rejete');
   return (
     <div className="method-page">
       <section aria-labelledby="h-levels">
         <h2 id="h-levels">Niveaux de preuve</h2>
-        <p className="read">Chaque affirmation, date ou emplacement du musée porte un niveau. La forme du symbole est la même sur la carte et dans les dossiers ; elle est toujours accompagnée de son libellé.</p>
+        <p className="read">Comment savons-nous ce qui s’est passé ? Les archives, les vestiges et les recherches permettent de distinguer les faits établis de ce qui reste à découvrir.</p>
         <dl className="levels levels-full">
           {letters.map(([l, c, name, help]) => (
             <div key={l} className={`level cert-${c}`}>
@@ -337,8 +338,7 @@ function Method({ corpus }: { corpus: Corpus }) {
         <h2 id="h-ai">Restitutions générées par IA</h2>
         <div className="read prose">
           <p>
-            Les restitutions sont des images générées par IA à partir des dossiers historiques. Elles ne constituent pas des preuves. Bâtiments, personnages, végétation et cadrages restent hypothétiques, et aucune n’est superposée à une photographie
-            actuelle tant que le point de vue n’est pas établi.
+            Les images de reconstitution nous aident à imaginer le passé. Elles sont réalisées avec l’IA à partir des recherches historiques. Les bâtiments, les personnages et les paysages proposés restent une interprétation, pas des photographies d’époque.
           </p>
           <p>Elles portent partout la mention « Restitution IA » et leurs hypothèses sont détaillées dans chaque dossier. {CERTAINTY_HELP.hypothetique}</p>
         </div>

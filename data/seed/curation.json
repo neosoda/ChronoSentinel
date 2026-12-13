@@ -7788,6 +7788,703 @@
         "src-r34",
         "src-r35"
       ]
+    },
+    {
+      "id": "ia-pal-sup-01",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Apprendre à tailler la pierre",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-transmission.webp",
+      "alt": "Restitution IA hypothétique : Un adulte montre à un enfant comment travailler un éclat de pierre.",
+      "caption": "Un adulte montre à un enfant comment travailler un éclat de pierre.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Gestes précis et type de débitage non démontrés. · Original : champigneulles-pal-sup-taille-silex-transmission.png · Catégorie : techniques."
+    },
+    {
+      "id": "ia-pal-sup-02",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Les activités du campement",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-travail-peaux.webp",
+      "alt": "Restitution IA hypothétique : Des personnes travaillent près d'un abri de peaux, au bord d'un cours d'eau.",
+      "caption": "Des personnes travaillent près d'un abri de peaux, au bord d'un cours d'eau.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Couvert boisé et construction des abris à situer dans une phase climatique. · Original : champigneulles-pal-sup-campement-travail-peaux.png · Catégorie : campements."
+    },
+    {
+      "id": "ia-pal-sup-03",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Un campement au dégel",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-degel.webp",
+      "alt": "Restitution IA hypothétique : Un groupe s'affaire autour d'un foyer dans un paysage encore enneigé.",
+      "caption": "Un groupe s'affaire autour d'un foyer dans un paysage encore enneigé.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Saison, structure des abris et mobilier conjecturaux. · Original : champigneulles-pal-sup-campement-degel.png · Catégorie : campements."
+    },
+    {
+      "id": "ia-pal-sup-04",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Auprès du feu à l'aube",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-aube-givree.webp",
+      "alt": "Restitution IA hypothétique : Des adultes et un enfant se tiennent près du foyer à l'entrée d'un abri.",
+      "caption": "Des adultes et un enfant se tiennent près du foyer à l'entrée d'un abri.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Vêtements et aménagement du foyer hypothétiques. · Original : champigneulles-pal-sup-campement-aube-givree.png · Catégorie : campements."
+    },
+    {
+      "id": "ia-pal-sup-05",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Observer le gibier",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-affut-rennes.webp",
+      "alt": "Restitution IA hypothétique : Des chasseurs observent des animaux dans une vallée ouverte.",
+      "caption": "Des chasseurs observent des animaux dans une vallée ouverte.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Armatures, armes et identification des animaux à préciser. · Original : champigneulles-pal-sup-affut-rennes.png · Catégorie : subsistance."
+    },
+    {
+      "id": "ia-pal-sup-06",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Chevaux sauvages",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chevaux-sauvages-course.webp",
+      "alt": "Restitution IA hypothétique : Un groupe de chevaux court dans un paysage froid et ouvert.",
+      "caption": "Un groupe de chevaux court dans un paysage froid et ouvert.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Morphologie et robe conjecturales ; aucune domestication suggérée. · Original : champigneulles-pal-sup-chevaux-sauvages-course.png · Catégorie : faune."
+    },
+    {
+      "id": "ia-pal-sup-07",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Coudre les peaux",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-couture-peaux.webp",
+      "alt": "Restitution IA hypothétique : Une personne assemble des pièces de peau à l'aide d'un outil pointu.",
+      "caption": "Une personne assemble des pièces de peau à l'aide d'un outil pointu.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Type d'aiguille et couture à préciser selon la phase. · Original : champigneulles-pal-sup-couture-peaux.png · Catégorie : techniques."
+    },
+    {
+      "id": "ia-pal-sup-08",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "À l'abri du froid",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-abri-familial-foyer.webp",
+      "alt": "Restitution IA hypothétique : Des adultes et des enfants sont regroupés près du feu sous un abri de peaux.",
+      "caption": "Des adultes et des enfants sont regroupés près du feu sous un abri de peaux.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Ventilation du foyer et architecture à contrôler. · Original : champigneulles-pal-sup-abri-familial-foyer.jpeg · Catégorie : campements."
+    },
+    {
+      "id": "ia-pal-sup-09",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "La transmission des gestes",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-apprentissage.webp",
+      "alt": "Restitution IA hypothétique : Deux personnes travaillent des pierres taillées devant un abri.",
+      "caption": "Deux personnes travaillent des pierres taillées devant un abri.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Geste et chaîne opératoire à contrôler. · Original : champigneulles-pal-sup-taille-silex-apprentissage.jpeg · Catégorie : techniques."
+    },
+    {
+      "id": "ia-pal-sup-10",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Sur les traces du gibier",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chasseurs-versant.webp",
+      "alt": "Restitution IA hypothétique : Deux personnes munies de longues armes avancent sur un versant pierreux.",
+      "caption": "Deux personnes munies de longues armes avancent sur un versant pierreux.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Forme des pointes et montages à vérifier ; pas de localisation précise. · Original : champigneulles-pal-sup-chasseurs-versant.jpeg · Catégorie : subsistance."
+    },
+    {
+      "id": "ia-pal-sup-11",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Travailler les peaux au bord de l'eau",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-travail-peau-riviere.webp",
+      "alt": "Restitution IA hypothétique : Deux personnes manipulent une peau et un récipient près d'un ruisseau.",
+      "caption": "Deux personnes manipulent une peau et un récipient près d'un ruisseau.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Vannerie et forme du récipient non documentées localement. · Original : champigneulles-pal-sup-travail-peau-riviere.jpeg · Catégorie : techniques."
+    },
+    {
+      "id": "ia-pal-sup-12",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Préparer les ressources du camp",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-sechage-viande.webp",
+      "alt": "Restitution IA hypothétique : Un groupe se rassemble entre des abris et un support où pendent des pièces de viande.",
+      "caption": "Un groupe se rassemble entre des abris et un support où pendent des pièces de viande.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Montage du séchoir et organisation du camp conjecturaux. · Original : champigneulles-pal-sup-campement-sechage-viande.jpeg · Catégorie : campements."
+    },
+    {
+      "id": "ia-pal-sup-13",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Autour du foyer",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-foyer-collectif.webp",
+      "alt": "Restitution IA hypothétique : Plusieurs personnes travaillent devant des abris dans un paysage froid.",
+      "caption": "Plusieurs personnes travaillent devant des abris dans un paysage froid.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Architecture, végétation et accessoires hypothétiques. · Original : champigneulles-pal-sup-campement-foyer-collectif.png · Catégorie : campements."
+    },
+    {
+      "id": "ia-pal-sup-14",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Un campement dans la vallée",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-vue-vallee.webp",
+      "alt": "Restitution IA hypothétique : Vue sur plusieurs abris et des chenaux dans le fond d'une vallée.",
+      "caption": "Vue sur plusieurs abris et des chenaux dans le fond d'une vallée.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Hydrologie et topographie non géoréférencées. · Original : champigneulles-pal-sup-campement-vue-vallee.png · Catégorie : campements."
+    },
+    {
+      "id": "ia-pal-sup-15",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Guetter les troupeaux",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-observation-troupeau-versant.webp",
+      "alt": "Restitution IA hypothétique : Des personnes observent des animaux depuis un versant boisé.",
+      "caption": "Des personnes observent des animaux depuis un versant boisé.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Végétation et composition du troupeau à préciser. · Original : champigneulles-pal-sup-observation-troupeau-versant.png · Catégorie : subsistance."
+    },
+    {
+      "id": "ia-pal-sup-16",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Se déplacer dans la vallée",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-deplacement-groupe-crepuscule.webp",
+      "alt": "Restitution IA hypothétique : Un groupe chargé de matériel avance au crépuscule.",
+      "caption": "Un groupe chargé de matériel avance au crépuscule.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Équipement de portage et itinéraire conjecturaux. · Original : champigneulles-pal-sup-deplacement-groupe-crepuscule.png · Catégorie : subsistance."
+    },
+    {
+      "id": "ia-pal-sup-17",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "La vie quotidienne au camp",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-preparation-repas.webp",
+      "alt": "Restitution IA hypothétique : Des personnes travaillent autour du feu et des équipements du campement.",
+      "caption": "Des personnes travaillent autour du feu et des équipements du campement.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Usages précis des objets et organisation sociale non démontrés. · Original : champigneulles-pal-sup-campement-preparation-repas.png · Catégorie : campements."
+    },
+    {
+      "id": "ia-pal-sup-18",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Quitter le campement",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-depart-hiver.webp",
+      "alt": "Restitution IA hypothétique : Deux personnes s'éloignent d'abris dans un paysage enneigé.",
+      "caption": "Deux personnes s'éloignent d'abris dans un paysage enneigé.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Structure des abris et circulation saisonnière hypothétiques. · Original : champigneulles-pal-sup-campement-depart-hiver.png · Catégorie : campements."
+    },
+    {
+      "id": "ia-pal-sup-19",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Traversée d'un cours d'eau",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-traversee-eau.webp",
+      "alt": "Restitution IA hypothétique : Des rennes traversent une zone humide peu profonde.",
+      "caption": "Des rennes traversent une zone humide peu profonde.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Hydrologie, saison et morphologie des animaux à préciser. · Original : champigneulles-pal-sup-rennes-traversee-eau.png · Catégorie : faune."
+    },
+    {
+      "id": "ia-pal-sup-20",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Les outils du quotidien",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-outillage-pierre-os.webp",
+      "alt": "Restitution IA hypothétique : Des objets de pierre, des pièces osseuses et une cordelette sont disposés sur une peau.",
+      "caption": "Des objets de pierre, des pièces osseuses et une cordelette sont disposés sur une peau.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Typologie des pointes et matière de la cordelette à vérifier. · Original : champigneulles-pal-sup-outillage-pierre-os.png · Catégorie : techniques."
+    },
+    {
+      "id": "ia-pal-sup-21",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Une vallée aux couleurs d'automne",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-automne-cervides.webp",
+      "alt": "Restitution IA hypothétique : Un vaste fond de vallée parcouru d'eau, avec des cervidés visibles.",
+      "caption": "Un vaste fond de vallée parcouru d'eau, avec des cervidés visibles.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Couvert forestier et identification des cervidés incertains. · Original : champigneulles-pal-sup-vallee-automne-cervides.png · Catégorie : paysages."
+    },
+    {
+      "id": "ia-pal-sup-22",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Un petit mammifère près de son terrier",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-petit-mammifere-terrier.webp",
+      "alt": "Restitution IA hypothétique : Un petit mammifère aux oreilles arrondies est visible devant un terrier.",
+      "caption": "Un petit mammifère aux oreilles arrondies est visible devant un terrier.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Identification incertaine ; allure évoquant un pika, qui est un lagomorphe, non un rongeur. Revue spécialisée prioritaire. · Original : champigneulles-pal-sup-petit-mammifere-terrier.png · Catégorie : faune."
+    },
+    {
+      "id": "ia-pal-sup-23",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Rennes dans un paysage froid",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paysage-froid.webp",
+      "alt": "Restitution IA hypothétique : Des rennes se déplacent dans une végétation basse sous un ciel couvert.",
+      "caption": "Des rennes se déplacent dans une végétation basse sous un ciel couvert.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Morphologie et environnement à préciser. · Original : champigneulles-pal-sup-rennes-paysage-froid.png · Catégorie : faune."
+    },
+    {
+      "id": "ia-pal-sup-24",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Rennes et chevaux dans la vallée",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-chevaux-vallee.webp",
+      "alt": "Restitution IA hypothétique : Des rennes et des chevaux sauvages sont représentés dans un paysage ouvert.",
+      "caption": "Des rennes et des chevaux sauvages sont représentés dans un paysage ouvert.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Cohabitation et saison illustratives, non attestées localement. · Original : champigneulles-pal-sup-rennes-chevaux-vallee.png · Catégorie : faune."
+    },
+    {
+      "id": "ia-pal-sup-25",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Les herbivores dans la plaine",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-herbivores-plaine-enneigee.webp",
+      "alt": "Restitution IA hypothétique : Plusieurs herbivores pâturent dans une plaine partiellement enneigée.",
+      "caption": "Plusieurs herbivores pâturent dans une plaine partiellement enneigée.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Identification des espèces et association faunique à vérifier. · Original : champigneulles-pal-sup-herbivores-plaine-enneigee.png · Catégorie : faune."
+    },
+    {
+      "id": "ia-pal-sup-26",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Un troupeau de rennes au pâturage",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paturage.webp",
+      "alt": "Restitution IA hypothétique : Des rennes broutent une végétation basse dans un paysage ouvert.",
+      "caption": "Des rennes broutent une végétation basse dans un paysage ouvert.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Morphologie et ramure à vérifier selon la saison. · Original : champigneulles-pal-sup-rennes-paturage.png · Catégorie : faune."
+    },
+    {
+      "id": "ia-pal-sup-27",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Une vallée dans la brume",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-brumeuse-cours-eau.webp",
+      "alt": "Restitution IA hypothétique : Un cours d'eau serpente dans une vallée bordée de versants boisés.",
+      "caption": "Un cours d'eau serpente dans une vallée bordée de versants boisés.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Relief, régime hydrologique et végétation non vérifiés. · Original : champigneulles-pal-sup-vallee-brumeuse-cours-eau.png · Catégorie : paysages."
+    },
+    {
+      "id": "ia-pal-sup-28",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Une vallée ouverte aux cervidés",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-ouverte-cervides.webp",
+      "alt": "Restitution IA hypothétique : Des animaux apparaissent dans une vallée parcourue d'un cours d'eau.",
+      "caption": "Des animaux apparaissent dans une vallée parcourue d'un cours d'eau.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Ne pas qualifier la vallée de glaciaire sans preuve géomorphologique. · Original : champigneulles-pal-sup-vallee-ouverte-cervides.png · Catégorie : paysages."
+    },
+    {
+      "id": "ia-pal-sup-29",
+      "status": "a_verifier",
+      "kind": "reconstitution_ia",
+      "title": "Panorama de la vallée",
+      "url": "/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-panorama-vallee-versants.webp",
+      "alt": "Restitution IA hypothétique : Un panorama montre des versants, un cours d'eau et une plaine ouverte.",
+      "caption": "Un panorama montre des versants, un cours d'eau et une plaine ouverte.",
+      "dateLabel": "",
+      "year": null,
+      "author": "Illustration générée par IA, provenance à confirmer",
+      "licence": "Droits de diffusion à confirmer",
+      "credit": "",
+      "aiGenerated": true,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Topographie non appariée au paysage actuel ; date inconnue. · Original : champigneulles-pal-sup-panorama-vallee-versants.png · Catégorie : paysages."
     }
   ],
   "reconstructions": [
@@ -8571,6 +9268,950 @@
       "sourceIds": [
         "src-wp-fort-frouard"
       ]
+    },
+    {
+      "id": "rec-pal-sup-01",
+      "status": "a_verifier",
+      "title": "Apprendre à tailler la pierre",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-01"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Gestes précis et type de débitage non démontrés."
+    },
+    {
+      "id": "rec-pal-sup-02",
+      "status": "a_verifier",
+      "title": "Les activités du campement",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-02"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Couvert boisé et construction des abris à situer dans une phase climatique."
+    },
+    {
+      "id": "rec-pal-sup-03",
+      "status": "a_verifier",
+      "title": "Un campement au dégel",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-03"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Saison, structure des abris et mobilier conjecturaux."
+    },
+    {
+      "id": "rec-pal-sup-04",
+      "status": "a_verifier",
+      "title": "Auprès du feu à l'aube",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-04"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Vêtements et aménagement du foyer hypothétiques."
+    },
+    {
+      "id": "rec-pal-sup-05",
+      "status": "a_verifier",
+      "title": "Observer le gibier",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-05"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Armatures, armes et identification des animaux à préciser."
+    },
+    {
+      "id": "rec-pal-sup-06",
+      "status": "a_verifier",
+      "title": "Chevaux sauvages",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-06"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Morphologie et robe conjecturales ; aucune domestication suggérée."
+    },
+    {
+      "id": "rec-pal-sup-07",
+      "status": "a_verifier",
+      "title": "Coudre les peaux",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-07"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Type d'aiguille et couture à préciser selon la phase."
+    },
+    {
+      "id": "rec-pal-sup-08",
+      "status": "a_verifier",
+      "title": "À l'abri du froid",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-08"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Ventilation du foyer et architecture à contrôler."
+    },
+    {
+      "id": "rec-pal-sup-09",
+      "status": "a_verifier",
+      "title": "La transmission des gestes",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-09"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Geste et chaîne opératoire à contrôler."
+    },
+    {
+      "id": "rec-pal-sup-10",
+      "status": "a_verifier",
+      "title": "Sur les traces du gibier",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-10"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Forme des pointes et montages à vérifier ; pas de localisation précise."
+    },
+    {
+      "id": "rec-pal-sup-11",
+      "status": "a_verifier",
+      "title": "Travailler les peaux au bord de l'eau",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-11"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Vannerie et forme du récipient non documentées localement."
+    },
+    {
+      "id": "rec-pal-sup-12",
+      "status": "a_verifier",
+      "title": "Préparer les ressources du camp",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-12"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Montage du séchoir et organisation du camp conjecturaux."
+    },
+    {
+      "id": "rec-pal-sup-13",
+      "status": "a_verifier",
+      "title": "Autour du foyer",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-13"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Architecture, végétation et accessoires hypothétiques."
+    },
+    {
+      "id": "rec-pal-sup-14",
+      "status": "a_verifier",
+      "title": "Un campement dans la vallée",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-14"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Hydrologie et topographie non géoréférencées."
+    },
+    {
+      "id": "rec-pal-sup-15",
+      "status": "a_verifier",
+      "title": "Guetter les troupeaux",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-15"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Végétation et composition du troupeau à préciser."
+    },
+    {
+      "id": "rec-pal-sup-16",
+      "status": "a_verifier",
+      "title": "Se déplacer dans la vallée",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-16"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Équipement de portage et itinéraire conjecturaux."
+    },
+    {
+      "id": "rec-pal-sup-17",
+      "status": "a_verifier",
+      "title": "La vie quotidienne au camp",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-17"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Usages précis des objets et organisation sociale non démontrés."
+    },
+    {
+      "id": "rec-pal-sup-18",
+      "status": "a_verifier",
+      "title": "Quitter le campement",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-18"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Structure des abris et circulation saisonnière hypothétiques."
+    },
+    {
+      "id": "rec-pal-sup-19",
+      "status": "a_verifier",
+      "title": "Traversée d'un cours d'eau",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-19"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Hydrologie, saison et morphologie des animaux à préciser."
+    },
+    {
+      "id": "rec-pal-sup-20",
+      "status": "a_verifier",
+      "title": "Les outils du quotidien",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-20"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06"
+      ],
+      "privateNotes": "Typologie des pointes et matière de la cordelette à vérifier."
+    },
+    {
+      "id": "rec-pal-sup-21",
+      "status": "a_verifier",
+      "title": "Une vallée aux couleurs d'automne",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-21"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Couvert forestier et identification des cervidés incertains."
+    },
+    {
+      "id": "rec-pal-sup-22",
+      "status": "a_verifier",
+      "title": "Un petit mammifère près de son terrier",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-22"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Identification incertaine ; allure évoquant un pika, qui est un lagomorphe, non un rongeur. Revue spécialisée prioritaire."
+    },
+    {
+      "id": "rec-pal-sup-23",
+      "status": "a_verifier",
+      "title": "Rennes dans un paysage froid",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-23"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Morphologie et environnement à préciser."
+    },
+    {
+      "id": "rec-pal-sup-24",
+      "status": "a_verifier",
+      "title": "Rennes et chevaux dans la vallée",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-24"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Cohabitation et saison illustratives, non attestées localement."
+    },
+    {
+      "id": "rec-pal-sup-25",
+      "status": "a_verifier",
+      "title": "Les herbivores dans la plaine",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-25"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Identification des espèces et association faunique à vérifier."
+    },
+    {
+      "id": "rec-pal-sup-26",
+      "status": "a_verifier",
+      "title": "Un troupeau de rennes au pâturage",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-26"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Morphologie et ramure à vérifier selon la saison."
+    },
+    {
+      "id": "rec-pal-sup-27",
+      "status": "a_verifier",
+      "title": "Une vallée dans la brume",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-27"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Relief, régime hydrologique et végétation non vérifiés."
+    },
+    {
+      "id": "rec-pal-sup-28",
+      "status": "a_verifier",
+      "title": "Une vallée ouverte aux cervidés",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-28"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Ne pas qualifier la vallée de glaciaire sans preuve géomorphologique."
+    },
+    {
+      "id": "rec-pal-sup-29",
+      "status": "a_verifier",
+      "title": "Panorama de la vallée",
+      "kind": "illustration",
+      "periodLabel": "Paléolithique supérieur · env. 45 000 à 12 000 av. J.-C.",
+      "dates": {
+        "start": -45000,
+        "end": -12000,
+        "label": "Paléolithique supérieur (bornes de navigation ; date de la scène inconnue)",
+        "certainty": "hypothetique"
+      },
+      "placeIds": [
+        "champigneulles"
+      ],
+      "mediaIds": [
+        "ia-pal-sup-29"
+      ],
+      "placement": null,
+      "footprint": null,
+      "hypotheses": [
+        "Évocation de Champigneulles au Paléolithique supérieur, sans localisation ni datation précise attestée.",
+        "Le mobilier des Pestiférés atteste une présence au Paléolithique supérieur, pas cette scène.",
+        "Les données fauniques de la Roche Plate et de la fin du Würm fournissent un contexte régional et national, non une preuve communale."
+      ],
+      "aiGenerated": true,
+      "certainty": "hypothetique",
+      "sourceIds": [
+        "src-r06",
+        "src-r36",
+        "src-r38"
+      ],
+      "privateNotes": "Topographie non appariée au paysage actuel ; date inconnue."
     }
   ],
   "relationships": [

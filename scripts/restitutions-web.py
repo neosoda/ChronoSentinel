@@ -29,6 +29,13 @@ for i in range(1, 9):
         f'resources/reconstitutions/lot-huit-2026-12-12/image-{i:02d}.png'
     )
 
+# Lot paléolithique : les entrées ne sont rendues que si le corpus les publie.
+manifest = json.loads((ROOT / 'resources/reconstitutions/paleolithique-superieur/manifest.json').read_text(encoding='utf-8'))
+for item in manifest['items']:
+    SOURCES[f"/media/reconstitutions/paleolithique-superieur/{item['webStem']}.webp"] = (
+        f"resources/reconstitutions/paleolithique-superieur/{item['file']}"
+    )
+
 corpus = json.loads((ROOT / 'data/seed/corpus.json').read_text(encoding='utf-8'))
 done = 0
 for m in corpus['media']:

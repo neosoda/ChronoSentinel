@@ -2,7 +2,7 @@
 
 **Le présent est notre point d'ancrage, le passé notre destination.**
 
-ChronoSentinel permet de reconnaître les endroits que l'on connaît aujourd'hui à Champigneulles et d'imaginer leur apparence autrefois. L'immersion naît de la continuité géographique, pas seulement de la beauté des illustrations. Ce principe s'applique à toutes les périodes, à la recherche historique, aux fiches, à l'atlas et aux visites. Il est prioritaire dès V1, avant la 3D.
+ChronoSentinel permet de reconnaître les endroits que l'on connaît aujourd'hui à Champigneulles et d'imaginer leur apparence autrefois. Les comparaisons reposent sur des repères géographiques communs lorsque ceux-ci peuvent être établis. Ce principe s'applique à toutes les périodes, à la recherche historique, aux fiches, à l'atlas et aux visites. Il est prioritaire dès V1, avant la 3D.
 
 ## Pour chaque lieu
 1. Localiser le secteur sur une carte contemporaine avec fond aérien/satellite daté, repères publics vérifiés et lien de consultation cartographique. Si incertain, zone et justification plutôt qu'un point inventé.

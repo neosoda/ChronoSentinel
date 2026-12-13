@@ -22,7 +22,7 @@ export default function PlacePage() {
     return (
       <main className="state-page">
         <p className="eyebrow">Lieu inconnu</p>
-        <h1>Ce lieu n'existe pas dans le musée.</h1>
+        <h1>Cette fiche n’est pas disponible.</h1>
         <p>
           <Link to="/atlas">Retour à l'atlas →</Link>
         </p>
@@ -99,7 +99,7 @@ export default function PlacePage() {
 
       <section className="place-section" aria-labelledby="contexte">
         <p className="eyebrow">Contexte historique</p>
-        <h2 id="contexte">Ce que l'on sait, ce que l'on suppose, ce qui manque</h2>
+        <h2 id="contexte">Histoire et état des recherches</h2>
         <p style={{ maxWidth: 860 }}>{place.description}</p>
         <div className="claim-list">
           {place.claimIds.map((id) => {
@@ -145,7 +145,7 @@ export default function PlacePage() {
       )}
 
       <section className="place-section" aria-labelledby="3d">
-        <h2 id="3d">Et demain, la 3D ?</h2>
+        <h2 id="3d">Exploration 3D</h2>
         <Scene3DPlaceholder
           sceneId={place.id}
           fallbackImage={cover?.file ?? '/media/sb-01-hameau.webp'}

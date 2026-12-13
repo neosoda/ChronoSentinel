@@ -31,14 +31,14 @@ Planche : [`docs/design/v3/directions.html`](design/v3/directions.html) (rendu `
 
 | Route | Rôle | Remplace |
 |---|---|---|
-| `/` | Porte du temps : restitutions en plein cadre qui défilent d'une époque à l'autre, puis quatre « salles » (lieux remarquables, hier et aujourd'hui, les âges, ce qui a disparu) et la méthode | accueil éditorial |
+| `/` | Accueil illustré : restitutions en plein cadre qui défilent d'une époque à l'autre, puis quatre rubriques (lieux remarquables, hier et aujourd'hui, les âges, ce qui a disparu) et la méthode | accueil éditorial |
 | `/explorer` | Carte plein écran ; dock Lieux / Cartes anciennes / Comparer ; frise flottante ; fiche courte du lieu | espace à panneaux |
-| `/epoques`, `/epoques/:id` | 11 chapitres : ce qui existait, événements, ce qui change, restitutions, cartes de l'époque, silences assumés | frise seule |
+| `/epoques`, `/epoques/:id` | 11 chapitres : ce qui existait, événements, ce qui change, restitutions, cartes de l'époque, lacunes documentaires | frise seule |
 | `/lieux`, `/lieux/:id` | Index filtrable (thème, disparus, tri, recherche, URL partageable) et dossier muséal complet | fiche dans un panneau |
 | `/archives/(cartes, documents, sources, methode)` | Registre des cartes, documents, sources, niveaux de preuve et politique IA | `/cartes` |
 | `/admin` | Inchangé | — |
 
-Les anciens liens restent valides : `/?lieu=…` et `/atlas` mènent à `/explorer`, `/cartes` à `/archives/cartes`. L'époque choisie suit le visiteur d'une perspective à l'autre (session). La recherche globale (`/` ou `Ctrl+K`, bouton loupe sur mobile) couvre lieux, époques, événements et personnages. Sur mobile, une barre d'onglets au pouce donne accès aux cinq rubriques.
+Les anciens liens restent valides : `/?lieu=…` et `/atlas` mènent à `/explorer`, `/cartes` à `/archives/cartes`. L'époque choisie suit le visiteur d'une perspective à l'autre (session). La recherche globale (`/` ou `Ctrl+K`, bouton loupe sur mobile) couvre lieux, époques, événements et personnages. Sur mobile, une barre de navigation inférieure donne accès aux cinq rubriques.
 
 ## 4. Parcours
 
@@ -105,7 +105,7 @@ Notes argumentées par l'équipe de conception, sans test utilisateur : ce sont 
 | 1 | Clarté de l'architecture et des parcours | 9 | Cinq rubriques stables, un dossier par lieu, premier dossier en 2 actions (testé), anciens liens redirigés. |
 | 2 | Qualité visuelle et identité | 9 | Direction unique et cohérente, plein cadre maîtrisé, aucune convention « IA » (dégradés violets, cartes empilées). Les photos Wikimedia n'ont pu être vues dans le conteneur. |
 | 3 | Immersion et sensation du temps | 9 | Porte du temps, chapitres d'époque, diptyques hier/aujourd'hui, comparaison alignée sur la carte. Pas de 3D immersive, par choix documenté. |
-| 4 | Rigueur et transparence historiques | 10 | Niveaux de preuve codés par forme, dates rejetées visibles, silences assumés, IA toujours signalée, sources à un clic. |
+| 4 | Rigueur et transparence historiques | 10 | Niveaux de preuve codés par forme, dates rejetées visibles, lacunes documentaires, IA toujours signalée, sources à un clic. |
 | 5 | Carte et outils | 9 | Carte plein écran, liste accessible, frise, couches suggérées par époque, comparaison. La carte reste au-dessus de la cible LCP mobile. |
 | 6 | Accessibilité | 9 | axe-core sans violation grave, clavier complet, lien d'évitement, pause du défilement, mouvement réduit, cibles ≥ 24 px. Lecteur d'écran non testé manuellement. |
 | 7 | Responsive (téléphone → 4K) | 9 | 0 débordement sur 57 pages × 3 largeurs, barre d'onglets, mise à l'échelle 4K. Tablette paysage vue seulement à 1000–1024 px. |

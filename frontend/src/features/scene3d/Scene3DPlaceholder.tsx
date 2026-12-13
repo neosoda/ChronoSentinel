@@ -11,12 +11,9 @@ export default function Scene3DPlaceholder({ sceneId, fallbackImage, alt }: Scen
   if (Renderer) return <Renderer sceneId={sceneId} fallbackImage={fallbackImage} alt={alt} />;
   return (
     <div className="scene3d-placeholder" role="note">
-      <p className="eyebrow">Expérience 3D — à venir (V5)</p>
+      <p className="eyebrow">Exploration 3D indisponible</p>
       <p className="fine">
-        L'exploration 3D n'est pas engagée : elle requiert un prototype photoréaliste validé et une décision
-        explicite (docs/ROADMAP.md, CS-013). Le composant est prêt : un rendu Three.js s'y enregistrera via
-        <code> src/features/scene3d/registry.ts</code> sans modifier cette page. En attendant, la scène reste
-        illustrée en 2D ci-dessus.
+        Ce lieu est actuellement présenté en images. Aucune visite en 3D n'est disponible.
       </p>
     </div>
   );

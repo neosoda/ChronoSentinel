@@ -107,8 +107,8 @@ def main():
                 status = 'orphelin'
                 ref = 'fichier public/media non référencé par le corpus'
         elif rel in pal_manifest:
-            status = 'en_attente_validation'
-            ref = 'lot Paléolithique supérieur en revue humaine (statut a_verifier)'
+            status = 'archive_documentaire'
+            ref = 'original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi'
         elif any(rel.startswith(p) for p in INTERNAL_PREFIXES):
             status = 'interne_projet'
             ref = 'visuel interne (marque, maquette, capture ou prototype)'

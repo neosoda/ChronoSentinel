@@ -4,9 +4,9 @@
   "generatedBy": "scripts/audit-iconographie.py",
   "counts": {
     "interne_projet": 52,
-    "archive_documentaire": 85,
-    "publie": 132,
-    "en_attente_validation": 45
+    "archive_documentaire": 114,
+    "publie": 219,
+    "en_attente_validation": 16
   },
   "items": [
     {
@@ -1160,6 +1160,441 @@
       "reference": "ia-lot-huit-08"
     },
     {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-abri-familial-foyer-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-08"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-abri-familial-foyer-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-08"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-abri-familial-foyer.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-08"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-affut-rennes-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-05"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-affut-rennes-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-05"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-affut-rennes.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-05"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-aube-givree-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-04"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-aube-givree-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-04"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-aube-givree.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-04"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-degel-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-03"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-degel-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-03"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-degel.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-03"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-depart-hiver-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-18"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-depart-hiver-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-18"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-depart-hiver.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-18"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-foyer-collectif-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-13"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-foyer-collectif-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-13"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-foyer-collectif.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-13"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-preparation-repas-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-17"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-preparation-repas-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-17"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-preparation-repas.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-17"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-sechage-viande-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-12"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-sechage-viande-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-12"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-sechage-viande.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-12"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-travail-peaux-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-02"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-travail-peaux-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-02"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-travail-peaux.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-02"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-vue-vallee-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-14"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-vue-vallee-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-14"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-vue-vallee.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-14"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chasseurs-versant-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-10"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chasseurs-versant-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-10"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chasseurs-versant.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-10"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chevaux-sauvages-course-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-06"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chevaux-sauvages-course-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-06"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chevaux-sauvages-course.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-06"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-couture-peaux-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-07"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-couture-peaux-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-07"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-couture-peaux.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-07"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-deplacement-groupe-crepuscule-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-16"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-deplacement-groupe-crepuscule-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-16"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-deplacement-groupe-crepuscule.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-16"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-herbivores-plaine-enneigee-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-25"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-herbivores-plaine-enneigee-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-25"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-herbivores-plaine-enneigee.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-25"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-observation-troupeau-versant-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-15"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-observation-troupeau-versant-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-15"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-observation-troupeau-versant.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-15"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-outillage-pierre-os-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-20"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-outillage-pierre-os-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-20"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-outillage-pierre-os.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-20"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-panorama-vallee-versants-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-29"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-panorama-vallee-versants-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-29"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-panorama-vallee-versants.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-29"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-petit-mammifere-terrier-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-22"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-petit-mammifere-terrier-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-22"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-petit-mammifere-terrier.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-22"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-chevaux-vallee-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-24"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-chevaux-vallee-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-24"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-chevaux-vallee.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-24"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paturage-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-26"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paturage-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-26"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paturage.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-26"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paysage-froid-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-23"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paysage-froid-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-23"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paysage-froid.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-23"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-traversee-eau-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-19"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-traversee-eau-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-19"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-traversee-eau.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-19"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-apprentissage-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-09"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-apprentissage-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-09"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-apprentissage.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-09"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-transmission-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-01"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-transmission-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-01"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-transmission.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-01"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-travail-peau-riviere-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-11"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-travail-peau-riviere-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-11"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-travail-peau-riviere.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-11"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-automne-cervides-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-21"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-automne-cervides-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-21"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-automne-cervides.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-21"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-brumeuse-cours-eau-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-27"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-brumeuse-cours-eau-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-27"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-brumeuse-cours-eau.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-27"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-ouverte-cervides-1280.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-28"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-ouverte-cervides-640.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-28"
+    },
+    {
+      "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-ouverte-cervides.webp",
+      "status": "publie",
+      "reference": "ia-pal-sup-28"
+    },
+    {
       "path": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01888.jpg",
       "status": "archive_documentaire",
       "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
@@ -1381,148 +1816,148 @@
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-abri-familial-foyer.jpeg",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-affut-rennes.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-aube-givree.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-degel.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-depart-hiver.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-foyer-collectif.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-preparation-repas.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-sechage-viande.jpeg",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-travail-peaux.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-campement-vue-vallee.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chasseurs-versant.jpeg",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-chevaux-sauvages-course.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-couture-peaux.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-deplacement-groupe-crepuscule.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-herbivores-plaine-enneigee.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-observation-troupeau-versant.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-outillage-pierre-os.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-panorama-vallee-versants.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-petit-mammifere-terrier.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-chevaux-vallee.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paturage.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-paysage-froid.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-rennes-traversee-eau.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-apprentissage.jpeg",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-taille-silex-transmission.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-travail-peau-riviere.jpeg",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-automne-cervides.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-brumeuse-cours-eau.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-ouverte-cervides.png",
-      "status": "en_attente_validation",
-      "reference": "lot Paléolithique supérieur en revue humaine (statut a_verifier)"
+      "status": "archive_documentaire",
+      "reference": "original du lot Paléolithique supérieur, publié après validation de Neo (13/12/2026) ; seul le WebP public est servi"
     },
     {
       "path": "resources/reconstitutions/revue-2026-12-12/Fourasse-500-av-JC/fourasse-vers-500-av-jc-vue-aerienne-oblique-v01.png",

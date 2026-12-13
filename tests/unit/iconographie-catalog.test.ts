@@ -34,20 +34,19 @@ describe('catalogue iconographique centralisé', () => {
     expect(sum).toBe(onDisk.length);
   });
 
-  it('le lot Paléolithique supérieur est intégralement en attente de validation, jamais servi', () => {
+  it('le lot Paléolithique supérieur validé par Neo est publié et servi, avec variantes WebP', () => {
     const manifest = JSON.parse(
       readFileSync('resources/reconstitutions/paleolithique-superieur/manifest.json', 'utf8'),
-    ) as { items: { file: string }[] };
+    ) as { items: { file: string; webStem: string }[] };
     expect(manifest.items).toHaveLength(29);
     for (const item of manifest.items) {
       const rel = `resources/reconstitutions/paleolithique-superieur/${item.file}`;
-      expect(byPath.get(rel)?.status).toBe('en_attente_validation');
-      expect(existsSync('public/media/reconstitutions/paleolithique-superieur/' + item.file.replace(/\.(png|jpe?g)$/i, '.webp'))).toBe(false);
-    }
-    for (const entry of catalog.items) {
-      if (entry.path.startsWith('public/media/reconstitutions/paleolithique-superieur/')) {
-        throw new Error(`fichier paléolithique servi publiquement: ${entry.path}`);
-      }
+      expect(byPath.get(rel)?.status).toBe('archive_documentaire');
+      const web = `public/media/reconstitutions/paleolithique-superieur/${item.webStem}.webp`;
+      expect(byPath.get(web)?.status).toBe('publie');
+      expect(existsSync(web)).toBe(true);
+      expect(existsSync(web.replace(/\.webp$/, '-640.webp'))).toBe(true);
+      expect(existsSync(web.replace(/\.webp$/, '-1280.webp'))).toBe(true);
     }
   });
 

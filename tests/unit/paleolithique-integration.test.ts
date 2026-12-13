@@ -10,20 +10,21 @@ const manifest = JSON.parse(readFileSync('resources/reconstitutions/paleolithiqu
 };
 const lot = seed.media.filter(m => m.id.startsWith('ia-pal-sup-'));
 
-describe('lot Paléolithique supérieur en préparation', () => {
+describe('lot Paléolithique supérieur publié (validation Neo du 13/12/2026)', () => {
   it('conserve les 29 originaux et leurs notices hypothétiques, sans année précise', () => {
     expect(lot).toHaveLength(29);
     for (const item of manifest.items) {
       expect(existsSync('resources/reconstitutions/paleolithique-superieur/' + item.file)).toBe(true);
       const m = lot.find(x => x.id === 'ia-' + item.id)!;
       const r = seed.reconstructions.find(x => x.id === 'rec-' + item.id)!;
-      expect(m.status).toBe('a_verifier');
+      expect(m.status).toBe('publie');
       expect(m.aiGenerated).toBe(true);
       expect(m.year).toBeNull();
       expect(m.viewpoint).toBeNull();
       expect(m.placeIds).toEqual(['champigneulles']);
+      expect(m.url).toBe(`/media/reconstitutions/paleolithique-superieur/${item.webStem}.webp`);
       expect(r.mediaIds).toEqual([m.id]);
-      expect(r.status).toBe('a_verifier');
+      expect(r.status).toBe('publie');
       expect(r.certainty).toBe('hypothetique');
       expect(r.placement).toBeNull();
       expect(r.footprint).toBeNull();
@@ -33,18 +34,18 @@ describe('lot Paléolithique supérieur en préparation', () => {
     expect(checkIntegrity(seed).filter(i => i.level === 'error')).toEqual([]);
   });
 
-  it('ne diffuse ni les notices en attente, ni les fichiers statiques', () => {
+  it('diffuse les notices publiées et les fichiers WebP générés hors runtime', () => {
     const pub = toPublicCorpus(seed);
-    expect(JSON.stringify(pub)).not.toMatch(/(?:ia|rec)-pal-sup-/);
-    for (const m of lot) expect(existsSync('public' + m.url)).toBe(false);
+    expect(pub.media.filter(m => m.id.startsWith('ia-pal-sup-'))).toHaveLength(29);
+    for (const m of lot) {
+      expect(existsSync('public' + m.url)).toBe(true);
+      expect(existsSync('public' + m.url.replace(/\.webp$/, '-640.webp'))).toBe(true);
+      expect(existsSync('public' + m.url.replace(/\.webp$/, '-1280.webp'))).toBe(true);
+    }
   });
 
-  it('la galerie Préhistoire sait afficher une restitution après validation', () => {
-    // Simulation en mémoire uniquement : ne change aucun statut dans le dépôt.
-    const preview = structuredClone(seed);
-    for (const m of preview.media.filter(x => x.id.startsWith('ia-pal-sup-'))) m.status = 'publie';
-    for (const r of preview.reconstructions.filter(x => x.id.startsWith('rec-pal-sup-'))) r.status = 'publie';
-    const pub = toPublicCorpus(preview);
+  it('la galerie Préhistoire affiche les 29 restitutions, et aucune autre époque', () => {
+    const pub = toPublicCorpus(seed);
     const period = pub.periods.find(p => p.id === 'prehistoire')!;
     expect(restitutionsOfPeriod(pub, period).filter(m => m.id.startsWith('ia-pal-sup-'))).toHaveLength(29);
     for (const other of pub.periods.filter(p => p.id !== period.id)) {

@@ -231,6 +231,10 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
               <ul className="comparisons">
                 {p.comparisons.map((c) => {
                   const before = c.before.mediaId ? corpus.media.find((m) => m.id === c.before.mediaId) : undefined;
+                  const after = c.after.mediaId ? corpus.media.find((m) => m.id === c.after.mediaId) : undefined;
+                  const figure = (m: Media) => (
+                    <Figure m={m} corpus={corpus} onOpen={gallery.includes(m) ? () => open(m) : undefined} sizes="(min-width: 1100px) 40vw, 100vw" />
+                  );
                   return (
                     <li key={c.id}>
                       <h3>{c.title}</h3>
@@ -242,7 +246,13 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
                         </a>
                       ) : (
                         <div className="doc-compare">
-                          {before && <Figure m={before} corpus={corpus} onOpen={gallery.includes(before) ? () => open(before) : undefined} sizes="(min-width: 1100px) 40vw, 100vw" />}
+                          {before && after ? (
+                            // Deux images juxtaposées, sans curseur : aucun cadrage commun n'est revendiqué.
+                            <div className="doc-compare-pair">
+                              <div><p className="doc-compare-label">{c.before.label}</p>{figure(before)}</div>
+                              <div><p className="doc-compare-label">{c.after.label}</p>{figure(after)}</div>
+                            </div>
+                          ) : before && figure(before)}
                           {c.after.layerId && (
                             <a className="btn" {...linkProps(paths.map({ lieu: p.id, couches: `${c.after.layerId}:80` }))}>
                               <Icon name="layers" size={18} /> Afficher {corpus.mapLayers.find((l) => l.id === c.after.layerId)?.title ?? c.after.label} sur la carte

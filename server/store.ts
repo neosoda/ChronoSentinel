@@ -4,6 +4,16 @@ import { join } from 'node:path';
 import { Corpus } from '../shared/schema';
 import { checkIntegrity, type IntegrityIssue } from '../shared/logic';
 
+/** Lots de restitutions IA validés par Neo (D-24) : `ia-<lot>` et `rec-<lot>`. */
+const APPROVED_LOTS = ['lot-complementaire-', 'lot-huit-'];
+/** Fonds documentaire de la maison forestière de Bellefontaine (13/12/2026). */
+const DOCUMENTARY_LOTS = {
+  media: ['photo-mf-'],
+  documents: ['doc-mf-'],
+  events: ['evt-mf-'],
+  comparisons: ['cmp-mf-'],
+};
+
 export class IntegrityError extends Error {
   constructor(readonly issues: IntegrityIssue[]) {
     super('intégrité du corpus');
@@ -49,26 +59,65 @@ export class Store {
     }
   }
 
-  /** Ajoute le lot validé sans remplacer les modifications du volume administré. */
+  /**
+   * Ajoute les lots validés du corpus initial sans remplacer les modifications du
+   * volume administré : seules les entités absentes (par identifiant) sont ajoutées,
+   * avec leurs liens vers les lieux existants. Les textes des lieux restent ceux de
+   * l'administration, et une entité supprimée dans l'administration n'est pas recréée.
+   */
   private async addApprovedIllustrations() {
     if (!existsSync(this.seedFile)) return;
     const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
-    const prefixes = ['lot-complementaire-', 'lot-huit-'];
-    const media = seed.media.filter((m) => m.status === 'publie' && prefixes.some((p) => m.id.startsWith(`ia-${p}`)) && !this.corpus.media.some((x) => x.id === m.id));
-    const recs = seed.reconstructions.filter((r) => r.status === 'publie' && prefixes.some((p) => r.id.startsWith(`rec-${p}`)) && !this.corpus.reconstructions.some((x) => x.id === r.id));
-    if (!media.length && !recs.length) return;
-    const draft = structuredClone(this.corpus);
-    const sourceIds = new Set([...media, ...recs].flatMap((x) => x.sourceIds));
+    const deleted = await this.deletedIds();
+    const fresh = <T extends { id: string; status: string }>(list: T[], current: T[], lots: string[]) =>
+      list.filter((x) => x.status === 'publie' && lots.some((p) => x.id.startsWith(p)) && !deleted.has(x.id) && !current.some((y) => y.id === x.id));
+    const c = this.corpus;
+    const media = fresh(seed.media, c.media, [...APPROVED_LOTS.map((p) => `ia-${p}`), ...DOCUMENTARY_LOTS.media]);
+    const recs = fresh(seed.reconstructions, c.reconstructions, APPROVED_LOTS.map((p) => `rec-${p}`));
+    const documents = fresh(seed.documents, c.documents, DOCUMENTARY_LOTS.documents);
+    const events = fresh(seed.events, c.events, DOCUMENTARY_LOTS.events);
+    if (!media.length && !recs.length && !documents.length && !events.length) return;
+    const draft = structuredClone(c);
+    const sourceIds = new Set([...media, ...recs, ...documents, ...events].flatMap((x) => x.sourceIds));
     for (const source of seed.sources) if (sourceIds.has(source.id) && !draft.sources.some((x) => x.id === source.id)) draft.sources.push(source);
     draft.media.push(...media);
     draft.reconstructions.push(...recs);
+    draft.documents.push(...documents);
+    draft.events.push(...events);
+    const link = (ids: string[], id: string) => { if (!ids.includes(id)) ids.push(id); };
     for (const place of draft.places) {
-      for (const m of media) if (m.placeIds.includes(place.id) && !place.mediaIds.includes(m.id)) place.mediaIds.push(m.id);
-      for (const r of recs) if (r.placeIds.includes(place.id) && !place.reconstructionIds.includes(r.id)) place.reconstructionIds.push(r.id);
+      for (const m of media) if (m.placeIds.includes(place.id)) link(place.mediaIds, m.id);
+      for (const r of recs) if (r.placeIds.includes(place.id)) link(place.reconstructionIds, r.id);
+      for (const d of documents) if (d.placeIds.includes(place.id)) link(place.documentIds, d.id);
+      for (const e of events) if (e.placeIds.includes(place.id)) link(place.eventIds, e.id);
+      // Comparaison du lot : ajoutée une seule fois, avec l'arrivée de ses images
+      // (une comparaison retirée ensuite dans l'administration n'est pas recréée).
+      const seedPlace = seed.places.find((p) => p.id === place.id);
+      for (const cmp of seedPlace?.comparisons ?? []) {
+        const ids = [cmp.before.mediaId, cmp.after.mediaId].filter((id): id is string => Boolean(id));
+        const ok = DOCUMENTARY_LOTS.comparisons.some((p) => cmp.id.startsWith(p))
+          && !place.comparisons.some((x) => x.id === cmp.id)
+          && ids.some((id) => media.some((m) => m.id === id))
+          && ids.every((id) => draft.media.some((m) => m.id === id));
+        if (ok) place.comparisons.push(cmp);
+      }
     }
     if (checkIntegrity(draft).some((i) => i.level === 'error')) return;
     this.corpus = draft;
     await this.persist();
+  }
+
+  /** Identifiants supprimés dans l'administration, pour ne jamais les réintroduire. */
+  private async deletedIds(): Promise<Set<string>> {
+    const ids = new Set<string>();
+    if (!existsSync(this.historyFile)) return ids;
+    for (const line of (await readFile(this.historyFile, 'utf8')).split('\n')) {
+      try {
+        const e = JSON.parse(line) as Partial<HistoryEntry>;
+        if (e.action === 'delete' && e.id) ids.add(e.id);
+      } catch { /* ligne vide ou tronquée */ }
+    }
+    return ids;
   }
 
   /** Ajout ciblé de la charte autorisée, sans écraser un corpus administré. */

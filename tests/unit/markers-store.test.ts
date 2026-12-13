@@ -92,6 +92,49 @@ describe('rafraîchissement du corpus initial', () => {
     expect(s.corpus.media.filter((m) => m.id.startsWith('ia-lot-huit-'))).toHaveLength(8);
     expect(s.corpus.places.find((p) => p.id === 'fort-de-frouard')?.mediaIds).toContain('ia-lot-huit-07');
   });
+
+  /** Volume administré antérieur au fonds de la maison forestière. */
+  const withoutForestLot = () => {
+    const c = JSON.parse(readFileSync(SEED, 'utf8'));
+    const mf = (id: string) => /^(photo|doc|evt|cmp)-mf-/.test(id);
+    c.media = c.media.filter((m: { id: string }) => !mf(m.id));
+    c.documents = c.documents.filter((d: { id: string }) => !mf(d.id));
+    c.events = c.events.filter((e: { id: string }) => !mf(e.id));
+    for (const p of c.places) {
+      for (const key of ['mediaIds', 'documentIds', 'eventIds']) p[key] = p[key].filter((id: string) => !mf(id));
+      p.comparisons = p.comparisons.filter((x: { id: string }) => !mf(x.id));
+    }
+    c.places.find((p: { id: string }) => p.id === 'maison-forestiere').history = 'Texte édité dans l’administration';
+    return c;
+  };
+
+  it('ajoute le fonds de la maison forestière sans écraser les textes administrés', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'cs-seed-'));
+    writeFileSync(join(dir, 'corpus.json'), JSON.stringify(withoutForestLot()));
+    writeFileSync(join(dir, 'history.jsonl'), '{"action":"update"}\n');
+    const s = new Store(dir, SEED);
+    await s.init();
+    const house = s.corpus.places.find((p) => p.id === 'maison-forestiere');
+    expect(house?.history).toBe('Texte édité dans l’administration');
+    expect(s.corpus.media.filter((m) => m.id.startsWith('photo-mf-'))).toHaveLength(11);
+    expect(s.corpus.media.filter((m) => m.id.startsWith('photo-mf-')).every((m) => !m.aiGenerated)).toBe(true);
+    expect(s.corpus.documents.filter((d) => d.id.startsWith('doc-mf-'))).toHaveLength(5);
+    expect(s.corpus.events.filter((e) => e.id.startsWith('evt-mf-'))).toHaveLength(5);
+    expect(house?.mediaIds).toContain('photo-mf-maison-vue-parc');
+    expect(house?.documentIds).toContain('doc-mf-riston-1896');
+    expect(house?.comparisons.map((x) => x.id)).toContain('cmp-mf-1870-documentaire');
+    expect(s.corpus.sources.some((x) => x.id === 'src-mf-riston-1896')).toBe(true);
+  });
+
+  it('ne réintroduit pas un média du fonds supprimé dans l’administration', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'cs-seed-'));
+    writeFileSync(join(dir, 'corpus.json'), JSON.stringify(withoutForestLot()));
+    writeFileSync(join(dir, 'history.jsonl'), '{"action":"delete","type":"media","id":"photo-mf-arbre-tortueux"}\n');
+    const s = new Store(dir, SEED);
+    await s.init();
+    expect(s.corpus.media.some((m) => m.id === 'photo-mf-arbre-tortueux')).toBe(false);
+    expect(s.corpus.media.some((m) => m.id === 'photo-mf-maison-vue-parc')).toBe(true);
+  });
 });
 
 describe('nouveaux lieux du corpus', () => {

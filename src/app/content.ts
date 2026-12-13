@@ -47,10 +47,15 @@ export function placeMedia(c: Corpus, p: Place) {
   };
 }
 
-/** Image de couverture : restitution, sinon document ancien, sinon photographie actuelle. */
+/**
+ * Image de couverture : restitution, sinon photographie ou carte ancienne, sinon
+ * photographie du lieu, sinon document. Un manuscrit ou une notice en couverture
+ * laisserait croire qu'il représente le lieu même quand l'identification reste à
+ * confirmer (dessin Morius pour l'obélisque Lorentz).
+ */
 export function coverOf(c: Corpus, p: Place): Media | null {
   const m = placeMedia(c, p);
-  return m.restitutions[0] ?? m.archive[0] ?? m.present[0] ?? null;
+  return m.restitutions[0] ?? m.archive.find((x) => x.kind !== 'document') ?? m.present[0] ?? m.archive[0] ?? null;
 }
 
 /** Toutes les restitutions publiées, dans l'ordre chronologique de la scène. */

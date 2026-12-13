@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-13T16:07:00.000Z",
+ "generatedAt": "2026-12-13T16:20:21.846Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -3073,13 +3073,13 @@
     "claim-ch-05",
     "claim-ch-06",
     "claim-ch-07",
+    "claim-ch-14",
     "claim-ch-08",
     "claim-ch-09",
     "claim-ch-10",
     "claim-ch-11",
     "claim-ch-12",
-    "claim-ch-13",
-    "claim-ch-14"
+    "claim-ch-13"
    ],
    "sourceIds": [
     "src-r01",
@@ -3128,6 +3128,7 @@
     "evt-notice-1888",
     "evt-projet-cuivre-1598",
     "evt-haener-1790",
+    "evt-charte-gauzelin-938",
     "evt-t02",
     "evt-t17",
     "evt-t10",
@@ -3138,8 +3139,7 @@
     "evt-t20",
     "evt-t14",
     "evt-t22",
-    "evt-t15",
-    "evt-charte-gauzelin-938"
+    "evt-t15"
    ],
    "personIds": [
     "henri-de-lorraine",
@@ -4343,6 +4343,14 @@
    "mediaIds": [
     "photo-parc-bellefontaine-2014",
     "photo-boite-livres-bellefontaine",
+    "photo-mf-maison-vue-parc",
+    "photo-mf-maison-reflet-bassin",
+    "photo-mf-bassins-ouvrages",
+    "photo-mf-bassin-vegetation",
+    "photo-mf-vallon-pisciculture",
+    "photo-mf-sentier-forestier",
+    "photo-mf-bassin-nenuphars",
+    "photo-mf-arbre-tortueux",
     "photo-moulin-parc-2014",
     "ia-lot-complementaire-13",
     "ia-lot-huit-06"
@@ -4388,7 +4396,7 @@
    "altNames": [],
    "category": "repere_contemporain",
    "summary": "Repère moderne du vallon. Ce n'est pas l'emplacement de la chapelle ni du village de Saint-Barthélemy.",
-   "history": "La maison a été construite en 1863 pour la pépinière qui servait aux travaux pratiques de l'École forestière de Nancy (Association Forêt de Haye ; AgroParisTech date aussi la pépinière de Bellefontaine de 1863). Elle est postérieure de plusieurs siècles au village de Saint-Barthélemy, dont elle ne marque pas l'emplacement.",
+   "history": "Selon l'Association Forêt de Haye, la maison a été construite en 1863 pour la pépinière qui servait aux travaux pratiques de l'École forestière de Nancy (Association Forêt de Haye ; AgroParisTech date aussi la pépinière de Bellefontaine de 1863). Elle est postérieure de plusieurs siècles au village de Saint-Barthélemy, dont elle ne marque pas l'emplacement.\n\n**Un site d’enseignement et de recherche.** La pépinière accueille les travaux pratiques des élèves et les observations météorologiques d’Auguste Mathieu dès sa création en 1863, selon l’histoire institutionnelle d’AgroParisTech. Une station de recherches forestières est créée le 27 février 1882 et poursuit notamment les études à Bellefontaine. La notice IMAGE’EST d’un cliché de Victor Riston daté de 1896 documente l’existence de la maison à cette date. La construction en 1863 reste rapportée par les sources secondaires : l’acte de construction n’est pas retrouvé.\n\n**Le patrimoine au XXIe siècle.** La maison figure dans la liste des biens pouvant être aliénés du décret de 2013 (ce n’est pas un acte de vente). Le 8 décembre 2026, L’Est Républicain rapporte une acquisition privée et un projet associatif de restauration. La maison et le parc ne doivent pas être confondus ; l’accès à la propriété n’est pas présumé public. Les travaux achevés ne sont pas établis.",
    "dates": [
     {
      "start": 1863,
@@ -4454,31 +4462,62 @@
    },
    "sensitivity": "public",
    "present": {
-    "description": "Bâtiment forestier au cœur du vallon, point de départ des sentiers.",
+    "description": "Bâtiment forestier au cœur du vallon, point de départ des sentiers.\n\nLa presse locale du 8 décembre 2026 rapporte que le bâtiment est désormais une propriété privée et qu’un projet de restauration est envisagé. Les photos de la galerie ASP sont des vues documentaires non datées, pas un relevé de l’état du bâtiment en décembre 2026.",
     "landmarks": [
      "Arrêt « Bellefontaine »",
      "Étangs"
     ],
     "observedAt": "2026-12-07",
     "sourceIds": [
-     "src-osm"
+     "src-osm",
+     "src-mf-restauration-2026",
+     "src-s09"
     ]
    },
-   "comparisons": [],
+   "comparisons": [
+    {
+     "id": "cmp-mf-1870-documentaire",
+     "title": "Bellefontaine : évocation vers 1870 et photographie réelle",
+     "mode": "documentary",
+     "before": {
+      "mediaId": "ia-lot-complementaire-01",
+      "label": "Vers 1870 — restitution IA hypothétique"
+     },
+     "after": {
+      "mediaId": "photo-mf-maison-vue-parc",
+      "label": "Photographie réelle ASP — date inconnue"
+     },
+     "justification": "Rapprochement thématique du même secteur, sans point de vue apparié.",
+     "limits": "Ni la date de la photographie ni la pose de la restitution ne sont établies. Aucun alignement ou curseur géométrique ne doit être déduit."
+    }
+   ],
    "claimIds": [],
    "sourceIds": [
     "src-s24",
     "src-s08",
     "src-osm",
     "src-s09",
-    "src-agroparistech-bellefontaine"
+    "src-agroparistech-bellefontaine",
+    "src-mf-riston-1896",
+    "src-mf-decret-2013",
+    "src-mf-restauration-2026"
    ],
    "mediaIds": [
+    "photo-mf-maison-vue-parc",
+    "photo-mf-maison-reflet-bassin",
     "ia-lot-complementaire-01"
    ],
-   "documentIds": [],
+   "documentIds": [
+    "doc-mf-riston-1896",
+    "doc-mf-pepiniere-1925",
+    "doc-mf-decret-2013"
+   ],
    "storyIds": [],
    "eventIds": [
+    "evt-mf-station-1882",
+    "evt-mf-riston-1896",
+    "evt-mf-alienation-2013",
+    "evt-mf-restauration-2026",
     "evt-maison-forestiere-1863",
     "evt-pepiniere-1863"
    ],
@@ -9879,7 +9918,7 @@
    "altNames": [],
    "category": "monument",
    "summary": "Obélisque élevé à Bernard Lorentz, premier directeur de l'École forestière de Nancy, près de la source de Bellefontaine.",
-   "history": "Bernard Lorentz dirige l'École royale forestière créée à Nancy par ordonnance du 26 août 1824 (Association Forêt de Haye). Un obélisque lui est dédié dans le vallon de Bellefontaine, où l'école installe sa pépinière en 1863. La notice communale de 1888 situe déjà « la source de Belle-Fontaine au pied du monument de Lorentz, fondateur de l'École forestière » : le monument existait donc en 1888. Sa date d'érection reste à trouver.",
+   "history": "Bernard Lorentz dirige l'École royale forestière créée à Nancy par ordonnance du 26 août 1824 (Association Forêt de Haye). Un obélisque lui est dédié dans le vallon de Bellefontaine, où l'école installe sa pépinière en 1863. La notice communale de 1888 situe déjà « la source de Belle-Fontaine au pied du monument de Lorentz, fondateur de l'École forestière » : le monument existait donc en 1888. Sa date d'érection reste à trouver.\n\n**Une piste iconographique de 1868.** Un dessin de Joseph Morius, répertorié dans le manuscrit Morius 84 par IMAGE’EST, représente un monument commémoratif à Bernard Lorentz. La reproduction conservée dans ce dossier ne permet pas de confirmer qu’il s’agit du monument de Bellefontaine ni qu’il était déjà érigé en 1868. L’attestation locale de 1888 reste donc le repère chronologique retenu.",
    "dates": [
     {
      "start": 1888,
@@ -9903,9 +9942,9 @@
    },
    "publicGeometry": null,
    "location": {
-    "precision": "exacte",
-    "certainty": "atteste",
-    "method": "Point OSM.",
+    "precision": "approximative",
+    "certainty": "plausible",
+    "method": "Point OSM. Le fonds complémentaire du 13 décembre 2026 signale une précision à contrôler sur le terrain ; le point OSM reste un repère de travail.",
     "sourceIds": [
      "src-osm"
     ]
@@ -9927,10 +9966,18 @@
    "sourceIds": [
     "src-s09",
     "src-a05",
-    "src-osm"
+    "src-osm",
+    "src-mf-morius",
+    "src-mf-fonds-local"
    ],
-   "mediaIds": [],
-   "documentIds": [],
+   "mediaIds": [
+    "photo-mf-lorentz-vue-1",
+    "photo-mf-lorentz-vue-2",
+    "photo-mf-morius-1868"
+   ],
+   "documentIds": [
+    "doc-mf-morius-1868"
+   ],
    "storyIds": [],
    "eventIds": [],
    "personIds": [
@@ -9951,8 +9998,8 @@
    "name": "Pépinière, arboretum et pisciculture de Bellefontaine",
    "altNames": [],
    "category": "patrimoine_naturel",
-   "summary": "Ancienne pépinière de l'École forestière de Nancy (1863), devenue arboretum ; bassins de pisciculture installés en 1902.",
-   "history": "**La pépinière des forestiers.** En 1863, l'École forestière de Nancy installe à Bellefontaine, en lisière de la forêt de Haye, une pépinière pour les travaux pratiques des élèves et les recherches météorologiques d'Auguste Mathieu (AgroParisTech). La maison forestière est bâtie la même année. En 1888, l'instituteur note que Belle-Fontaine est « une dépendance de l'École forestière ».\n\n**L'arboretum.** Les plantations qui suivent forment un arboretum : on y trouve notamment un ginkgo, des hêtres tortillards, des ifs et des cormiers (Association Forêt de Haye). Wikipédia lui attribue 13 ha.\n\n**Les bassins.** En 1902, quatorze bassins de pisciculture sont aménagés pour élever poissons et écrevisses et produire des alevins destinés aux rivières. Fleuris de nénuphars en été, ils font aujourd'hui l'objet d'un projet d'aménagement (CAUE 54).",
+   "summary": "Ancienne pépinière de l'École forestière de Nancy (1863), devenue arboretum ; bassins de pisciculture aménagés vers 1902–1903.",
+   "history": "**La pépinière des forestiers.** En 1863, l'École forestière de Nancy installe à Bellefontaine, en lisière de la forêt de Haye, une pépinière pour les travaux pratiques des élèves et les recherches météorologiques d'Auguste Mathieu (AgroParisTech). La maison forestière serait bâtie la même année (sources secondaires, acte non retrouvé). En 1888, l'instituteur note que Belle-Fontaine est « une dépendance de l'École forestière ».\n\n**L'arboretum.** Les plantations qui suivent forment un arboretum : on y trouve notamment un ginkgo, des hêtres tortillards, des ifs et des cormiers (Association Forêt de Haye). Wikipédia lui attribue 13 ha.\n\n**Les bassins.** L’ASP Forêt de Haye situe l’aménagement de la pisciculture en 1902 et mentionne quatorze bassins. Une notice IMAGE’EST de la pépinière indique 1903 ; l’écart reste à résoudre. Une photographie référencée en 1904 établit l’existence de l’établissement à cette date. Le nombre de bassins selon les périodes reste à préciser. Les installations servaient notamment à la production d’alevins. Fleuris de nénuphars en été, ils font aujourd'hui l'objet d'un projet d'aménagement (CAUE 54).",
    "dates": [
     {
      "start": 1863,
@@ -9963,7 +10010,7 @@
     {
      "start": 1902,
      "end": 2026,
-     "label": "1902 : 14 bassins de pisciculture",
+     "label": "1902–1903 : aménagement de la pisciculture (sources divergentes)",
      "certainty": "plausible"
     }
    ],
@@ -10007,12 +10054,27 @@
     "src-agroparistech-bellefontaine",
     "src-s09",
     "src-s20",
-    "src-a05"
+    "src-a05",
+    "src-mf-pepiniere-1925",
+    "src-mf-pisciculture-1904"
    ],
-   "mediaIds": [],
-   "documentIds": [],
+   "mediaIds": [
+    "photo-mf-maison-reflet-bassin",
+    "photo-mf-bassins-ouvrages",
+    "photo-mf-bassin-vegetation",
+    "photo-mf-vallon-pisciculture",
+    "photo-mf-sentier-forestier",
+    "photo-mf-bassin-nenuphars",
+    "photo-mf-arbre-tortueux"
+   ],
+   "documentIds": [
+    "doc-mf-pisciculture-1904",
+    "doc-mf-pepiniere-1925"
+   ],
    "storyIds": [],
    "eventIds": [
+    "evt-mf-station-1882",
+    "evt-mf-pisciculture-1904",
     "evt-pepiniere-1863",
     "evt-pisciculture-1902"
    ],
@@ -11382,11 +11444,11 @@
    "title": "Bassins de pisciculture de Bellefontaine",
    "date": {
     "start": 1902,
-    "end": 1902,
-    "label": "1902",
+    "end": 1903,
+    "label": "1902–1903 (sources divergentes)",
     "certainty": "plausible"
    },
-   "summary": "Quatorze bassins (Association Forêt de Haye).",
+   "summary": "L’ASP situe les aménagements en 1902 ; une notice IMAGE’EST indique 1903. L’établissement est documenté en 1904. Le nombre de bassins dépend possiblement des phases et reste à préciser.",
    "kind": "evenement",
    "certainty": "plausible",
    "placeIds": [
@@ -11395,7 +11457,9 @@
    "personIds": [],
    "claimIds": [],
    "sourceIds": [
-    "src-s09"
+    "src-s09",
+    "src-mf-pepiniere-1925",
+    "src-mf-pisciculture-1904"
    ]
   },
   {
@@ -11839,10 +11903,10 @@
    ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "evt-charte-gauzelin-938",
    "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
    "title": "Campiniola dans la charte de Gauzelin",
    "date": {
     "start": 938,
@@ -11856,14 +11920,135 @@
    "placeIds": [
     "champigneulles"
    ],
-   "sourceIds": [
-    "src-r34",
-    "src-r35"
-   ],
+   "personIds": [],
    "claimIds": [
     "claim-ch-14"
    ],
-   "personIds": []
+   "sourceIds": [
+    "src-r34",
+    "src-r35"
+   ]
+  },
+  {
+   "id": "evt-mf-station-1882",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Une station de recherches forestières",
+   "date": {
+    "start": 1882,
+    "end": 1882,
+    "label": "27 février 1882",
+    "certainty": "atteste"
+   },
+   "summary": "La station de recherches et d’expériences forestières est créée et poursuit les observations à Bellefontaine, selon l’histoire institutionnelle d’AgroParisTech. L’arrêté original n’a pas été examiné.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "pisciculture-bellefontaine",
+    "maison-forestiere"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-agroparistech-bellefontaine"
+   ]
+  },
+  {
+   "id": "evt-mf-riston-1896",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "La maison forestière photographiée par Victor Riston",
+   "date": {
+    "start": 1896,
+    "end": 1896,
+    "label": "1896",
+    "certainty": "atteste"
+   },
+   "summary": "La notice IMAGE’EST identifie une photographie datée de 1896 de la maison forestière de Champigneulles. Reproduction non acquise.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "maison-forestiere"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-mf-riston-1896"
+   ]
+  },
+  {
+   "id": "evt-mf-pisciculture-1904",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "La pisciculture documentée par la photographie",
+   "date": {
+    "start": 1904,
+    "end": 1904,
+    "label": "1904",
+    "certainty": "atteste"
+   },
+   "summary": "Une notice IMAGE’EST attribuée au fonds AgroParisTech décrit l’établissement de pisciculture en 1904.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "pisciculture-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-mf-pisciculture-1904"
+   ]
+  },
+  {
+   "id": "evt-mf-alienation-2013",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Autorisation réglementaire d’aliénation",
+   "date": {
+    "start": 2013,
+    "end": 2013,
+    "label": "2013",
+    "certainty": "plausible"
+   },
+   "summary": "La maison forestière figure dans l’annexe II du décret n° 2013-252 ; l’inscription n’établit pas la date d’une vente.",
+   "kind": "document",
+   "certainty": "plausible",
+   "placeIds": [
+    "maison-forestiere"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-mf-decret-2013"
+   ]
+  },
+  {
+   "id": "evt-mf-restauration-2026",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Un projet de sauvegarde de la maison forestière",
+   "date": {
+    "start": 2026,
+    "end": 2026,
+    "label": "8 décembre 2026",
+    "certainty": "plausible"
+   },
+   "summary": "La presse locale rapporte une acquisition privée et un projet associatif de restauration. Ni la date de l’acte de vente ni l’achèvement des travaux ne sont établis.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "maison-forestiere"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-mf-restauration-2026"
+   ]
   },
   {
    "id": "evt-t01",
@@ -13774,6 +13959,32 @@
    "rights": ""
   },
   {
+   "id": "src-r34",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "TELMA / ARTEM-CMJS, charte 5023 : Gauzelin, Toul, 13 janvier 938",
+   "url": "https://telma.irht.cnrs.fr/outils/originaux/charte5023/",
+   "kind": "edition",
+   "access": "Notice et transcription indexées consultées le 13/12/2026 ; original non suspecté, Vienne, Cod. Ser. nov. 12672. Site direct temporairement indisponible. Édition Klaus Oschema, Mitteilungen des Instituts für Österreichische Geschichtsforschung 110 (2002), p. 182–190, édition p. 188–190.",
+   "legacyId": "R34",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r35",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Steven Vanderputten, Dismantling the Medieval (2021), p. 35, 45–47, ill. 3",
+   "url": "https://doi.org/10.1484/M.STMH-EB.5.122603",
+   "kind": "site_web",
+   "access": "PDF fourni et p. 46 consultée : photographie du parchemin, crédit Österreichische Nationalbibliothek. P. 35 : date du 13 janvier 938 ; p. 45–47 : redécouverte et authentification, limites des copies anciennes. Livre CC BY-NC-ND 4.0 ; diffusion de la reproduction confirmée par le porteur du projet le 13/12/2026.",
+   "legacyId": "R35",
+   "superseded": false,
+   "rights": ""
+  },
+  {
    "id": "src-s02",
    "status": "publie",
    "updatedAt": "2026-12-13",
@@ -14333,28 +14544,86 @@
    "rights": "CC BY-SA"
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
-   "id": "src-r34",
+   "id": "src-mf-fonds-local",
    "status": "publie",
-   "legacyId": "R34",
-   "title": "TELMA / ARTEM-CMJS, charte 5023 : Gauzelin, Toul, 13 janvier 938",
-   "url": "https://telma.irht.cnrs.fr/outils/originaux/charte5023/",
-   "kind": "edition",
-   "access": "Notice et transcription indexées consultées le 13/12/2026 ; original non suspecté, Vienne, Cod. Ser. nov. 12672. Site direct temporairement indisponible. Édition Klaus Oschema, Mitteilungen des Instituts für Österreichische Geschichtsforschung 110 (2002), p. 182–190, édition p. 188–190.",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Fonds photographique transmis à ChronoSentinel — Bellefontaine",
+   "url": null,
+   "kind": "autre",
+   "access": "Deux photographies consultées dans le dossier transmis le 13/12/2026 ; provenance initiale et dates non établies.",
+   "superseded": false,
+   "rights": "Diffusion validée par le porteur du projet ; licence d’origine non documentée"
+  },
+  {
+   "id": "src-mf-morius",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "IMAGE’EST — Monument à la mémoire de Bernard Lorentz, manuscrit Morius 84 (1868)",
+   "url": "https://www.image-est.fr/fiche-documentaire-monument-a-la-memoire-de-bernard-lorentz-manuscrit-morius-84-1442-10086-2-0.html",
+   "kind": "archive",
+   "access": "Notice indexée et reproduction du fonds fourni examinée ; attribution au monument de Bellefontaine non établie.",
+   "superseded": false,
+   "rights": "Diffusion validée par le porteur du projet ; licence d’origine non documentée"
+  },
+  {
+   "id": "src-mf-riston-1896",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "IMAGE’EST — Victor Riston, Maison forestière (Champigneulles), 1896",
+   "url": "https://www.image-est.fr/fiche-documentaire-maison-forestiere-champigneulles-1284-15378-2-0.html",
+   "kind": "archive",
+   "access": "Notice indexée consultée le 13/12/2026 ; reproduction non acquise.",
    "superseded": false,
    "rights": ""
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
-   "id": "src-r35",
+   "id": "src-mf-pisciculture-1904",
    "status": "publie",
-   "legacyId": "R35",
-   "title": "Steven Vanderputten, Dismantling the Medieval (2021), p. 35, 45–47, ill. 3",
-   "url": "https://doi.org/10.1484/M.STMH-EB.5.122603",
-   "kind": "site_web",
-   "access": "PDF fourni et p. 46 consultée : photographie du parchemin, crédit Österreichische Nationalbibliothek. P. 35 : date du 13 janvier 938 ; p. 45–47 : redécouverte et authentification, limites des copies anciennes. Livre CC BY-NC-ND 4.0 ; diffusion de la reproduction confirmée par le porteur du projet le 13/12/2026.",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "IMAGE’EST — Pisciculture (Champigneulles), 1904, AgroParisTech",
+   "url": "https://www.image-est.fr/fiche-documentaire-pisciculture-champigneulles-1442-400-2-0.html",
+   "kind": "archive",
+   "access": "Notice indexée consultée le 13/12/2026 ; reproduction non acquise.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-mf-pepiniere-1925",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "IMAGE’EST — Pépinière (Champigneulles), vers 1925",
+   "url": "https://www.image-est.fr/fiche-documentaire-pepiniere-champigneulles-610-327-2-0.html",
+   "kind": "archive",
+   "access": "Notice indexée consultée le 13/12/2026 ; indique 1903 pour la pisciculture.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-mf-restauration-2026",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "L’Est Républicain — Projet de sauvegarde de la maison forestière, 8 décembre 2026",
+   "url": "https://www.estrepublicain.fr/environnement/2026/12/08/une-cagnotte-bientot-en-ligne-pour-aider-a-la-sauvegarde-de-la-maison-forestiere-de-bellefontaine",
+   "kind": "article",
+   "access": "Extrait de presse indexé consulté le 13/12/2026 ; article intégral et acte de vente non consultés.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-mf-decret-2013",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Légifrance — Décret n° 2013-252 du 25 mars 2013, annexe II (version consolidée)",
+   "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052209547/2026-05-09",
+   "kind": "archive",
+   "access": "Extrait officiel indexé ; maison forestière listée parmi les biens pouvant être aliénés. Ne démontre pas une vente.",
    "superseded": false,
    "rights": ""
   }
@@ -15042,10 +15311,10 @@
    "limits": "Fonction initiale de la statuette et scénario du dépôt incertains."
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
    "id": "claim-ch-14",
    "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
    "legacyId": "CH-14",
    "statement": "Le 13 janvier 938, la charte de Gauzelin mentionne Campiniola et un alleu donné auparavant par Hérisende à l’Église de Toul, puis attribué à l’abbaye de Bouxières.",
    "confidence": "A",
@@ -15466,10 +15735,34 @@
    ]
   },
   {
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
+   "reading": {
+    "transcription": "Quemdam etiam alodem quem Herisindis, quȩdam mulier nobilis, super fluvium Mortum in villa Campiniola et Porchereio, ad partem nostrȩ ecclesiae dederat, pari modo concessimus et ad integrum ibi destinavimus.",
+    "transcriptionNote": "Passage du parchemin recoupé avec l’édition TELMA, notice 5023 (indexation consultée). Repère indicatif couvrant les deux lignes ; pas une transcription diplomatique autonome de l’acte entier.",
+    "translation": "Nous avons également concédé et intégralement attribué à ce lieu un alleu qu’Hérisende, une femme noble, avait donné à notre Église, au bord de la Meurthe, à Champigneulles et à Porchereio.",
+    "notes": [
+     "Campiniola est une forme ancienne du nom de Champigneulles, attestée par cet acte.",
+     "Le domaine est déjà mentionné en 938 ; la date de fondation du village et sa configuration restent inconnues.",
+     "Hérisende, une femme noble, avait donné cet alleu à l’Église ; Gauzelin le concède à l’abbaye de Bouxières.",
+     "Mortum désigne la Meurthe.",
+     "L’identification moderne de Porchereio (proposée : Pixérécourt) reste à vérifier."
+    ],
+    "dateNote": "935 est une ancienne datation de la charte de fondation, corrigée en 938 après l’étude de l’original par Klaus Oschema (2002). L’acte de 1130 demeure une attestation distincte de l’église Saint-Epvre ; la donation vers 940 attribuée à Albolfe reste à vérifier.",
+    "imageCredit": "Österreichische Nationalbibliothek · Vanderputten, 2021, p. 46, ill. 3",
+    "imageFilename": "charte-gauzelin-938.webp",
+    "imageWidth": 773,
+    "imageHeight": 2020,
+    "imageMediaId": "media-charte-gauzelin-938",
+    "region": {
+     "x": 0.045,
+     "y": 0.345,
+     "width": 0.91,
+     "height": 0.026
+    }
+   },
    "id": "doc-charte-gauzelin-938",
    "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
    "title": "Charte de Gauzelin",
    "kind": "acte",
    "date": {
@@ -15489,31 +15782,133 @@
    "sourceIds": [
     "src-r34",
     "src-r35"
+   ]
+  },
+  {
+   "id": "doc-mf-riston-1896",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Maison forestière (Champigneulles) — Victor Riston",
+   "kind": "archive",
+   "date": {
+    "start": 1896,
+    "end": 1896,
+    "label": "1896",
+    "certainty": "atteste"
+   },
+   "url": "https://www.image-est.fr/fiche-documentaire-maison-forestiere-champigneulles-1284-15378-2-0.html",
+   "holder": "IMAGE’EST",
+   "reference": "FI-0607-1360 (dossier fourni)",
+   "availability": "en_ligne",
+   "rights": "Lien vers la notice ; conditions de reproduction de l’original à vérifier.",
+   "placeIds": [
+    "maison-forestiere"
    ],
-   "reading": {
-    "transcription": "Quemdam etiam alodem quem Herisindis, quȩdam mulier nobilis, super fluvium Mortum in villa Campiniola et Porchereio, ad partem nostrȩ ecclesiae dederat, pari modo concessimus et ad integrum ibi destinavimus.",
-    "transcriptionNote": "Passage du parchemin recoupé avec l’édition TELMA, notice 5023 (indexation consultée). Repère indicatif couvrant les deux lignes ; pas une transcription diplomatique autonome de l’acte entier.",
-    "translation": "Nous avons également concédé et intégralement attribué à ce lieu un alleu qu’Hérisende, une femme noble, avait donné à notre Église, au bord de la Meurthe, à Champigneulles et à Porchereio.",
-    "notes": [
-     "Campiniola est une forme ancienne du nom de Champigneulles, attestée par cet acte.",
-     "Le domaine est déjà mentionné en 938 ; la date de fondation du village et sa configuration restent inconnues.",
-     "Hérisende, une femme noble, avait donné cet alleu à l’Église ; Gauzelin le concède à l’abbaye de Bouxières.",
-     "Mortum désigne la Meurthe.",
-     "L’identification moderne de Porchereio (proposée : Pixérécourt) reste à vérifier."
-    ],
-    "dateNote": "935 est une ancienne datation de la charte de fondation, corrigée en 938 après l’étude de l’original par Klaus Oschema (2002). L’acte de 1130 demeure une attestation distincte de l’église Saint-Epvre ; la donation vers 940 attribuée à Albolfe reste à vérifier.",
-    "imageCredit": "Österreichische Nationalbibliothek · Vanderputten, 2021, p. 46, ill. 3",
-    "imageFilename": "charte-gauzelin-938.webp",
-    "imageWidth": 773,
-    "imageHeight": 2020,
-    "region": {
-     "x": 0.045,
-     "y": 0.345,
-     "width": 0.91,
-     "height": 0.026
-    },
-    "imageMediaId": "media-charte-gauzelin-938"
-   }
+   "sourceIds": [
+    "src-mf-riston-1896"
+   ]
+  },
+  {
+   "id": "doc-mf-pisciculture-1904",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Pisciculture (Champigneulles), 1904",
+   "kind": "archive",
+   "date": {
+    "start": 1904,
+    "end": 1904,
+    "label": "1904",
+    "certainty": "atteste"
+   },
+   "url": "https://www.image-est.fr/fiche-documentaire-pisciculture-champigneulles-1442-400-2-0.html",
+   "holder": "IMAGE’EST / AgroParisTech",
+   "reference": "Notice 400",
+   "availability": "en_ligne",
+   "rights": "Lien vers la notice ; conditions de reproduction de l’original à vérifier.",
+   "placeIds": [
+    "pisciculture-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-mf-pisciculture-1904"
+   ]
+  },
+  {
+   "id": "doc-mf-pepiniere-1925",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Pépinière (Champigneulles), vers 1925",
+   "kind": "archive",
+   "date": {
+    "start": 1920,
+    "end": 1930,
+    "label": "Vers 1925",
+    "certainty": "plausible"
+   },
+   "url": "https://www.image-est.fr/fiche-documentaire-pepiniere-champigneulles-610-327-2-0.html",
+   "holder": "IMAGE’EST / AgroParisTech",
+   "reference": "Notice 327",
+   "availability": "en_ligne",
+   "rights": "Lien vers la notice ; conditions de reproduction de l’original à vérifier.",
+   "placeIds": [
+    "pisciculture-bellefontaine",
+    "maison-forestiere"
+   ],
+   "sourceIds": [
+    "src-mf-pepiniere-1925"
+   ]
+  },
+  {
+   "id": "doc-mf-morius-1868",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Monument à la mémoire de Bernard Lorentz — dessin",
+   "kind": "archive",
+   "date": {
+    "start": 1868,
+    "end": 1868,
+    "label": "1868",
+    "certainty": "atteste"
+   },
+   "url": "https://www.image-est.fr/fiche-documentaire-monument-a-la-memoire-de-bernard-lorentz-manuscrit-morius-84-1442-10086-2-0.html",
+   "holder": "IMAGE’EST",
+   "reference": "Manuscrit Morius 84, notice 10086",
+   "availability": "en_ligne",
+   "rights": "Lien vers la notice ; conditions de reproduction de l’original à vérifier.",
+   "placeIds": [
+    "stele-lorentz"
+   ],
+   "sourceIds": [
+    "src-mf-morius"
+   ]
+  },
+  {
+   "id": "doc-mf-decret-2013",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Décret d’aliénation, annexe II",
+   "kind": "acte",
+   "date": {
+    "start": 2013,
+    "end": 2013,
+    "label": "25 mars 2013",
+    "certainty": "atteste"
+   },
+   "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052209547/2026-05-09",
+   "holder": "Légifrance",
+   "reference": "Décret n° 2013-252, version consolidée",
+   "availability": "en_ligne",
+   "rights": "Lien vers la notice ; conditions de reproduction de l’original à vérifier.",
+   "placeIds": [
+    "maison-forestiere"
+   ],
+   "sourceIds": [
+    "src-mf-decret-2013"
+   ]
   }
  ],
  "media": [
@@ -16933,8 +17328,303 @@
    ]
   },
   {
+   "id": "photo-mf-maison-vue-parc",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "photo_contemporaine",
+   "title": "La maison forestière depuis le parc",
+   "url": "/media/phototheque/bellefontaine-mf-maison-vue-parc-w1600.webp",
+   "thumbUrl": "/media/phototheque/bellefontaine-mf-maison-vue-parc-w640.webp",
+   "pageUrl": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+   "alt": "Maison à pignon en haut d’une pelouse, encadrée par les arbres et les roseaux.",
+   "caption": "Photographie documentaire ; date de prise de vue inconnue.",
+   "dateLabel": "",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion validée par le porteur du projet ; licence d’origine non documentée",
+   "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "maison-forestiere",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-s09"
+   ]
+  },
+  {
+   "id": "photo-mf-maison-reflet-bassin",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "photo_contemporaine",
+   "title": "La maison et son reflet",
+   "url": "/media/phototheque/bellefontaine-mf-maison-reflet-bassin-w1600.webp",
+   "thumbUrl": "/media/phototheque/bellefontaine-mf-maison-reflet-bassin-w640.webp",
+   "pageUrl": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+   "alt": "La maison forestière se reflète dans un bassin au premier plan.",
+   "caption": "Photographie documentaire ; date de prise de vue inconnue.",
+   "dateLabel": "",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion validée par le porteur du projet ; licence d’origine non documentée",
+   "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "maison-forestiere",
+    "pisciculture-bellefontaine",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-s09"
+   ]
+  },
+  {
+   "id": "photo-mf-bassins-ouvrages",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "photo_contemporaine",
+   "title": "Ouvrages des bassins",
+   "url": "/media/phototheque/bellefontaine-mf-bassins-ouvrages-w1600.webp",
+   "thumbUrl": "/media/phototheque/bellefontaine-mf-bassins-ouvrages-w640.webp",
+   "pageUrl": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+   "alt": "Petits ouvrages hydrauliques, passages et végétation des anciens bassins.",
+   "caption": "Photographie documentaire ; date de prise de vue inconnue.",
+   "dateLabel": "",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion validée par le porteur du projet ; licence d’origine non documentée",
+   "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "pisciculture-bellefontaine",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-s09"
+   ]
+  },
+  {
+   "id": "photo-mf-bassin-vegetation",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "photo_contemporaine",
+   "title": "Bassins et végétation",
+   "url": "/media/phototheque/bellefontaine-mf-bassin-vegetation-w1600.webp",
+   "thumbUrl": "/media/phototheque/bellefontaine-mf-bassin-vegetation-w640.webp",
+   "pageUrl": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+   "alt": "Bassin bordé de roseaux et de végétation arborée en saison feuillue.",
+   "caption": "Photographie documentaire ; date de prise de vue inconnue.",
+   "dateLabel": "",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion validée par le porteur du projet ; licence d’origine non documentée",
+   "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "pisciculture-bellefontaine",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-s09"
+   ]
+  },
+  {
+   "id": "photo-mf-vallon-pisciculture",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "photo_contemporaine",
+   "title": "Le vallon depuis les bassins",
+   "url": "/media/phototheque/bellefontaine-mf-vallon-pisciculture-w1600.webp",
+   "thumbUrl": "/media/phototheque/bellefontaine-mf-vallon-pisciculture-w640.webp",
+   "pageUrl": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+   "alt": "Pente herbeuse, zones humides et arbres du vallon.",
+   "caption": "Photographie documentaire ; date de prise de vue inconnue.",
+   "dateLabel": "",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion validée par le porteur du projet ; licence d’origine non documentée",
+   "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "pisciculture-bellefontaine",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-s09"
+   ]
+  },
+  {
+   "id": "photo-mf-sentier-forestier",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "photo_contemporaine",
+   "title": "Un chemin forestier",
+   "url": "/media/phototheque/bellefontaine-mf-sentier-forestier-w1600.webp",
+   "thumbUrl": "/media/phototheque/bellefontaine-mf-sentier-forestier-w640.webp",
+   "pageUrl": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+   "alt": "Chemin couvert de feuilles entre les arbres.",
+   "caption": "Photographie documentaire ; date de prise de vue inconnue.",
+   "dateLabel": "",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion validée par le porteur du projet ; licence d’origine non documentée",
+   "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "pisciculture-bellefontaine",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-s09"
+   ]
+  },
+  {
+   "id": "photo-mf-bassin-nenuphars",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "photo_contemporaine",
+   "title": "Bassin aux nénuphars",
+   "url": "/media/phototheque/bellefontaine-mf-bassin-nenuphars-w1600.webp",
+   "thumbUrl": "/media/phototheque/bellefontaine-mf-bassin-nenuphars-w640.webp",
+   "pageUrl": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+   "alt": "Plan d’eau couvert de nénuphars au pied du versant boisé.",
+   "caption": "Photographie documentaire ; date de prise de vue inconnue.",
+   "dateLabel": "",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion validée par le porteur du projet ; licence d’origine non documentée",
+   "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "pisciculture-bellefontaine",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-s09"
+   ]
+  },
+  {
+   "id": "photo-mf-arbre-tortueux",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "photo_contemporaine",
+   "title": "Arbre à ramification tortueuse",
+   "url": "/media/phototheque/bellefontaine-mf-arbre-tortueux-w1600.webp",
+   "thumbUrl": "/media/phototheque/bellefontaine-mf-arbre-tortueux-w640.webp",
+   "pageUrl": "https://foretdehaye.org/points-remarquables/bellefontaine/",
+   "alt": "Arbre aux branches sinueuses et au pied moussu ; espèce non vérifiée sur la photographie.",
+   "caption": "Photographie documentaire ; date de prise de vue inconnue.",
+   "dateLabel": "",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion validée par le porteur du projet ; licence d’origine non documentée",
+   "credit": "ASP Forêt de Haye – galerie « Ancienne maison forestière de Bellefontaine » ; photographe non indiqué",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "pisciculture-bellefontaine",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-s09"
+   ]
+  },
+  {
+   "id": "photo-mf-lorentz-vue-1",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "photo_contemporaine",
+   "title": "L’obélisque en forêt — vue 1",
+   "url": "/media/phototheque/bellefontaine-mf-lorentz-vue-1-w1600.webp",
+   "thumbUrl": "/media/phototheque/bellefontaine-mf-lorentz-vue-1-w640.webp",
+   "alt": "Socle et fût de l’obélisque sur un sol couvert de feuilles.",
+   "caption": "Vue attribuée au monument Lorentz dans le dossier transmis ; lieu de prise de vue et date non confirmés indépendamment.",
+   "dateLabel": "",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion validée par le porteur du projet ; licence d’origine non documentée",
+   "credit": "Fonds documentaire transmis par Neo ; photographe et origine initiale non établis",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "stele-lorentz"
+   ],
+   "sourceIds": [
+    "src-mf-fonds-local"
+   ]
+  },
+  {
+   "id": "photo-mf-lorentz-vue-2",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "photo_contemporaine",
+   "title": "L’obélisque en forêt — vue 2",
+   "url": "/media/phototheque/bellefontaine-mf-lorentz-vue-2-w1448.webp",
+   "thumbUrl": "/media/phototheque/bellefontaine-mf-lorentz-vue-2-w640.webp",
+   "alt": "Fût de pierre et socle du monument au milieu des arbres.",
+   "caption": "Vue proche de la précédente, conservée comme variante documentaire. Date et localisation précise de prise de vue non confirmées.",
+   "dateLabel": "",
+   "year": null,
+   "author": "",
+   "licence": "Diffusion validée par le porteur du projet ; licence d’origine non documentée",
+   "credit": "Fonds documentaire transmis par Neo ; photographe et origine initiale non établis",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "stele-lorentz"
+   ],
+   "sourceIds": [
+    "src-mf-fonds-local"
+   ]
+  },
+  {
+   "id": "photo-mf-morius-1868",
+   "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "kind": "document",
+   "title": "Dessin d’un monument à Bernard Lorentz",
+   "url": "/media/phototheque/bellefontaine-mf-morius-1868-w1206.webp",
+   "thumbUrl": "/media/phototheque/bellefontaine-mf-morius-1868-w640.webp",
+   "pageUrl": "https://www.image-est.fr/fiche-documentaire-monument-a-la-memoire-de-bernard-lorentz-manuscrit-morius-84-1442-10086-2-0.html",
+   "alt": "Page manuscrite avec dessin coloré d’un monument et annotations anciennes.",
+   "caption": "Dessin daté de 1868 par la notice IMAGE’EST. L’identité du monument représenté et son éventuelle implantation à Bellefontaine restent à confirmer ; ce document ne prouve pas une érection en 1868.",
+   "dateLabel": "1868",
+   "year": 1868,
+   "author": "Joseph Morius",
+   "licence": "Diffusion validée par le porteur du projet ; licence d’origine non documentée",
+   "credit": "IMAGE’EST – manuscrit Morius 84",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "stele-lorentz"
+   ],
+   "sourceIds": [
+    "src-mf-morius"
+   ]
+  },
+  {
    "id": "media-charte-gauzelin-938",
    "status": "publie",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
    "kind": "document",
    "title": "Charte de Gauzelin — photographie du parchemin original",
    "url": "/media/archives/charte-gauzelin-938.webp",
@@ -16954,9 +17644,7 @@
    "sourceIds": [
     "src-r34",
     "src-r35"
-   ],
-   "createdAt": "2026-12-13",
-   "updatedAt": "2026-12-13"
+   ]
   }
  ],
  "reconstructions": [
@@ -18512,6 +19200,28 @@
    ],
    "sourceIds": [
     "src-s22"
+   ]
+  },
+  {
+   "id": "note-mf-fonds-2026-12-13",
+   "status": "recherche",
+   "updatedAt": "2026-12-13",
+   "createdAt": "2026-12-13",
+   "title": "Fonds Maison forestière — pistes et limites",
+   "folder": "Bellefontaine",
+   "body": "Dossiers et inventaire : docs/histoire/bellefontaine-fonds-2026-12-13/. Rechercher acte de construction, reportage Riston 1896, plans des bassins, chronologie 1902–1903, identité du dessin Morius, crédits originaux des deux photos du monument, coordonnées et conditions d’accès. Les sources indexées ne sont pas des originaux consultés. Aucun lien probant avec l’emplacement exact de Saint-Barthélemy. Diffusion des fichiers fournis approuvée par Neo le 13/12/2026 ; licence d’origine non documentée.",
+   "placeIds": [
+    "maison-forestiere",
+    "pisciculture-bellefontaine",
+    "stele-lorentz",
+    "vallon-de-bellefontaine"
+   ],
+   "sourceIds": [
+    "src-mf-morius",
+    "src-mf-fonds-local",
+    "src-mf-riston-1896",
+    "src-mf-pepiniere-1925",
+    "src-mf-pisciculture-1904"
    ]
   }
  ],

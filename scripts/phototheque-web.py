@@ -101,7 +101,7 @@ def main(root=ROOT):
     # Préparation intégrale en répertoire temporaire : aucune curation ne pointe
     # vers des fichiers non générés en cas d'erreur pendant le traitement.
     manifest = []
-    with TemporaryDirectory() as tmp:
+    with TemporaryDirectory(dir=root) as tmp:
         target = Path(tmp)
         for ident in APPROVED:
             m = by_id[ident]

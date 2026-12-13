@@ -1,0 +1,905 @@
+{
+  "version": 1,
+  "scope": "Champigneulles",
+  "resources": [
+    {
+      "url": "https://galeries.limedia.fr/ark:/31124/dj3zx75ps854bf03/",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Manifeste IIIF public unique non détecté"
+    },
+    {
+      "url": "https://galeries.limedia.fr/ark:/31124/d9dd5wzdhwfw849s/",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Manifeste IIIF public unique non détecté"
+    },
+    {
+      "url": "https://galeries.limedia.fr/ark:/79345/djx76ct8kh6t33bq/",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Manifeste IIIF public unique non détecté"
+    },
+    {
+      "url": "https://galeries.limedia.fr/ark:/31124/dvhr6ctk6hx95x71/",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Manifeste IIIF public unique non détecté"
+    },
+    {
+      "url": "https://galeries.limedia.fr/blog/brasserie-champigneulles/",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-brasseries-champigneulles-1442-1029-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-pisciculture-de-bellefontaine-champigneulles-610-424-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-champigneulles-meurthe-et-moselle-1442-40978-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-1284-0-0-678.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-1284-0-0-677.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-1284-0-0-1842.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-combattants-ffi-champigneulles-1284-47930-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-brasseries-de-champigneulles-les-610-147-1-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-publicite-pour-la-biere-de-champigneulles-mais-qu-est-ce-610-149-1-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-publicite-pour-la-biere-de-champigneulles-a-la-reine-610-148-1-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-construction-d-un-stand-de-tir-a-champigneulles-1442-685-1-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/nos-archives-1283-0-0-677.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Fichier/Archives_En_Ligne/Plans_Cadastres_Complet_Site.pdf#page=9",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://recherche-archives.nancy.fr/document/FRAC054395_7-107Fi",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_de_Champigneulles.jpg",
+      "checked": "2026-12-13",
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Carte postale ancienne de Champigneulles.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_de_Champigneulles.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Carte_postale_ancienne_de_Champigneulles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": "",
+          "author": "A. Haas",
+          "credit": "https://galeries.limedia.fr/ark:/31124/dj3zx75ps854bf03/",
+          "date": "between 1904 and 1914 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1904-00-00T00:00:00Z/9,P1326,+1914-00-00T00:00:00Z/9",
+          "description": "Vue ancienne de Champigneulles, carte postale ancienne",
+          "expected_size": 1643361,
+          "expected_dimensions": [
+            3289,
+            2044
+          ],
+          "expected_sha1": "f70b6d9473349d6203c6c57dfd98ca3c9cd07ba2",
+          "kind": "original_commons",
+          "path": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01888.jpg",
+          "sha256": "6d895a519f1e62e5066de33c02af9106ea6184fa1b89bd7f33ee38f89dbbf588",
+          "bytes": 1643361,
+          "dimensions": [
+            3289,
+            2044
+          ],
+          "status": "exact_duplicate",
+          "similar_images": [
+            "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01888.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_Champigneulles,_rue_Charlemagne.jpg",
+      "checked": "2026-12-13",
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Carte postale ancienne Champigneulles, rue Charlemagne.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_Champigneulles,_rue_Charlemagne.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Carte_postale_ancienne_Champigneulles%2C_rue_Charlemagne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": "",
+          "author": "Unknown author Unknown author",
+          "credit": "https://galeries.limedia.fr/ark:/31124/d9dd5wzdhwfw849s/",
+          "date": "between 1913 and 1930 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1913-00-00T00:00:00Z/9,P1326,+1930-00-00T00:00:00Z/9",
+          "description": "Vue de la rue Charlemagne à Champigneulles, carte postale ancienne",
+          "expected_size": 1250101,
+          "expected_dimensions": [
+            3289,
+            2134
+          ],
+          "expected_sha1": "0088d8a66ca99faa632385a08585662adf8d65b2",
+          "kind": "original_commons",
+          "path": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01890.jpg",
+          "sha256": "6327650b10b09eaff8ba2e751cbe2ef477e1d478946d85ae401709e04c2e0504",
+          "bytes": 1250101,
+          "dimensions": [
+            3289,
+            2134
+          ],
+          "status": "exact_duplicate",
+          "similar_images": [
+            "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01890.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne,_Champigneulles,_rue_de_Bellefontaine.jpg",
+      "checked": "2026-12-13",
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Carte postale ancienne, Champigneulles, rue de Bellefontaine.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne,_Champigneulles,_rue_de_Bellefontaine.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Carte_postale_ancienne%2C_Champigneulles%2C_rue_de_Bellefontaine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": "",
+          "author": "Daniel Delboy",
+          "credit": "https://galeries.limedia.fr/ark:/31124/dk1wpcjv8swrtr3w/",
+          "date": "between 1918 and 1930 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1918-00-00T00:00:00Z/9,P1326,+1930-00-00T00:00:00Z/9",
+          "description": "Vue de la rue de Bellefontaine à Champigneulles, carte postale ancienne",
+          "expected_size": 1265151,
+          "expected_dimensions": [
+            3364,
+            2164
+          ],
+          "expected_sha1": "7f09476677c8d74c76f6b986705382e91254a1ad",
+          "kind": "original_commons",
+          "path": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01891.jpg",
+          "sha256": "08029d4fd7c03047053feee609ceb4601224d26a077e5c6a398493f0a6cb9e6b",
+          "bytes": 1265151,
+          "dimensions": [
+            3364,
+            2164
+          ],
+          "status": "exact_duplicate",
+          "similar_images": [
+            "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01891.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Gare_de_Champigneulles.jpg",
+      "checked": "2026-12-13",
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Gare de Champigneulles.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Gare_de_Champigneulles.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Gare_de_Champigneulles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Baudetpi",
+          "credit": "Own work",
+          "date": "2009-05-08",
+          "description": "Champigneulles Railway Station",
+          "expected_size": 2579737,
+          "expected_dimensions": [
+            3072,
+            2304
+          ],
+          "expected_sha1": "3bfb1743fba42d4ef7f4798cc6f9d1396560b8ab",
+          "kind": "original_commons",
+          "path": "docs/histoire/archives/acquisition/medias/gare-de-champigneulles-1a8eccc24f75.jpg",
+          "sha256": "1a8eccc24f75a9ad60dc4feb0f7eac429f944f4fbd063d63cb4cb28de865a75c",
+          "bytes": 2579737,
+          "dimensions": [
+            3072,
+            2304
+          ],
+          "status": "downloaded",
+          "similar_images": []
+        }
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Gare_Champigneulles_1307333.jpg",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Format image non pris en charge"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Champigneulles_mairie_157.JPG",
+      "checked": "2026-12-13",
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Champigneulles mairie 157.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Champigneulles_mairie_157.JPG",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Champigneulles_mairie_157.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "G.Garitan",
+          "credit": "Own work",
+          "date": "Taken on 15 November 2010",
+          "description": "Vue du château par l'arrière.",
+          "expected_size": 1679256,
+          "expected_dimensions": [
+            3632,
+            2400
+          ],
+          "expected_sha1": "a9c3defd66166e3e83830a2a32fc47ef3b2e5acd",
+          "kind": "original_commons",
+          "path": "docs/histoire/archives/acquisition/medias/champigneulles-mairie-157-962c022c77c4.jpg",
+          "sha256": "962c022c77c4a79a7b35ea679f65d15a1b4279f79048ee87b222477e401e47b3",
+          "bytes": 1679256,
+          "dimensions": [
+            3632,
+            2400
+          ],
+          "status": "downloaded",
+          "similar_images": []
+        }
+      ]
+    },
+    {
+      "url": "https://www.geneanet.org/cartes-postales/view/7774704",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.geneanet.org/cartes-postales/view/7775298",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.persee.fr/doc/sevre_1169-2537_1999_num_8_1_1382",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.persee.fr/doc/sevre_1169-2537_1999_num_8_1_1383",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://pop.culture.gouv.fr/notice/joconde/M0518002037",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://journals.openedition.org/adlfi/8760",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-au-val-de-bellefontaine-champigneulles-1284-15381-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-foret-de-bellefontaine-champigneulles-1284-41570-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-foret-de-bellefontaine-champigneulles-1284-41571-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-etang-de-bellefontaine-champigneulles-1284-41562-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-etang-de-bellefontaine-champigneulles-1442-24358-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-bal-champetre-champigneulles-1284-41568-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-pepiniere-champigneulles-1284-327-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.cparama.com/forum/viewtopic.php?t=18513",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.cartespostalesdelorraine.com/champigneulles-54250-les-rues-t424.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.cartespostalesdelorraine.com/champigneulles-54250-la-gare-t418.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.cartespostalesdelorraine.com/post459.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.annuaire-mairie.fr/photo-champigneulles.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.cpaphil.com/fr?cat=meurthe-et-moselle-champigneulles",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.cpaphil.com/fr/carte-postale/cpa-champigneulles-passerelle-et-pont-tournant-sur-le-canal",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.cpaphil.com/fr/carte-postale/cpa-environs-de-nancy-champigneulles",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.cpaphil.com/fr/carte-postale/champigneulles-rue-de-nancy-terminus-buvette-tabac-velo-cpa",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.geneanet.org/cartes-postales/view/7774703",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.geneanet.org/cartes-postales/view/8134977",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.busstop.fr/nancy/urbain/lignes/trams/10/",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://cartorum.fr/carte-postale/97134/champigneulles-les-grandes-brasseries-et-malteries-de-champigneulles",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.collectiondemonnaie.net/necessites/c/champigneulles/index.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.oldmapsonline.org/fr/Champigneulles",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://pop.culture.gouv.fr/notice/palissy/PM54001375",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://recherche-archives.nancy.fr/archives/search/default/%2A%3A%2A?filter_field=cGeogname&filter_value=Champigneulles+%28Meurthe-et-Moselle%2C+France%29",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-cartonnerie-champigneulles-1284-15379-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-cartonnerie-champigneulles-1442-15377-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-etang-de-la-cartonnerie-champigneulles-1442-15380-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-etang-de-la-cartonnerie-champigneulles-1284-15375-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-etang-de-la-cartonnerie-champigneulles-1284-15374-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/fiche-documentaire-a-la-cloche-d-or-champigneulles-1284-41834-2-0.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.image-est.fr/nos-archives-1283-0-0-2362.html",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.retrophoto.fr/france/champigneulles/63924",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://en.geneanet.org/postcards/search/?go=1&page=1&place=Champigneulles&size=50",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.geneanet.org/cartes-postales/view/47922",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.geneanet.org/cartes-postales/view/47925",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.geneanet.org/cartes-postales/view/47926",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.geneanet.org/cartes-postales/view/47928",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.geneanet.org/cartes-postales/view/51446",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.geneanet.org/cartes-postales/view/1699643",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.geneanet.org/cartes-postales/view/2143210",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://cartorum.fr/carte-postale/773091/champigneulles-vue-aerienne-des-gdes-brasseries-et-malteries-de-champigneulles",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://cartorum.fr/carte-postale/297328/champigneulles-champigneulles-rue-de-nancy",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Champigneulles",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1972_num_30_2_2615?pageId=T1_350",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature/les-brasseries",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://www.dailymotion.com/video/x6h9rx2",
+      "checked": "2026-12-13",
+      "status": "reference_only",
+      "files": [],
+      "reason": "Droits ou accès au fichier original à valider manuellement ; aucun téléchargement ni publication."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Licence non confirmée : CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles.jpg",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Licence non confirmée : CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles_-_btv1b10675046j.jpg",
+      "checked": "2026-12-13",
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Entrepôt des Grandes Brasseries de Champigneulles - btv1b10675046j.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles_-_btv1b10675046j.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles_-_btv1b10675046j.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": "",
+          "author": "",
+          "credit": "Bibliothèque nationale de France",
+          "date": "between 1880 and 1945 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1880-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9",
+          "description": "Sujet : Épinal (Vosges, France) Cartes postales Carte postale Langue : français Éditeur : Testart (Epinal)",
+          "expected_size": 319101,
+          "expected_dimensions": [
+            1632,
+            1074
+          ],
+          "expected_sha1": "cc889cbc126b7f849c0cb46e3d15e3509cdd206a",
+          "kind": "original_commons",
+          "path": "docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-de-champigneulles-btv1b10675046j-0037de7e4eae.jpg",
+          "sha256": "0037de7e4eae681af87000ce9b5447bb57304a456f6f4c7ff4cc1d3644ae76dc",
+          "bytes": 319101,
+          "dimensions": [
+            1632,
+            1074
+          ],
+          "status": "downloaded",
+          "similar_images": []
+        }
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles_-_btv1b106748645.jpg",
+      "checked": "2026-12-13",
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Entrepôt des Grandes Brasseries et Malteries de Champigneulles - btv1b106748645.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles_-_btv1b106748645.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/2/26/Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles_-_btv1b106748645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": "",
+          "author": "",
+          "credit": "Bibliothèque nationale de France",
+          "date": "between 1880 and 1945 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1880-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9",
+          "description": "Sujet : Épinal (Vosges, France) Cartes postales Carte postale Langue : français",
+          "expected_size": 315387,
+          "expected_dimensions": [
+            1658,
+            1067
+          ],
+          "expected_sha1": "70493ee31cea877e3788ff96b5049dadc092c816",
+          "kind": "original_commons",
+          "path": "docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-et-malteries-de-champigneulles-btv1b106748645-7fbb15637f45.jpg",
+          "sha256": "7fbb15637f45e94254c076089b35c58b5cee7becef2097f31919940196533ec9",
+          "bytes": 315387,
+          "dimensions": [
+            1658,
+            1067
+          ],
+          "status": "downloaded",
+          "similar_images": []
+        }
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Champigneulles_-_espace_paysager_de_bellefontaine_-_bo%C3%AEte_%C3%A0_livres.jpg",
+      "checked": "2026-12-13",
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Champigneulles - espace paysager de bellefontaine - boîte à livres.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Champigneulles_-_espace_paysager_de_bellefontaine_-_bo%C3%AEte_%C3%A0_livres.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Champigneulles_-_espace_paysager_de_bellefontaine_-_bo%C3%AEte_%C3%A0_livres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Pojiloï_Elf",
+          "credit": "https://www.boites-a-livres.fr",
+          "date": "2025-08-08 04:25:33",
+          "description": "Boîte à livres à Champigneulles",
+          "expected_size": 261506,
+          "expected_dimensions": [
+            960,
+            1280
+          ],
+          "expected_sha1": "b9871e35f37c41dcf4f0cc5396e8e5343581756f",
+          "kind": "original_commons",
+          "path": "docs/histoire/archives/acquisition/medias/champigneulles-espace-paysager-de-bellefontaine-boite-a-livres-7c37f2ccf236.jpg",
+          "sha256": "7c37f2ccf23653ceabf8ee1b75f2e1f4c46d72c0ac9918022235c9abe2f2e3ad",
+          "bytes": 261506,
+          "dimensions": [
+            960,
+            1280
+          ],
+          "status": "downloaded",
+          "similar_images": []
+        }
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307323.jpg",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Format image non pris en charge"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307332.jpg",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Format image non pris en charge"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307328.jpg",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Format image non pris en charge"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Premium_Pils_Bier_%28Brasserie_Champigneulles%29.jpg",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Licence non confirmée : CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Brasserie_de_Champigneulles,_vue_g%C3%A9n%C3%A9rale_d%27ensemble,_photo.jpg",
+      "checked": "2026-12-13",
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Brasserie de Champigneulles, vue générale d'ensemble, photo.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Brasserie_de_Champigneulles,_vue_g%C3%A9n%C3%A9rale_d%27ensemble,_photo.jpg",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/8/89/Brasserie_de_Champigneulles%2C_vue_g%C3%A9n%C3%A9rale_d%27ensemble%2C_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "unbekannt, historische Aufnahme",
+          "credit": "Koledar Mohorjeve družbe, 2010",
+          "date": "unknown",
+          "description": "Luftbild der Großbrauerei \"Brasserie de Champigneulles\", historisches Foto",
+          "expected_size": 963363,
+          "expected_dimensions": [
+            1618,
+            1038
+          ],
+          "expected_sha1": "d1d68ff594b42578add432cbcfb95782817562d5",
+          "kind": "original_commons",
+          "path": "docs/histoire/archives/acquisition/medias/brasserie-de-champigneulles-vue-generale-d-ensemble-photo-f13d9b0c2323.jpg",
+          "sha256": "f13d9b0c2323f1747d6e42f70b4f86b5de2ed64bd3aaa065c673dd9a207b3a32",
+          "bytes": 963363,
+          "dimensions": [
+            1618,
+            1038
+          ],
+          "status": "downloaded",
+          "similar_images": []
+        }
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Alfred_Finot_Champigneulles.JPG",
+      "checked": "2026-12-13",
+      "status": "acquired",
+      "files": [
+        {
+          "title": "Alfred Finot Champigneulles.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Alfred_Finot_Champigneulles.JPG",
+          "direct": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Alfred_Finot_Champigneulles.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "author": "François BERNARDIN",
+          "credit": "Self-photographed",
+          "date": "2007-12",
+          "description": "Gambrinus - Tête sculptée par Alfred Finot sur les Grands Bureaux de la Brasserie de Champigneulles (bâtiment détruit en 2009)",
+          "expected_size": 1103365,
+          "expected_dimensions": [
+            2272,
+            1704
+          ],
+          "expected_sha1": "375b21dfe9e1d3ea7be20aba2869ead6fc0fcca7",
+          "kind": "original_commons",
+          "path": "docs/histoire/archives/acquisition/medias/alfred-finot-champigneulles-75b99ca7f0d1.jpg",
+          "sha256": "75b99ca7f0d124d2b7d06219b0ce320fa17333cc3a76c697f241f60f0ff1a2ca",
+          "bytes": 1103365,
+          "dimensions": [
+            2272,
+            1704
+          ],
+          "status": "downloaded",
+          "similar_images": []
+        }
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Europ%C3%A9en_de_la_Bi%C3%A8re_-_Champigneulles_enamel_advertising_sign.JPG",
+      "checked": "2026-12-13",
+      "status": "blocked",
+      "files": [],
+      "reason": "Licence non confirmée : CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+# Acquisition patrimoniale
+
+Métadonnées de source ; interprétation historique et localisation à valider. Les originaux Commons et reproductions IIIF ne sont pas assimilés. Les références non acquises ne sont pas des documents consultés.
+
+- blocked — https://galeries.limedia.fr/ark:/31124/dj3zx75ps854bf03/
+- blocked — https://galeries.limedia.fr/ark:/31124/d9dd5wzdhwfw849s/
+- blocked — https://galeries.limedia.fr/ark:/79345/djx76ct8kh6t33bq/
+- blocked — https://galeries.limedia.fr/ark:/31124/dvhr6ctk6hx95x71/
+- reference_only — https://galeries.limedia.fr/blog/brasserie-champigneulles/
+- reference_only — https://www.image-est.fr/fiche-documentaire-brasseries-champigneulles-1442-1029-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-pisciculture-de-bellefontaine-champigneulles-610-424-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-champigneulles-meurthe-et-moselle-1442-40978-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-1284-0-0-678.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-1284-0-0-677.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-1284-0-0-1842.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-combattants-ffi-champigneulles-1284-47930-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-brasseries-de-champigneulles-les-610-147-1-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-publicite-pour-la-biere-de-champigneulles-mais-qu-est-ce-610-149-1-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-publicite-pour-la-biere-de-champigneulles-a-la-reine-610-148-1-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-construction-d-un-stand-de-tir-a-champigneulles-1442-685-1-0.html
+- reference_only — https://www.image-est.fr/nos-archives-1283-0-0-677.html
+- reference_only — https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Fichier/Archives_En_Ligne/Plans_Cadastres_Complet_Site.pdf#page=9
+- reference_only — https://recherche-archives.nancy.fr/document/FRAC054395_7-107Fi
+- acquired — https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_de_Champigneulles.jpg
+  - resources/phototheque/cartes-postales/B543956101_P-FG-CP-01888.jpg | Public domain () | A. Haas | https://galeries.limedia.fr/ark:/31124/dj3zx75ps854bf03/ | SHA-256 `6d895a519f1e62e5066de33c02af9106ea6184fa1b89bd7f33ee38f89dbbf588` | https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_de_Champigneulles.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_Champigneulles,_rue_Charlemagne.jpg
+  - resources/phototheque/cartes-postales/B543956101_P-FG-CP-01890.jpg | Public domain () | Unknown author Unknown author | https://galeries.limedia.fr/ark:/31124/d9dd5wzdhwfw849s/ | SHA-256 `6327650b10b09eaff8ba2e751cbe2ef477e1d478946d85ae401709e04c2e0504` | https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne_Champigneulles,_rue_Charlemagne.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne,_Champigneulles,_rue_de_Bellefontaine.jpg
+  - resources/phototheque/cartes-postales/B543956101_P-FG-CP-01891.jpg | Public domain () | Daniel Delboy | https://galeries.limedia.fr/ark:/31124/dk1wpcjv8swrtr3w/ | SHA-256 `08029d4fd7c03047053feee609ceb4601224d26a077e5c6a398493f0a6cb9e6b` | https://commons.wikimedia.org/wiki/File:Carte_postale_ancienne,_Champigneulles,_rue_de_Bellefontaine.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Gare_de_Champigneulles.jpg
+  - docs/histoire/archives/acquisition/medias/gare-de-champigneulles-1a8eccc24f75.jpg | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | Baudetpi | Own work | SHA-256 `1a8eccc24f75a9ad60dc4feb0f7eac429f944f4fbd063d63cb4cb28de865a75c` | https://commons.wikimedia.org/wiki/File:Gare_de_Champigneulles.jpg
+- blocked — https://commons.wikimedia.org/wiki/File:Gare_Champigneulles_1307333.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Champigneulles_mairie_157.JPG
+  - docs/histoire/archives/acquisition/medias/champigneulles-mairie-157-962c022c77c4.jpg | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | G.Garitan | Own work | SHA-256 `962c022c77c4a79a7b35ea679f65d15a1b4279f79048ee87b222477e401e47b3` | https://commons.wikimedia.org/wiki/File:Champigneulles_mairie_157.JPG
+- reference_only — https://www.geneanet.org/cartes-postales/view/7774704
+- reference_only — https://www.geneanet.org/cartes-postales/view/7775298
+- reference_only — https://www.persee.fr/doc/sevre_1169-2537_1999_num_8_1_1382
+- reference_only — https://www.persee.fr/doc/sevre_1169-2537_1999_num_8_1_1383
+- reference_only — https://pop.culture.gouv.fr/notice/joconde/M0518002037
+- reference_only — https://journals.openedition.org/adlfi/8760
+- reference_only — https://www.image-est.fr/fiche-documentaire-au-val-de-bellefontaine-champigneulles-1284-15381-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-foret-de-bellefontaine-champigneulles-1284-41570-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-foret-de-bellefontaine-champigneulles-1284-41571-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-etang-de-bellefontaine-champigneulles-1284-41562-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-etang-de-bellefontaine-champigneulles-1442-24358-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-bal-champetre-champigneulles-1284-41568-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-pepiniere-champigneulles-1284-327-2-0.html
+- reference_only — https://www.cparama.com/forum/viewtopic.php?t=18513
+- reference_only — https://www.cartespostalesdelorraine.com/champigneulles-54250-les-rues-t424.html
+- reference_only — https://www.cartespostalesdelorraine.com/champigneulles-54250-la-gare-t418.html
+- reference_only — https://www.cartespostalesdelorraine.com/post459.html
+- reference_only — https://www.annuaire-mairie.fr/photo-champigneulles.html
+- reference_only — https://www.cpaphil.com/fr?cat=meurthe-et-moselle-champigneulles
+- reference_only — https://www.cpaphil.com/fr/carte-postale/cpa-champigneulles-passerelle-et-pont-tournant-sur-le-canal
+- reference_only — https://www.cpaphil.com/fr/carte-postale/cpa-environs-de-nancy-champigneulles
+- reference_only — https://www.cpaphil.com/fr/carte-postale/champigneulles-rue-de-nancy-terminus-buvette-tabac-velo-cpa
+- reference_only — https://www.geneanet.org/cartes-postales/view/7774703
+- reference_only — https://www.geneanet.org/cartes-postales/view/8134977
+- reference_only — https://www.busstop.fr/nancy/urbain/lignes/trams/10/
+- reference_only — https://cartorum.fr/carte-postale/97134/champigneulles-les-grandes-brasseries-et-malteries-de-champigneulles
+- reference_only — https://www.collectiondemonnaie.net/necessites/c/champigneulles/index.html
+- reference_only — https://www.oldmapsonline.org/fr/Champigneulles
+- reference_only — https://pop.culture.gouv.fr/notice/palissy/PM54001375
+- reference_only — https://recherche-archives.nancy.fr/archives/search/default/%2A%3A%2A?filter_field=cGeogname&filter_value=Champigneulles+%28Meurthe-et-Moselle%2C+France%29
+- reference_only — https://www.image-est.fr/fiche-documentaire-cartonnerie-champigneulles-1284-15379-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-cartonnerie-champigneulles-1442-15377-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-etang-de-la-cartonnerie-champigneulles-1442-15380-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-etang-de-la-cartonnerie-champigneulles-1284-15375-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-etang-de-la-cartonnerie-champigneulles-1284-15374-2-0.html
+- reference_only — https://www.image-est.fr/fiche-documentaire-a-la-cloche-d-or-champigneulles-1284-41834-2-0.html
+- reference_only — https://www.image-est.fr/nos-archives-1283-0-0-2362.html
+- reference_only — https://www.retrophoto.fr/france/champigneulles/63924
+- reference_only — https://en.geneanet.org/postcards/search/?go=1&page=1&place=Champigneulles&size=50
+- reference_only — https://www.geneanet.org/cartes-postales/view/47922
+- reference_only — https://www.geneanet.org/cartes-postales/view/47925
+- reference_only — https://www.geneanet.org/cartes-postales/view/47926
+- reference_only — https://www.geneanet.org/cartes-postales/view/47928
+- reference_only — https://www.geneanet.org/cartes-postales/view/51446
+- reference_only — https://www.geneanet.org/cartes-postales/view/1699643
+- reference_only — https://www.geneanet.org/cartes-postales/view/2143210
+- reference_only — https://cartorum.fr/carte-postale/773091/champigneulles-vue-aerienne-des-gdes-brasseries-et-malteries-de-champigneulles
+- reference_only — https://cartorum.fr/carte-postale/297328/champigneulles-champigneulles-rue-de-nancy
+- reference_only — https://commons.wikimedia.org/wiki/Category:Champigneulles
+- reference_only — https://www.persee.fr/doc/galia_0016-4119_1972_num_30_2_2615?pageId=T1_350
+- reference_only — https://tourisme.bassinpompey.fr/a-voir-a-faire/circuits-et-itineraires/circuit-de-champigneulles-entre-histoire-et-nature/les-brasseries
+- reference_only — https://www.dailymotion.com/video/x6h9rx2
+- blocked — https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles.jpg
+- blocked — https://commons.wikimedia.org/wiki/File:Carte_postale,_Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles_-_btv1b10675046j.jpg
+  - docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-de-champigneulles-btv1b10675046j-0037de7e4eae.jpg | Public domain () |  | Bibliothèque nationale de France | SHA-256 `0037de7e4eae681af87000ce9b5447bb57304a456f6f4c7ff4cc1d3644ae76dc` | https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_de_Champigneulles_-_btv1b10675046j.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles_-_btv1b106748645.jpg
+  - docs/histoire/archives/acquisition/medias/entrepot-des-grandes-brasseries-et-malteries-de-champigneulles-btv1b106748645-7fbb15637f45.jpg | Public domain () |  | Bibliothèque nationale de France | SHA-256 `7fbb15637f45e94254c076089b35c58b5cee7becef2097f31919940196533ec9` | https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_des_Grandes_Brasseries_et_Malteries_de_Champigneulles_-_btv1b106748645.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Champigneulles_-_espace_paysager_de_bellefontaine_-_bo%C3%AEte_%C3%A0_livres.jpg
+  - docs/histoire/archives/acquisition/medias/champigneulles-espace-paysager-de-bellefontaine-boite-a-livres-7c37f2ccf236.jpg | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | Pojiloï_Elf | https://www.boites-a-livres.fr | SHA-256 `7c37f2ccf23653ceabf8ee1b75f2e1f4c46d72c0ac9918022235c9abe2f2e3ad` | https://commons.wikimedia.org/wiki/File:Champigneulles_-_espace_paysager_de_bellefontaine_-_bo%C3%AEte_%C3%A0_livres.jpg
+- blocked — https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307323.jpg
+- blocked — https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307332.jpg
+- blocked — https://commons.wikimedia.org/wiki/File:Brasserie_Champigneulles_1307328.jpg
+- blocked — https://commons.wikimedia.org/wiki/File:Premium_Pils_Bier_%28Brasserie_Champigneulles%29.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Brasserie_de_Champigneulles,_vue_g%C3%A9n%C3%A9rale_d%27ensemble,_photo.jpg
+  - docs/histoire/archives/acquisition/medias/brasserie-de-champigneulles-vue-generale-d-ensemble-photo-f13d9b0c2323.jpg | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | unbekannt, historische Aufnahme | Koledar Mohorjeve družbe, 2010 | SHA-256 `f13d9b0c2323f1747d6e42f70b4f86b5de2ed64bd3aaa065c673dd9a207b3a32` | https://commons.wikimedia.org/wiki/File:Brasserie_de_Champigneulles,_vue_g%C3%A9n%C3%A9rale_d%27ensemble,_photo.jpg
+- acquired — https://commons.wikimedia.org/wiki/File:Alfred_Finot_Champigneulles.JPG
+  - docs/histoire/archives/acquisition/medias/alfred-finot-champigneulles-75b99ca7f0d1.jpg | CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) | François BERNARDIN | Self-photographed | SHA-256 `75b99ca7f0d124d2b7d06219b0ce320fa17333cc3a76c697f241f60f0ff1a2ca` | https://commons.wikimedia.org/wiki/File:Alfred_Finot_Champigneulles.JPG
+- blocked — https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Europ%C3%A9en_de_la_Bi%C3%A8re_-_Champigneulles_enamel_advertising_sign.JPG

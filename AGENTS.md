@@ -53,3 +53,8 @@ Code : `shared/` (schéma Zod et logique), `server/` (Fastify), `src/` (React, M
 - Nouvelle couche cartographique : tester une tuile sur Champigneulles, renseigner crédit, licence, dates, précision, couverture et vérification dans `scripts/layers.ts`, ajouter l'origine à la CSP (`server/app.ts`). Pas de téléchargement massif, pas de données Google.
 - Interface publique (refonte v3) : pages dans `src/pages/`, composants dans `src/ui/`, jetons dans `src/styles/tokens.css` ; ne pas écrire de couleur ou de taille en dur, suivre [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md). Toute image IA affichée porte `AiNotice`. Restitutions web : `python3 scripts/restitutions-web.py` (variantes 640/1280/plein dans `public/media/`).
 - Captures Playwright dans `docs/captures/v1/` ; les tests externes sont hors ligne dans le conteneur de développement. `npm run test:e2e` inclut un contrôle axe-core (WCAG A/AA) : aucune violation grave ou critique tolérée.
+
+<!-- local-first:start -->
+## Mode Local First (sur demande uniquement)
+Si l'opérateur demande explicitement « Local First » ou « Local First complet », lire [LOCAL-FIRST.md](LOCAL-FIRST.md) et appliquer ce mode de validation sans déroger aux règles de sécurité et aux gates du projet. Sinon, conserver le fonctionnement habituel.
+<!-- local-first:end -->

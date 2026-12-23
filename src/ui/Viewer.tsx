@@ -104,7 +104,7 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
         <aside className="viewer-info" aria-label="Notice de l’image">
           <p className="eyebrow">
             {m.aiGenerated
-              ? 'Restitution IA · évocation historique'
+              ? 'Restitution IA · générée par intelligence artificielle'
               : !depictedLabel(corpus, m) && m.kind === 'photo_contemporaine'
                 ? 'Photographie, date inconnue'
                 : KIND_LABELS[m.kind]}

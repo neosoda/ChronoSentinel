@@ -4,7 +4,7 @@ import { depictedLabel, srcSet, thumbOf } from '../app/content';
 
 /** Mention obligatoire de toute image générée : jamais présentée comme un document. */
 export function AiNotice({ compact = false }: { compact?: boolean }) {
-  return <span className="ai-notice">{compact ? 'Restitution IA' : 'Restitution IA · évocation historique'}</span>;
+  return <span className="ai-notice">{compact ? 'Restitution IA' : 'Restitution IA · générée par intelligence artificielle'}</span>;
 }
 
 export function Picture({ m, sizes = '100vw', eager = false, thumb = false, className }: {

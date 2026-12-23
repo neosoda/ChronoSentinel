@@ -4,17 +4,62 @@
 Lit data/seed/corpus.json, retient les médias IA au statut « publie » servis sous
 /media/(reconstitutions|illustrations)/, et écrit dans public/ trois WebP par image :
 la version pleine (largeur d'origine, max. 1672 px), -1280 et -640 (sans agrandissement).
+Chaque variante reçoit un filigrane incrusté « Restitution historique · Générée par IA ».
 Les originaux restent dans resources/reconstitutions et prototype/media (non servis).
 
 Usage : python3 -I scripts/restitutions-web.py   (Pillow requis, outil de développement uniquement)
 """
+import argparse
 import json
 import pathlib
 import sys
 
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+LABEL = 'Restitution historique · Générée par IA'
+
+
+def watermark(image):
+    """Incruste une mention lisible après redimensionnement, sans toucher à la source."""
+    draw = ImageDraw.Draw(image)
+    width, height = image.size
+    margin = max(4, round(width * 0.018))
+    padding = max(3, round(width * 0.012))
+    size = max(12, round(width * 0.026))
+    while True:
+        try:
+            font = ImageFont.truetype('DejaVuSans.ttf', size)
+        except OSError:
+            font = ImageFont.load_default(size=size)
+        left, top, right, bottom = draw.textbbox((0, 0), LABEL, font=font)
+        tw, th = right - left, bottom - top
+        if tw + 2 * padding + 2 * margin <= width or size <= 8:
+            break
+        size -= 1
+    x = width - margin - tw - 2 * padding
+    y = height - margin - th - 2 * padding
+    if x < 0 or y < 0:
+        raise ValueError(f'Image trop petite pour une mention lisible : {image.size}')
+    draw.rounded_rectangle((x, y, width - margin, height - margin), radius=padding, fill=(18, 19, 17))
+    draw.text((x + padding - left, y + padding - top), LABEL, font=font, fill=(255, 255, 255))
+    return image
+
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--output', type=pathlib.Path, default=ROOT / 'public', help='Racine des variantes web')
+parser.add_argument('--self-test', action='store_true', help='Vérifie le filigrane sur des images synthétiques')
+args = parser.parse_args()
+if args.self_test:
+    for width in (640, 1280, 1672):
+        source = Image.new('RGB', (width, width * 9 // 16), 'white')
+        marked = watermark(source.copy())
+        assert source.getpixel((width - round(width * 0.018) - 5, source.height - round(width * 0.018) - 5)) == (255, 255, 255)
+        assert marked.tobytes() != source.tobytes()
+        assert marked.getpixel((0, 0)) == (255, 255, 255)
+        assert marked.size == source.size
+    print('Filigrane : 3 formats contrôlés.')
+    sys.exit(0)
 # URL publique -> fichier source du dépôt.
 SOURCES = {
     '/media/illustrations/bellefontaine-1350.webp': 'prototype/media/bellefontaine.webp',
@@ -45,12 +90,12 @@ for m in corpus['media']:
     if not src:
         sys.exit(f"Source inconnue pour {m['id']} ({m['url']}) : compléter SOURCES.")
     img = Image.open(ROOT / src).convert('RGB')
-    out = ROOT / 'public' / m['url'].lstrip('/')
+    out = args.output / m['url'].lstrip('/')
     out.parent.mkdir(parents=True, exist_ok=True)
     for suffix, width, quality in (('', 1672, 70), ('-1280', 1280, 70), ('-640', 640, 68)):
         im = img.copy()
         if im.width > width:
             im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
-        im.save(out.with_name(out.stem + suffix + '.webp'), 'WEBP', quality=quality, method=6)
+        watermark(im).save(out.with_name(out.stem + suffix + '.webp'), 'WEBP', quality=quality, method=6)
     done += 1
-print(f'{done} restitution(s) déclinée(s) dans public/media/.')
+print(f'{done} restitution(s) filigranée(s) dans {args.output / "media"}.')

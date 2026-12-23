@@ -10,6 +10,8 @@ Un titre nomme son sujet. Un paragraphe apporte une information. Les adjectifs n
 
 ## Histoire et preuve
 
+Présenter explicitement ChronoSentinel comme un projet indépendant et amateur à vocation pédagogique, ouvert aux corrections, non comme une publication scientifique validée. Indiquer que les recherches peuvent comporter des erreurs, omissions et approximations. Toute restitution IA publiée porte une mention accessible et un filigrane incrusté dans les variantes web (« Restitution historique · Générée par IA ») ; aucune archive ni photographie authentique ne doit être filigranée par ce pipeline. Les originaux sont conservés.
+
 Appliquer le [skill historique](../.agents/skills/recherche-historique/SKILL.md). Conserver les dates, les lieux, les personnes, les références et les niveaux de preuve A–X ainsi que les contradictions. Distinguer une source consultée d'un inventaire, une mention d'une preuve matérielle, un fait d'une interprétation. Attribuer explicitement les traditions et récits rapportés. Une date de restitution n'est pas une date d'observation.
 
 Ne modifier ni archive originale, ni transcription, ni citation. Toute rectification factuelle exige une source adaptée, une mise à jour des références concernées et une trace dans le dossier historique. En cas de contradiction non résolue, ne pas choisir arbitrairement une date. Les restitutions conservent leur mention IA, leurs limites et leurs crédits ; aucune image ne prouve l'état ancien d'un lieu. Ne pas dévoiler les localisations sensibles.

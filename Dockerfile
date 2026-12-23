@@ -13,7 +13,14 @@ COPY server ./server
 COPY shared ./shared
 COPY public ./public
 COPY data/seed/corpus.json ./data/seed/corpus.json
-RUN npm run build
+# Filigrane des seules restitutions IA publiées, depuis les originaux, au build.
+RUN apk add --no-cache python3 py3-pillow font-dejavu
+COPY scripts/restitutions-web.py ./scripts/restitutions-web.py
+COPY prototype/media/bellefontaine.webp prototype/media/fourasse.webp ./prototype/media/
+COPY resources/reconstitutions/lot-complementaire-2026-12-12/ ./resources/reconstitutions/lot-complementaire-2026-12-12/
+COPY resources/reconstitutions/lot-huit-2026-12-12/ ./resources/reconstitutions/lot-huit-2026-12-12/
+COPY resources/reconstitutions/paleolithique-superieur/ ./resources/reconstitutions/paleolithique-superieur/
+RUN python3 -I scripts/restitutions-web.py --self-test && python3 -I scripts/restitutions-web.py && npm run build
 
 FROM node:26-alpine AS deps
 WORKDIR /app

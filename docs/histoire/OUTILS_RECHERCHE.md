@@ -95,6 +95,27 @@ curl -G 'https://api.archives-ouvertes.fr/search/' --data-urlencode 'q=Champigne
 | [David Rumsey](https://www.davidrumsey.com/) | Web | Cartes anciennes. |
 | [Old Maps Online](https://www.oldmapsonline.org/) | Web | Découverte de cartes historiques. |
 
+### Compléments cartographiques et muséographiques — 23 décembre 2026
+
+Documentation officielle consultée le 23/12/2026 ; aucun nouveau flux de tuiles ni document IIIF local testé lors de cette passe. Utiliser selon les besoins, sans installer systématiquement les bibliothèques ni créer de service.
+
+| Outil | Accès | Décision |
+|---|---|---|
+| [OpenStreetMap — licence](https://www.openstreetmap.org/copyright) / [politique des tuiles](https://operations.osmfoundation.org/policies/tiles/) | Web / données | Déjà intégré : fond de secours et repères modernes. Attribution cliquable, ODbL pour les données concernées, aucun préchargement massif des tuiles publiques. |
+| [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/) | Bibliothèque existante | Moteur unique : conserver le catalogue et les fonctions existantes. |
+| [Leaflet](https://leafletjs.com/) | Bibliothèque | Ne pas ajouter : recouvre les besoins déjà satisfaits par MapLibre. |
+| [CARTO Basemaps](https://carto.com/basemaps/) / [conditions](https://carto.com/legal/basemap-terms/) / [crédits](https://carto.com/attribution/) | Service externe | Fond épuré facultatif ; conditions du 29/09/2026, clé nécessaire, quotas et attribution OSM + CARTO. Ne pas activer sans clé autorisée et justification par rapport à IGN. Aucun téléchargement massif. |
+| [Allmaps](https://docs.allmaps.org/) / [intégration MapLibre](https://docs.allmaps.org/guides/plugins) | Web / bibliothèque facultative | Priorité : géoréférencer les plans anciens compatibles IIIF ; conserver annotations et points d'appui, mesurer les résidus, distinguer droits des images et données de géoréférencement. L'éditeur public publie les annotations en CC0 : ne pas y envoyer de documents ou positions sensibles. |
+| [IIIF](https://iiif.io/get-started/how-iiif-works/) / [OpenSeadragon](https://openseadragon.github.io/) | Standard / bibliothèque facultative | Visionneuse haute définition à chargement de régions, à tester sur une archive réellement disponible et autorisée. Réutiliser la visionneuse existante avant d'ajouter une dépendance ; conserver légende, crédit, lien original et alternative accessible. |
+| [Protomaps / PMTiles](https://docs.protomaps.com/pmtiles/maplibre) | Format / bibliothèque facultative | Option de résilience si les fonds externes deviennent insuffisants : archive locale à accès HTTP Range, sans serveur de tuiles distinct. Ne produire que depuis des données dont la licence autorise cette diffusion, jamais en aspirant les tuiles OSM ou CARTO. |
+
+Pilotes proposés (non réalisés) : 
+- Plans 1832 et 1888 de la monographie A05 (voir [registre](SOURCES.md)) : vérifier les droits et la disponibilité IIIF ; sinon traiter localement avec QGIS/GDAL à partir des scans autorisés. Contrôler points d'appui indépendants, résidus et déformations ; aucune superposition publiée si le contrôle échoue.
+- Une archive haute résolution réellement disponible : évaluer le zoom sur mobile et la bande passante ; charger à la demande, ne pas dupliquer les images sans justification.
+- PMTiles : seulement si un besoin de disponibilité ou de performance est mesuré ; garder IGN et le repli existant d'ici là.
+
+Toute nouvelle couche exige une tuile valide sur Champigneulles, provenance, date, licence, précision, emprise et CSP limitée aux origines nécessaires. Respecter AGENTS.md, les statuts de publication et le filtrage des localisations sensibles. Pour toute intégration applicative, exécuter la recette locale (typecheck, lint, tests, build, Playwright desktop/mobile) ; ne pas déclencher un déploiement public non autorisé.
+
 ## 6. Routine de recherche des agents
 
 1. Lire le dossier local du lieu et le registre [SOURCES.md](SOURCES.md) avant de chercher.

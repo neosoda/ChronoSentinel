@@ -29,6 +29,15 @@ export function linkProps(path: string, onNavigate?: () => void) {
   };
 }
 
+/** Un lien mal encodé ne doit pas provoquer une erreur de rendu globale. */
+export function decodePathSegments(path: string): string[] | null {
+  try {
+    return path.split('/').filter(Boolean).map(decodeURIComponent);
+  } catch {
+    return null;
+  }
+}
+
 export interface Location {
   path: string;
   search: string;

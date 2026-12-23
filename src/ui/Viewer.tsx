@@ -114,6 +114,7 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
             <details className="disclosure"><summary>Comment cette image a-t-elle été réalisée ?</summary><ul className="viewer-hyp">{rec.hypotheses.map((h, i) => <li key={i}>{h}</li>)}</ul></details>
           )}
           <p className="small"><Credit m={m} /></p>
+          {m.iiifInfoUrl && !m.aiGenerated && <p className="small"><a href={m.iiifInfoUrl.replace(/info\.json$/, 'manifest.json')} target="_blank" rel="noopener noreferrer">Manifeste IIIF</a></p>}
         </aside>
       )}
     </dialog>

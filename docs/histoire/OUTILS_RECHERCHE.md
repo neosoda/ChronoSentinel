@@ -109,6 +109,8 @@ Documentation officielle consultée le 23/12/2026 ; aucun nouveau flux de tuiles
 | [IIIF](https://iiif.io/get-started/how-iiif-works/) / [OpenSeadragon](https://openseadragon.github.io/) | Standard / bibliothèque facultative | Visionneuse haute définition à chargement de régions, à tester sur une archive réellement disponible et autorisée. Réutiliser la visionneuse existante avant d'ajouter une dépendance ; conserver légende, crédit, lien original et alternative accessible. |
 | [Protomaps / PMTiles](https://docs.protomaps.com/pmtiles/maplibre) | Format / bibliothèque facultative | Option de résilience si les fonds externes deviennent insuffisants : archive locale à accès HTTP Range, sans serveur de tuiles distinct. Ne produire que depuis des données dont la licence autorise cette diffusion, jamais en aspirant les tuiles OSM ou CARTO. |
 
+Le code d’intégration (zoom documentaire, IIIF statique, import Allmaps, PMTiles et CARTO facultatif) est préparé dans la PR #61 ; voir [documentation technique et limites](../CARTOGRAPHIE_EXTENSIONS.md). Les pilotes historiques restent à réaliser et la recette applicative locale est obligatoire.
+
 Pilotes proposés (non réalisés) : 
 - Plans 1832 et 1888 de la monographie A05 (voir [registre](SOURCES.md)) : vérifier les droits et la disponibilité IIIF ; sinon traiter localement avec QGIS/GDAL à partir des scans autorisés. Contrôler points d'appui indépendants, résidus et déformations ; aucune superposition publiée si le contrôle échoue.
 - Une archive haute résolution réellement disponible : évaluer le zoom sur mobile et la bande passante ; charger à la demande, ne pas dupliquer les images sans justification.

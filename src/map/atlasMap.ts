@@ -29,6 +29,7 @@ const rasterSource = (def: MapLayer) => def.pmtilesUrl
   : { tiles: def.tiles, minzoom: def.minzoom, maxzoom: def.maxzoom };
 const OSM_CREDIT = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© contributeurs OpenStreetMap</a>';
 const CARTO_CREDIT = OSM_CREDIT + ', <a href="https://carto.com/attribution/" target="_blank" rel="noopener noreferrer">© CARTO</a>';
+const sourceAttribution = (id: string, value: string) => id === FALLBACK_BASEMAP ? OSM_CREDIT : id === 'carto-positron' ? CARTO_CREDIT : value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 export type BasemapState = 'ok' | 'loading' | 'fallback' | 'offline';
 export interface OverlayState {
@@ -417,7 +418,7 @@ export class AtlasMap {
     }
     m.addSource('basemap', {
       type: 'raster', ...rasterSource(def), tileSize: def.tileSize,
-      attribution: id === FALLBACK_BASEMAP ? OSM_CREDIT : id === 'carto-positron' ? CARTO_CREDIT : def.attribution,
+      attribution: sourceAttribution(id, def.attribution),
     });
     m.addLayer({ id: 'basemap', type: 'raster', source: 'basemap', paint: { 'raster-fade-duration': 150 } }, this.firstOverlayId());
     this.opts.onBasemapState?.('loading', id);
@@ -488,11 +489,11 @@ export class AtlasMap {
     if (def.kind === 'raster') {
       m.addSource(sid, {
         type: 'raster', ...rasterSource(def), tileSize: def.tileSize,
-        attribution: def.attribution,
+        attribution: sourceAttribution(def.id, def.attribution),
       });
       m.addLayer({ id: sid, type: 'raster', source: sid, paint: { 'raster-opacity': def.defaultOpacity } }, 'overlay-anchor');
     } else if (def.kind === 'vector-ohm') {
-      m.addSource(sid, { type: 'vector', tiles: def.tiles, maxzoom: def.maxzoom, attribution: def.attribution });
+      m.addSource(sid, { type: 'vector', tiles: def.tiles, maxzoom: def.maxzoom, attribution: sourceAttribution(def.id, def.attribution) });
       m.addLayer({ id: `${sid}-0`, type: 'fill', source: sid, 'source-layer': 'landuse_areas', paint: { 'fill-color': '#8FB07A', 'fill-opacity': 0.25 } }, 'overlay-anchor');
       m.addLayer({ id: `${sid}-1`, type: 'fill', source: sid, 'source-layer': 'buildings', paint: { 'fill-color': '#5B4A3A', 'fill-opacity': 0.6 } }, 'overlay-anchor');
       m.addLayer({ id: `${sid}-4`, type: 'fill', source: sid, 'source-layer': 'water_areas', paint: { 'fill-color': '#4F86A8', 'fill-opacity': 0.45 } }, 'overlay-anchor');
@@ -508,7 +509,7 @@ export class AtlasMap {
       }
       const data = await this.geojsonCache.get(url);
       if (!data || m.getSource(sid)) return;
-      m.addSource(sid, { type: 'geojson', data, attribution: def.attribution });
+      m.addSource(sid, { type: 'geojson', data, attribution: sourceAttribution(def.id, def.attribution) });
       m.addLayer({ id: `${sid}-0`, type: 'fill', source: sid, paint: { 'fill-color': '#F5EEE0', 'fill-opacity': 0.08 } }, 'overlay-anchor');
       m.addLayer({ id: `${sid}-1`, type: 'line', source: sid, paint: { 'line-color': '#F5EEE0', 'line-width': 1.4, 'line-dasharray': [3, 2] } }, 'overlay-anchor');
     }
@@ -540,7 +541,7 @@ export class AtlasMap {
     const def = this.catalogue.get('terrain-3d');
     if (on && def) {
       if (!m.getSource('dem')) {
-        m.addSource('dem', { type: 'raster-dem', tiles: def.tiles, tileSize: 256, maxzoom: def.maxzoom, encoding: def.encoding ?? 'terrarium', attribution: def.attribution });
+        m.addSource('dem', { type: 'raster-dem', tiles: def.tiles, tileSize: 256, maxzoom: def.maxzoom, encoding: def.encoding ?? 'terrarium', attribution: sourceAttribution(def.id, def.attribution) });
       }
       m.setTerrain({ source: 'dem', exaggeration: 1.6 });
       m.easeTo({ pitch: 60, duration: 800 });

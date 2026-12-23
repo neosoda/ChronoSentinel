@@ -17,6 +17,7 @@ export const COMMUNE_BOUNDS: LngLatBoundsLike = [
 ];
 /** Chaîne de secours des fonds : choix → OSM → rendu hors ligne (papier + données locales). */
 export const FALLBACK_BASEMAP = 'osm';
+const OSM_CREDIT = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© contributeurs OpenStreetMap</a>';
 
 export type BasemapState = 'ok' | 'loading' | 'fallback' | 'offline';
 export interface OverlayState {
@@ -206,7 +207,7 @@ export class AtlasMap {
       maxBounds: [[5.6, 48.45], [6.65, 48.98]],
       minZoom: 9,
       maxZoom: 19,
-      attributionControl: { compact: true },
+      attributionControl: {}, // Adaptation automatique à la largeur de la carte.
       interactive: opts.interactive ?? true,
       dragRotate: true,
       cooperativeGestures: false,
@@ -258,7 +259,7 @@ export class AtlasMap {
     if (this.opts.commune) {
       m.addSource('mask', { type: 'geojson', data: maskFromCommune(this.opts.commune) });
       m.addLayer({ id: 'commune-mask', type: 'fill', source: 'mask', paint: { 'fill-color': '#131B17', 'fill-opacity': 0.55 } });
-      m.addSource('commune', { type: 'geojson', data: this.opts.commune });
+      m.addSource('commune', { type: 'geojson', data: this.opts.commune, attribution: 'Limite communale : © IGN — ADMIN EXPRESS' });
       m.addLayer({
         id: 'commune-casing', type: 'line', source: 'commune',
         paint: { 'line-color': '#131B17', 'line-width': 5, 'line-opacity': 0.6 },
@@ -274,8 +275,8 @@ export class AtlasMap {
   private setupPlaces() {
     const m = this.map;
     const empty: FC = { type: 'FeatureCollection', features: [] };
-    m.addSource('places', { type: 'geojson', data: empty });
-    m.addSource('place-points', { type: 'geojson', data: empty, cluster: true, clusterRadius: 30, clusterMaxZoom: 13 });
+    m.addSource('places', { type: 'geojson', data: empty, attribution: `Certains repères : ${OSM_CREDIT} ; cadastre DGFiP — Etalab` });
+    m.addSource('place-points', { type: 'geojson', data: empty, cluster: true, clusterRadius: 30, clusterMaxZoom: 13, attribution: `Certains repères : ${OSM_CREDIT} ; cadastre DGFiP — Etalab` });
     const isPoly = ['match', ['geometry-type'], ['Polygon', 'MultiPolygon'], true, false] as const;
     const isLine = ['match', ['geometry-type'], ['LineString', 'MultiLineString'], true, false] as const;
     m.addLayer({
@@ -405,7 +406,7 @@ export class AtlasMap {
     }
     m.addSource('basemap', {
       type: 'raster', tiles: def.tiles, tileSize: def.tileSize, minzoom: def.minzoom, maxzoom: def.maxzoom,
-      attribution: def.attribution,
+      attribution: id === FALLBACK_BASEMAP ? OSM_CREDIT : def.attribution,
     });
     m.addLayer({ id: 'basemap', type: 'raster', source: 'basemap', paint: { 'raster-fade-duration': 150 } }, this.firstOverlayId());
     this.opts.onBasemapState?.('loading', id);

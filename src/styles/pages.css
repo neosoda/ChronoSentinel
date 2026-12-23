@@ -285,11 +285,15 @@
 .changes-grid > div { display: grid; gap: var(--s-3); align-content: start; }
 @media (min-width: 900px) { .changes-grid { grid-template-columns: 1fr 1fr; gap: var(--s-8); } }
 .chapter-gallery { padding-block: var(--s-7); }
-.chapter-gallery ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: var(--s-6) var(--s-5); margin-top: var(--s-4); }
-.chapter-gallery a { display: grid; gap: var(--s-3); text-decoration: none; }
+.chapter-gallery ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr)); gap: var(--s-6) var(--s-5); margin-top: var(--s-4); }
+.chapter-gallery ul > li { position: relative; min-width: 0; }
+.cg-open { display: grid; gap: var(--s-3); width: 100%; text-align: left; }
+.cg-open:hover .cg-title { text-decoration: underline; }
+.cg-links { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); margin-top: var(--s-2); font-size: var(--fs-xs); }
+.cg-links a { display: inline-flex; align-items: center; gap: var(--s-1); }
 .cg-img { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: var(--r-1); background: var(--surface); }
 .cg-img img { width: 100%; height: 100%; object-fit: cover; }
-.cg-img .ai-notice { position: absolute; left: var(--s-2); top: var(--s-2); }
+.chapter-gallery .ai-notice { position: absolute; left: var(--s-2); top: var(--s-2); pointer-events: none; }
 .cg-title { font: 400 var(--fs-lg) / 1.25 var(--font-serif); }
 .chapter-maps { padding-block: var(--s-7) var(--s-8); display: grid; gap: var(--s-3); }
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-5); padding-block: var(--s-7) var(--s-9); --rule: var(--line-strong); }
@@ -351,7 +355,7 @@
 @media (max-width: 420px) { .subnav a { padding-inline: var(--s-2); } }
 @media (max-width: 699px) {
   .dossier-cover::after, .chapter-cover::after { background: linear-gradient(180deg, rgb(10 12 9 / 0.45) 0%, rgb(10 12 9 / 0.05) 18%, rgb(10 12 9 / 0.7) 40%, rgb(10 12 9 / 0.94) 72%); }
-  .dossier-cover .ai-notice { top: auto; bottom: auto; top: var(--s-4); }
+  .dossier-cover .ai-notice, .chapter-cover .ai-notice { top: var(--s-4); }
 }
 @media (max-width: 1099px) {
   /* Sur petit écran, le texte d'abord : le plan et les repères passent après le dossier. */

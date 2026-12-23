@@ -61,3 +61,7 @@ Conteneur Linux, Node 22 (la CI utilise Node 26), Chromium préinstallé, servic
 | JavaScript initial compressé | 125 ko avant, 86 ko après |
 
 À contrôler dans un navigateur connecté : tuiles IGN et photographies Wikimedia.
+
+## Navigation des galeries par époque
+
+Chaque restitution, couverture comprise, ouvre la visionneuse sur son propre identifiant et conserve l’époque courante. Les dossiers de lieux restent accessibles par un lien distinct ; une scène générique de la commune ne redirige plus vers la fiche générale. Contrôler les 30 images de Préhistoire (dont 29 du lot Paléolithique supérieur), les premières et dernières restitutions des autres époques, les commandes précédente/suivante et Échap avec `npx playwright test tests/e2e/galeries.spec.ts`. Exécuté le 23/12/2026 : tous les parcours réussis en desktop et en mobile, sans violation axe grave.

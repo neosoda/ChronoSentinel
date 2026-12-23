@@ -71,7 +71,10 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
   const media = placeMedia(corpus, p);
   const gallery = [...media.restitutions, ...media.archive, ...media.present];
   const [view, setView] = useState<number | null>(null);
-  const open = (m: Media) => setView(gallery.indexOf(m));
+  const open = (m: Media) => {
+    const index = gallery.findIndex((item) => item.id === m.id);
+    if (index >= 0) setView(index);
+  };
   const cover = coverOf(corpus, p);
 
   const claims = p.claimIds.map((id) => corpus.claims.find((c) => c.id === id)).filter((c): c is Claim => c !== undefined);
@@ -231,7 +234,7 @@ function Dossier({ data, p }: { data: AtlasData; p: Place }) {
                   const before = c.before.mediaId ? corpus.media.find((m) => m.id === c.before.mediaId) : undefined;
                   const after = c.after.mediaId ? corpus.media.find((m) => m.id === c.after.mediaId) : undefined;
                   const figure = (m: Media) => (
-                    <Figure m={m} corpus={corpus} onOpen={gallery.includes(m) ? () => open(m) : undefined} sizes="(min-width: 1100px) 40vw, 100vw" />
+                    <Figure m={m} corpus={corpus} onOpen={gallery.some(item => item.id === m.id) ? () => open(m) : undefined} sizes="(min-width: 1100px) 40vw, 100vw" />
                   );
                   return (
                     <li key={c.id}>

@@ -46,3 +46,23 @@ Voir [chantier #62](https://github.com/neosoda/ChronoSentinel/issues/62).
 ## Consultation dans le musée
 
 La page `/archives/naudin` est accessible depuis le volet des cartes et les archives. Elle regroupe les trois notices et renvoie vers les visionneuses officielles. Après accord écrit de diffusion, importer chaque carte comme média `carte`, non IA, avec son identifiant `src-naudin-…` dans `sourceIds`, son crédit et sa licence vérifiée ; valider via le circuit éditorial existant. Les médias publiés correspondants apparaîtront automatiquement dans la collection avec zoom. Ne pas copier le lot privé dans `public/` avant cet accord. Aucun géoréférencement validé.
+
+## Lecture détaillée des extraits (23/12/2026)
+
+Les trois JPEG fournis ont été relus et leurs SHA-256 correspondent aux empreintes ci-dessus. Origine des pixels : coin supérieur gauche, x vers la droite, y vers le bas. Les emprises ci-dessous sont des fenêtres de lecture approximatives, pas des coordonnées géographiques ni des points d'appui validés.
+
+| Feuille | Repère visible | Fenêtre indicative (x min, y min, x max, y max) en pixels |
+|---|---|---|
+| C06 | N. D. de Pitié | 1470, 820, 1580, 865 |
+| C06 | Bourg de Champigneulles | 1430, 910, 1505, 960 |
+| C06 | M. à Papier | 1350, 960, 1460, 1010 |
+| C06 | Inscription possible de tuilerie | 1470, 970, 1595, 1005 |
+| C42 | N. D. de Pitié | 270, 640, 380, 675 |
+| C42 | Bourg de Champigneule | 230, 720, 305, 780 |
+| C42 | Moulin à Papier | 140, 785, 235, 825 |
+
+Les deux feuilles renforcent la documentation de la papeterie et de la chapelle du XVIIIe siècle ; elles ne prouvent pas que la chapelle figurée est celle décrite près de la gare en 1888. Ne pas identifier la tuilerie sans recoupement. Le moulin et la chapelle, disparus, ne sont **pas des points d'appui modernes**. Le quartier actuel, l'église et les châteaux documentés dans le corpus sont des pistes à examiner, non des correspondances démontrées. Pour le calage régional, identifier des repères stables répartis sur chaque feuille, vérifier les coordonnées contemporaines en Lambert-93, réserver deux contrôles indépendants et documenter les résidus. En l'absence de correspondances vérifiées, aucun calage ni couche raster n'est produit.
+
+## Autorisation de reproduction
+
+Contact officiel du [Comité d’Histoire Régionale](https://chr.grandest.fr/ressources/cartes-des-naudin/) : chr@grandest.fr. Demander l'interlocuteur habilité pour chacune des trois institutions, l'autorisation de diffuser les extraits sur chrono.techsentinel.fr, de les convertir en WebP et éventuellement de les géoréférencer, le crédit exact et les éventuelles restrictions. Aucun courriel envoyé ni accord présumé.

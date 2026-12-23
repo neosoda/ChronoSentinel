@@ -60,6 +60,7 @@ export class Store {
       await this.addApprovedTimeline();
       await this.refreshCadastreInventory();
       await this.addNaudinNotices();
+      await this.refreshNaudinReadings();
       await this.refreshCaptions();
       await this.withdrawSelectedPhotos();
     }
@@ -202,6 +203,39 @@ export class Store {
       for (const place of draft.places) {
         if (doc.placeIds.includes(place.id) && !place.documentIds.includes(id)) place.documentIds.push(id);
       }
+      changed = true;
+    }
+    if (!changed || checkIntegrity(draft).some(i => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  /** Lectures des extraits : enrichit les notices d'origine sans écraser une édition locale. */
+  private async refreshNaudinReadings() {
+    if (!existsSync(this.seedFile)) return;
+    const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+    const deleted = await this.deletedIds();
+    const draft = structuredClone(this.corpus);
+    const previous: Record<string, string> = {"src-naudin-c06-z03-01":"Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1444 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. On distingue Champigneulles au débouché d’un vallon boisé, à proximité de la Meurthe. Le bourg, les chemins et les zones humides sont figurés. La lecture des inscriptions du vallon reste à préciser.","src-naudin-c42-z01-01":"Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1443 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le village est nommé « Champigneule ». Un moulin à papier est indiqué à l’ouest du bourg ; le tracé des chemins, le relief et la vallée de la Meurthe sont figurés. La position exacte des bâtiments n’est pas établie."};
+    let changed = false;
+    for (const [sourceId, access] of Object.entries(previous)) {
+      const current = draft.sources.find(s => s.id === sourceId && s.status === 'publie');
+      const revised = seed.sources.find(s => s.id === sourceId && s.status === 'publie');
+      const docId = sourceId.replace(/^src-/, 'doc-');
+      const doc = draft.documents.find(d => d.id === docId && d.status === 'publie');
+      const next = seed.documents.find(d => d.id === docId && d.status === 'publie');
+      if (!current || !revised || !doc || !next || deleted.has(sourceId) || deleted.has(docId)
+        || current.access !== access || !doc.sourceIds.includes(sourceId)
+        || doc.placeIds.length !== 1 || doc.placeIds[0] !== 'champigneulles') continue;
+      current.access = revised.access;
+      current.updatedAt = revised.updatedAt;
+      for (const id of next.placeIds) {
+        const place = draft.places.find(p => p.id === id && p.status === 'publie');
+        if (!place || deleted.has(id)) continue;
+        if (!doc.placeIds.includes(id)) doc.placeIds.push(id);
+        if (!place.documentIds.includes(docId)) place.documentIds.push(docId);
+      }
+      doc.updatedAt = next.updatedAt;
       changed = true;
     }
     if (!changed || checkIntegrity(draft).some(i => i.level === 'error')) return;

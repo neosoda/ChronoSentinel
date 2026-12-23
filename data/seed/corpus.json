@@ -3515,7 +3515,9 @@
     "doc-notice-1888",
     "doc-plan-bourg-1888",
     "doc-plan-territoire-1832",
-    "doc-cpa-vue-01889"
+    "doc-cpa-vue-01889",
+    "doc-naudin-c06-z03-01",
+    "doc-naudin-c42-z01-01"
    ],
    "storyIds": [
     "recit-1888-commune"
@@ -9112,7 +9114,10 @@
    "mediaIds": [
     "ia-lot-huit-05"
    ],
-   "documentIds": [],
+   "documentIds": [
+    "doc-naudin-c06-z03-01",
+    "doc-naudin-c42-z01-01"
+   ],
    "storyIds": [
     "crane-adam-pieta"
    ],
@@ -10326,7 +10331,9 @@
    "mediaIds": [],
    "documentIds": [
     "doc-notice-1888",
-    "doc-plan-bourg-1888"
+    "doc-plan-bourg-1888",
+    "doc-naudin-c06-z03-01",
+    "doc-naudin-c42-z01-01"
    ],
    "storyIds": [],
    "eventIds": [
@@ -16097,7 +16104,7 @@
    "title": "Naudin — Carte des environs de Nancy, Pont-à-Mousson et Marsal (C06 / Z03-01)",
    "url": "https://chr.grandest.fr/ressources/cartes-des-naudin/?zone=172",
    "kind": "carte",
-   "access": "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1444 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. On distingue Champigneulles au débouché d’un vallon boisé, à proximité de la Meurthe. Le bourg, les chemins et les zones humides sont figurés. La lecture des inscriptions du vallon reste à préciser.",
+   "access": "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1444 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le bourg est figuré au débouché du vallon boisé, près de la Meurthe. Au nord du bourg, on lit « N. D. de Pitié » ; à l’ouest, « M. à Papier ». Au sud, l’inscription semble désigner une tuilerie (lecture à confirmer). Les symboles ne permettent pas de fixer l’emprise actuelle de ces bâtiments.",
    "rights": "Consultation sur le site du Comité d’Histoire Régionale. Reproduction soumise à l’accord préalable du détenteur.",
    "superseded": false
   },
@@ -16109,7 +16116,7 @@
    "title": "Naudin — Carte IGN n° 42 (C42 / Z01-01)",
    "url": "https://chr.grandest.fr/ressources/cartes-des-naudin/?zone=204",
    "kind": "carte",
-   "access": "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1443 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le village est nommé « Champigneule ». Un moulin à papier est indiqué à l’ouest du bourg ; le tracé des chemins, le relief et la vallée de la Meurthe sont figurés. La position exacte des bâtiments n’est pas établie.",
+   "access": "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1443 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le village est nommé « Champigneule ». Au nord, la mention « N. D. de Pitié » accompagne un symbole ; à l’ouest, « Moulin à Papier » apparaît dans le vallon. Les chemins, les reliefs et la Meurthe sont figurés. Les deux feuilles ne constituent pas nécessairement des témoignages indépendants.",
    "rights": "Consultation sur le site du Comité d’Histoire Régionale. Reproduction soumise à l’accord préalable du détenteur.",
    "superseded": false
   }
@@ -17436,7 +17443,10 @@
    "availability": "en_ligne",
    "rights": "Consultation sur le site du Comité d’Histoire Régionale. Reproduction soumise à l’accord préalable du détenteur.",
    "placeIds": [
-    "champigneulles"
+    "champigneulles",
+    "centre-ancien",
+    "papeterie",
+    "chapelle-notre-dame-de-pitie"
    ],
    "sourceIds": [
     "src-naudin-c06-z03-01"
@@ -17456,7 +17466,10 @@
    "availability": "en_ligne",
    "rights": "Consultation sur le site du Comité d’Histoire Régionale. Reproduction soumise à l’accord préalable du détenteur.",
    "placeIds": [
-    "champigneulles"
+    "champigneulles",
+    "centre-ancien",
+    "papeterie",
+    "chapelle-notre-dame-de-pitie"
    ],
    "sourceIds": [
     "src-naudin-c42-z01-01"

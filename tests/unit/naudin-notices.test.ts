@@ -19,6 +19,13 @@ describe('notices Naudin sans reproduction publique', () => {
       expect(c.places.find(p => p.id === 'champigneulles')?.documentIds).toContain(d.id);
       expect(c.sources.some(s => d.sourceIds.includes(s.id))).toBe(true);
     }
+    for (const placeId of ['centre-ancien', 'papeterie', 'chapelle-notre-dame-de-pitie']) {
+      const place = c.places.find(p => p.id === placeId)!;
+      for (const id of ids.slice(1)) {
+        expect(place.documentIds).toContain(id);
+        expect(c.documents.find(d => d.id === id)?.placeIds).toContain(placeId);
+      }
+    }
     expect(c.media.some(m => m.id.includes('naudin'))).toBe(false);
     expect(c.mapLayers.some(m => m.id.includes('naudin'))).toBe(false);
   });

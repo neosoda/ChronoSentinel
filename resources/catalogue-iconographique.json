@@ -4,9 +4,9 @@
   "generatedBy": "scripts/audit-iconographie.py",
   "counts": {
     "interne_projet": 52,
-    "archive_documentaire": 114,
-    "publie": 219,
-    "en_attente_validation": 16
+    "archive_documentaire": 117,
+    "publie": 222,
+    "en_attente_validation": 13
   },
   "items": [
     {
@@ -480,6 +480,21 @@
       "reference": "media-charte-gauzelin-938"
     },
     {
+      "path": "public/media/cartes/naudin/c-05_z-03-03.jpg",
+      "status": "publie",
+      "reference": "media-naudin-c05-z03-03"
+    },
+    {
+      "path": "public/media/cartes/naudin/c-06_z-03-01.jpg",
+      "status": "publie",
+      "reference": "media-naudin-c06-z03-01"
+    },
+    {
+      "path": "public/media/cartes/naudin/c-42_z-01-01.jpg",
+      "status": "publie",
+      "reference": "media-naudin-c42-z01-01"
+    },
+    {
       "path": "public/media/illustrations/bellefontaine-1350-1280.webp",
       "status": "publie",
       "reference": "ia-bellefontaine-1350"
@@ -585,21 +600,6 @@
       "reference": "photo-mf-lorentz-vue-1"
     },
     {
-      "path": "public/media/phototheque/bellefontaine-mf-lorentz-vue-2-w1280.webp",
-      "status": "en_attente_validation",
-      "reference": "photo-mf-lorentz-vue-2"
-    },
-    {
-      "path": "public/media/phototheque/bellefontaine-mf-lorentz-vue-2-w1448.webp",
-      "status": "en_attente_validation",
-      "reference": "photo-mf-lorentz-vue-2"
-    },
-    {
-      "path": "public/media/phototheque/bellefontaine-mf-lorentz-vue-2-w640.webp",
-      "status": "en_attente_validation",
-      "reference": "photo-mf-lorentz-vue-2"
-    },
-    {
       "path": "public/media/phototheque/bellefontaine-mf-maison-reflet-bassin-w1280.webp",
       "status": "publie",
       "reference": "photo-mf-maison-reflet-bassin"
@@ -668,16 +668,6 @@
       "path": "public/media/phototheque/bellefontaine-mf-vallon-pisciculture-w640.webp",
       "status": "publie",
       "reference": "photo-mf-vallon-pisciculture"
-    },
-    {
-      "path": "public/media/phototheque/photo-boite-livres-bellefontaine-w640.webp",
-      "status": "en_attente_validation",
-      "reference": "photo-boite-livres-bellefontaine"
-    },
-    {
-      "path": "public/media/phototheque/photo-boite-livres-bellefontaine-w960.webp",
-      "status": "en_attente_validation",
-      "reference": "photo-boite-livres-bellefontaine"
     },
     {
       "path": "public/media/phototheque/photo-brasserie-2022-w1280.webp",
@@ -1593,6 +1583,31 @@
       "path": "public/media/reconstitutions/paleolithique-superieur/champigneulles-pal-sup-vallee-ouverte-cervides.webp",
       "status": "publie",
       "reference": "ia-pal-sup-28"
+    },
+    {
+      "path": "resources/archives/photos-retirees/bellefontaine-mf-lorentz-vue-2-w1280.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/archives/photos-retirees/bellefontaine-mf-lorentz-vue-2-w1448.webp",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "resources/archives/photos-retirees/bellefontaine-mf-lorentz-vue-2-w640.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/archives/photos-retirees/photo-boite-livres-bellefontaine-w640.webp",
+      "status": "archive_documentaire",
+      "reference": "référencé par une notice du dépôt (document, source, manifeste ou README)"
+    },
+    {
+      "path": "resources/archives/photos-retirees/photo-boite-livres-bellefontaine-w960.webp",
+      "status": "en_attente_validation",
+      "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
     },
     {
       "path": "resources/phototheque/cartes-postales/B543956101_P-FG-CP-01888.jpg",

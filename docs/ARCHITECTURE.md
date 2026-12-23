@@ -20,7 +20,7 @@ Aucune base de données, aucune API payante, aucune IA au runtime. Les tuiles ne
 
 | Chemin | Rôle |
 |---|---|
-| `shared/schema.ts` | Modèle de données Zod (client + serveur). Voir [MODELE_DONNEES.md](MODELE_DONNEES.md). |
+| `shared/schema.ts` | Modèle de données Zod (serveur et administration ; les pages publiques n'en importent que les types, `shared/entityTypes.ts` évitant d'embarquer Zod). Voir [MODELE_DONNEES.md](MODELE_DONNEES.md). |
 | `shared/logic.ts` | Filtrage public, contrôles d'intégrité, export GeoJSON, logique temporelle. |
 | `server/` | `app.ts` (routes, sécurité), `store.ts` (fichier JSON + journal), `auth.ts` (scrypt, sessions). |
 | `src/map/atlasMap.ts` | Moteur cartographique MapLibre : fonds, superpositions, masque communal, lieux, relief 3D, repli. |

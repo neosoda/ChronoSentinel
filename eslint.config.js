@@ -7,6 +7,7 @@ export default tseslint.config(
   { ignores: ['dist', 'frontend', 'node_modules', 'prototype', 'docs', 'var', 'test-results', 'playwright-report', 'resources', 'assets'] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
+  { files: ['**/*.{js,mjs}'], languageOptions: { globals: globals.node } },
   {
     files: ['**/*.{ts,tsx}'],
     languageOptions: { globals: { ...globals.browser, ...globals.node } },

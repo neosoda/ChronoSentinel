@@ -37,6 +37,25 @@ describe('authentification', () => {
     expect(await verifyPassword('mauvais', h)).toBe(false);
     expect(await verifyPassword('x', undefined)).toBe(false);
   });
+  it('refuse les empreintes scrypt mal formées et les mots de passe hors limites', async () => {
+    const valid = await hashPassword(PASSWORD);
+    const [, salt, hash] = valid.split('$');
+    for (const invalid of [
+      'scrypt$!!!$!!!',
+      `scrypt$${salt}$!!!!`,
+      `scrypt$!!!!$${hash}`,
+      `scrypt$${salt}$${hash}$extra`,
+      `scrypt$${salt}$${hash.slice(0, -1)}!`,
+      `scrypt$${salt}$${Buffer.alloc(1).toString('base64')}`,
+    ]) {
+      expect(await verifyPassword(PASSWORD, invalid)).toBe(false);
+    }
+    const long = 'a'.repeat(1024);
+    const longHash = await hashPassword(long);
+    expect(await verifyPassword(long, longHash)).toBe(true);
+    expect(await verifyPassword(long + 'b', longHash)).toBe(false);
+    expect(await verifyPassword('', valid)).toBe(false);
+  });
   it('cookie de session HttpOnly et SameSite=Strict', async () => {
     const res = await app.inject({ method: 'POST', url: '/api/admin/login', headers: H, payload: { password: PASSWORD } });
     const c = String(res.headers['set-cookie']);
@@ -268,5 +287,22 @@ describe('fichiers statiques du client', () => {
     } finally {
       await a.close();
     }
+  });
+});
+
+describe('pages et fichiers absents', () => {
+  it('répond 404 pour un fichier manquant et la page pour une route de l’application', async () => {
+    const webDir = mkdtempSync(join(tmpdir(), 'cs-spa-'));
+    writeFileSync(join(webDir, 'index.html'), '<!doctype html><title>test</title>');
+    const { app: spa } = await buildApp({ dataDir: mkdtempSync(join(tmpdir(), 'cs-spa-data-')), seedFile: 'data/seed/corpus.json', webDir });
+    try {
+      for (const url of ['/assets/ancien-abc.js', '/media/absent.webp', '/robots.txt', '/api/inconnu', '/media/uploads/x.webp'])
+        expect((await spa.inject({ method: 'GET', url })).statusCode, url).toBe(404);
+      for (const method of ['GET', 'HEAD'] as const) {
+        const res = await spa.inject({ method, url: '/lieux/fourasse?x=a.b' });
+        expect(res.statusCode).toBe(200);
+        expect(res.headers['content-type']).toContain('text/html');
+      }
+    } finally { await spa.close(); }
   });
 });

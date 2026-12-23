@@ -21,7 +21,7 @@ OUT = "public/media/phototheque"
 APPROVED = (
     "photo-cpa-champigneulles-1904", "photo-cpa-rue-charlemagne",
     "photo-cpa-rue-bellefontaine", "photo-gare-2009", "photo-gare-2022",
-    "photo-mairie-arriere-2010", "photo-boite-livres-bellefontaine",
+    "photo-mairie-arriere-2010",
     "photo-brasserie-2022", "photo-gambrinus-2007",
 )
 DRAFTS = (

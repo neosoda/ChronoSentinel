@@ -76,7 +76,8 @@ function layerHref(l: MapLayer) {
 export function ArchivesPage({ section }: { section: string | null }) {
   const { data, error } = useCorpus();
   const current: SectionId = (SECTIONS.find((s) => s.id === section)?.id ?? 'cartes') as SectionId;
-  useEffect(() => { document.title = 'Archives et méthode — ChronoSentinel'; }, []);
+  const heading = section === 'charte-gauzelin' ? 'Charte de Gauzelin' : SECTIONS.find((s) => s.id === section)?.label ?? 'Archives et méthode';
+  useEffect(() => { document.title = `${heading} — ChronoSentinel`; }, [heading]);
   if (section === 'charte-gauzelin') {
     const charter = data?.corpus.documents.find(d => d.id === 'doc-charte-gauzelin-938' && d.reading);
     return <Shell section="archives" corpus={data?.corpus ?? null}>

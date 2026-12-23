@@ -106,9 +106,26 @@ export function vanishedDuring(c: Corpus, period: Period): Place[] {
   });
 }
 
+/**
+ * Époque où classer un événement : celle qui recouvre la plus grande part de ses
+ * dates (« Ve–VIIe siècles » relève du haut Moyen Âge, pas de l'Antiquité).
+ */
+export function periodOfEvent(periods: Period[], date: { start: number | null; end: number | null }): Period | null {
+  const start = date.start ?? date.end;
+  if (start === null) return null;
+  const end = date.end ?? start;
+  let best: Period | null = null;
+  let bestSpan = 0;
+  for (const p of sortedPeriods(periods)) {
+    const span = Math.min(end, p.end) - Math.max(start, p.start) + 1;
+    if (span > bestSpan) { best = p; bestSpan = span; }
+  }
+  return best;
+}
+
 export function eventsOfPeriod(c: Corpus, period: Period) {
   return c.events
-    .filter((e) => overlaps(e.date, period.start, period.end) && (e.date.start ?? -Infinity) >= period.start)
+    .filter((e) => periodOfEvent(c.periods, e.date)?.id === period.id)
     .sort((a, b) => (a.date.start ?? 0) - (b.date.start ?? 0));
 }
 

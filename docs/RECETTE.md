@@ -46,3 +46,18 @@ Voir [WORKSPACE.md](WORKSPACE.md) et les suites unitaires/E2E dédiées. Matrice
 
 Rapport complet dans [REFONTE_V3.md § 6](REFONTE_V3.md#6-rapport-de-validation) : typecheck, lint, `validate:data`, 55 tests unitaires, 56 tests Playwright (desktop + Pixel 7) dont 18 contrôles axe-core WCAG A/AA sans violation grave, 0 débordement horizontal sur 57 pages × 3 largeurs, mesures LCP/CLS/INP avant/après avec protocole. Les suites `tests/e2e/atlas.spec.ts` et `workspace.spec.ts` sont remplacées par `site.spec.ts` et `a11y.spec.ts`.
 
+## Consolidation générale — 23/12/2026
+
+Conteneur Linux, Node 22 (la CI utilise Node 26), Chromium préinstallé, services cartographiques et Wikimedia bloqués.
+
+| Contrôle | Résultat |
+|---|---|
+| `npm run typecheck`, `npm run lint`, `npm run build` | OK |
+| `npm run validate:data` | 40 lieux (38 publics), 0 remarque |
+| `npm run audit:iconographie` | 404 images, 0 orpheline |
+| `npm test` | 97/97 |
+| `npm run test:e2e` | 76 tests : 74 réussis, 2 ignorés sur mobile par choix ; axe-core WCAG A/AA inclus |
+| `npm audit` (racine et `frontend/`) | 0 vulnérabilité |
+| JavaScript initial compressé | 125 ko avant, 86 ko après |
+
+À contrôler dans un navigateur connecté : tuiles IGN et photographies Wikimedia.

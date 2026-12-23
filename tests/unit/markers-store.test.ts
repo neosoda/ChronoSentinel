@@ -48,6 +48,15 @@ describe('rafraîchissement du corpus initial', () => {
     expect(JSON.parse(readFileSync(join(dir, 'corpus.json'), 'utf8')).generatedAt).toBe(seedAt);
   });
 
+  it('ne confond pas une connexion, même refusée, avec une modification', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'cs-seed-'));
+    writeFileSync(join(dir, 'corpus.json'), oldCorpus());
+    const login = JSON.stringify({ at: '2026-12-20', action: 'status', summary: 'échec de connexion administrateur' });
+    writeFileSync(join(dir, 'history.jsonl'), login + '\n');
+    const s = new Store(dir, SEED);
+    await s.init();
+    expect(s.corpus.generatedAt).toBe(seedAt);
+  });
   it('conserve le corpus si l’administration l’a modifié', async () => {
     const dir = mkdtempSync(join(tmpdir(), 'cs-seed-'));
     writeFileSync(join(dir, 'corpus.json'), oldCorpus());

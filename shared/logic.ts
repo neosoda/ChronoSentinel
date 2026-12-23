@@ -1,5 +1,5 @@
 import type { Certainty, Corpus, DateRange, EntityType, Geometry, Place } from './schema';
-import { ENTITY_TYPES } from './schema';
+import { ENTITY_TYPES } from './entityTypes';
 
 export const CERTAINTY_LABELS: Record<Certainty, string> = {
   atteste: 'Attesté',

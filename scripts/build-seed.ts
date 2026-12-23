@@ -83,7 +83,8 @@ for (const line of md.split('\n')) {
     title,
     url: link ? link[2] : null,
     kind: guessKind(id, link ? link[2] : null, title),
-    access: `${contrib} — ${state}`,
+    // « corpus » est un repère interne du registre, sans intérêt pour le visiteur.
+    access: state === 'corpus' ? contrib : `${contrib} — ${state}`,
     superseded: false,
     rights: '',
     createdAt: now,

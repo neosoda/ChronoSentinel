@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
 const IMG = /\.(png|jpe?g|webp|gif|svg|tiff?)$/i;
-const SKIP = new Set(['.git', 'node_modules', 'dist', '.vibe']);
+const SKIP = new Set(['.git', 'node_modules', 'dist', '.vibe', 'test-results', 'playwright-report', 'var', 'qa']);
 
 function walk(dir: string, out: string[] = []): string[] {
   for (const name of readdirSync(dir)) {

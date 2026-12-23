@@ -1,10 +1,11 @@
-import { lazy, Suspense } from 'react';
-import { useLocation } from './app/router';
+import { lazy, Suspense, useEffect, useRef } from 'react';
+import { decodePathSegments, linkProps, paths, useLocation } from './app/router';
 import { ArchivesPage } from './pages/ArchivesPage';
 import { HomePage } from './pages/HomePage';
 import { PeriodPage, PeriodsPage } from './pages/PeriodsPage';
 import { PlacePage } from './pages/PlacePage';
 import { PlacesPage } from './pages/PlacesPage';
+import { Shell } from './ui/Shell';
 
 export { linkProps, navigate } from './app/router';
 
@@ -32,10 +33,42 @@ function resolve(path: string, search: string): string {
   return path.replace(/\/+$/, '') || '/';
 }
 
+function NotFoundPage() {
+  useEffect(() => { document.title = 'Page introuvable — ChronoSentinel'; }, []);
+  return (
+    <Shell section={null} corpus={null}>
+      <div className="state-empty wrap">
+        <h1>Cette page n’existe pas</h1>
+        <p><a className="btn" {...linkProps(paths.home)}>Retour à l’accueil</a></p>
+      </div>
+    </Shell>
+  );
+}
+
 export function App() {
   const loc = useLocation();
   const path = resolve(loc.path, loc.search);
-  const seg = path.split('/').filter(Boolean).map(decodeURIComponent);
+  const seg = decodePathSegments(path);
+
+  // Après un changement de page, le lien activé a disparu : replacer le focus au début du
+  // contenu pour le clavier et les lecteurs d'écran (sans le voler à un élément déjà actif).
+  const shown = useRef(loc.path);
+  useEffect(() => {
+    if (shown.current === loc.path) return;
+    shown.current = loc.path;
+    if (document.activeElement && document.activeElement !== document.body) return;
+    document.getElementById('contenu')?.focus({ preventScroll: true });
+  }, [loc.path]);
+
+  if (!seg) {
+    return (
+      <div className="state-error wrap" role="alert">
+        <h1>Adresse invalide</h1>
+        <p>Ce lien est incorrect ou incomplet.</p>
+        <p><a className="btn" href="/">Retour à l’accueil</a></p>
+      </div>
+    );
+  }
 
   if (seg[0] === 'admin') {
     return (
@@ -54,5 +87,5 @@ export function App() {
   if (seg[0] === 'epoques') return seg[1] ? <PeriodPage id={seg[1]} /> : <PeriodsPage />;
   if (seg[0] === 'lieux') return seg[1] ? <PlacePage id={seg[1]} /> : <PlacesPage />;
   if (seg[0] === 'archives') return <ArchivesPage section={seg[1] ?? null} />;
-  return <HomePage />;
+  return path === '/' ? <HomePage /> : <NotFoundPage />;
 }

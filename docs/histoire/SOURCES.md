@@ -1,5 +1,11 @@
 # Registre de sources et preuves
 
+## Acquisition du 23 décembre 2026 — Cadastre napoléonien
+
+- **src-ad54-cadastre-inventaire** — [AD54, Liste des plans cadastraux napoléoniens disponibles à la consultation en ligne, p. 9](https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Fichier/Archives_En_Ligne/Plans_Cadastres_Complet_Site.pdf#page=9). Texte et capture de la page contrôlés le 23/12/2026. Champigneulles : TA 1 (sans date), A 1, B 1, C 3, D 1, E 2, F 1, soit 10 feuilles. A–D et F : 1832 ; E : 1832 et sans date. Attesté pour l’inventaire, non pour le contenu des feuilles. La référence FRAD054 2 Num 162/01 à 10 demeure rapportée par France Cadastre, pas confirmée dans ce PDF. Les 7 plans annoncés par l’agrégateur correspondent à une présentation différente dont l’exhaustivité n’est pas établie.
+- [CCFr, Ms. 820](https://ccfr.bnf.fr/portailccfr/ark:/16871/004D42140463) : entrée 113 Champigneulles retrouvée dans la collection ; notice Limédia individuelle inaccessible. [FAQ Limédia](https://galeries.limedia.fr/foire-aux-questions/) : licence ouverte pour les documents du domaine public, crédit bibliothèque numérique + rubrique Source. Droits des planches PL_1/PL_2 à confirmer sur leur notice. Pas de nouvelle reproduction consultée.
+- Voir [dossier d’acquisition et géoréférencement](CADASTRE_1832_ACQUISITION.md). Aucune nouvelle géométrie ni couche publiée.
+
 ## Acquisition du 13 décembre 2026 — Préhistoire et faune tardiglaciaire
 
 | ID | Référence | Apport et limites |

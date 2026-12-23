@@ -22,6 +22,8 @@ const { app } = await buildApp({
   adminPasswordHash: env.ADMIN_PASSWORD_HASH || undefined,
   cookieSecure: env.COOKIE_SECURE ? env.COOKIE_SECURE !== 'false' : env.NODE_ENV === 'production',
   logger: env.LOG !== 'false',
+  cartoBasemapKey: env.CARTO_BASEMAP_KEY,
+  cartoVerifiedDate: env.CARTO_BASEMAP_VERIFIED_DATE,
   trustProxy: parseTrustProxy(env.TRUST_PROXY),
 });
 

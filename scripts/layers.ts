@@ -6,6 +6,8 @@
  * Aucune tuile n'est téléchargée en masse ni stockée : le navigateur du
  * visiteur interroge directement les services publics.
  */
+import historicalMaps from '../data/seed/historical-maps.json';
+
 const WMTS = (layer: string, format: 'png' | 'jpeg', style = 'normal') =>
   `https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=${layer}&STYLE=${style}` +
   `&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/${format}`;
@@ -155,4 +157,5 @@ export const MAP_LAYERS = [
     precision: 'Toponymie cadastrale : mémoire des noms, pas localisation archéologique.',
     coverage: 'Commune 54115 (44 lieux-dits).', verification: 'GeoJSON chargé le 2026-12-07 (CORS autorisé).',
   },
+  ...historicalMaps,
 ];

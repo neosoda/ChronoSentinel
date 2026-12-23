@@ -44,7 +44,7 @@ export function LayerPanel(props: {
   rasterOnly?: boolean;
 }) {
   const { overlays, onOverlays } = props;
-  const layers = props.rasterOnly ? props.layers.filter((l) => l.kind === 'raster') : props.layers;
+  const layers = props.rasterOnly ? props.layers.filter((l) => l.kind === 'raster' && !l.pmtilesUrl) : props.layers;
   const [info, setInfo] = useState<string | null>(null);
   const basemaps = layers.filter((l) => l.basemap);
   const suggested = layersForWindow(layers, props.time, props.periods);

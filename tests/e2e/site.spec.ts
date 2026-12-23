@@ -262,3 +262,44 @@ test('aucun débordement horizontal aux largeurs courantes', async ({ page, isMo
   }
 });
 
+
+
+test('la photothèque propose un zoom détaillé sur les cartes postales authentiques', async ({ page }) => {
+  await page.goto('/archives/photos');
+  await page.getByRole('button', { name: /Cartes postales/ }).click();
+  await page.getByRole('button', { name: /Agrandir/ }).first().click();
+  const viewer = page.getByRole('dialog', { name: /Visionneuse/ });
+  await viewer.getByRole('button', { name: 'Zoom détaillé', exact: true }).click();
+  const detail = viewer.getByRole('group', { name: 'Zoom détaillé de l’archive' });
+  await expect(detail).toBeVisible();
+  await expect(detail.getByRole('button', { name: 'Zoomer en détail' })).toBeEnabled({ timeout: 15000 });
+  await detail.getByRole('button', { name: 'Zoomer en détail' }).click();
+  await viewer.getByRole('button', { name: 'Zoom détaillé', exact: true }).click();
+  await expect(detail).toHaveCount(0);
+  await expect(viewer.getByRole('button', { name: 'Zoomer', exact: true })).toBeVisible();
+});
+
+
+test('les archives distinguent les plans originaux des couches géoréférencées', async ({ page }) => {
+  await page.goto('/archives/cartes');
+  const plans = page.getByRole('region', { name: 'Plans originaux et cadastre ancien' });
+  await expect(plans).toBeVisible();
+  await expect(plans.getByText('Cadastre napoléonien de Champigneulles : 10 feuilles inventoriées')).toBeVisible();
+  await expect(plans.getByRole('link', { name: 'Inventaire officiel (PDF)' })).toHaveAttribute('href', /Plans_Cadastres_Complet_Site\.pdf#page=9$/);
+  await expect(plans.getByRole('link', { name: 'Ouvrir sur la carte' })).toHaveCount(0);
+  await noHorizontalOverflow(page);
+});
+
+
+test('la comparaison ne substitue pas silencieusement une carte actuelle', async ({ page }) => {
+  // Les deux couches demandées restent distinctes, même lorsque le réseau est indisponible.
+  await page.route('https://data.geopf.fr/**', route => route.abort());
+  await page.route('https://tile.openstreetmap.org/**', route => route.abort());
+  await page.goto('/explorer?comparer=etat-major-40,ortho-ign');
+  const cmp = page.getByTestId('compare');
+  await expect(cmp).toBeVisible();
+  await expect(cmp.getByRole('status')).toContainText('Carte indisponible', { timeout: 25000 });
+  await expect(cmp.getByRole('status')).toContainText('Aucun fond de remplacement');
+  await expect(cmp.getByLabel('Avant')).toHaveValue('etat-major-40');
+  await expect(cmp.getByLabel('Après')).toHaveValue('ortho-ign');
+});

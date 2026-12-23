@@ -19,6 +19,7 @@ import {
 } from '../shared/schema';
 import { checkIntegrity, placesToGeoJSON, toPublicCorpus } from '../shared/logic';
 import { Sessions, verifyPassword } from './auth';
+import { cartoBasemap } from './carto';
 import { IntegrityError, Store } from './store';
 
 export interface AppOptions {
@@ -28,6 +29,8 @@ export interface AppOptions {
   adminPasswordHash?: string;
   cookieSecure?: boolean;
   logger?: boolean;
+  cartoBasemapKey?: string;
+  cartoVerifiedDate?: string;
   /**
    * Mandataires inverses de confiance (adresses, CIDR ou mots-clés proxy-addr séparés
    * par des virgules), ou false. Fastify 5 refuse désormais le comptage de sauts.
@@ -113,6 +116,7 @@ export async function buildApp(opts: AppOptions) {
   });
 
   const store = new Store(opts.dataDir, opts.seedFile);
+  const carto = cartoBasemap(opts.cartoBasemapKey, opts.cartoVerifiedDate);
   await store.init();
   const sessions = new Sessions();
   const cookieSecure = opts.cookieSecure ?? true;
@@ -130,12 +134,14 @@ export async function buildApp(opts: AppOptions) {
         imgSrc: [
           "'self'", 'data:', 'blob:',
           'https://data.geopf.fr', 'https://tile.openstreetmap.org',
-          'https://upload.wikimedia.org', 'https://s3.amazonaws.com',
+          'https://upload.wikimedia.org', 'https://s3.amazonaws.com', 'https://allmaps.xyz',
+          ...(carto ? ['https://basemaps.cartocdn.com'] : []),
         ],
         connectSrc: [
           "'self'", 'https://data.geopf.fr', 'https://tile.openstreetmap.org',
           'https://vtiles.openhistoricalmap.org', 'https://www.openhistoricalmap.org',
-          'https://s3.amazonaws.com', 'https://cadastre.data.gouv.fr',
+          'https://s3.amazonaws.com', 'https://cadastre.data.gouv.fr', 'https://allmaps.xyz',
+          ...(carto ? ['https://basemaps.cartocdn.com'] : []),
         ],
         fontSrc: ["'self'", 'data:'],
         workerSrc: ["'self'", 'blob:'],
@@ -172,7 +178,11 @@ export async function buildApp(opts: AppOptions) {
   let packed: { version: number; etag: string; raw: Buffer; br: Buffer; gzip: Buffer } | null = null;
   const publicPack = () => {
     if (!packed || packed.version !== store.version) {
-      const raw = Buffer.from(store.cachedPublic(() => JSON.stringify(toPublicCorpus(store.corpus))));
+      const raw = Buffer.from(store.cachedPublic(() => {
+        const corpus = toPublicCorpus(store.corpus);
+        if (carto) corpus.mapLayers = [...corpus.mapLayers.filter(l => l.id !== carto.id), carto];
+        return JSON.stringify(corpus);
+      }));
       packed = {
         version: store.version,
         etag: `"atlas-${bootId}-${store.version}"`,

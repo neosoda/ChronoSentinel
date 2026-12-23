@@ -462,6 +462,15 @@
       "access": "Source recensée dans le dossier du 13/12/2026 ; indique la situation à cette date.",
       "superseded": false,
       "rights": ""
+    },
+    {
+      "id": "src-ad54-cadastre-inventaire",
+      "status": "publie",
+      "title": "Archives départementales de Meurthe-et-Moselle — Inventaire des plans cadastraux napoléoniens, Champigneulles, p. 9",
+      "url": "https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Fichier/Archives_En_Ligne/Plans_Cadastres_Complet_Site.pdf#page=9",
+      "kind": "notice",
+      "access": "Inventaire officiel consulté et page 9 contrôlée visuellement le 23/12/2026 : 10 feuilles (tableau d’assemblage sans date : 1 ; A : 1, B : 1, C : 3, D : 1, E : 2, F : 1). Sections A à D et F datées de 1832 ; section E : 1832 et sans date. Les feuilles originales n’ont pas été consultées pendant cette recherche.",
+      "rights": "Conditions de reproduction des plans à vérifier individuellement auprès des AD54."
     }
   ],
   "places": [
@@ -5816,20 +5825,26 @@
     {
       "id": "doc-cadastre-napoleonien",
       "status": "publie",
-      "title": "Cadastre napoléonien de Champigneulles : tableau d'assemblage et sections A à F",
+      "title": "Cadastre napoléonien de Champigneulles : 10 feuilles inventoriées",
       "kind": "plan",
-      "date": null,
-      "url": "https://france-cadastre.fr/cadastre-ancien/54/champigneulles/",
+      "date": {
+        "start": 1832,
+        "end": 1832,
+        "label": "1832 et feuilles non datées",
+        "certainty": "atteste"
+      },
+      "url": "https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Fichier/Archives_En_Ligne/Plans_Cadastres_Complet_Site.pdf#page=9",
       "holder": "Archives départementales de Meurthe-et-Moselle",
-      "reference": "Cote AD54 FRAD054 2 Num 162/01 à 10 (tableau d’assemblage et sections A à F, non géoréférencées)",
+      "reference": "AD54, inventaire p. 9 : tableau d’assemblage et sections A à F (10 feuilles). Cote FRAD054 2 Num 162/01 à 10 rapportée par l’agrégateur, à confirmer.",
       "availability": "en_ligne",
-      "rights": "Documents publics (à confirmer)",
+      "rights": "Droits des scans à confirmer. Plans non géoréférencés.",
       "placeIds": [
         "champigneulles",
         "centre-ancien"
       ],
       "sourceIds": [
-        "src-france-cadastre"
+        "src-france-cadastre",
+        "src-ad54-cadastre-inventaire"
       ]
     },
     {

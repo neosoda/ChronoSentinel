@@ -5,6 +5,7 @@ import maplibregl, {
   type StyleSpecification,
 } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
+import type { Protocol } from 'pmtiles';
 import type { MapLayer, Place } from '../../shared/schema';
 import { shortLabel } from './labels';
 import { markerPoints } from './markers';
@@ -17,6 +18,18 @@ export const COMMUNE_BOUNDS: LngLatBoundsLike = [
 ];
 /** Chaîne de secours des fonds : choix → OSM → rendu hors ligne (papier + données locales). */
 export const FALLBACK_BASEMAP = 'osm';
+// Un seul protocole par instance du module, sans requête avant activation d’une couche.
+let pmtilesProtocol: Promise<Protocol> | undefined;
+maplibregl.addProtocol('pmtiles', async (request, controller) => {
+  pmtilesProtocol ??= import('pmtiles').then(({ Protocol }) => new Protocol());
+  return (await pmtilesProtocol).tile(request, controller);
+});
+const rasterSource = (def: MapLayer) => def.pmtilesUrl
+  ? { url: 'pmtiles://' + new URL(def.pmtilesUrl, window.location.origin).href }
+  : { tiles: def.tiles, minzoom: def.minzoom, maxzoom: def.maxzoom };
+const OSM_CREDIT = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© contributeurs OpenStreetMap</a>';
+const CARTO_CREDIT = OSM_CREDIT + ', <a href="https://carto.com/attribution/" target="_blank" rel="noopener noreferrer">© CARTO</a>';
+const sourceAttribution = (id: string, value: string) => id === FALLBACK_BASEMAP ? OSM_CREDIT : id === 'carto-positron' ? CARTO_CREDIT : value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 export type BasemapState = 'ok' | 'loading' | 'fallback' | 'offline';
 export interface OverlayState {
@@ -181,6 +194,7 @@ export class AtlasMap {
   private catalogue: Map<string, MapLayer>;
   private ready: Promise<void>;
   private wantedBasemap: string | null = null;
+  private allowBasemapFallback = true;
   private activeBasemap: string | null = null;
   private tileOk = 0;
   private tileErr = 0;
@@ -206,7 +220,7 @@ export class AtlasMap {
       maxBounds: [[5.6, 48.45], [6.65, 48.98]],
       minZoom: 9,
       maxZoom: 19,
-      attributionControl: { compact: true },
+      attributionControl: {}, // Adaptation automatique à la largeur de la carte.
       interactive: opts.interactive ?? true,
       dragRotate: true,
       cooperativeGestures: false,
@@ -258,7 +272,7 @@ export class AtlasMap {
     if (this.opts.commune) {
       m.addSource('mask', { type: 'geojson', data: maskFromCommune(this.opts.commune) });
       m.addLayer({ id: 'commune-mask', type: 'fill', source: 'mask', paint: { 'fill-color': '#131B17', 'fill-opacity': 0.55 } });
-      m.addSource('commune', { type: 'geojson', data: this.opts.commune });
+      m.addSource('commune', { type: 'geojson', data: this.opts.commune, attribution: 'Limite communale : © IGN — ADMIN EXPRESS' });
       m.addLayer({
         id: 'commune-casing', type: 'line', source: 'commune',
         paint: { 'line-color': '#131B17', 'line-width': 5, 'line-opacity': 0.6 },
@@ -274,8 +288,8 @@ export class AtlasMap {
   private setupPlaces() {
     const m = this.map;
     const empty: FC = { type: 'FeatureCollection', features: [] };
-    m.addSource('places', { type: 'geojson', data: empty });
-    m.addSource('place-points', { type: 'geojson', data: empty, cluster: true, clusterRadius: 30, clusterMaxZoom: 13 });
+    m.addSource('places', { type: 'geojson', data: empty, attribution: `Certains repères : ${OSM_CREDIT} ; cadastre DGFiP — Etalab` });
+    m.addSource('place-points', { type: 'geojson', data: empty, cluster: true, clusterRadius: 30, clusterMaxZoom: 13, attribution: `Certains repères : ${OSM_CREDIT} ; cadastre DGFiP — Etalab` });
     const isPoly = ['match', ['geometry-type'], ['Polygon', 'MultiPolygon'], true, false] as const;
     const isLine = ['match', ['geometry-type'], ['LineString', 'MultiLineString'], true, false] as const;
     m.addLayer({
@@ -384,8 +398,9 @@ export class AtlasMap {
   }
 
   // ------------------------------------------------------------- fonds
-  async setBasemap(id: string | null) {
+  async setBasemap(id: string | null, allowFallback = true) {
     await this.ready;
+    this.allowBasemapFallback = allowFallback;
     this.wantedBasemap = id;
     this.applyBasemap(id);
   }
@@ -404,8 +419,8 @@ export class AtlasMap {
       return;
     }
     m.addSource('basemap', {
-      type: 'raster', tiles: def.tiles, tileSize: def.tileSize, minzoom: def.minzoom, maxzoom: def.maxzoom,
-      attribution: def.attribution,
+      type: 'raster', ...rasterSource(def), tileSize: def.tileSize,
+      attribution: sourceAttribution(def.id, def.attribution),
     });
     m.addLayer({ id: 'basemap', type: 'raster', source: 'basemap', paint: { 'raster-fade-duration': 150 } }, this.firstOverlayId());
     this.opts.onBasemapState?.('loading', id);
@@ -421,7 +436,7 @@ export class AtlasMap {
     this.tileErr++;
     if (this.tileOk > 0 || this.tileErr < 3) return;
     // Bascule automatique : fond choisi → OSM → hors ligne.
-    if (this.activeBasemap && this.activeBasemap !== FALLBACK_BASEMAP && this.catalogue.has(FALLBACK_BASEMAP)) {
+    if (this.allowBasemapFallback && this.activeBasemap && this.activeBasemap !== FALLBACK_BASEMAP && this.catalogue.has(FALLBACK_BASEMAP)) {
       this.applyBasemap(FALLBACK_BASEMAP);
       this.opts.onBasemapState?.('fallback', FALLBACK_BASEMAP);
     } else if (this.activeBasemap) {
@@ -475,12 +490,12 @@ export class AtlasMap {
     const sid = `ov-${def.id}`;
     if (def.kind === 'raster') {
       m.addSource(sid, {
-        type: 'raster', tiles: def.tiles, tileSize: def.tileSize, minzoom: def.minzoom, maxzoom: def.maxzoom,
-        attribution: def.attribution,
+        type: 'raster', ...rasterSource(def), tileSize: def.tileSize,
+        attribution: sourceAttribution(def.id, def.attribution),
       });
       m.addLayer({ id: sid, type: 'raster', source: sid, paint: { 'raster-opacity': def.defaultOpacity } }, 'overlay-anchor');
     } else if (def.kind === 'vector-ohm') {
-      m.addSource(sid, { type: 'vector', tiles: def.tiles, maxzoom: def.maxzoom, attribution: def.attribution });
+      m.addSource(sid, { type: 'vector', tiles: def.tiles, maxzoom: def.maxzoom, attribution: sourceAttribution(def.id, def.attribution) });
       m.addLayer({ id: `${sid}-0`, type: 'fill', source: sid, 'source-layer': 'landuse_areas', paint: { 'fill-color': '#8FB07A', 'fill-opacity': 0.25 } }, 'overlay-anchor');
       m.addLayer({ id: `${sid}-1`, type: 'fill', source: sid, 'source-layer': 'buildings', paint: { 'fill-color': '#5B4A3A', 'fill-opacity': 0.6 } }, 'overlay-anchor');
       m.addLayer({ id: `${sid}-4`, type: 'fill', source: sid, 'source-layer': 'water_areas', paint: { 'fill-color': '#4F86A8', 'fill-opacity': 0.45 } }, 'overlay-anchor');
@@ -496,7 +511,7 @@ export class AtlasMap {
       }
       const data = await this.geojsonCache.get(url);
       if (!data || m.getSource(sid)) return;
-      m.addSource(sid, { type: 'geojson', data, attribution: def.attribution });
+      m.addSource(sid, { type: 'geojson', data, attribution: sourceAttribution(def.id, def.attribution) });
       m.addLayer({ id: `${sid}-0`, type: 'fill', source: sid, paint: { 'fill-color': '#F5EEE0', 'fill-opacity': 0.08 } }, 'overlay-anchor');
       m.addLayer({ id: `${sid}-1`, type: 'line', source: sid, paint: { 'line-color': '#F5EEE0', 'line-width': 1.4, 'line-dasharray': [3, 2] } }, 'overlay-anchor');
     }
@@ -528,7 +543,7 @@ export class AtlasMap {
     const def = this.catalogue.get('terrain-3d');
     if (on && def) {
       if (!m.getSource('dem')) {
-        m.addSource('dem', { type: 'raster-dem', tiles: def.tiles, tileSize: 256, maxzoom: def.maxzoom, encoding: def.encoding ?? 'terrarium', attribution: def.attribution });
+        m.addSource('dem', { type: 'raster-dem', tiles: def.tiles, tileSize: 256, maxzoom: def.maxzoom, encoding: def.encoding ?? 'terrarium', attribution: sourceAttribution(def.id, def.attribution) });
       }
       m.setTerrain({ source: 'dem', exaggeration: 1.6 });
       m.easeTo({ pitch: 60, duration: 800 });

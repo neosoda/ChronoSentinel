@@ -190,6 +190,11 @@ export function checkIntegrity(corpus: Corpus): IntegrityIssue[] {
       if (!ids[kind].has(id)) issues.push({ level: 'error', entity: owner, message: `référence ${kind}/${id} introuvable` });
     }
   };
+  for (const l of corpus.mapLayers) {
+    if (l.pmtilesUrl && (l.kind !== 'raster' || l.tiles.length || l.basemap)) {
+      issues.push({ level: 'error', entity: `mapLayers/${l.id}`, message: 'PMTiles réservé aux superpositions raster locales, sans URL XYZ concurrente' });
+    }
+  }
   for (const p of corpus.places) {
     const o = `places/${p.id}`;
     ref(o, 'sources', p.sourceIds);

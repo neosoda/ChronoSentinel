@@ -75,7 +75,7 @@ function Explorer({ data }: { data: AtlasData }) {
   const [showPresent, setShowPresent] = useState(true);
   const [selected, setSelected] = useState<string | null>(initial.lieu);
   const [terrain, setTerrain] = useState(false);
-  const [compare, setCompare] = useState<CompareState | null>(initial.compare);
+  const [compare, setCompare] = useState<CompareState | null>(() => initial.compare && [initial.compare.before, initial.compare.after].every(id => corpus.mapLayers.some(l => l.id === id && l.kind === 'raster')) ? initial.compare : null);
   const [drawer, setDrawer] = useState<Drawer>(null);
   const [noticeHidden, setNoticeHidden] = useState(false);
   const [bm, setBm] = useState<{ state: BasemapState; active: string | null }>({ state: 'loading', active: null });
@@ -143,10 +143,11 @@ function Explorer({ data }: { data: AtlasData }) {
     return () => { ro.disconnect(); cancelAnimationFrame(frame); };
   }, [atlas]);
 
-  useEffect(() => { atlas?.setBasemap(basemap); }, [atlas, basemap]);
+  const compareAfter = compare?.after;
+  useEffect(() => { atlas?.setBasemap(compareAfter ?? basemap, !compareAfter); }, [atlas, basemap, compareAfter]);
   useEffect(() => {
     if (!atlas) return;
-    atlas.setOverlays(compare ? [{ id: compare.after, opacity: 1 }] : overlays);
+    atlas.setOverlays(compare ? [] : overlays);
   }, [atlas, overlays, compare]);
   useEffect(() => { atlas?.setPlaces(compare ? [] : places); }, [atlas, places, compare]);
   useEffect(() => { atlas?.setSelected(selected); }, [atlas, selected]);
@@ -303,7 +304,7 @@ function Explorer({ data }: { data: AtlasData }) {
       {!compare && <TimeBar periods={corpus.periods} time={time} onTime={setTime} count={places.length} />}
 
       {compare && atlas && (
-        <CompareView atlas={atlas} layers={corpus.mapLayers} commune={data.commune} state={compare} onChange={setCompare} onClose={() => setCompare(null)} />
+        <CompareView atlas={atlas} layers={corpus.mapLayers} commune={data.commune} state={compare} afterState={bm} onChange={setCompare} onClose={() => setCompare(null)} />
       )}
     </div>
   );

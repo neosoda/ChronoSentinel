@@ -133,12 +133,12 @@ export async function buildApp(opts: AppOptions) {
         styleSrc: ["'self'", "'unsafe-inline'"],
         imgSrc: [
           "'self'", 'data:', 'blob:',
-          'https://data.geopf.fr', 'https://tile.openstreetmap.org',
+          'https://data.geopf.fr',
           'https://upload.wikimedia.org', 'https://s3.amazonaws.com', 'https://allmaps.xyz',
           ...(carto ? ['https://basemaps.cartocdn.com'] : []),
         ],
         connectSrc: [
-          "'self'", 'https://data.geopf.fr', 'https://tile.openstreetmap.org',
+          "'self'", 'https://data.geopf.fr',
           'https://vtiles.openhistoricalmap.org', 'https://www.openhistoricalmap.org',
           'https://s3.amazonaws.com', 'https://cadastre.data.gouv.fr', 'https://allmaps.xyz',
           ...(carto ? ['https://basemaps.cartocdn.com'] : []),

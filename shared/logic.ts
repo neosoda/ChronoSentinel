@@ -94,7 +94,7 @@ export function toPublicCorpus(corpus: Corpus): Corpus {
     documents: pub(corpus.documents),
     media: pub(corpus.media),
     reconstructions: pub(corpus.reconstructions),
-    mapLayers: pub(corpus.mapLayers),
+    mapLayers: pub(corpus.mapLayers).filter(l => l.id !== 'osm' && !l.tiles.some(url => /^https?:\/\/([a-z0-9-]+\.)*tile\.openstreetmap\.org(?:[/:]|$)/i.test(url))),
     relationships: pub(corpus.relationships),
   };
   const ok: Record<string, Set<string>> = {};

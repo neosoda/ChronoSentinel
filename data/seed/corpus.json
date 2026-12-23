@@ -21961,35 +21961,6 @@
    "basemap": true
   },
   {
-   "id": "osm",
-   "status": "publie",
-   "updatedAt": "2026-12-13",
-   "createdAt": "2026-12-13",
-   "title": "OpenStreetMap",
-   "group": "fond",
-   "kind": "raster",
-   "tiles": [
-    "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
-   ],
-   "tileSize": 256,
-   "format": "png",
-   "minzoom": 0,
-   "maxzoom": 19,
-   "provider": "OpenStreetMap",
-   "attribution": "© contributeurs OpenStreetMap",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://www.openstreetmap.org/copyright",
-   "dateLabel": "Actuel",
-   "yearStart": 2020,
-   "yearEnd": null,
-   "precision": "Données collaboratives, précision variable.",
-   "coverage": "Monde.",
-   "verification": "Tuile testée sur Champigneulles le 2026-12-07 (réponse image valide). Fond de secours uniquement (politique d'usage des tuiles OSM : pas de trafic massif).",
-   "isRestitution": false,
-   "defaultOpacity": 1,
-   "basemap": true
-  },
-  {
    "id": "cassini-bnf",
    "status": "publie",
    "updatedAt": "2026-12-13",

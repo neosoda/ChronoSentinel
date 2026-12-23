@@ -10,6 +10,7 @@ import { LayerPanel } from '../../atlas/LayerPanel';
 import { PlaceList } from '../../atlas/PlaceList';
 import { visiblePlaces, type TimeState } from '../../atlas/time';
 import { AtlasMap, type BasemapState, type OverlayState } from '../../map/atlasMap';
+import { normalizeBasemap } from '../../map/basemapFallback';
 import { CertaintyLabel } from '../../ui/Certainty';
 import { AiNotice, Picture } from '../../ui/Figure';
 import { Icon } from '../../ui/Icon';
@@ -53,7 +54,7 @@ export function readMapUrl(search = window.location.search) {
     .filter((o) => o.id && !seen.has(o.id) && Boolean(seen.add(o.id)));
   const [cb, ca] = (q.get('comparer') ?? '').split(',');
   const compare: CompareState | null = cb && ca ? { before: cb, after: ca, mode: 'swipe', label: 'Comparer deux époques' } : null;
-  return { lieu: q.get('lieu'), fond: q.get('fond') ?? 'plan-ign', overlays, time, compare };
+  return { lieu: q.get('lieu'), fond: normalizeBasemap(q.get('fond') ?? 'plan-ign'), overlays, time, compare };
 }
 
 export function MapPage() {
@@ -213,7 +214,7 @@ function Explorer({ data }: { data: AtlasData }) {
   };
 
   const notice = !noWebgl && !compare && !noticeHidden && (bm.state === 'fallback' || bm.state === 'offline')
-    ? bm.state === 'fallback' ? 'Carte OpenStreetMap affichée à la place de l’IGN.' : 'La carte est temporairement indisponible. Les lieux restent visibles.'
+    ? bm.state === 'fallback' ? `${corpus.mapLayers.find(l => l.id === bm.active)?.title ?? 'Autre fond IGN'} affiché à la place du fond demandé.` : 'La carte est temporairement indisponible. Les lieux restent visibles.'
     : null;
   const activeLayers = overlays.length;
 
@@ -293,6 +294,7 @@ function Explorer({ data }: { data: AtlasData }) {
                 onTerrain={setTerrain}
                 basemapState={bm}
                 rasterOnly={noWebgl}
+                hasNaudin={corpus.documents.some(d => d.id.startsWith('doc-naudin-'))}
               />
             )}
           </div>

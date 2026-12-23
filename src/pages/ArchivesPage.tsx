@@ -216,7 +216,7 @@ function Maps({ corpus }: { corpus: Corpus }) {
                     <span className="ledger-meta">{d.rights}</span>
                     <span className="ledger-places">
                       {d.sourceIds.map(id => corpus.sources.find(source => source.id === id)).map(source => source?.url && (
-                        <a key={source.id} className="ledger-meta" href={source.url} target="_blank" rel="noreferrer">{source.id === 'src-ad54-cadastre-inventaire' ? 'Inventaire officiel (PDF)' : source.id === 'src-a05' ? 'Catalogue des manuscrits' : source.id === 'src-france-cadastre' ? 'France Cadastre' : source.title}</a>
+                        <a key={source.id} className="ledger-meta" href={source.url} target="_blank" rel="noreferrer">{source.id === 'src-ad54-cadastre-inventaire' ? 'Inventaire officiel (PDF)' : source.id === 'src-a05' ? 'Catalogue des manuscrits' : source.id === 'src-france-cadastre' ? 'France Cadastre' : source.id.startsWith('src-naudin-') ? 'Consulter la carte originale' : source.title}</a>
                       ))}
                     </span>
                   </span>

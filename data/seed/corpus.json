@@ -3141,7 +3141,10 @@
     "doc-lepage-1838",
     "doc-journal-archeologie-1857",
     "doc-panorama-nancy-r20",
-    "doc-charte-gauzelin-938"
+    "doc-charte-gauzelin-938",
+    "doc-naudin-c05-z03-03",
+    "doc-naudin-c06-z03-01",
+    "doc-naudin-c42-z01-01"
    ],
    "storyIds": [
     "recit-faux-1580",
@@ -16073,6 +16076,42 @@
    "createdAt": "2026-12-23",
    "updatedAt": "2026-12-23",
    "superseded": false
+  },
+  {
+   "createdAt": "2026-12-23",
+   "updatedAt": "2026-12-23",
+   "id": "src-naudin-c05-z03-03",
+   "status": "publie",
+   "title": "Naudin — Carte d’une partie de la Lorraine et de la Champagne (C05 / Z03-03)",
+   "url": "https://chr.grandest.fr/ressources/cartes-des-naudin/?zone=12",
+   "kind": "carte",
+   "access": "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1444 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le Bois de Haye, les vallées et le réseau de chemins autour de Nancy et Toul sont figurés. Champigneulles est répertorié dans l’index de cette zone ; le bourg n’est pas localisé avec certitude sur l’extrait.",
+   "rights": "Consultation sur le site du Comité d’Histoire Régionale. Reproduction soumise à l’accord préalable du détenteur.",
+   "superseded": false
+  },
+  {
+   "createdAt": "2026-12-23",
+   "updatedAt": "2026-12-23",
+   "id": "src-naudin-c06-z03-01",
+   "status": "publie",
+   "title": "Naudin — Carte des environs de Nancy, Pont-à-Mousson et Marsal (C06 / Z03-01)",
+   "url": "https://chr.grandest.fr/ressources/cartes-des-naudin/?zone=172",
+   "kind": "carte",
+   "access": "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1444 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. On distingue Champigneulles au débouché d’un vallon boisé, à proximité de la Meurthe. Le bourg, les chemins et les zones humides sont figurés. La lecture des inscriptions du vallon reste à préciser.",
+   "rights": "Consultation sur le site du Comité d’Histoire Régionale. Reproduction soumise à l’accord préalable du détenteur.",
+   "superseded": false
+  },
+  {
+   "createdAt": "2026-12-23",
+   "updatedAt": "2026-12-23",
+   "id": "src-naudin-c42-z01-01",
+   "status": "publie",
+   "title": "Naudin — Carte IGN n° 42 (C42 / Z01-01)",
+   "url": "https://chr.grandest.fr/ressources/cartes-des-naudin/?zone=204",
+   "kind": "carte",
+   "access": "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1443 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le village est nommé « Champigneule ». Un moulin à papier est indiqué à l’ouest du bourg ; le tracé des chemins, le relief et la vallée de la Meurthe sont figurés. La position exacte des bâtiments n’est pas établie.",
+   "rights": "Consultation sur le site du Comité d’Histoire Régionale. Reproduction soumise à l’accord préalable du détenteur.",
+   "superseded": false
   }
  ],
  "claims": [
@@ -17361,6 +17400,66 @@
    ],
    "sourceIds": [
     "src-mf-decret-2013"
+   ]
+  },
+  {
+   "createdAt": "2026-12-23",
+   "updatedAt": "2026-12-23",
+   "id": "doc-naudin-c05-z03-03",
+   "status": "publie",
+   "title": "Cartes des Naudin — C05 / Z03-03",
+   "kind": "plan",
+   "date": null,
+   "url": "https://chr.grandest.fr/ressources/cartes-des-naudin/?zone=12",
+   "holder": "Médiathèque de Metz",
+   "reference": "C05 / Z03-03 · Carte d’une partie de la Lorraine et de la Champagne · Levés de l’atelier : 1728–1739 (date de la feuille non précisée)",
+   "availability": "en_ligne",
+   "rights": "Consultation sur le site du Comité d’Histoire Régionale. Reproduction soumise à l’accord préalable du détenteur.",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-naudin-c05-z03-03"
+   ]
+  },
+  {
+   "createdAt": "2026-12-23",
+   "updatedAt": "2026-12-23",
+   "id": "doc-naudin-c06-z03-01",
+   "status": "publie",
+   "title": "Cartes des Naudin — C06 / Z03-01",
+   "kind": "plan",
+   "date": null,
+   "url": "https://chr.grandest.fr/ressources/cartes-des-naudin/?zone=172",
+   "holder": "Service historique de la Défense",
+   "reference": "C06 / Z03-01 · Carte des environs de Nancy, Pont-à-Mousson et Marsal · Levés de l’atelier : 1728–1739 (date de la feuille non précisée)",
+   "availability": "en_ligne",
+   "rights": "Consultation sur le site du Comité d’Histoire Régionale. Reproduction soumise à l’accord préalable du détenteur.",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-naudin-c06-z03-01"
+   ]
+  },
+  {
+   "createdAt": "2026-12-23",
+   "updatedAt": "2026-12-23",
+   "id": "doc-naudin-c42-z01-01",
+   "status": "publie",
+   "title": "Cartes des Naudin — C42 / Z01-01",
+   "kind": "plan",
+   "date": null,
+   "url": "https://chr.grandest.fr/ressources/cartes-des-naudin/?zone=204",
+   "holder": "Institut géographique national (IGN)",
+   "reference": "C42 / Z01-01 · Carte IGN n° 42 · Levés de l’atelier : 1728–1739 (date de la feuille non précisée)",
+   "availability": "en_ligne",
+   "rights": "Consultation sur le site du Comité d’Histoire Régionale. Reproduction soumise à l’accord préalable du détenteur.",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-naudin-c42-z01-01"
    ]
   }
  ],

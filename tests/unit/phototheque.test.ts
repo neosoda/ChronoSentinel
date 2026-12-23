@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { Corpus, Media } from '../../shared/schema';
-import { coverOf, srcSet, thumbOf } from '../../src/app/content';
+import { coverOf, srcSet, thumbOf, urlOf } from '../../src/app/content';
 
 const photo = (url: string, thumbUrl?: string) => Media.parse({
   id: 'photo-test', kind: 'photo_contemporaine', title: 'Document',
@@ -18,7 +18,7 @@ describe('photothèque responsive', () => {
     expect(srcSet(photo('/media/phototheque/photo-test-w400.webp'))).toBe('/media/phototheque/photo-test-w400.webp 400w');
   });
   it('conserve le comportement des restitutions et des médias distants', () => {
-    expect(srcSet(photo('/media/reconstitutions/test.webp'))).toContain('-1280.webp 1280w');
+    expect(srcSet(photo('/media/reconstitutions/test.webp'))).toMatch(/-1280\.webp\?v=filigrane-\d+ 1280w/);
     expect(srcSet(photo('https://example.org/a.jpg'))).toBeUndefined();
   });
 });
@@ -56,4 +56,16 @@ describe('fonds de la maison forestière', () => {
     expect(corpus.media.find((m) => m.id === cmp.before.mediaId)?.aiGenerated).toBe(true);
     expect(corpus.media.find((m) => m.id === cmp.after.mediaId)?.aiGenerated).toBe(false);
   });
+});
+
+it('versionne les restitutions filigranées pour ne pas ressortir une copie en cache, sans toucher aux archives', () => {
+  const corpus = Corpus.parse(JSON.parse(readFileSync('data/seed/corpus.json', 'utf8')));
+  const published = corpus.media.filter(m => m.status === 'publie');
+  const ai = published.filter(m => m.aiGenerated);
+  expect(ai).toHaveLength(55);
+  for (const m of ai) {
+    const urls = [urlOf(m), thumbOf(m), ...srcSet(m)!.split(', ').map(x => x.split(' ')[0])];
+    for (const url of urls) expect(url).toMatch(/\.webp\?v=filigrane-\d+$/);
+  }
+  for (const m of published.filter(m => !m.aiGenerated)) expect(urlOf(m)).toBe(m.url);
 });

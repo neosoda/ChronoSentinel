@@ -158,6 +158,19 @@ export function periodRange(p: Period): string {
   return `${formatYear(p.start)} – ${end}`;
 }
 
+/**
+ * Version des restitutions filigranées. Le contenu change sans que le nom du fichier change :
+ * ce paramètre évite que le CDN ou le navigateur ressorte une ancienne version sans filigrane
+ * (cache d'une semaine). À incrémenter si `scripts/restitutions-web.py` modifie le rendu.
+ */
+const RESTITUTION_VERSION = '?v=filigrane-1';
+const RESTITUTION_URL = /^\/media\/(reconstitutions|illustrations)\/.+\.webp$/;
+
+/** Adresse de l'image en pleine définition. */
+export function urlOf(m: Media): string {
+  return RESTITUTION_URL.test(m.url) ? m.url + RESTITUTION_VERSION : m.url;
+}
+
 /** Restitutions servies localement : déclinaisons 640 / 1280 px générées hors runtime. */
 export function srcSet(m: Media): string | undefined {
   const photo = m.url.match(/^\/media\/phototheque\/(.+)-w(\d+)\.webp$/);
@@ -166,17 +179,18 @@ export function srcSet(m: Media): string | undefined {
     const widths = [...new Set([Math.min(640, width), Math.min(1280, width), width])];
     return widths.map((w) => `/media/phototheque/${photo[1]}-w${w}.webp ${w}w`).join(', ');
   }
-  if (!/^\/media\/(reconstitutions|illustrations)\/.+\.webp$/.test(m.url)) return undefined;
+  if (!RESTITUTION_URL.test(m.url)) return undefined;
   const stem = m.url.replace(/\.webp$/, '');
-  return `${stem}-640.webp 640w, ${stem}-1280.webp 1280w, ${m.url} 1672w`;
+  const v = RESTITUTION_VERSION;
+  return `${stem}-640.webp${v} 640w, ${stem}-1280.webp${v} 1280w, ${urlOf(m)} 1672w`;
 }
 
 export function thumbOf(m: Media): string {
   if (m.thumbUrl) return m.thumbUrl;
   const photo = m.url.match(/^\/media\/phototheque\/(.+)-w(\d+)\.webp$/);
   if (photo) return `/media/phototheque/${photo[1]}-w${Math.min(640, Number(photo[2]))}.webp`;
-  if (srcSet(m)) return m.url.replace(/\.webp$/, '-640.webp');
-  return m.thumbUrl ?? m.url;
+  if (RESTITUTION_URL.test(m.url)) return m.url.replace(/\.webp$/, '-640.webp') + RESTITUTION_VERSION;
+  return m.url;
 }
 
 /** Titre d'événement sans la date répétée en tête (« 1320 — Champigneulles » → « Champigneulles »). */

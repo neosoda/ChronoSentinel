@@ -1,5 +1,5 @@
 # Liste blanche : seuls les fichiers nécessaires au build entrent dans le contexte Docker
-# (aucun document, corpus de recherche, illustration ni secret).
+# (aucun secret ni corpus de recherche ; sources IA requises pour le filigrane).
 **
 !Dockerfile
 !package.json
@@ -18,3 +18,23 @@
 !data/
 !data/seed/
 !data/seed/corpus.json
+
+# Sources strictement nécessaires au pipeline des restitutions (étape build seulement).
+!scripts/
+!scripts/restitutions-web.py
+!prototype/
+!prototype/media/
+!prototype/media/bellefontaine.webp
+!prototype/media/fourasse.webp
+!resources/
+!resources/reconstitutions/
+!resources/reconstitutions/lot-complementaire-2026-12-12/
+!resources/reconstitutions/lot-complementaire-2026-12-12/*.webp
+!resources/reconstitutions/lot-huit-2026-12-12/
+!resources/reconstitutions/lot-huit-2026-12-12/*.png
+!resources/reconstitutions/paleolithique-superieur/
+!resources/reconstitutions/paleolithique-superieur/manifest.json
+!resources/reconstitutions/paleolithique-superieur/*.png
+!resources/reconstitutions/paleolithique-superieur/*.webp
+!resources/reconstitutions/paleolithique-superieur/*.jpg
+!resources/reconstitutions/paleolithique-superieur/*.jpeg

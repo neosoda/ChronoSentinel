@@ -354,9 +354,9 @@ function Method() {
         <header>
           <h2 id="method-title">Les sources et les restitutions</h2>
           <p className="section-lede">
-            Les dates et les emplacements sont accompagnés d’un niveau de preuve. Les images générées par IA sont signalées comme des restitutions hypothétiques.
+            ChronoSentinel est un projet patrimonial indépendant et amateur. Les sources et les niveaux de preuve accompagnent les recherches, qui restent ouvertes aux corrections. Les restitutions générées par IA évoquent le passé sans prétendre le reproduire exactement.
           </p>
-          <a className="link-arrow" {...linkProps(paths.archives('methode'))}>La méthode en détail <Icon name="right" size={16} /></a>
+          <a className="link-arrow" {...linkProps(paths.archives('methode'))}>Notre démarche et nos limites <Icon name="right" size={16} /></a>
         </header>
         <dl className="levels">
           {levels.map((l) => (

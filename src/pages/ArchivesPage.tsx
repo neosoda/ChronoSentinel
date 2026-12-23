@@ -60,7 +60,7 @@ const SECTIONS = [
   { id: 'photos', label: 'Photothèque' },
   { id: 'documents', label: 'Documents' },
   { id: 'sources', label: 'Sources' },
-  { id: 'methode', label: 'Méthode' },
+  { id: 'methode', label: 'Méthode et limites' },
 ] as const;
 type SectionId = (typeof SECTIONS)[number]['id'];
 
@@ -391,6 +391,14 @@ function Method({ corpus }: { corpus: Corpus }) {
   const rejected = corpus.events.filter((e) => e.kind === 'jalon_rejete');
   return (
     <div className="method-page">
+      <section aria-labelledby="h-project">
+        <h2 id="h-project">Notre démarche et nos limites</h2>
+        <div className="read prose">
+          <p>ChronoSentinel est un projet patrimonial indépendant et amateur, né d’une passion pour l’histoire de Champigneulles. Il a une vocation pédagogique et ne constitue ni une publication scientifique validée ni un inventaire archéologique officiel.</p>
+          <p>Nous cherchons à croiser les archives, les cartes, les publications historiques et archéologiques ainsi que les photographies disponibles. Malgré le soin apporté à ces recherches, des erreurs, omissions ou approximations peuvent subsister. Les recherches évoluent et certaines questions restent sans réponse.</p>
+          <p>Les <a {...linkProps(paths.archives('sources'))}>sources</a> permettent de retrouver les références utilisées et de poursuivre les recherches.</p>
+        </div>
+      </section>
       <section aria-labelledby="h-levels">
         <h2 id="h-levels">Niveaux de preuve</h2>
         <p className="read">Comment savons-nous ce qui s’est passé ? Les archives, les vestiges et les recherches permettent de distinguer les faits établis de ce qui reste à découvrir.</p>
@@ -409,7 +417,7 @@ function Method({ corpus }: { corpus: Corpus }) {
           <p>
             Les images de reconstitution nous aident à imaginer le passé. Elles sont réalisées avec l’IA à partir des recherches historiques. Les bâtiments, les personnages et les paysages proposés restent une interprétation, pas des photographies d’époque.
           </p>
-          <p>Elles portent partout la mention « Restitution IA » et leurs hypothèses sont détaillées dans chaque dossier.</p>
+          <p>De nombreuses illustrations du musée sont générées par IA. La mention « Restitution historique · Générée par IA » les distingue des photographies, cartes et archives authentiques. Leur réalisme visuel ne constitue pas une preuve archéologique. Les dossiers présentent les hypothèses lorsqu’elles sont documentées.</p>
         </div>
       </section>
       <section aria-labelledby="h-present">
@@ -419,6 +427,15 @@ function Method({ corpus }: { corpus: Corpus }) {
             Chaque dossier commence par le lieu tel qu’on peut le voir aujourd’hui : repères, photographies datées, carte actuelle. Le passé est restitué
             ensuite. Lorsqu’un emplacement est incertain, la carte montre une zone plutôt qu’un point, et les sites archéologiques sensibles ne sont pas localisés finement.
           </p>
+        </div>
+      </section>
+      <section aria-labelledby="h-contribute">
+        <h2 id="h-contribute">Signaler une erreur ou contribuer</h2>
+        <div className="read prose">
+          <p>Vous connaissez un lieu, disposez d’une référence ou avez repéré une erreur ? Vos observations sont les bienvenues. Indiquez la page concernée, la correction proposée et, si possible, la source.</p>
+          <p>Les signalements sur GitHub sont publics et nécessitent un compte. N’y publiez pas de données personnelles, de documents privés ou de localisations archéologiques sensibles.</p>
+          <p><a className="btn" href="https://github.com/neosoda/ChronoSentinel/issues/new">Signaler une erreur ou contribuer sur GitHub</a></p>
+          <p>Pour une contribution privée, utilisez les <a href="https://techsentinel.fr/mentions-legales">coordonnées de l’éditeur</a>.</p>
         </div>
       </section>
       {rejected.length > 0 && (

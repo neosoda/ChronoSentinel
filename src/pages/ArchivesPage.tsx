@@ -201,6 +201,31 @@ function Maps({ corpus }: { corpus: Corpus }) {
           </section>
         );
       })}
+      {corpus.documents.some(d => d.kind === 'plan') && (
+        <section className="ledger-group" aria-labelledby="g-plans">
+          <h3 id="g-plans" className="ledger-title">Plans originaux et cadastre ancien</h3>
+          <p className="read">Des plans conservés dans les archives permettent de retrouver les anciens chemins, les parcelles et les bâtiments. Leur emplacement sur la carte actuelle reste à établir.</p>
+          <ul className="ledger">
+            {corpus.documents.filter(d => d.kind === 'plan').map(d => (
+              <li key={d.id}>
+                <div className="ledger-row">
+                  <span className="ledger-date">{d.date?.label ?? 'Date non précisée'}</span>
+                  <span className="ledger-main">
+                    <span className="ledger-name">{d.title}</span>
+                    <span className="ledger-meta">{[d.holder, d.reference].filter(Boolean).join(' · ')}</span>
+                    <span className="ledger-meta">{d.rights}</span>
+                    <span className="ledger-places">
+                      {d.sourceIds.map(id => corpus.sources.find(source => source.id === id)).filter(source => source?.url).map(source => source && (
+                        <a key={source.id} className="chip" href={source.url!} target="_blank" rel="noreferrer">{source.id === 'src-ad54-cadastre-inventaire' ? 'Inventaire officiel (PDF)' : source.id === 'src-a05' ? 'Catalogue des manuscrits' : source.title}</a>
+                      ))}
+                    </span>
+                  </span>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <section className="ledger-group" aria-labelledby="g-ext">
         <h3 id="g-ext" className="ledger-title">Autres collections à découvrir</h3>
         <ul className="ledger">

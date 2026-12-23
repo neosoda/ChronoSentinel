@@ -195,9 +195,10 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
               return (
                 <li key={m.id}>
                   <button type="button" className="cg-open" onClick={() => setView(index)} aria-label={`Agrandir : ${m.title}`}>
-                    <span className="cg-img"><Picture m={m} sizes="(min-width: 900px) 33vw, 100vw" /><AiNotice compact /></span>
+                    <span className="cg-img"><Picture m={m} sizes="(min-width: 900px) 33vw, 100vw" /></span>
                     <span className="cg-title">{m.title}</span>
                   </button>
+                  <AiNotice compact />
                   {related.length > 0 && <div className="cg-links">
                     {related.map((place) => <a key={place.id} {...linkProps(paths.place(place.id))}>Découvrir {place.name} <Icon name="right" size={14} /></a>)}
                   </div>}

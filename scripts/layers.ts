@@ -35,15 +35,6 @@ export const MAP_LAYERS = [
     dateLabel: 'BD ORTHO, millésime le plus récent disponible', yearStart: 2020, yearEnd: null,
     precision: 'Résolution 20 cm (BD ORTHO).', coverage: 'France entière.', verification: VERIF, format: 'jpeg',
   },
-  {
-    id: 'osm', status: 'publie', title: 'OpenStreetMap', group: 'fond', kind: 'raster', basemap: true,
-    tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], maxzoom: 19,
-    provider: 'OpenStreetMap', attribution: '© contributeurs OpenStreetMap', licence: 'ODbL 1.0',
-    licenceUrl: 'https://www.openstreetmap.org/copyright', dateLabel: 'Actuel', yearStart: 2020, yearEnd: null,
-    precision: 'Données collaboratives, précision variable.', coverage: 'Monde.',
-    verification: `${VERIF} Fond de secours uniquement (politique d'usage des tuiles OSM : pas de trafic massif).`,
-    format: 'png',
-  },
   // ------------------------------------------------------------ historiques
   {
     id: 'cassini-bnf', status: 'publie', title: 'Carte de Cassini (exemplaire BnF)', group: 'historique', kind: 'raster',

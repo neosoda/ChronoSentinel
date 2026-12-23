@@ -12,7 +12,7 @@ describe('corpus initial', () => {
   it('contient les 11 périodes, des lieux et le catalogue de couches', () => {
     expect(seed.periods).toHaveLength(11);
     expect(seed.places.length).toBeGreaterThan(15);
-    for (const id of ['plan-ign', 'ortho-ign', 'osm', 'cassini-bnf', 'etat-major-40', 'lidar-hd-ombrage', 'terrain-3d']) {
+    for (const id of ['plan-ign', 'ortho-ign', 'cassini-bnf', 'etat-major-40', 'lidar-hd-ombrage', 'terrain-3d']) {
       expect(seed.mapLayers.some((l) => l.id === id)).toBe(true);
     }
   });

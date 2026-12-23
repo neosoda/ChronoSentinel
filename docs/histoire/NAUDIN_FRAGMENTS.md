@@ -42,3 +42,7 @@ Les trois images sont examinées en tant que documents historiques. L'index de z
 **Dépôt public :** seules les références, les empreintes et les notices sont versionnées. Les JPEG et WebP de travail restent hors dépôt et hors `public/` tant que les autorisations sont absentes. Aucune pyramide IIIF, couche PMTiles ou annotation externe n'est publiée. Après accord, conserver les originaux intacts et créer une vue WebP avec crédit ; utiliser la visionneuse existante. Géoréférencer séparément chaque feuille dans QGIS si des points d'appui stables et des contrôles indépendants le permettent ; sinon conserver une consultation documentaire. Pas de coordonnées déduites des pixels seuls.
 
 Voir [chantier #62](https://github.com/neosoda/ChronoSentinel/issues/62).
+
+## Consultation dans le musée
+
+La page `/archives/naudin` est accessible depuis le volet des cartes et les archives. Elle regroupe les trois notices et renvoie vers les visionneuses officielles. Après accord écrit de diffusion, importer chaque carte comme média `carte`, non IA, avec son identifiant `src-naudin-…` dans `sourceIds`, son crédit et sa licence vérifiée ; valider via le circuit éditorial existant. Les médias publiés correspondants apparaîtront automatiquement dans la collection avec zoom. Ne pas copier le lot privé dans `public/` avant cet accord. Aucun géoréférencement validé.

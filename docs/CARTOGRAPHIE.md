@@ -31,7 +31,7 @@ IGN ADMIN EXPRESS COG (Licence Ouverte 2.0), INSEE 54115, MultiPolygon simplifi�
 |---|---|---|---|---|
 | plan-ign | Plan IGN v2 | Géoplateforme WMTS | actuel | 0–19 |
 | ortho-ign | BD ORTHO | Géoplateforme WMTS | actuel | 0–19 |
-| osm | OpenStreetMap (secours) | tile.openstreetmap.org | actuel | 0–19 |
+| — | Tuiles raster OSM retirées (403) | Plan IGN puis orthophoto IGN ; repères locaux hors ligne | actuel | — |
 | cassini-bnf / cassini-an | Carte de Cassini (BnF, Archives nationales) | Géoplateforme | 1756–1815 | 6–14 |
 | etat-major-40 | Minutes de l'état-major 1:40 000 | Géoplateforme | 1820–1866 | 6–15 |
 | scan50-1950 | Carte 1:50 000 type 1950 | Géoplateforme | 1950–1980 | 3–15 |

@@ -56,6 +56,7 @@ const GROUP_TITLES: Record<string, string> = {
 
 const SECTIONS = [
   { id: 'cartes', label: 'Cartes anciennes' },
+  { id: 'naudin', label: 'Cartes des Naudin' },
   { id: 'photos', label: 'Photothèque' },
   { id: 'documents', label: 'Documents' },
   { id: 'sources', label: 'Sources' },
@@ -105,6 +106,7 @@ export function ArchivesPage({ section }: { section: string | null }) {
           </nav>
           <div className="wrap archives-body">
             {current === 'cartes' && <Maps corpus={data.corpus} />}
+            {current === 'naudin' && <NaudinCollection corpus={data.corpus} />}
             {current === 'photos' && <Phototheque corpus={data.corpus} />}
             {current === 'documents' && <Documents corpus={data.corpus} />}
             {current === 'sources' && <Sources corpus={data.corpus} />}
@@ -163,6 +165,41 @@ function Phototheque({ corpus }: { corpus: Corpus }) {
   );
 }
 
+/** Les reproductions autorisées ajoutées au corpus bénéficient de la visionneuse existante. */
+function NaudinCollection({ corpus }: { corpus: Corpus }) {
+  const docs = corpus.documents.filter(d => d.id.startsWith('doc-naudin-') && d.status === 'publie');
+  const images = corpus.media.filter(m => m.status === 'publie' && m.kind === 'carte' && !m.aiGenerated
+    && m.url.startsWith('/media/') && docs.some(d => d.sourceIds.some(id => m.sourceIds.includes(id))));
+  const [view, setView] = useState<number | null>(null);
+  return <section aria-labelledby="naudin-title">
+    <h2 id="naudin-title">Champigneulles au temps des Naudin</h2>
+    <p className="read">Entre 1728 et 1739, les levés de l’atelier des Naudin ont documenté la Lorraine. Trois extraits nous permettent d’observer le bourg, les vallées et les chemins avant les grandes transformations industrielles.</p>
+    <p className="read">Ces cartes se lisent comme des documents anciens, sans superposition exacte sur le plan actuel.</p>
+    <ul className="ledger">
+      {docs.map(d => {
+        const image = images.find(m => m.sourceIds.some(id => d.sourceIds.includes(id)));
+        const source = corpus.sources.find(s => d.sourceIds.includes(s.id));
+        return <li key={d.id}>
+          <div className="ledger-row">
+            <span className="ledger-date">1728–1739<small> · campagne de levés</small></span>
+            <div className="ledger-main">
+              <h3 className="ledger-name">{d.title}</h3>
+              <span className="ledger-meta">{d.holder} · {d.reference}</span>
+              {source?.access && <p className="read">{source.access.replace(/^.*?date individuelle non établie\. /, '')}</p>}
+              {image && <Figure m={image} corpus={corpus} onOpen={() => setView(images.indexOf(image))} sizes="(min-width: 700px) 600px, 100vw" />}
+              {d.url && <a className="btn btn-quiet" href={d.url} target="_blank" rel="noreferrer">Ouvrir la carte originale <Icon name="external" size={14} /></a>}
+            </div>
+          </div>
+        </li>;
+      })}
+    </ul>
+    {!docs.length && <p className="empty-note">Collection momentanément indisponible.</p>}
+    <p className="read">Les reproductions se consultent auprès des institutions qui les conservent. Le musée affichera les images autorisées à la diffusion.</p>
+    <p><a className="btn btn-quiet" {...linkProps(paths.map({ fond: 'plan-ign' }))}>Voir Champigneulles aujourd’hui</a></p>
+    {view !== null && <Viewer images={images} index={view} corpus={corpus} onChange={setView} onClose={() => setView(null)} />}
+  </section>;
+}
+
 function Maps({ corpus }: { corpus: Corpus }) {
   const sorted = [...corpus.mapLayers].sort((a, b) => (a.yearStart ?? 9999) - (b.yearStart ?? 9999));
   const [info, setInfo] = useState<string | null>(null);
@@ -173,6 +210,11 @@ function Maps({ corpus }: { corpus: Corpus }) {
         Cartes disponibles sur la commune, avec leur date, leur source, leur licence et leur précision.
         Leur couverture a été vérifiée sur Champigneulles.
       </p>
+      {corpus.documents.some(d => d.id.startsWith('doc-naudin-')) && <section className="ledger-group">
+        <h3 className="ledger-title">Les cartes des Naudin</h3>
+        <p className="read">Trois extraits du XVIIIe siècle : le bourg, les vallées et les chemins.</p>
+        <a className="btn" {...linkProps(paths.archives('naudin'))}>Explorer la collection Naudin</a>
+      </section>}
       {Object.keys(GROUP_TITLES).map((g) => {
         const list = sorted.filter((l) => l.group === g);
         if (!list.length) return null;

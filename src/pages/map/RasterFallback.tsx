@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent } from 'react';
 import type { MapLayer, Place } from '../../../shared/schema';
-import { FALLBACK_BASEMAP, placeToFeatures, type BasemapState, type OverlayState } from '../../map/atlasMap';
+import { placeToFeatures, type BasemapState, type OverlayState } from '../../map/atlasMap';
+import { nextBasemap, normalizeBasemap } from '../../map/basemapFallback';
 import { markerPoints } from '../../map/markers';
 
 type XY = [number, number];
@@ -63,11 +64,11 @@ function Tiles({ layer, view, opacity = 1, onLoad }: {
   return <g opacity={opacity} pointerEvents="none">{images}</g>;
 }
 
-/** Repli réseau : IGN demandé → OSM → géométries publiques locales. */
+/** Repli réseau : fond demandé → fonds IGN disponibles → géométries publiques locales. */
 function Background({ requested, layers, view, onState }: {
   requested: string; layers: MapLayer[]; view: View; onState: (s: Status) => void;
 }) {
-  const [active, setActive] = useState<string | null>(requested);
+  const [active, setActive] = useState<string | null>(normalizeBasemap(requested));
   const loaded = useRef(false);
   const layer = layers.find((l) => l.id === active && l.kind === 'raster' && l.basemap);
   const id = layer?.id ?? null;
@@ -77,15 +78,10 @@ function Background({ requested, layers, view, onState }: {
     if (active === null) return;
     const timer = window.setTimeout(() => {
       if (loaded.current) return;
-      if (active !== FALLBACK_BASEMAP && layers.some((l) => l.id === FALLBACK_BASEMAP && l.basemap)) {
-        setActive(FALLBACK_BASEMAP);
-      } else {
-        setActive(null);
-        onState({ state: 'offline', active: null });
-      }
+      setActive(nextBasemap(requested, active, layers));
     }, 8_000);
     return () => window.clearTimeout(timer);
-  }, [active, id, layers, onState]);
+  }, [active, id, layers, onState, requested]);
   return layer ? <Tiles key={id} layer={layer} view={view} onLoad={() => {
     if (loaded.current) return;
     loaded.current = true;
@@ -171,7 +167,7 @@ export function RasterFallback({ commune, places, layers, basemap, overlays, sel
       </div>
       <p className="raster-notice" role="status">
         La carte interactive demande WebGL pour le relief 3D. Mode 2D de secours actif.
-        {status.state === 'loading' ? ' Chargement du fond…' : status.state === 'offline' ? ' Fonds injoignables : limite et lieux hors ligne.' : status.state === 'fallback' ? ' Fond OpenStreetMap de secours.' : ''}
+        {status.state === 'loading' ? ' Chargement du fond…' : status.state === 'offline' ? ' Fonds injoignables : limite et lieux hors ligne.' : status.state === 'fallback' ? ' Autre fond IGN affiché.' : ''}
       </p>
       <p className="raster-credits">{uniqueCredits.map(l => <span key={l.id}>{l.id === 'carto-positron' ? <><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© contributeurs OpenStreetMap</a>, <a href="https://carto.com/attribution/" target="_blank" rel="noreferrer">© CARTO</a></> : l.licenceUrl ? <a href={l.licenceUrl} target="_blank" rel="noreferrer">{l.attribution}</a> : l.attribution} · </span>)}{commune && <>Limite communale : © IGN · </>}{places.length > 0 && <>Certains repères : <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© contributeurs OpenStreetMap</a> ; cadastre DGFiP — Etalab</>}</p>
     </div>

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { linkProps, paths } from '../app/router';
 import type { MapLayer, Period } from '../../shared/schema';
 import type { BasemapState, OverlayState } from '../map/atlasMap';
 import { layersForWindow, timeLabel, type TimeState } from './time';
@@ -42,6 +43,7 @@ export function LayerPanel(props: {
   onTerrain: (b: boolean) => void;
   basemapState: { state: BasemapState; active: string | null };
   rasterOnly?: boolean;
+  hasNaudin?: boolean;
 }) {
   const { overlays, onOverlays } = props;
   const layers = props.rasterOnly ? props.layers.filter((l) => l.kind === 'raster' && !l.pmtilesUrl) : props.layers;
@@ -93,8 +95,14 @@ export function LayerPanel(props: {
           ))}
         </div>
         {props.basemapState.state === 'offline' && <p className="warn">Carte temporairement indisponible.</p>}
-        {props.basemapState.state === 'fallback' && <p className="warn">Carte OpenStreetMap affichée.</p>}
+        {props.basemapState.state === 'fallback' && <p className="warn">Autre fond IGN affiché.</p>}
       </section>
+
+      {props.hasNaudin && <section>
+        <h2>Cartes des Naudin (XVIIIe siècle)</h2>
+        <p>Trois cartes anciennes pour découvrir Champigneulles et ses environs avant Cassini.</p>
+        <a className="btn btn-quiet" {...linkProps(paths.archives('naudin'))}>Explorer les cartes des Naudin</a>
+      </section>}
 
       {GROUPS.map((g) => {
         const list = layers.filter((l) => l.group === g.id);

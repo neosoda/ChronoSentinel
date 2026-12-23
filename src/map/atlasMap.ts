@@ -9,6 +9,7 @@ import type { Protocol } from 'pmtiles';
 import type { MapLayer, Place } from '../../shared/schema';
 import { shortLabel } from './labels';
 import { markerPoints } from './markers';
+import { nextBasemap, normalizeBasemap } from './basemapFallback';
 
 export { MARKER_MAX_EXTENT, markerPoints } from './markers';
 
@@ -16,8 +17,6 @@ export const COMMUNE_BOUNDS: LngLatBoundsLike = [
   [6.07361, 48.692567],
   [6.1799, 48.747201],
 ];
-/** Chaîne de secours des fonds : choix → OSM → rendu hors ligne (papier + données locales). */
-export const FALLBACK_BASEMAP = 'osm';
 // Un seul protocole par instance du module, sans requête avant activation d’une couche.
 let pmtilesProtocol: Promise<Protocol> | undefined;
 maplibregl.addProtocol('pmtiles', async (request, controller) => {
@@ -29,7 +28,7 @@ const rasterSource = (def: MapLayer) => def.pmtilesUrl
   : { tiles: def.tiles, minzoom: def.minzoom, maxzoom: def.maxzoom };
 const OSM_CREDIT = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© contributeurs OpenStreetMap</a>';
 const CARTO_CREDIT = OSM_CREDIT + ', <a href="https://carto.com/attribution/" target="_blank" rel="noopener noreferrer">© CARTO</a>';
-const sourceAttribution = (id: string, value: string) => id === FALLBACK_BASEMAP ? OSM_CREDIT : id === 'carto-positron' ? CARTO_CREDIT : value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const sourceAttribution = (id: string, value: string) => id === 'carto-positron' ? CARTO_CREDIT : value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 export type BasemapState = 'ok' | 'loading' | 'fallback' | 'offline';
 export interface OverlayState {
@@ -401,8 +400,8 @@ export class AtlasMap {
   async setBasemap(id: string | null, allowFallback = true) {
     await this.ready;
     this.allowBasemapFallback = allowFallback;
-    this.wantedBasemap = id;
-    this.applyBasemap(id);
+    this.wantedBasemap = id && allowFallback ? normalizeBasemap(id) : id;
+    this.applyBasemap(this.wantedBasemap);
   }
 
   private applyBasemap(id: string | null) {
@@ -435,12 +434,10 @@ export class AtlasMap {
   private onTileError() {
     this.tileErr++;
     if (this.tileOk > 0 || this.tileErr < 3) return;
-    // Bascule automatique : fond choisi → OSM → hors ligne.
-    if (this.allowBasemapFallback && this.activeBasemap && this.activeBasemap !== FALLBACK_BASEMAP && this.catalogue.has(FALLBACK_BASEMAP)) {
-      this.applyBasemap(FALLBACK_BASEMAP);
-      this.opts.onBasemapState?.('fallback', FALLBACK_BASEMAP);
-    } else if (this.activeBasemap) {
-      this.applyBasemap(null);
+    // Pas de substitution lors d'une comparaison ; sinon chaîne IGN bornée.
+    if (this.activeBasemap) {
+      const next = this.allowBasemapFallback ? nextBasemap(this.wantedBasemap, this.activeBasemap, [...this.catalogue.values()]) : null;
+      this.applyBasemap(next);
     }
   }
 

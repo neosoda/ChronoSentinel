@@ -47,6 +47,7 @@ describe('lot Paléolithique supérieur publié (validation Neo du 13/12/2026)',
   it('la galerie Préhistoire affiche les 29 restitutions, et aucune autre époque', () => {
     const pub = toPublicCorpus(seed);
     const period = pub.periods.find(p => p.id === 'prehistoire')!;
+    expect(restitutionsOfPeriod(pub, period)).toHaveLength(30);
     expect(restitutionsOfPeriod(pub, period).filter(m => m.id.startsWith('ia-pal-sup-'))).toHaveLength(29);
     for (const other of pub.periods.filter(p => p.id !== period.id)) {
       expect(restitutionsOfPeriod(pub, other).some(m => m.id.startsWith('ia-pal-sup-'))).toBe(false);

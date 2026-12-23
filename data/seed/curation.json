@@ -623,6 +623,11 @@
           "justification": "Deux couches géoréférencées par l'IGN, superposées dans le même système (Web Mercator).",
           "limits": "Le géoréférencement de Cassini est approximatif (écarts de plusieurs dizaines à centaines de mètres possibles) ; la carte n'est pas un plan parcellaire."
         }
+      ],
+      "mediaIds": [
+        "media-naudin-c05-z03-03",
+        "media-naudin-c06-z03-01",
+        "media-naudin-c42-z01-01"
       ]
     },
     {
@@ -686,7 +691,9 @@
       ],
       "mediaIds": [
         "photo-cpa-champigneulles-1904",
-        "photo-cpa-rue-charlemagne"
+        "photo-cpa-rue-charlemagne",
+        "media-naudin-c06-z03-01",
+        "media-naudin-c42-z01-01"
       ],
       "documentIds": [
         "doc-cadastre-napoleonien"
@@ -2339,7 +2346,10 @@
         "xxe"
       ],
       "claimIds": [],
-      "mediaIds": [],
+      "mediaIds": [
+        "media-naudin-c06-z03-01",
+        "media-naudin-c42-z01-01"
+      ],
       "personIds": [],
       "relatedPlaceIds": [
         "eglise-saint-epvre",
@@ -2935,7 +2945,10 @@
         "xixe"
       ],
       "claimIds": [],
-      "mediaIds": [],
+      "mediaIds": [
+        "media-naudin-c06-z03-01",
+        "media-naudin-c42-z01-01"
+      ],
       "personIds": [],
       "relatedPlaceIds": [
         "chateau-de-bas",
@@ -8596,6 +8609,81 @@
         "src-r38"
       ],
       "privateNotes": "Topographie non appariée au paysage actuel ; date inconnue. · Original : champigneulles-pal-sup-panorama-vallee-versants.png · Catégorie : paysages."
+    },
+    {
+      "id": "media-naudin-c05-z03-03",
+      "status": "publie",
+      "kind": "carte",
+      "title": "Cartes des Naudin — C05 / Z03-03",
+      "url": "/media/cartes/naudin/c-05_z-03-03.jpg",
+      "pageUrl": "https://chr.grandest.fr/ressources/cartes-des-naudin/?zone=12",
+      "alt": "Bois de Haye, vallées et chemins entre Toul et Nancy.",
+      "caption": "Bois de Haye, vallées et chemins entre Toul et Nancy.",
+      "dateLabel": "Campagne de levés 1728–1739 ; date individuelle inconnue",
+      "year": null,
+      "author": "Atelier des Naudin",
+      "licence": "Carte historique du domaine public ; conditions de la numérisation CHR à vérifier",
+      "credit": "Médiathèque de Metz — Comité d’Histoire Régionale, C05 / Z03-03",
+      "aiGenerated": false,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-naudin-c05-z03-03"
+      ]
+    },
+    {
+      "id": "media-naudin-c06-z03-01",
+      "status": "publie",
+      "kind": "carte",
+      "title": "Cartes des Naudin — C06 / Z03-01",
+      "url": "/media/cartes/naudin/c-06_z-03-01.jpg",
+      "pageUrl": "https://chr.grandest.fr/ressources/cartes-des-naudin/?zone=172",
+      "alt": "Le bourg de Champigneulles, le vallon boisé et les mentions de Notre-Dame-de-Pitié et du moulin à papier.",
+      "caption": "Le bourg de Champigneulles, le vallon boisé et les mentions de Notre-Dame-de-Pitié et du moulin à papier.",
+      "dateLabel": "Campagne de levés 1728–1739 ; date individuelle inconnue",
+      "year": null,
+      "author": "Atelier des Naudin",
+      "licence": "Carte historique du domaine public ; conditions de la numérisation CHR à vérifier",
+      "credit": "Service historique de la Défense — Comité d’Histoire Régionale, C06 / Z03-01",
+      "aiGenerated": false,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles",
+        "centre-ancien",
+        "papeterie",
+        "chapelle-notre-dame-de-pitie"
+      ],
+      "sourceIds": [
+        "src-naudin-c06-z03-01"
+      ]
+    },
+    {
+      "id": "media-naudin-c42-z01-01",
+      "status": "publie",
+      "kind": "carte",
+      "title": "Cartes des Naudin — C42 / Z01-01",
+      "url": "/media/cartes/naudin/c-42_z-01-01.jpg",
+      "pageUrl": "https://chr.grandest.fr/ressources/cartes-des-naudin/?zone=204",
+      "alt": "Champigneule, les chemins, la vallée de la Meurthe et le moulin à papier.",
+      "caption": "Champigneule, les chemins, la vallée de la Meurthe et le moulin à papier.",
+      "dateLabel": "Campagne de levés 1728–1739 ; date individuelle inconnue",
+      "year": null,
+      "author": "Atelier des Naudin",
+      "licence": "Carte historique du domaine public ; conditions de la numérisation CHR à vérifier",
+      "credit": "Institut géographique national (IGN) — Comité d’Histoire Régionale, C42 / Z01-01",
+      "aiGenerated": false,
+      "viewpoint": null,
+      "placeIds": [
+        "champigneulles",
+        "centre-ancien",
+        "papeterie",
+        "chapelle-notre-dame-de-pitie"
+      ],
+      "sourceIds": [
+        "src-naudin-c42-z01-01"
+      ]
     }
   ],
   "reconstructions": [

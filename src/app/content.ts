@@ -161,9 +161,10 @@ export function periodRange(p: Period): string {
 /**
  * Version des restitutions filigranées. Le contenu change sans que le nom du fichier change :
  * ce paramètre évite que le CDN ou le navigateur ressorte une ancienne version sans filigrane
- * (cache d'une semaine). À incrémenter si `scripts/restitutions-web.py` modifie le rendu.
+ * (cache d'une semaine). Pendant un déploiement, l'ancien conteneur peut encore répondre : la version 1
+ * a ainsi été mise en cache sans filigrane, d'où la version 2. À incrémenter si `scripts/restitutions-web.py` modifie le rendu.
  */
-const RESTITUTION_VERSION = '?v=filigrane-1';
+const RESTITUTION_VERSION = '?v=filigrane-2';
 const RESTITUTION_URL = /^\/media\/(reconstitutions|illustrations)\/.+\.webp$/;
 
 /** Adresse de l'image en pleine définition. */

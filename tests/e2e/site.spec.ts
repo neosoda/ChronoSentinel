@@ -289,3 +289,17 @@ test('les archives distinguent les plans originaux des couches géoréférencée
   await expect(plans.getByRole('link', { name: 'Ouvrir sur la carte' })).toHaveCount(0);
   await noHorizontalOverflow(page);
 });
+
+
+test('la comparaison ne substitue pas silencieusement une carte actuelle', async ({ page }) => {
+  // Les deux couches demandées restent distinctes, même lorsque le réseau est indisponible.
+  await page.route('https://data.geopf.fr/**', route => route.abort());
+  await page.route('https://tile.openstreetmap.org/**', route => route.abort());
+  await page.goto('/explorer?comparer=etat-major-40,ortho-ign');
+  const cmp = page.getByTestId('compare');
+  await expect(cmp).toBeVisible();
+  await expect(cmp.getByRole('status')).toContainText('Carte indisponible', { timeout: 25000 });
+  await expect(cmp.getByRole('status')).toContainText('Aucun fond de remplacement');
+  await expect(cmp.getByLabel('Avant')).toHaveValue('etat-major-40');
+  await expect(cmp.getByLabel('Après')).toHaveValue('ortho-ign');
+});

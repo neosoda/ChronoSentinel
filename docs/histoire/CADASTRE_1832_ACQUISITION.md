@@ -45,3 +45,12 @@ La [notice individuelle Limédia](https://galeries.limedia.fr/ark:/31124/d7phzq3
 **AD54 :** Pour un musée numérique historique consacré à Champigneulles, je recherche les reproductions numériques des dix feuilles du cadastre napoléonien recensées page 9 de votre inventaire (tableau d'assemblage et sections A à F, 1832 et feuilles non datées). Pourriez-vous m'indiquer leurs cotes exactes, liens de consultation/téléchargement, résolution disponible et conditions de réutilisation pour une publication web avec géoréférencement et crédit de la source ?
 
 **Bibliothèques de Nancy :** Je recherche les deux planches de la Notice sur la commune de Champigneulles, Ms. 820 (113), PL_1 (bourg 1888) et PL_2 (territoire en 1832), identifiants B543956101M00820_113_PL_1 et _PL_2. Pourriez-vous me confirmer les URL de notice et, si disponibles, les manifestes IIIF, les fichiers haute résolution, la rubrique « droit » et le crédit exact à mentionner pour une diffusion et une superposition cartographique sur un musée numérique gratuit ?
+
+
+## Contacts vérifiés le 23/12/2026
+
+- AD54 : archives54@departement54.fr, [fiche CCFr mise à jour le 12/03/2026](https://ccfr.bnf.fr/portailccfr/ark:/16871/0029271), [formulaire officiel](https://archives.meurthe-et-moselle.fr/contactez-nous).
+- Bibliothèque Stanislas : bibliotheque@nancy.fr, [page officielle de la Ville](https://www.nancy.fr/culture/bibliotheques-mediatheques-de-nancy/bibliotheque-stanislas), [service SARA de recherche et reproduction](https://demarches.nancy.fr/culture-et-loisirs/bibliotheques-sara/), [formulaire Limédia HD](https://galeries.limedia.fr/contact/).
+- Allmaps : [recherche de cartes couvrant le centre de Champigneulles](https://annotations.allmaps.org/maps?intersects=48.733,6.15&limit=10) selon la [documentation](https://docs.allmaps.org/guides/discover-maps). La requête n'a pas pu être ouverte ici ; aucune carte nouvelle n'est attestée par ce résultat.
+
+Aucune demande envoyée, aucun frais engagé. Le code de comparaison est corrigé pour ne pas substituer silencieusement un fond moderne à une carte ancienne indisponible ; recette navigateur restante.

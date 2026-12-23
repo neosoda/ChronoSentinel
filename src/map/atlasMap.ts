@@ -194,6 +194,7 @@ export class AtlasMap {
   private catalogue: Map<string, MapLayer>;
   private ready: Promise<void>;
   private wantedBasemap: string | null = null;
+  private allowBasemapFallback = true;
   private activeBasemap: string | null = null;
   private tileOk = 0;
   private tileErr = 0;
@@ -397,8 +398,9 @@ export class AtlasMap {
   }
 
   // ------------------------------------------------------------- fonds
-  async setBasemap(id: string | null) {
+  async setBasemap(id: string | null, allowFallback = true) {
     await this.ready;
+    this.allowBasemapFallback = allowFallback;
     this.wantedBasemap = id;
     this.applyBasemap(id);
   }
@@ -418,7 +420,7 @@ export class AtlasMap {
     }
     m.addSource('basemap', {
       type: 'raster', ...rasterSource(def), tileSize: def.tileSize,
-      attribution: sourceAttribution(id, def.attribution),
+      attribution: sourceAttribution(def.id, def.attribution),
     });
     m.addLayer({ id: 'basemap', type: 'raster', source: 'basemap', paint: { 'raster-fade-duration': 150 } }, this.firstOverlayId());
     this.opts.onBasemapState?.('loading', id);
@@ -434,7 +436,7 @@ export class AtlasMap {
     this.tileErr++;
     if (this.tileOk > 0 || this.tileErr < 3) return;
     // Bascule automatique : fond choisi → OSM → hors ligne.
-    if (this.activeBasemap && this.activeBasemap !== FALLBACK_BASEMAP && this.catalogue.has(FALLBACK_BASEMAP)) {
+    if (this.allowBasemapFallback && this.activeBasemap && this.activeBasemap !== FALLBACK_BASEMAP && this.catalogue.has(FALLBACK_BASEMAP)) {
       this.applyBasemap(FALLBACK_BASEMAP);
       this.opts.onBasemapState?.('fallback', FALLBACK_BASEMAP);
     } else if (this.activeBasemap) {

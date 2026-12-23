@@ -5,6 +5,7 @@ import { brotliCompressSync, brotliDecompressSync } from 'node:zlib';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { buildApp, canTransition, pickEncoding, sameOrigin } from '../../server/app';
 import { hashPassword, Sessions, verifyPassword } from '../../server/auth';
+import { Store } from '../../server/store';
 
 const PASSWORD = 'mot-de-passe-de-test-123';
 let app: Awaited<ReturnType<typeof buildApp>>['app'];
@@ -148,6 +149,26 @@ describe('administration', () => {
     expect((await admin('POST', `/api/admin/entities/media/${id}/status`, { status: 'publie' })).statusCode).toBe(409);
     expect((await app.inject({ method: 'GET', url: '/api/atlas' })).body).not.toContain(id);
     expect((await admin('DELETE', `/api/admin/entities/media/${id}`)).statusCode).toBe(200);
+  });
+  it('une ancienne restitution hors catalogue reste masquée sans bloquer l’administration', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'chrono-legacy-'));
+    const legacy = JSON.parse(readFileSync('data/seed/corpus.json', 'utf8'));
+    const model = legacy.media.find((m: { aiGenerated: boolean; status: string }) => m.aiGenerated && m.status === 'publie');
+    for (const id of ['ia-ancienne-1', 'ia-ancienne-2']) {
+      legacy.media.push({ ...model, id, url: `/media/uploads/${id}.webp`, thumbUrl: undefined });
+    }
+    writeFileSync(join(dir, 'corpus.json'), JSON.stringify(legacy));
+    writeFileSync(join(dir, 'history.jsonl'), `${JSON.stringify({ at: new Date().toISOString(), action: 'update', type: 'media', id: 'ia-ancienne-1' })}\n`);
+    const store = new Store(dir, 'data/seed/corpus.json');
+    await store.init();
+    expect(store.corpus.media.some(m => m.id === 'ia-ancienne-1')).toBe(true);
+    expect(store.publicInput().media.some(m => m.id.startsWith('ia-ancienne-'))).toBe(false);
+    const drop = (id: string) => store.mutate(c => {
+      c.media = c.media.filter(m => m.id !== id);
+      return { result: true, history: { action: 'delete', type: 'media', id, summary: 'test' } };
+    });
+    await expect(drop('ia-ancienne-1')).resolves.toBe(true);
+    await expect(drop('ia-ancienne-2')).resolves.toBe(true);
   });
   it('refuse une publication par modification directe', async () => {
     const r = await admin('PUT', '/api/admin/entities/places/anciens-moulins', {

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { Corpus, Media } from '../../shared/schema';
-import { depictedLabel, srcSet, thumbOf } from '../app/content';
+import { depictedLabel, srcSet, thumbOf, urlOf } from '../app/content';
 
 /** Mention obligatoire de toute image générée : jamais présentée comme un document. */
 export function AiNotice({ compact = false }: { compact?: boolean }) {
@@ -11,14 +11,16 @@ export function Picture({ m, sizes = '100vw', eager = false, thumb = false, clas
   m: Media; sizes?: string; eager?: boolean; thumb?: boolean; className?: string;
 }) {
   const set = srcSet(m);
+  // Recadrage calé à droite : le filigrane incrusté en bas à droite reste entier dans les vignettes.
+  const cls = [m.aiGenerated && 'has-watermark', className].filter(Boolean).join(' ') || undefined;
   const [failed, setFailed] = useState(false);
   // Réseau lent, hors ligne ou hébergeur injoignable : un cadre neutre plutôt qu'une icône cassée.
   if (failed) return <span className={`img-fallback ${className ?? ''}`} role="img" aria-label={m.alt} data-msg="Image momentanément indisponible" />;
   return (
     <img
       onError={() => setFailed(true)}
-      className={className}
-      src={thumb ? thumbOf(m) : m.url}
+      className={cls}
+      src={thumb ? thumbOf(m) : urlOf(m)}
       srcSet={set}
       sizes={set ? sizes : undefined}
       alt={m.alt}

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Corpus, Media } from '../../shared/schema';
-import { depictedLabel, reconstructionOf, srcSet } from '../app/content';
+import { depictedLabel, reconstructionOf, srcSet, urlOf } from '../app/content';
 import { AiNotice, Credit, KIND_LABELS } from './Figure';
 import { Icon } from './Icon';
 import { ArchiveZoom } from './ArchiveZoom';
@@ -68,7 +68,7 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
       >
         {failed ? <span className="img-fallback" role="img" aria-label={m.alt} data-msg="Image momentanément indisponible" /> : <img
           key={m.id}
-          src={m.url}
+          src={urlOf(m)}
           onError={() => setFailed(true)}
           srcSet={zoom > 1 ? undefined : srcSet(m)}
           sizes="100vw"

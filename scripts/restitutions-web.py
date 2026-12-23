@@ -28,10 +28,11 @@ def watermark(image):
     padding = max(3, round(width * 0.012))
     size = max(12, round(width * 0.026))
     while True:
+        # Pas de police de repli : celle de Pillow n'a pas les accents (« G□n□r□e »).
         try:
             font = ImageFont.truetype('DejaVuSans.ttf', size)
         except OSError:
-            font = ImageFont.load_default(size=size)
+            sys.exit('Police DejaVu Sans introuvable : installer font-dejavu (Alpine) ou fonts-dejavu-core (Debian).')
         left, top, right, bottom = draw.textbbox((0, 0), LABEL, font=font)
         tw, th = right - left, bottom - top
         if tw + 2 * padding + 2 * margin <= width or size <= 8:

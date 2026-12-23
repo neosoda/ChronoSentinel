@@ -446,7 +446,13 @@ export class Store {
       const draft = structuredClone(this.corpus);
       const { result, history } = fn(draft);
       const next = Corpus.parse(draft);
-      const errors = [...checkIntegrity(next), ...this.publicationIssues(next)].filter((i) => i.level === 'error');
+      // Une ancienne entrée hors catalogue est déjà masquée du public : elle ne doit pas bloquer
+      // les autres modifications, sinon deux entrées de ce type figeraient toute l’administration.
+      const known = new Set(this.publicationIssues(this.corpus).map((i) => i.entity));
+      const errors = [
+        ...checkIntegrity(next),
+        ...this.publicationIssues(next).filter((i) => !known.has(i.entity)),
+      ].filter((i) => i.level === 'error');
       if (errors.length) throw new IntegrityError(errors);
       this.corpus = next;
       await this.persist();

@@ -1,5 +1,9 @@
 # Registre de sources et preuves
 
+## Acquisition du 23 décembre 2026 — cartes des Naudin
+
+Trois extraits fournis par Neo et examinés visuellement, associés aux notices du Comité d’Histoire Régionale. Les levés de l’atelier sont datés de 1728–1739 ; la date de chaque feuille demeure inconnue. Voir [dossier Naudin](NAUDIN_FRAGMENTS.md) (provenance, empreintes, observations et droits). Les notices sont intégrées au musée, pas les images : accord préalable du détenteur requis. Aucun point d’appui ou géoréférencement validé.
+
 ## Acquisition du 23 décembre 2026 — Cadastre napoléonien
 
 - **src-ad54-cadastre-inventaire** — [AD54, Liste des plans cadastraux napoléoniens disponibles à la consultation en ligne, p. 9](https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Fichier/Archives_En_Ligne/Plans_Cadastres_Complet_Site.pdf#page=9). Texte et capture de la page contrôlés le 23/12/2026. Champigneulles : TA 1 (sans date), A 1, B 1, C 3, D 1, E 2, F 1, soit 10 feuilles. A–D et F : 1832 ; E : 1832 et sans date. Attesté pour l’inventaire, non pour le contenu des feuilles. La référence FRAD054 2 Num 162/01 à 10 demeure rapportée par France Cadastre, pas confirmée dans ce PDF. Les 7 plans annoncés par l’agrégateur correspondent à une présentation différente dont l’exhaustivité n’est pas établie.

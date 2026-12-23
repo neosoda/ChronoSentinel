@@ -59,6 +59,7 @@ export class Store {
       await this.addApprovedCharter();
       await this.addApprovedTimeline();
       await this.refreshCadastreInventory();
+      await this.addNaudinNotices();
       await this.refreshCaptions();
       await this.withdrawSelectedPhotos();
     }
@@ -174,6 +175,36 @@ export class Store {
       reference: updated.reference, rights: updated.rights,
       sourceIds: [...target.sourceIds, sourceId], updatedAt: updated.updatedAt });
     if (checkIntegrity(draft).some(i => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  /** Notices publiques seules : aucun fichier image ni géoréférencement de travail. */
+  private async addNaudinNotices() {
+    if (!existsSync(this.seedFile)) return;
+    const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+    const deleted = await this.deletedIds();
+    const draft = structuredClone(this.corpus);
+    let changed = false;
+    for (const id of ['doc-naudin-c05-z03-03', 'doc-naudin-c06-z03-01', 'doc-naudin-c42-z01-01']) {
+      if (deleted.has(id) || draft.documents.some(d => d.id === id)) continue;
+      const doc = seed.documents.find(d => d.id === id && d.status === 'publie');
+      if (!doc || !doc.sourceIds.length || doc.placeIds.some(id => deleted.has(id) || !draft.places.some(p => p.id === id && p.status === 'publie'))) continue;
+      if (!doc.sourceIds.every(id => {
+        if (deleted.has(id)) return false;
+        const source = draft.sources.find(s => s.id === id);
+        return source ? source.status === 'publie' : seed.sources.some(s => s.id === id && s.status === 'publie');
+      })) continue;
+      for (const source of seed.sources) {
+        if (doc.sourceIds.includes(source.id) && !draft.sources.some(s => s.id === source.id)) draft.sources.push(source);
+      }
+      draft.documents.push(doc);
+      for (const place of draft.places) {
+        if (doc.placeIds.includes(place.id) && !place.documentIds.includes(id)) place.documentIds.push(id);
+      }
+      changed = true;
+    }
+    if (!changed || checkIntegrity(draft).some(i => i.level === 'error')) return;
     this.corpus = draft;
     await this.persist();
   }

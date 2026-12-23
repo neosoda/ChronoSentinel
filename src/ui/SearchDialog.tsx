@@ -7,7 +7,7 @@ import { periodRange } from '../app/content';
 
 interface Hit { key: string; label: string; hint: string; href: string; group: string }
 
-/** Recherche globale (lieux, époques, événements, personnages). Raccourcis : « / » ou Ctrl+K. */
+/** Recherche globale (lieux, époques, événements, personnages, documents). Raccourcis : « / » ou Ctrl+K. */
 export function SearchDialog({ corpus, open, onClose }: { corpus: Corpus | null; open: boolean; onClose: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const input = useRef<HTMLInputElement>(null);
@@ -25,6 +25,7 @@ export function SearchDialog({ corpus, open, onClose }: { corpus: Corpus | null;
     if (!corpus) return [];
     const n = norm(q.trim());
     const out: Hit[] = [];
+    const docs: Hit[] = [];
     if (!n) {
       // Suggestions d'entrée : lieux phares et époques.
       for (const id of ['saint-barthelemy', 'chateau-de-bas', 'eglise-saint-epvre', 'brasserie', 'fourasse']) {
@@ -48,7 +49,14 @@ export function SearchDialog({ corpus, open, onClose }: { corpus: Corpus | null;
     }
     for (const p of corpus.people)
       if (norm(p.name).includes(n)) out.push({ key: `h-${p.id}`, label: p.name, hint: p.roles[0] ?? 'Personnage', href: p.placeIds[0] ? paths.place(p.placeIds[0]) : paths.places, group: 'Personnages' });
-    return out.slice(0, 14);
+    for (const d of corpus.documents)
+      if (norm(`${d.title} ${d.reference}`).includes(n)) {
+        const section = d.id === 'doc-charte-gauzelin-938' ? 'charte-gauzelin' : d.id.startsWith('doc-naudin-') ? 'naudin' : 'documents';
+        docs.push({ key: `d-${d.id}`, label: d.title, hint: d.date?.label || 'Document', href: paths.archives(section), group: 'Documents' });
+      }
+    // Quelques places réservées aux documents, sinon masqués par une recherche large.
+    const kept = docs.slice(0, Math.max(3, 14 - out.length));
+    return [...out.slice(0, 14 - kept.length), ...kept];
   }, [corpus, q]);
 
   const choose = (h?: Hit) => {
@@ -62,7 +70,7 @@ export function SearchDialog({ corpus, open, onClose }: { corpus: Corpus | null;
     <dialog ref={dialog} className="search-dialog" aria-label="Rechercher" onClose={onClose} onClick={(e) => { if (e.target === dialog.current) onClose(); }}>
       <div className="search-box">
         <label className="search-field">
-          <span className="sr-only">Rechercher un lieu, une époque, un événement ou un personnage</span>
+          <span className="sr-only">Rechercher un lieu, une époque, un événement, un personnage ou un document</span>
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" className="icon"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4" /></svg>
           <input
             ref={input}

@@ -6,6 +6,7 @@
  * client (typage). Les géométries sont en GeoJSON WGS84 (lon, lat).
  */
 import { z } from 'zod';
+import { ENTITY_TYPES } from './entityTypes';
 
 // ---------------------------------------------------------------------------
 // Énumérations
@@ -396,21 +397,7 @@ export const ResearchNote = z.object({
 });
 export type ResearchNote = z.infer<typeof ResearchNote>;
 
-export const ENTITY_TYPES = [
-  'places',
-  'events',
-  'people',
-  'periods',
-  'stories',
-  'sources',
-  'claims',
-  'documents',
-  'media',
-  'reconstructions',
-  'mapLayers',
-  'researchNotes',
-  'relationships',
-] as const;
+export { ENTITY_TYPES };
 export const EntityType = z.enum(ENTITY_TYPES);
 export type EntityType = z.infer<typeof EntityType>;
 

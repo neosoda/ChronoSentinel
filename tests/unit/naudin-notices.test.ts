@@ -55,4 +55,24 @@ describe('collection documentaire Naudin', () => {
       expect(restart.corpus.documents.filter(d => ids.includes(d.id))).toHaveLength(2);
     } finally { rmSync(dir, { recursive: true, force: true }); }
   });
+  it('remplace l’ancienne notice technique sans toucher aux rattachements ni aux textes modifiés', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'cs-naudin-texte-'));
+    try {
+      const c = load();
+      const seedAccess = (id: string) => load().sources.find(s => s.id === id)!.access;
+      const old = (id: string, height: number) => seedAccess(id).replace(/^Notice/, `Extrait JPEG fourni par Neo le 23/12/2026, 2000 × ${height} pixels ; notice`);
+      c.sources.find(s => s.id === 'src-naudin-c05-z03-03')!.access = old('src-naudin-c05-z03-03', 1444);
+      c.sources.find(s => s.id === 'src-naudin-c06-z03-01')!.access = old('src-naudin-c06-z03-01', 1444);
+      c.sources.find(s => s.id === 'src-naudin-c42-z01-01')!.access = 'Texte administré.';
+      const places = c.documents.find(d => d.id === ids[1])!.placeIds;
+      writeFileSync(join(dir, 'corpus.json'), JSON.stringify(c));
+      writeFileSync(join(dir, 'history.jsonl'), '{"action":"update"}\n');
+      const store = new Store(dir, seedFile);
+      await store.init();
+      const access = (id: string) => store.corpus.sources.find(s => s.id === id)!.access;
+      for (const id of ['src-naudin-c05-z03-03', 'src-naudin-c06-z03-01']) expect(access(id)).toBe(seedAccess(id));
+      expect(access('src-naudin-c42-z01-01')).toBe('Texte administré.');
+      expect(store.corpus.documents.find(d => d.id === ids[1])!.placeIds).toEqual(places);
+    } finally { rmSync(dir, { recursive: true, force: true }); }
+  });
 });

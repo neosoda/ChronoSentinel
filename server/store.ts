@@ -217,19 +217,33 @@ export class Store {
     const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
     const deleted = await this.deletedIds();
     const draft = structuredClone(this.corpus);
-    const previous: Record<string, string> = {"src-naudin-c06-z03-01":"Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1444 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. On distingue Champigneulles au débouché d’un vallon boisé, à proximité de la Meurthe. Le bourg, les chemins et les zones humides sont figurés. La lecture des inscriptions du vallon reste à préciser.","src-naudin-c42-z01-01":"Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1443 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le village est nommé « Champigneule ». Un moulin à papier est indiqué à l’ouest du bourg ; le tracé des chemins, le relief et la vallée de la Meurthe sont figurés. La position exacte des bâtiments n’est pas établie."};
+    const previous: Record<string, string[]> = {
+      'src-naudin-c05-z03-03': [
+        "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1444 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le Bois de Haye, les vallées et le réseau de chemins autour de Nancy et Toul sont figurés. Champigneulles est répertorié dans l’index de cette zone ; le bourg n’est pas localisé avec certitude sur l’extrait.",
+      ],
+      'src-naudin-c06-z03-01': [
+        "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1444 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. On distingue Champigneulles au débouché d’un vallon boisé, à proximité de la Meurthe. Le bourg, les chemins et les zones humides sont figurés. La lecture des inscriptions du vallon reste à préciser.",
+        "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1444 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le bourg est figuré au débouché du vallon boisé, près de la Meurthe. Au nord du bourg, on lit « N. D. de Pitié » ; à l’ouest, « M. à Papier ». Au sud, l’inscription semble désigner une tuilerie (lecture à confirmer). Les symboles ne permettent pas de fixer l’emprise actuelle de ces bâtiments.",
+      ],
+      'src-naudin-c42-z01-01': [
+        "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1443 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le village est nommé « Champigneule ». Un moulin à papier est indiqué à l’ouest du bourg ; le tracé des chemins, le relief et la vallée de la Meurthe sont figurés. La position exacte des bâtiments n’est pas établie.",
+        "Extrait JPEG fourni par Neo le 23/12/2026, 2000 × 1443 pixels ; notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le village est nommé « Champigneule ». Au nord, la mention « N. D. de Pitié » accompagne un symbole ; à l’ouest, « Moulin à Papier » apparaît dans le vallon. Les chemins, les reliefs et la Meurthe sont figurés. Les deux feuilles ne constituent pas nécessairement des témoignages indépendants.",
+      ],
+    };
     let changed = false;
-    for (const [sourceId, access] of Object.entries(previous)) {
+    for (const [sourceId, texts] of Object.entries(previous)) {
       const current = draft.sources.find(s => s.id === sourceId && s.status === 'publie');
       const revised = seed.sources.find(s => s.id === sourceId && s.status === 'publie');
       const docId = sourceId.replace(/^src-/, 'doc-');
       const doc = draft.documents.find(d => d.id === docId && d.status === 'publie');
       const next = seed.documents.find(d => d.id === docId && d.status === 'publie');
       if (!current || !revised || !doc || !next || deleted.has(sourceId) || deleted.has(docId)
-        || current.access !== access || !doc.sourceIds.includes(sourceId)
-        || doc.placeIds.length !== 1 || doc.placeIds[0] !== 'champigneulles') continue;
+        || !texts.includes(current.access) || current.access === revised.access || !doc.sourceIds.includes(sourceId)) continue;
       current.access = revised.access;
       current.updatedAt = revised.updatedAt;
+      changed = true;
+      // Rattachements complétés seulement s'ils n'ont pas été modifiés depuis l'import initial.
+      if (doc.placeIds.length !== 1 || doc.placeIds[0] !== 'champigneulles') continue;
       for (const id of next.placeIds) {
         const place = draft.places.find(p => p.id === id && p.status === 'publie');
         if (!place || deleted.has(id)) continue;
@@ -237,7 +251,6 @@ export class Store {
         if (!place.documentIds.includes(docId)) place.documentIds.push(docId);
       }
       doc.updatedAt = next.updatedAt;
-      changed = true;
     }
     if (!changed || checkIntegrity(draft).some(i => i.level === 'error')) return;
     this.corpus = draft;
@@ -359,12 +372,12 @@ export class Store {
   /**
    * Un volume persistant conserve le corpus d'un déploiement précédent. Le corpus
    * initial livré avec une nouvelle version le remplace seulement s'il est plus
-   * récent et si aucune modification n'a été faite dans l'administration
-   * (journal vide) : les éditions humaines ne sont jamais écrasées.
+   * récent et si aucune modification n'a été faite dans l'administration :
+   * les éditions humaines ne sont jamais écrasées.
    */
   private async seedSupersedes(): Promise<boolean> {
     if (!existsSync(this.seedFile)) return false;
-    if (existsSync(this.historyFile) && (await readFile(this.historyFile, 'utf8')).trim()) return false;
+    if (await this.hasEditorialHistory()) return false;
     try {
       const stored = JSON.parse(await readFile(this.corpusFile, 'utf8')) as { generatedAt?: string };
       const seed = JSON.parse(await readFile(this.seedFile, 'utf8')) as { generatedAt?: string };
@@ -372,6 +385,24 @@ export class Store {
     } catch {
       return false;
     }
+  }
+
+  /**
+   * Vrai si le journal contient autre chose que des connexions. Une tentative de
+   * connexion (même refusée) ne modifie pas le corpus et ne doit pas bloquer les
+   * mises à jour ; une ligne illisible est traitée comme une modification.
+   */
+  private async hasEditorialHistory(): Promise<boolean> {
+    if (!existsSync(this.historyFile)) return false;
+    const lines = (await readFile(this.historyFile, 'utf8')).split('\n').filter((l) => l.trim());
+    return lines.some((line) => {
+      try {
+        const e = JSON.parse(line) as Partial<HistoryEntry>;
+        return !(e.action === 'status' && !e.type && !e.id);
+      } catch {
+        return true;
+      }
+    });
   }
 
   private async persist() {

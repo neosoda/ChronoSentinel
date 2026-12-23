@@ -481,7 +481,11 @@ export async function buildApp(opts: AppOptions) {
       },
     });
     app.setNotFoundHandler((req, reply) => {
-      if (req.method === 'GET' && !req.url.startsWith('/api/') && !req.url.startsWith('/media/uploads/')) {
+      // Seules les pages de l'application reçoivent index.html : un fichier absent (image, script
+      // d'un ancien déploiement, robots.txt) doit répondre 404, pas du HTML en 200.
+      const path = req.url.split('?')[0];
+      const isFile = /^\/(api|assets|media|geo)(\/|$)/.test(path) || /\.[a-z0-9]{2,11}$/i.test(path);
+      if ((req.method === 'GET' || req.method === 'HEAD') && !isFile) {
         return reply.type('text/html').header('cache-control', 'no-cache').sendFile('index.html', webDir);
       }
       return reply.code(404).send({ error: 'Introuvable' });

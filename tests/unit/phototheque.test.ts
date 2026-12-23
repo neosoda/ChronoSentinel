@@ -35,7 +35,13 @@ describe('fonds de la maison forestière', () => {
     expect(mf.filter((m) => m.kind === 'document').map((m) => m.id)).toEqual(['photo-mf-morius-1868']);
     // Aucune date inventée pour les photographies non datées.
     expect(mf.filter((m) => m.kind === 'photo_contemporaine').every((m) => m.year === null && m.dateLabel === '')).toBe(true);
-    for (const m of mf) for (const u of [m.url, m.thumbUrl!]) expect(existsSync(join('public', u))).toBe(true);
+    // Une photo retirée ne doit plus être accessible par son adresse directe.
+    for (const m of mf) for (const u of [m.url, m.thumbUrl!]) expect(existsSync(join('public', u))).toBe(m.status === 'publie');
+  });
+
+  it('ne sert aucun fichier d’un média non publié', () => {
+    for (const m of corpus.media.filter((x) => x.status !== 'publie' && x.url.startsWith('/media/')))
+      expect(existsSync(join('public', m.url)), m.id).toBe(false);
   });
 
   it('ne met pas en couverture un dessin dont le sujet reste à confirmer', () => {

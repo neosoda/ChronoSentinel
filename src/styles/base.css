@@ -45,6 +45,7 @@ dialog { color: inherit; }
 .wrap { width: 100%; max-width: calc(var(--wrap) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
 .wrap-wide { width: 100%; max-width: calc(var(--wrap-wide) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
 .page { flex: 1; }
+.page:focus { outline: none; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; }

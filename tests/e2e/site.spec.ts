@@ -267,13 +267,14 @@ test('aucun débordement horizontal aux largeurs courantes', async ({ page, isMo
 test('la photothèque propose un zoom détaillé sur les cartes postales authentiques', async ({ page }) => {
   await page.goto('/archives/photos');
   await page.getByRole('button', { name: /Cartes postales/ }).click();
-  await page.getByRole('button', { name: /Agrandir/ }).first().click();
+  // Le zoom détaillé est réservé aux archives hébergées par le site (les images distantes ne l'ont pas).
+  await page.locator('.figure-open:has(img[src^="/media/"])').first().click();
   const viewer = page.getByRole('dialog', { name: /Visionneuse/ });
   await viewer.getByRole('button', { name: 'Zoom détaillé', exact: true }).click();
   const detail = viewer.getByRole('group', { name: 'Zoom détaillé de l’archive' });
   await expect(detail).toBeVisible();
-  await expect(detail.getByRole('button', { name: 'Zoomer en détail' })).toBeEnabled({ timeout: 15000 });
-  await detail.getByRole('button', { name: 'Zoomer en détail' }).click();
+  await expect(detail.getByRole('button', { name: 'Zoomer en détail', exact: true })).toBeEnabled({ timeout: 15000 });
+  await detail.getByRole('button', { name: 'Zoomer en détail', exact: true }).click();
   await viewer.getByRole('button', { name: 'Zoom détaillé', exact: true }).click();
   await expect(detail).toHaveCount(0);
   await expect(viewer.getByRole('button', { name: 'Zoomer', exact: true })).toBeVisible();
@@ -302,4 +303,25 @@ test('la comparaison ne substitue pas silencieusement une carte actuelle', async
   await expect(cmp.getByRole('status')).toContainText('Aucun fond de remplacement');
   await expect(cmp.getByLabel('Avant')).toHaveValue('etat-major-40');
   await expect(cmp.getByLabel('Après')).toHaveValue('ortho-ign');
+});
+
+
+test('titre, focus et adresse inconnue suivent la navigation', async ({ page }) => {
+  await page.goto('/lieux/chateau-de-bas');
+  await expect(page).toHaveTitle(/Château de Bas/);
+  await page.getByRole('link', { name: /Tous les lieux/ }).click();
+  await expect(page).toHaveTitle('Les lieux — ChronoSentinel');
+  await expect(page.locator('#contenu')).toBeFocused();
+  await page.getByRole('link', { name: /retour à l’accueil/ }).click();
+  await expect(page).toHaveTitle('ChronoSentinel — Champigneulles');
+  await page.goto('/page-inconnue');
+  await expect(page.getByRole('heading', { level: 1, name: 'Cette page n’existe pas' })).toBeVisible();
+});
+
+test('la recherche globale trouve les documents d’archives', async ({ page }) => {
+  await page.goto('/lieux');
+  await page.getByRole('button', { name: 'Rechercher', exact: true }).click();
+  await page.getByRole('dialog', { name: 'Rechercher' }).getByRole('combobox').fill('gauzelin');
+  await page.getByRole('option', { name: /Gauzelin/ }).last().click();
+  await expect(page).toHaveURL(/\/archives\/charte-gauzelin$/);
 });

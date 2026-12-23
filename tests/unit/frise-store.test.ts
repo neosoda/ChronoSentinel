@@ -5,7 +5,7 @@ import { expect, it } from 'vitest';
 import { Store } from '../../server/store';
 import { Corpus } from '../../shared/schema';
 import { checkIntegrity, toPublicCorpus } from '../../shared/logic';
-import { eventsOfPeriod } from '../../src/app/content';
+import { eventsOfPeriod, periodOfEvent } from '../../src/app/content';
 
 const SEED = 'data/seed/corpus.json';
 
@@ -22,6 +22,16 @@ it('les nouveaux jalons sont sourcés, publics et visibles dans une époque', as
     for (const id of event.placeIds) expect(publicCorpus.places.find(p => p.id === id)?.eventIds).toContain(event.id);
   }
   expect(added.find(e => e.id === 'evt-frise-disparition-sb')?.certainty).toBe('hypothetique');
+});
+
+it('classe chaque événement dans une seule époque, celle qui recouvre le mieux ses dates', async () => {
+  const c = toPublicCorpus(Corpus.parse(JSON.parse(await readFile(SEED, 'utf8'))));
+  for (const e of c.events) expect(c.periods.filter(p => eventsOfPeriod(c, p).includes(e)), e.id).toHaveLength(1);
+  const of = (start: number | null, end: number | null) => periodOfEvent(c.periods, { start, end })?.id;
+  expect(of(401, 700)).toBe('haut-moyen-age');
+  expect(of(1201, 1400)).toBe('bas-moyen-age');
+  expect(of(1888, null)).toBe('xixe');
+  expect(of(null, null)).toBeUndefined();
 });
 
 it('migre le lot sans écraser les textes, ni réintroduire les événements ou sources supprimés', async () => {

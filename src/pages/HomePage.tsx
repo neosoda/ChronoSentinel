@@ -29,6 +29,7 @@ const DIPTYCHS = ['chateau-de-bas', 'gare', 'eglise-saint-epvre'];
 
 export function HomePage() {
   const { data, error } = useCorpus();
+  useEffect(() => { document.title = 'ChronoSentinel — Champigneulles'; }, []);
   return (
     <Shell section="home" corpus={data?.corpus ?? null} tone="dark" overlay>
       {error ? <Failure error={error} /> : !data ? <Loading /> : <Home corpus={data.corpus} />}

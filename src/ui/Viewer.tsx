@@ -15,6 +15,7 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
   const dialog = useRef<HTMLDialogElement>(null);
   const [zoom, setZoom] = useState(1);
   const [detail, setDetail] = useState(false);
+  const [failed, setFailed] = useState(false);
   const [pan, setPan] = useState({ x: 0, y: 0 });
   // Notice ouverte d'emblée sur grand écran ; sur téléphone l'image d'abord, la mention IA reste affichée.
   const [info, setInfo] = useState(() => typeof window === 'undefined' || window.matchMedia('(min-width: 700px)').matches);
@@ -29,7 +30,7 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
     document.documentElement.classList.add('no-scroll');
     return () => document.documentElement.classList.remove('no-scroll');
   }, []);
-  useEffect(() => { setZoom(1); setPan({ x: 0, y: 0 }); setDetail(false); drag.current = null; }, [index]);
+  useEffect(() => { setZoom(1); setPan({ x: 0, y: 0 }); setDetail(false); setFailed(false); drag.current = null; }, [index]);
   if (!m) return null;
 
   const canDetail = !m.aiGenerated && m.url.startsWith('/media/') && ['photo_ancienne', 'carte_postale', 'carte', 'document'].includes(m.kind);
@@ -65,15 +66,16 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
         onPointerCancel={() => { drag.current = null; }}
         onLostPointerCapture={() => { drag.current = null; }}
       >
-        <img
+        {failed ? <span className="img-fallback" role="img" aria-label={m.alt} data-msg="Image momentanément indisponible" /> : <img
           key={m.id}
           src={m.url}
+          onError={() => setFailed(true)}
           srcSet={zoom > 1 ? undefined : srcSet(m)}
           sizes="100vw"
           alt={m.alt}
           draggable={false}
           style={{ transform: `scale(${zoom}) translate(${pan.x}px, ${pan.y}px)` }}
-        />
+        />}
       </div>}
 
       <div className="viewer-top">

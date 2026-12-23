@@ -24,7 +24,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CATALOG = ROOT / 'resources/catalogue-iconographique.json'
 IMG = re.compile(r'\.(png|jpe?g|webp|gif|svg|tiff?)$', re.I)
-SKIP_DIRS = {'.git', 'node_modules', 'dist', '.vibe'}
+SKIP_DIRS = {'.git', 'node_modules', 'dist', '.vibe', 'test-results', 'playwright-report', 'var', 'qa'}
 INTERNAL_PREFIXES = (
     'assets/', 'docs/app-captures/', 'docs/captures/', 'docs/design/',
     'prototype/', 'frontend/public/', 'public/favicon.svg',

@@ -18,7 +18,7 @@ const NAV: { id: Section; label: string; short: string; href: string; icon: Icon
  * d'onglets au pouce sur mobile, pied de page éditorial.
  */
 export function Shell({ section, corpus, tone = 'light', overlay = false, footer = true, children }: {
-  section: Section; corpus: Corpus | null; tone?: 'light' | 'dark'; overlay?: boolean; footer?: boolean; children: ReactNode;
+  section: Section | null; corpus: Corpus | null; tone?: 'light' | 'dark'; overlay?: boolean; footer?: boolean; children: ReactNode;
 }) {
   const [search, setSearch] = useState(false);
   useEffect(() => {
@@ -35,7 +35,7 @@ export function Shell({ section, corpus, tone = 'light', overlay = false, footer
   }, []);
 
   return (
-    <div className={`shell theme-${tone} section-${section}`}>
+    <div className={`shell theme-${tone} section-${section ?? 'none'}`}>
       <a className="skip-link" href="#contenu">Aller au contenu</a>
       <header className={`site-header ${overlay ? 'is-overlay' : ''}`}>
         <a className="brand" {...linkProps(paths.home)}>

@@ -289,3 +289,20 @@ describe('fichiers statiques du client', () => {
     }
   });
 });
+
+describe('pages et fichiers absents', () => {
+  it('répond 404 pour un fichier manquant et la page pour une route de l’application', async () => {
+    const webDir = mkdtempSync(join(tmpdir(), 'cs-spa-'));
+    writeFileSync(join(webDir, 'index.html'), '<!doctype html><title>test</title>');
+    const { app: spa } = await buildApp({ dataDir: mkdtempSync(join(tmpdir(), 'cs-spa-data-')), seedFile: 'data/seed/corpus.json', webDir });
+    try {
+      for (const url of ['/assets/ancien-abc.js', '/media/absent.webp', '/robots.txt', '/api/inconnu', '/media/uploads/x.webp'])
+        expect((await spa.inject({ method: 'GET', url })).statusCode, url).toBe(404);
+      for (const method of ['GET', 'HEAD'] as const) {
+        const res = await spa.inject({ method, url: '/lieux/fourasse?x=a.b' });
+        expect(res.statusCode).toBe(200);
+        expect(res.headers['content-type']).toContain('text/html');
+      }
+    } finally { await spa.close(); }
+  });
+});

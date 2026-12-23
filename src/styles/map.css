@@ -231,4 +231,4 @@
 .raster-place.is-selected, .raster-marker.is-selected { stroke: var(--c-ivory); stroke-width: 4; }
 .raster-tools { position: absolute; top: var(--s-3); right: var(--s-3); display: grid; background: var(--c-charcoal-1); color: var(--c-paper-1); border-radius: var(--r-pill); box-shadow: var(--sh-float); }
 .raster-notice { position: absolute; top: calc(var(--target) + var(--s-5)); left: var(--s-3); max-width: min(32rem, calc(100% - 5rem)); padding: var(--s-2); background: var(--c-charcoal-1); color: var(--c-paper-1); font-size: var(--fs-xs); border-radius: var(--r-2); pointer-events: none; }
-.raster-credits { position: absolute; bottom: calc(var(--timebar-h) + var(--s-2)); right: var(--s-2); max-width: 75%; background: var(--c-ivory); color: var(--c-ink-1); font-size: var(--fs-2xs); padding: var(--s-1); pointer-events: none; }
+.raster-credits { position: absolute; bottom: calc(var(--timebar-h) + var(--s-2)); right: var(--s-2); max-width: 75%; background: var(--c-ivory); color: var(--c-ink-1); font-size: var(--fs-2xs); padding: var(--s-1); pointer-events: auto; }

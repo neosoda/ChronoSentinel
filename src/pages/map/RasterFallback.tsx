@@ -173,7 +173,7 @@ export function RasterFallback({ commune, places, layers, basemap, overlays, sel
         La carte interactive demande WebGL pour le relief 3D. Mode 2D de secours actif.
         {status.state === 'loading' ? ' Chargement du fond…' : status.state === 'offline' ? ' Fonds injoignables : limite et lieux hors ligne.' : status.state === 'fallback' ? ' Fond OpenStreetMap de secours.' : ''}
       </p>
-      <p className="raster-credits">{uniqueCredits.map(l => <span key={l.id}>{l.licenceUrl ? <a href={l.licenceUrl} target="_blank" rel="noreferrer">{l.attribution}</a> : l.attribution} · </span>)}{commune && <>Limite communale : © IGN · </>}{places.length > 0 && <>Certains repères : <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© contributeurs OpenStreetMap</a> ; cadastre DGFiP — Etalab</>}</p>
+      <p className="raster-credits">{uniqueCredits.map(l => <span key={l.id}>{l.id === 'carto-positron' ? <><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© contributeurs OpenStreetMap</a>, <a href="https://carto.com/attribution/" target="_blank" rel="noreferrer">© CARTO</a></> : l.licenceUrl ? <a href={l.licenceUrl} target="_blank" rel="noreferrer">{l.attribution}</a> : l.attribution} · </span>)}{commune && <>Limite communale : © IGN · </>}{places.length > 0 && <>Certains repères : <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© contributeurs OpenStreetMap</a> ; cadastre DGFiP — Etalab</>}</p>
     </div>
   );
 }

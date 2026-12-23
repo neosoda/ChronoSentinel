@@ -97,6 +97,7 @@ export function Viewer({ images, index, corpus, onChange, onClose }: {
         </>
       )}
 
+      {detail && !info && <p className="archive-deepzoom-credit small"><Credit m={m} /></p>}
       {info && (
         <aside className="viewer-info" aria-label="Notice de l’image">
           <p className="eyebrow">

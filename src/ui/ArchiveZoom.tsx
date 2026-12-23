@@ -26,7 +26,14 @@ export function ArchiveZoom({ media }: { media: Media }) {
       viewer.current = v;
       point.current = OSD.Point;
       v.addHandler('open', () => { if (active) setReady(true); });
-      v.addHandler('open-failed', () => { if (active) setFailed(true); });
+      v.setKeyboardNavEnabled(false);
+      let usingIIIF = false;
+      const openImage = () => { usingIIIF = false; v.open({ tileSource: { type: 'image', url: media.url } }); };
+      v.addHandler('open-failed', () => {
+        if (!active) return;
+        if (usingIIIF) openImage();
+        else setFailed(true);
+      });
       if (media.iiifInfoUrl) {
         try {
           const response = await fetch(media.iiifInfoUrl, { signal: controller.signal, credentials: 'same-origin' });
@@ -35,12 +42,14 @@ export function ArchiveZoom({ media }: { media: Media }) {
           if (!active) return;
           const base = new URL(media.iiifInfoUrl, window.location.origin).href.replace(/\/info\.json$/, '');
           // Les pyramides locales restent utilisables sur l'hôte de recette.
-          v.open({ ...info, '@id': base, id: base });
+          if (!Number.isInteger(info.width) || !Number.isInteger(info.height) || !Array.isArray(info.tiles)) throw new Error('Métadonnées IIIF invalides');
+          usingIIIF = true;
+          v.open({ tileSource: { ...info, '@id': base, id: base } });
         } catch {
-          if (active) v.open({ type: 'image', url: media.url });
+          if (active) openImage();
         }
       } else {
-        v.open({ type: 'image', url: media.url });
+        openImage();
       }
     }).catch(() => { if (active) setFailed(true); });
     return () => {

@@ -23,7 +23,8 @@
     "validate:data": "tsx scripts/validate-data.ts",
     "audit:iconographie": "python3 -I scripts/audit-iconographie.py",
     "seed": "tsx scripts/build-seed.ts",
-    "hash-password": "tsx scripts/hash-password.ts"
+    "hash-password": "tsx scripts/hash-password.ts",
+    "prepare:allmaps": "tsx scripts/prepare-allmaps-layer.ts"
   },
   "dependencies": {
     "@fastify/cookie": "^11.1.5",

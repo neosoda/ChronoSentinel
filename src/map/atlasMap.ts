@@ -5,7 +5,7 @@ import maplibregl, {
   type StyleSpecification,
 } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { Protocol } from 'pmtiles';
+import type { Protocol } from 'pmtiles';
 import type { MapLayer, Place } from '../../shared/schema';
 import { shortLabel } from './labels';
 import { markerPoints } from './markers';
@@ -19,12 +19,16 @@ export const COMMUNE_BOUNDS: LngLatBoundsLike = [
 /** Chaîne de secours des fonds : choix → OSM → rendu hors ligne (papier + données locales). */
 export const FALLBACK_BASEMAP = 'osm';
 // Un seul protocole par instance du module, sans requête avant activation d’une couche.
-const pmtilesProtocol = new Protocol();
-maplibregl.addProtocol('pmtiles', pmtilesProtocol.tile);
+let pmtilesProtocol: Promise<Protocol> | undefined;
+maplibregl.addProtocol('pmtiles', async (request, controller) => {
+  pmtilesProtocol ??= import('pmtiles').then(({ Protocol }) => new Protocol());
+  return (await pmtilesProtocol).tile(request, controller);
+});
 const rasterSource = (def: MapLayer) => def.pmtilesUrl
   ? { url: 'pmtiles://' + new URL(def.pmtilesUrl, window.location.origin).href }
   : { tiles: def.tiles, minzoom: def.minzoom, maxzoom: def.maxzoom };
 const OSM_CREDIT = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© contributeurs OpenStreetMap</a>';
+const CARTO_CREDIT = OSM_CREDIT + ', <a href="https://carto.com/attribution/" target="_blank" rel="noopener noreferrer">© CARTO</a>';
 
 export type BasemapState = 'ok' | 'loading' | 'fallback' | 'offline';
 export interface OverlayState {
@@ -413,7 +417,7 @@ export class AtlasMap {
     }
     m.addSource('basemap', {
       type: 'raster', ...rasterSource(def), tileSize: def.tileSize,
-      attribution: id === FALLBACK_BASEMAP ? OSM_CREDIT : def.attribution,
+      attribution: id === FALLBACK_BASEMAP ? OSM_CREDIT : id === 'carto-positron' ? CARTO_CREDIT : def.attribution,
     });
     m.addLayer({ id: 'basemap', type: 'raster', source: 'basemap', paint: { 'raster-fade-duration': 150 } }, this.firstOverlayId());
     this.opts.onBasemapState?.('loading', id);

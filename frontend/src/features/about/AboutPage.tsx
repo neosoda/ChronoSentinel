@@ -45,7 +45,7 @@ export default function AboutPage() {
       <section className="section" style={{ paddingTop: 0 }} aria-labelledby="credits">
         <h2 id="credits">Crédits et attributions</h2>
         <p style={{ maxWidth: 820 }}>
-          Projet porté par Neo (dépôt GitHub <a href={REPO} target="_blank" rel="noopener">neosoda/ChronoSentinel ↗</a>).
+          Projet personnel. <a href={REPO} target="_blank" rel="noopener">Code source ↗</a>. <a href="https://techsentinel.fr/mentions-legales">Coordonnées légales de l’éditeur</a>.
           Recherche historique selon le skill <code>recherche-historique</code> du projet. Fonds aérien et relief :
           © IGN (géoservices, MNT LiDAR HD, licence ouverte). Repères : corpus projet et © OpenStreetMap. Les
           illustrations sont des images générées par IA (concepts du projet) dont les droits restent à valider.

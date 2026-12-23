@@ -136,6 +136,19 @@ describe('administration', () => {
     const saved = JSON.parse(readFileSync(join(dataDir, 'corpus.json'), 'utf8'));
     expect(saved.places.some((p: { id: string }) => p.id === id)).toBe(true);
   });
+  it('refuse la publication IA hors catalogue filigrané', async () => {
+    const corpus = (await admin('GET', '/api/admin/corpus')).json();
+    const original = corpus.media.find((m: { aiGenerated: boolean; status: string }) => m.aiGenerated && m.status === 'publie');
+    const id = 'ia-test-hors-pipeline';
+    const create = await admin('POST', '/api/admin/entities/media', {
+      ...original, id, status: 'brouillon', url: '/media/uploads/test.webp', thumbUrl: undefined, placeIds: [], sourceIds: [],
+    });
+    expect(create.statusCode).toBe(201);
+    expect((await admin('POST', `/api/admin/entities/media/${id}/status`, { status: 'valide' })).statusCode).toBe(200);
+    expect((await admin('POST', `/api/admin/entities/media/${id}/status`, { status: 'publie' })).statusCode).toBe(409);
+    expect((await app.inject({ method: 'GET', url: '/api/atlas' })).body).not.toContain(id);
+    expect((await admin('DELETE', `/api/admin/entities/media/${id}`)).statusCode).toBe(200);
+  });
   it('refuse une publication par modification directe', async () => {
     const r = await admin('PUT', '/api/admin/entities/places/anciens-moulins', {
       ...(await admin('GET', '/api/admin/corpus')).json().places.find((p: { id: string }) => p.id === 'anciens-moulins'),

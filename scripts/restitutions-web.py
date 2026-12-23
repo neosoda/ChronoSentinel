@@ -86,6 +86,8 @@ done = 0
 for m in corpus['media']:
     if not m.get('aiGenerated') or m.get('status') != 'publie':
         continue
+    if m.get('thumbUrl'):
+        sys.exit(f"Vignette IA spécifique non prise en charge : {m['id']}. Utiliser les variantes automatiques.")
     src = SOURCES.get(m['url'])
     if not src:
         sys.exit(f"Source inconnue pour {m['id']} ({m['url']}) : compléter SOURCES.")

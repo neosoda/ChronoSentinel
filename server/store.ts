@@ -38,6 +38,8 @@ export interface HistoryEntry {
 export class Store {
   corpus!: Corpus;
   private queue: Promise<unknown> = Promise.resolve();
+  private approvedAi = new Map<string, { url: string; thumbUrl?: string | null }>();
+  private approvedAiUrls = new Set<string>();
   private publicCache: { version: number; body: string } | null = null;
   version = 0;
 
@@ -49,6 +51,14 @@ export class Store {
 
   async init() {
     await mkdir(this.uploadDir, { recursive: true });
+    // Le seed est le catalogue des restitutions approuvées et filigranées au build.
+    if (existsSync(this.seedFile)) {
+      const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+      for (const media of seed.media.filter(m => m.aiGenerated && m.status === 'publie')) {
+        this.approvedAi.set(media.id, { url: media.url, thumbUrl: media.thumbUrl });
+        this.approvedAiUrls.add(media.url);
+      }
+    }
     let file = existsSync(this.corpusFile) ? this.corpusFile : this.seedFile;
     if (file === this.corpusFile && (await this.seedSupersedes())) file = this.seedFile;
     const raw = JSON.parse(await readFile(file, 'utf8'));
@@ -413,13 +423,30 @@ export class Store {
     this.publicCache = null;
   }
 
+  /** Refuse les publications IA hors pipeline (y compris les modifications d’URL et imports). */
+  publicationIssues(corpus: Corpus): IntegrityIssue[] {
+    return corpus.media.flatMap((m): IntegrityIssue[] => {
+      if (m.status !== 'publie') return [];
+      const approved = this.approvedAi.get(m.id);
+      if (!m.aiGenerated && !approved && !this.approvedAiUrls.has(m.url)) return [];
+      if (m.aiGenerated && approved?.url === m.url && (approved.thumbUrl ?? null) === (m.thumbUrl ?? null)) return [];
+      return [{ level: 'error', entity: `media/${m.id}`, message: 'Restitution IA : publication via le catalogue validé et le pipeline de filigrane obligatoire.' }];
+    });
+  }
+
+  /** Masque aussi les anciennes entrées non couvertes, sans modifier le volume administré. */
+  publicInput(): Corpus {
+    const rejected = new Set(this.publicationIssues(this.corpus).map(i => i.entity));
+    return { ...this.corpus, media: this.corpus.media.filter(m => !rejected.has(`media/${m.id}`)) };
+  }
+
   /** Exécute une mutation sérialisée, valide le corpus complet puis l'enregistre. */
   mutate<T>(fn: (c: Corpus) => { result: T; history: Omit<HistoryEntry, 'at'> }): Promise<T> {
     const run = async () => {
       const draft = structuredClone(this.corpus);
       const { result, history } = fn(draft);
       const next = Corpus.parse(draft);
-      const errors = checkIntegrity(next).filter((i) => i.level === 'error');
+      const errors = [...checkIntegrity(next), ...this.publicationIssues(next)].filter((i) => i.level === 'error');
       if (errors.length) throw new IntegrityError(errors);
       this.corpus = next;
       await this.persist();

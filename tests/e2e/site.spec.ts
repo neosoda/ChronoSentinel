@@ -278,3 +278,14 @@ test('la photothèque propose un zoom détaillé sur les cartes postales authent
   await expect(detail).toHaveCount(0);
   await expect(viewer.getByRole('button', { name: 'Zoomer', exact: true })).toBeVisible();
 });
+
+
+test('les archives distinguent les plans originaux des couches géoréférencées', async ({ page }) => {
+  await page.goto('/archives/cartes');
+  const plans = page.getByRole('region', { name: 'Plans originaux et cadastre ancien' });
+  await expect(plans).toBeVisible();
+  await expect(plans.getByText('Cadastre napoléonien de Champigneulles : 10 feuilles inventoriées')).toBeVisible();
+  await expect(plans.getByRole('link', { name: 'Inventaire officiel (PDF)' })).toHaveAttribute('href', /Plans_Cadastres_Complet_Site\.pdf#page=9$/);
+  await expect(plans.getByRole('link', { name: 'Ouvrir sur la carte' })).toHaveCount(0);
+  await noHorizontalOverflow(page);
+});

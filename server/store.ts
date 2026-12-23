@@ -58,6 +58,7 @@ export class Store {
       await this.addApprovedIllustrations();
       await this.addApprovedCharter();
       await this.addApprovedTimeline();
+      await this.refreshCadastreInventory();
       await this.refreshCaptions();
       await this.withdrawSelectedPhotos();
     }
@@ -142,6 +143,37 @@ export class Store {
       changed = true;
     }
     if (!changed || checkIntegrity(draft).some(i => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  /** Mise à jour documentaire ciblée, seulement si la notice d'origine est intacte. */
+  private async refreshCadastreInventory() {
+    const id = 'doc-cadastre-napoleonien';
+    const sourceId = 'src-ad54-cadastre-inventaire';
+    const existing = this.corpus.documents.find(d => d.id === id);
+    if (!existing || existing.status !== 'publie' || existing.sourceIds.includes(sourceId)
+      || existing.title !== "Cadastre napoléonien de Champigneulles : tableau d'assemblage et sections A à F"
+      || existing.date !== null || existing.url !== 'https://france-cadastre.fr/cadastre-ancien/54/champigneulles/'
+      || existing.reference !== 'Cote AD54 FRAD054 2 Num 162/01 à 10 (tableau d’assemblage et sections A à F, non géoréférencées)'
+      || existing.rights !== 'Documents publics (à confirmer)'
+      || existing.sourceIds.length !== 1 || existing.sourceIds[0] !== 'src-france-cadastre') return;
+    if (!existsSync(this.seedFile)) return;
+    const deleted = await this.deletedIds();
+    if (deleted.has(id) || deleted.has(sourceId)) return;
+    const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+    const updated = seed.documents.find(d => d.id === id && d.status === 'publie' && d.sourceIds.includes(sourceId));
+    const source = seed.sources.find(d => d.id === sourceId && d.status === 'publie');
+    const storedSource = this.corpus.sources.find(d => d.id === sourceId);
+    if (!updated || !source || (storedSource && storedSource.status !== 'publie')) return;
+    const draft = structuredClone(this.corpus);
+    const target = draft.documents.find(d => d.id === id)!;
+    if (!storedSource) draft.sources.push(source);
+    // Les autres champs (notamment les liens aux lieux et les notes privées) restent inchangés.
+    Object.assign(target, { title: updated.title, date: updated.date, url: updated.url,
+      reference: updated.reference, rights: updated.rights,
+      sourceIds: [...target.sourceIds, sourceId], updatedAt: updated.updatedAt });
+    if (checkIntegrity(draft).some(i => i.level === 'error')) return;
     this.corpus = draft;
     await this.persist();
   }

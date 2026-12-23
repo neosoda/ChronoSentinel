@@ -1,0 +1,232 @@
+{
+  "status": "experimental_non_valide",
+  "date": "2026-12-23",
+  "crs": "EPSG:2154",
+  "method": "Ajustement affine par moindres carrés ; symboles historiques approximatifs comparés à des coordonnées d’églises contemporaines. Correspondances exactes non établies.",
+  "pixelOrigin": "Coin supérieur gauche, x vers la droite, y vers le bas",
+  "affineOrder": "a,b,c,d,e,f : E=a*x+b*y+c ; N=d*x+e*y+f",
+  "sheets": [
+    {
+      "file": "c-06_z-03-01.jpg",
+      "sha256": "ad4376bb79c1af9912727dadd006b7ce409d2c5c1ed0447343085bb9570163dd",
+      "dimensions": [
+        2000,
+        1444
+      ],
+      "affine": [
+        9.32014739728824,
+        2.296373689356642,
+        916770.0941640427,
+        0.800972475202071,
+        -9.019286068461952,
+        6859813.661417362
+      ],
+      "fit_rmse_m": 212.4,
+      "check_rmse_m": 238.6,
+      "champigneulles_error_m": 315.697,
+      "points": [
+        {
+          "name": "Marbache",
+          "pixel_x": 1140.903,
+          "pixel_y": 136.742,
+          "lon": 6.099722222222222,
+          "lat": 48.794444444444444,
+          "east": 927651.0448348079,
+          "north": 6859397.960529574,
+          "role": "fit",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 116.93
+        },
+        {
+          "name": "Custines",
+          "pixel_x": 1436.389,
+          "pixel_y": 222.89,
+          "lon": 6.141,
+          "lat": 48.792,
+          "east": 930691.8040706287,
+          "north": 6859246.17781052,
+          "role": "fit",
+          "source_url": "https://messes.info/horaires/48.82182%3A6.1173005",
+          "error_m": 293.183
+        },
+        {
+          "name": "Pompey",
+          "pixel_x": 1203.83,
+          "pixel_y": 523.723,
+          "lon": 6.12,
+          "lat": 48.76361111111111,
+          "east": 929274.9453004533,
+          "north": 6856031.012156866,
+          "role": "fit",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 85.542
+        },
+        {
+          "name": "Bouxières-aux-Dames",
+          "pixel_x": 1532.148,
+          "pixel_y": 660.466,
+          "lon": 6.16388888888889,
+          "lat": 48.75111111111111,
+          "east": 932554.1032638939,
+          "north": 6854770.6433857735,
+          "role": "fit",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 313.544
+        },
+        {
+          "name": "Maxéville",
+          "pixel_x": 1409.029,
+          "pixel_y": 1189.659,
+          "lon": 6.162222222222223,
+          "lat": 48.71138888888889,
+          "east": 932608.4824314546,
+          "north": 6850352.851590728,
+          "role": "fit",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 142.834
+        },
+        {
+          "name": "Champigneulles",
+          "pixel_x": 1465.116,
+          "pixel_y": 938.053,
+          "lon": 6.164444444444444,
+          "lat": 48.73361111111111,
+          "east": 932672.8704910598,
+          "north": 6852828.125351878,
+          "role": "check",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 315.697
+        },
+        {
+          "name": "Frouard",
+          "pixel_x": 1231.19,
+          "pixel_y": 587.992,
+          "lon": 6.123611111111111,
+          "lat": 48.75972222222222,
+          "east": 929557.271514978,
+          "north": 6855609.452986854,
+          "role": "check",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 119.116
+        }
+      ]
+    },
+    {
+      "file": "c-42_z-01-01.jpg",
+      "sha256": "f65ae3c5ceace6faa204d6bad01950f572ca0d1064e7b1840eea9d2c7f02b6f7",
+      "dimensions": [
+        2000,
+        1443
+      ],
+      "affine": [
+        10.820576306158555,
+        2.731806603990435,
+        927615.4823801988,
+        1.6082020064998714,
+        -12.795714367830442,
+        6861018.151341521
+      ],
+      "fit_rmse_m": 736.7,
+      "check_rmse_m": 739.2,
+      "champigneulles_error_m": 1037.24,
+      "points": [
+        {
+          "name": "Bouxières-aux-Dames",
+          "pixel_x": 298.222,
+          "pixel_y": 499.237,
+          "lon": 6.16388888888889,
+          "lat": 48.75111111111111,
+          "east": 932554.1032638939,
+          "north": 6854770.6433857735,
+          "role": "fit",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 485.74
+        },
+        {
+          "name": "Champenoux",
+          "pixel_x": 1532.148,
+          "pixel_y": 672.944,
+          "lon": 6.3502777777777775,
+          "lat": 48.74194444444444,
+          "east": 946289.4106581773,
+          "north": 6854317.470256684,
+          "role": "fit",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 610.542
+        },
+        {
+          "name": "Velaine-sous-Amance",
+          "pixel_x": 1272.23,
+          "pixel_y": 1028.565,
+          "lon": 6.322222222222222,
+          "lat": 48.713055555555556,
+          "east": 944363.2784593344,
+          "north": 6851021.236171824,
+          "role": "fit",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 1131.409
+        },
+        {
+          "name": "Dommartin-sous-Amance",
+          "pixel_x": 964.432,
+          "pixel_y": 704.403,
+          "lon": 6.255,
+          "lat": 48.74027777777778,
+          "east": 939296.9052794186,
+          "north": 6853839.3667646805,
+          "role": "fit",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 735.441
+        },
+        {
+          "name": "Cerville",
+          "pixel_x": 1175.103,
+          "pixel_y": 1196.801,
+          "lon": 6.309722222222222,
+          "lat": 48.675,
+          "east": 943621.6813553823,
+          "north": 6846755.355235453,
+          "role": "fit",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 838.95
+        },
+        {
+          "name": "Eulmont",
+          "pixel_x": 725.034,
+          "pixel_y": 593.613,
+          "lon": 6.223888888888889,
+          "lat": 48.75083333333333,
+          "east": 936963.092774279,
+          "north": 6854918.166450928,
+          "role": "fit",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 350.639
+        },
+        {
+          "name": "Champigneulles",
+          "pixel_x": 270.862,
+          "pixel_y": 755.01,
+          "lon": 6.164444444444444,
+          "lat": 48.73361111111111,
+          "east": 932672.8704910598,
+          "north": 6852828.125351878,
+          "role": "check",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9glises_de_Meurthe-et-Moselle",
+          "error_m": 1037.24
+        },
+        {
+          "name": "Blanzey",
+          "pixel_x": 882.353,
+          "pixel_y": 488.295,
+          "lon": 6.247222222222223,
+          "lat": 48.76166666666666,
+          "east": 938627.6622077161,
+          "north": 6856191.929430052,
+          "role": "check",
+          "source_url": "https://fr.wikipedia.org/wiki/Liste_des_chapelles_de_Meurthe-et-Moselle",
+          "error_m": 130.716
+        }
+      ]
+    }
+  ]
+}

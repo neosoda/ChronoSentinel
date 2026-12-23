@@ -179,7 +179,7 @@ export async function buildApp(opts: AppOptions) {
   const publicPack = () => {
     if (!packed || packed.version !== store.version) {
       const raw = Buffer.from(store.cachedPublic(() => {
-        const corpus = toPublicCorpus(store.corpus);
+        const corpus = toPublicCorpus(store.publicInput());
         if (carto) corpus.mapLayers = [...corpus.mapLayers.filter(l => l.id !== carto.id), carto];
         return JSON.stringify(corpus);
       }));
@@ -210,7 +210,7 @@ export async function buildApp(opts: AppOptions) {
     reply
       .type('application/geo+json; charset=utf-8')
       .header('content-disposition', 'attachment; filename="chronosentinel-lieux.geojson"');
-    return placesToGeoJSON(toPublicCorpus(store.corpus));
+    return placesToGeoJSON(toPublicCorpus(store.publicInput()));
   });
 
   // ------------------------------------------------------------------- admin
@@ -264,7 +264,7 @@ export async function buildApp(opts: AppOptions) {
     admin.addHook('preHandler', requireAdmin);
 
     admin.get('/api/admin/corpus', async () => store.corpus);
-    admin.get('/api/admin/integrity', async () => checkIntegrity(store.corpus));
+    admin.get('/api/admin/integrity', async () => [...checkIntegrity(store.corpus), ...store.publicationIssues(store.corpus)]);
 
     admin.get('/api/admin/history', async (req) => {
       const q = z
@@ -431,7 +431,7 @@ export async function buildApp(opts: AppOptions) {
         const draft = structuredClone(store.corpus);
         apply(draft);
         const parsed = Corpus.safeParse(draft);
-        const issues = parsed.success ? checkIntegrity(parsed.data) : [];
+        const issues = parsed.success ? [...checkIntegrity(parsed.data), ...store.publicationIssues(parsed.data)] : [];
         return { dryRun: true, ...report, valid: parsed.success && !issues.some((i) => i.level === 'error') && !report.errors.length, issues, schemaIssues: parsed.success ? [] : parsed.error.issues.slice(0, 30) };
       }
       if (body.format === 'geojson') {

@@ -37,6 +37,25 @@ describe('authentification', () => {
     expect(await verifyPassword('mauvais', h)).toBe(false);
     expect(await verifyPassword('x', undefined)).toBe(false);
   });
+  it('refuse les empreintes scrypt mal formées et les mots de passe hors limites', async () => {
+    const valid = await hashPassword(PASSWORD);
+    const [, salt, hash] = valid.split('$');
+    for (const invalid of [
+      'scrypt$!!!$!!!',
+      `scrypt$${salt}$!!!!`,
+      `scrypt$!!!!$${hash}`,
+      `scrypt$${salt}$${hash}$extra`,
+      `scrypt$${salt}$${hash.slice(0, -1)}!`,
+      `scrypt$${salt}$${Buffer.alloc(1).toString('base64')}`,
+    ]) {
+      expect(await verifyPassword(PASSWORD, invalid)).toBe(false);
+    }
+    const long = 'a'.repeat(1024);
+    const longHash = await hashPassword(long);
+    expect(await verifyPassword(long, longHash)).toBe(true);
+    expect(await verifyPassword(long + 'b', longHash)).toBe(false);
+    expect(await verifyPassword('', valid)).toBe(false);
+  });
   it('cookie de session HttpOnly et SameSite=Strict', async () => {
     const res = await app.inject({ method: 'POST', url: '/api/admin/login', headers: H, payload: { password: PASSWORD } });
     const c = String(res.headers['set-cookie']);

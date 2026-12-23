@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { useLocation } from './app/router';
+import { decodePathSegments, useLocation } from './app/router';
 import { ArchivesPage } from './pages/ArchivesPage';
 import { HomePage } from './pages/HomePage';
 import { PeriodPage, PeriodsPage } from './pages/PeriodsPage';
@@ -35,7 +35,17 @@ function resolve(path: string, search: string): string {
 export function App() {
   const loc = useLocation();
   const path = resolve(loc.path, loc.search);
-  const seg = path.split('/').filter(Boolean).map(decodeURIComponent);
+  const seg = decodePathSegments(path);
+
+  if (!seg) {
+    return (
+      <div className="state-error wrap" role="alert">
+        <h1>Adresse invalide</h1>
+        <p>Ce lien est incorrect ou incomplet.</p>
+        <p><a className="btn" href="/">Retour à l’accueil</a></p>
+      </div>
+    );
+  }
 
   if (seg[0] === 'admin') {
     return (

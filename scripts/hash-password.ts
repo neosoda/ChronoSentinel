@@ -11,8 +11,8 @@ if (!pw) {
   for await (const c of process.stdin) chunks.push(c as Buffer);
   pw = Buffer.concat(chunks).toString('utf8').trim();
 }
-if (!pw || pw.length < 12) {
-  console.error('Mot de passe requis (12 caractères minimum).');
+if (!pw || pw.length < 12 || pw.length > 1024) {
+  console.error('Mot de passe requis (12 à 1024 caractères).');
   process.exit(1);
 }
 console.log(await hashPassword(pw));

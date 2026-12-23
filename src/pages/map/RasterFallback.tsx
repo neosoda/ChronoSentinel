@@ -120,7 +120,7 @@ export function RasterFallback({ commune, places, layers, basemap, overlays, sel
   const features = useMemo(() => placeToFeatures(places), [places]);
   const markers = useMemo(() => markerPoints(features), [features]);
   const rasterLayers = overlays.flatMap((o) => {
-    const layer = layers.find((l) => l.id === o.id && l.kind === 'raster');
+    const layer = layers.find((l) => l.id === o.id && l.kind === 'raster' && !l.pmtilesUrl);
     return layer ? [{ layer, opacity: o.opacity }] : [];
   });
   const changeZoom = (by: number) => setDelta((d) => clamp(d + by, 9 - fit, 19 - fit));
@@ -130,7 +130,8 @@ export function RasterFallback({ commune, places, layers, basemap, overlays, sel
     setCenter([clamp(c[0] - (e.clientX - x) / world(view), LIMIT_SW[0], LIMIT_NE[0]), clamp(c[1] - (e.clientY - y) / world(view), LIMIT_NE[1], LIMIT_SW[1])]);
   };
   const active = layers.find((l) => l.id === status.active);
-  const credits = [...new Set([active?.attribution, ...rasterLayers.map((l) => l.layer.attribution)].filter(Boolean))].join(' · ');
+  const credits = [...new Set([active, ...rasterLayers.map((l) => l.layer)].filter((l): l is MapLayer => Boolean(l)))];
+  const uniqueCredits = credits.filter((l, i) => credits.findIndex(x => x.attribution === l.attribution) === i);
   return (
     <div ref={host} className="raster-fallback" data-testid="raster-fallback">
       <svg viewBox={`0 0 ${size.width} ${size.height}`} className="raster-canvas" aria-label="Carte 2D de Champigneulles" role="group"
@@ -172,7 +173,7 @@ export function RasterFallback({ commune, places, layers, basemap, overlays, sel
         La carte interactive demande WebGL pour le relief 3D. Mode 2D de secours actif.
         {status.state === 'loading' ? ' Chargement du fond…' : status.state === 'offline' ? ' Fonds injoignables : limite et lieux hors ligne.' : status.state === 'fallback' ? ' Fond OpenStreetMap de secours.' : ''}
       </p>
-      {credits && <p className="raster-credits">{credits}</p>}
+      <p className="raster-credits">{uniqueCredits.map(l => <span key={l.id}>{l.licenceUrl ? <a href={l.licenceUrl} target="_blank" rel="noreferrer">{l.attribution}</a> : l.attribution} · </span>)}{commune && <>Limite communale : © IGN · </>}{places.length > 0 && <>Certains repères : <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© contributeurs OpenStreetMap</a> ; cadastre DGFiP — Etalab</>}</p>
     </div>
   );
 }

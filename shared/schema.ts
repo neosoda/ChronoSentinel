@@ -300,6 +300,8 @@ export const Media = z.object({
   title: Text(300),
   url: Url,
   thumbUrl: Url.optional(),
+  /** Pyramide IIIF locale, dérivée d'une image dont la réutilisation est autorisée. */
+  iiifInfoUrl: z.string().regex(/^\/media\/iiif\/[a-z0-9][a-z0-9-]*\/info\.json$/).optional(),
   pageUrl: Url.optional(),
   alt: Text(500),
   caption: Text(2000).default(''),
@@ -358,6 +360,8 @@ export const MapLayer = z.object({
   group: z.enum(['fond', 'historique', 'relief', 'cadastre', 'restitution', 'donnees']),
   kind: z.enum(['raster', 'raster-dem', 'vector-ohm', 'geojson']),
   tiles: z.array(Url).default([]),
+  /** Archive raster PMTiles locale, facultative ; aucune URL externe arbitraire. */
+  pmtilesUrl: z.string().regex(/^\/media\/maps\/[a-z0-9][a-z0-9-]*\.pmtiles$/).optional(),
   tileSize: z.number().int().default(256),
   /** Encodage altimétrique des tuiles raster-dem. */
   encoding: z.enum(['terrarium', 'mapbox']).optional(),

@@ -29,7 +29,7 @@ export const EXTERNAL = [
     title: 'Allmaps',
     href: 'https://allmaps.org/',
     note: 'Un outil pour situer les cartes anciennes sur une carte actuelle.',
-    status: 'À explorer',
+    status: 'Géoréférencement de plans',
   },
   {
     title: 'Gallica (BnF) — cartes et plans',
@@ -191,6 +191,7 @@ function Maps({ corpus }: { corpus: Corpus }) {
                     <span className="ledger-actions">
                       <button className="btn btn-quiet" aria-expanded={info === l.id} onClick={() => setInfo(info === l.id ? null : l.id)}>Notice</button>
                       {l.kind !== 'raster-dem' && <a className="btn" {...linkProps(layerHref(l))}>Ouvrir sur la carte</a>}
+                      {l.group === 'historique' && l.kind === 'raster' && corpus.mapLayers.some(layer => layer.id === 'ortho-ign') && <a className="btn btn-quiet" {...linkProps(paths.map({ comparer: `${l.id},ortho-ign` }))}>Comparer avec aujourd’hui</a>}
                     </span>
                   </div>
                   {info === l.id && <LayerMeta l={l} />}

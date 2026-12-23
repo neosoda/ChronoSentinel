@@ -262,3 +262,19 @@ test('aucun débordement horizontal aux largeurs courantes', async ({ page, isMo
   }
 });
 
+
+
+test('la photothèque propose un zoom détaillé sur les cartes postales authentiques', async ({ page }) => {
+  await page.goto('/archives/photos');
+  await page.getByRole('button', { name: /Cartes postales/ }).click();
+  await page.getByRole('button', { name: /Agrandir/ }).first().click();
+  const viewer = page.getByRole('dialog', { name: /Visionneuse/ });
+  await viewer.getByRole('button', { name: 'Zoom détaillé', exact: true }).click();
+  const detail = viewer.getByRole('group', { name: 'Zoom détaillé de l’archive' });
+  await expect(detail).toBeVisible();
+  await expect(detail.getByRole('button', { name: 'Zoomer en détail' })).toBeEnabled({ timeout: 15000 });
+  await detail.getByRole('button', { name: 'Zoomer en détail' }).click();
+  await viewer.getByRole('button', { name: 'Zoom détaillé', exact: true }).click();
+  await expect(detail).toHaveCount(0);
+  await expect(viewer.getByRole('button', { name: 'Zoomer', exact: true })).toBeVisible();
+});

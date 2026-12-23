@@ -5,6 +5,7 @@ import maplibregl, {
   type StyleSpecification,
 } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
+import { Protocol } from 'pmtiles';
 import type { MapLayer, Place } from '../../shared/schema';
 import { shortLabel } from './labels';
 import { markerPoints } from './markers';
@@ -17,6 +18,12 @@ export const COMMUNE_BOUNDS: LngLatBoundsLike = [
 ];
 /** Chaîne de secours des fonds : choix → OSM → rendu hors ligne (papier + données locales). */
 export const FALLBACK_BASEMAP = 'osm';
+// Un seul protocole par instance du module, sans requête avant activation d’une couche.
+const pmtilesProtocol = new Protocol();
+maplibregl.addProtocol('pmtiles', pmtilesProtocol.tile);
+const rasterSource = (def: MapLayer) => def.pmtilesUrl
+  ? { url: 'pmtiles://' + new URL(def.pmtilesUrl, window.location.origin).href }
+  : { tiles: def.tiles, minzoom: def.minzoom, maxzoom: def.maxzoom };
 const OSM_CREDIT = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© contributeurs OpenStreetMap</a>';
 
 export type BasemapState = 'ok' | 'loading' | 'fallback' | 'offline';
@@ -405,7 +412,7 @@ export class AtlasMap {
       return;
     }
     m.addSource('basemap', {
-      type: 'raster', tiles: def.tiles, tileSize: def.tileSize, minzoom: def.minzoom, maxzoom: def.maxzoom,
+      type: 'raster', ...rasterSource(def), tileSize: def.tileSize,
       attribution: id === FALLBACK_BASEMAP ? OSM_CREDIT : def.attribution,
     });
     m.addLayer({ id: 'basemap', type: 'raster', source: 'basemap', paint: { 'raster-fade-duration': 150 } }, this.firstOverlayId());
@@ -476,7 +483,7 @@ export class AtlasMap {
     const sid = `ov-${def.id}`;
     if (def.kind === 'raster') {
       m.addSource(sid, {
-        type: 'raster', tiles: def.tiles, tileSize: def.tileSize, minzoom: def.minzoom, maxzoom: def.maxzoom,
+        type: 'raster', ...rasterSource(def), tileSize: def.tileSize,
         attribution: def.attribution,
       });
       m.addLayer({ id: sid, type: 'raster', source: sid, paint: { 'raster-opacity': def.defaultOpacity } }, 'overlay-anchor');

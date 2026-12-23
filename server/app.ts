@@ -130,12 +130,12 @@ export async function buildApp(opts: AppOptions) {
         imgSrc: [
           "'self'", 'data:', 'blob:',
           'https://data.geopf.fr', 'https://tile.openstreetmap.org',
-          'https://upload.wikimedia.org', 'https://s3.amazonaws.com',
+          'https://upload.wikimedia.org', 'https://s3.amazonaws.com', 'https://allmaps.xyz',
         ],
         connectSrc: [
           "'self'", 'https://data.geopf.fr', 'https://tile.openstreetmap.org',
           'https://vtiles.openhistoricalmap.org', 'https://www.openhistoricalmap.org',
-          'https://s3.amazonaws.com', 'https://cadastre.data.gouv.fr',
+          'https://s3.amazonaws.com', 'https://cadastre.data.gouv.fr', 'https://allmaps.xyz',
         ],
         fontSrc: ["'self'", 'data:'],
         workerSrc: ["'self'", 'blob:'],

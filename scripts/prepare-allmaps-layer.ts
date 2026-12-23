@@ -6,6 +6,7 @@ import { MapLayer, Id } from '../shared/schema';
 
 const Candidate = z.object({
   id: Id, annotationId: z.string().regex(/^[a-f0-9]{16}$/),
+  annotationVersion: z.string().regex(/^[a-f0-9]{16}$/),
   title: z.string().min(1).max(200), institution: z.string().min(1).max(160),
   reference: z.string().min(1).max(300), sourceUrl: z.url().refine(u => u.startsWith('https://')),
   credit: z.string().min(1).max(450).refine(s => !/[<>]/.test(s)),
@@ -26,12 +27,14 @@ export function tileAt(lon: number, lat: number, zoom: number) {
 
 export async function prepareAllmaps(input: unknown, request: typeof fetch = fetch) {
   const c = Candidate.parse(input);
-  const annotation = `https://annotations.allmaps.org/maps/${c.annotationId}`;
-  const template = `https://allmaps.xyz/maps/${c.annotationId}/{z}/{x}/{y}.png`;
+  // Les annotations Allmaps sont collaboratives : figer la version effectivement revue.
+  const versionedId = `${c.annotationId}@${c.annotationVersion}`;
+  const annotation = `https://annotations.allmaps.org/maps/${versionedId}`;
+  const template = `https://allmaps.xyz/maps/${versionedId}/{z}/{x}/{y}.png`;
   const a = await request(annotation, { signal: AbortSignal.timeout(10000), redirect: 'error' });
   if (!a.ok) throw new Error('Annotation Allmaps inaccessible');
   const obj = await a.json();
-  if (!obj || !['Annotation', 'AnnotationPage'].includes(obj.type)) throw new Error('Annotation Allmaps invalide');
+  if (!obj || obj.type !== 'Annotation' || obj.body?._allmaps?.version !== annotation) throw new Error('Annotation Allmaps invalide ou version non confirmée');
   const { x, y } = tileAt(c.sample.lon, c.sample.lat, c.sample.zoom);
   const sampleUrl = template.replace('{z}', String(c.sample.zoom)).replace('{x}', String(x)).replace('{y}', String(y));
   const tile = await request(sampleUrl, { signal: AbortSignal.timeout(15000), redirect: 'error' });

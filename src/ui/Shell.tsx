@@ -66,12 +66,13 @@ export function Shell({ section, corpus, tone = 'light', overlay = false, footer
               <p className="footer-sign">Explorez les lieux. Traversez les siècles.</p>
             </div>
             <p className="footer-note">
-              Musée numérique de Champigneulles (Meurthe-et-Moselle). Les dossiers indiquent les sources disponibles. Les restitutions générées par IA sont des hypothèses, non des documents d’époque.
+              Projet personnel de musée numérique de Champigneulles (Meurthe-et-Moselle). Les dossiers indiquent les sources disponibles. Les restitutions générées par IA sont des hypothèses, non des documents d’époque.
             </p>
             <ul className="footer-links">
               <li><a {...linkProps(paths.archives('methode'))}>Méthode et niveaux de preuve</a></li>
               <li><a {...linkProps(paths.archives('sources'))}>Sources</a></li>
               <li><a {...linkProps(paths.archives('cartes'))}>Cartes anciennes</a></li>
+              <li><a href="https://techsentinel.fr/mentions-legales">Coordonnées légales de l’éditeur</a></li>
             </ul>
             <p className="footer-credits">Fonds cartographiques : IGN Géoplateforme, OpenStreetMap, OpenHistoricalMap. Photographies : Wikimedia Commons, crédits sur chaque image.</p>
           </div>

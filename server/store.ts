@@ -61,6 +61,7 @@ export class Store {
       await this.refreshCadastreInventory();
       await this.addNaudinNotices();
       await this.refreshNaudinReadings();
+      await this.addNaudinMedia();
       await this.refreshCaptions();
       await this.withdrawSelectedPhotos();
     }
@@ -236,6 +237,32 @@ export class Store {
         if (!place.documentIds.includes(docId)) place.documentIds.push(docId);
       }
       doc.updatedAt = next.updatedAt;
+      changed = true;
+    }
+    if (!changed || checkIntegrity(draft).some(i => i.level === 'error')) return;
+    this.corpus = draft;
+    await this.persist();
+  }
+
+  /** Import de reproductions documentaires explicitement publiées dans le seed. */
+  private async addNaudinMedia() {
+    if (!existsSync(this.seedFile)) return;
+    const seed = Corpus.parse(JSON.parse(await readFile(this.seedFile, 'utf8')));
+    const deleted = await this.deletedIds();
+    const draft = structuredClone(this.corpus);
+    let changed = false;
+    for (const key of ['c05-z03-03', 'c06-z03-01', 'c42-z01-01']) {
+      const id = 'media-naudin-' + key;
+      if (deleted.has(id) || draft.media.some(m => m.id === id)) continue;
+      const media = seed.media.find(m => m.id === id && m.status === 'publie' && m.kind === 'carte' && !m.aiGenerated);
+      if (!media || !media.sourceIds.length || media.sourceIds.some(id => deleted.has(id) || !draft.sources.some(s => s.id === id && s.status === 'publie'))) continue;
+      if (!draft.documents.some(d => d.id === 'doc-naudin-' + key && d.status === 'publie')) continue;
+      const placeIds = media.placeIds.filter(id => !deleted.has(id) && draft.places.some(p => p.id === id && p.status === 'publie'));
+      if (!placeIds.length) continue;
+      draft.media.push({ ...media, placeIds });
+      for (const place of draft.places) {
+        if (placeIds.includes(place.id) && !place.mediaIds.includes(id)) place.mediaIds.push(id);
+      }
       changed = true;
     }
     if (!changed || checkIntegrity(draft).some(i => i.level === 'error')) return;

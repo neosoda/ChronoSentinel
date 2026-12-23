@@ -66,3 +66,9 @@ Les deux feuilles renforcent la documentation de la papeterie et de la chapelle 
 ## Autorisation de reproduction
 
 Contact officiel du [Comité d’Histoire Régionale](https://chr.grandest.fr/ressources/cartes-des-naudin/) : chr@grandest.fr. Demander l'interlocuteur habilité pour chacune des trois institutions, l'autorisation de diffuser les extraits sur chrono.techsentinel.fr, de les convertir en WebP et éventuellement de les géoréférencer, le crédit exact et les éventuelles restrictions. Aucun courriel envoyé ni accord présumé.
+
+## Import des exemplaires fournis par Neo
+
+Décision du 23/12/2026 : Neo souhaite conserver les exemplaires CHR avec leur attribution, tout en privilégiant les exemplaires Limédia sous licence ouverte lorsqu'ils sont identifiés. Ne pas assimiler cette décision éditoriale à une autorisation délivrée par une institution ; les conditions CHR restent documentées. Aucune licence ouverte n'est attribuée aux JPEG CHR. La recherche ciblée de ces trois feuilles sur Limédia n'a pas fourni de correspondance vérifiée.
+
+L'import volontaire `node scripts/import-naudin.mjs --publish` utilise le lot extrait dans `resources/archives/cartographie/naudin/`, contrôle les trois SHA-256, copie seulement les JPEG intacts dans `public/media/cartes/naudin/` (les WebP de travail sont plus lourds), ajoute les médias et liens à la curation et au seed. Il refuse les fichiers différents et les notices manquantes. La visionneuse existante affiche les cartes, leur légende et leurs crédits. Exécuter `npm run validate:data` avant commit des seuls fichiers concernés. L'import n'est pas exécuté automatiquement au build ; aucune géométrie historique n'est publiée. Les originaux et dérivés de travail restent dans le dossier exclu de Git. Cette procédure ne requiert pas de site local.

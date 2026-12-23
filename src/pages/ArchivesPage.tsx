@@ -194,7 +194,7 @@ function NaudinCollection({ corpus }: { corpus: Corpus }) {
       })}
     </ul>
     {!docs.length && <p className="empty-note">Collection momentanément indisponible.</p>}
-    <p className="read">Les reproductions se consultent auprès des institutions qui les conservent. Le musée affichera les images autorisées à la diffusion.</p>
+    {images.length < docs.length && <p className="read">Les cartes non affichées ici restent consultables auprès de leur institution de conservation.</p>}
     <p><a className="btn btn-quiet" {...linkProps(paths.map({ fond: 'plan-ign' }))}>Voir Champigneulles aujourd’hui</a></p>
     {view !== null && <Viewer images={images} index={view} corpus={corpus} onChange={setView} onClose={() => setView(null)} />}
   </section>;

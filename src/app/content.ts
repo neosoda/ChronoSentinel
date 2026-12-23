@@ -173,6 +173,8 @@ export function srcSet(m: Media): string | undefined {
 
 export function thumbOf(m: Media): string {
   if (m.thumbUrl) return m.thumbUrl;
+  const photo = m.url.match(/^\/media\/phototheque\/(.+)-w(\d+)\.webp$/);
+  if (photo) return `/media/phototheque/${photo[1]}-w${Math.min(640, Number(photo[2]))}.webp`;
   if (srcSet(m)) return m.url.replace(/\.webp$/, '-640.webp');
   return m.thumbUrl ?? m.url;
 }

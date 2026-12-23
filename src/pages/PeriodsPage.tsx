@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Corpus, Period, Place } from '../../shared/schema';
 import { CATEGORY_LABELS } from '../../shared/logic';
 import {
@@ -13,6 +13,7 @@ import { CertaintyLabel } from '../ui/Certainty';
 import { AiNotice, Picture } from '../ui/Figure';
 import { Icon } from '../ui/Icon';
 import { Failure, Loading, Shell } from '../ui/Shell';
+import { Viewer } from '../ui/Viewer';
 
 /** Frise générale : chaque époque est un chapitre, avec ce qui est documenté (et ce qui ne l'est pas). */
 export function PeriodsPage() {
@@ -107,6 +108,7 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
   const images = restitutionsOfPeriod(corpus, p);
   const maps = layersForWindow(corpus.mapLayers, { mode: 'periode', periodId: p.id }, corpus.periods);
   const hero = images[0];
+  const [view, setView] = useState<number | null>(null);
 
   return (
     <article className="chapter-page">
@@ -119,6 +121,7 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
           {p.description && <p className="dossier-lede">{p.description}</p>}
           <div className="dossier-actions">
             <a className="btn btn-primary" {...linkProps(paths.map({ periode: p.id }))}><Icon name="map" size={18} /> La carte à cette époque</a>
+            {hero && <button className="btn btn-ghost" onClick={() => setView(0)}><Icon name="image" size={18} /> Agrandir l’image de couverture</button>}
           </div>
           {hero && <p className="chapter-cover-cap">{hero.title}</p>}
         </div>
@@ -182,24 +185,29 @@ function Chapter({ corpus, p }: { corpus: Corpus; p: Period }) {
         </section>
       )}
 
-      {images.length > 1 && (
+      {images.length > 0 && (
         <section className="chapter-gallery wrap" aria-labelledby="h-imgs">
           <h2 id="h-imgs">Restitutions de l’époque</h2>
           <ul>
-            {images.slice(1).map((m) => {
-              const place = corpus.places.find((x) => m.placeIds.includes(x.id));
+            {images.map((m, index) => {
+              // Une scène générique de Champigneulles ne représente pas un lieu précis.
+              const related = corpus.places.filter((x) => m.placeIds.includes(x.id) && x.category !== 'commune');
               return (
                 <li key={m.id}>
-                  <a {...linkProps(place ? paths.place(place.id) : paths.places)}>
+                  <button type="button" className="cg-open" onClick={() => setView(index)} aria-label={`Agrandir : ${m.title}`}>
                     <span className="cg-img"><Picture m={m} sizes="(min-width: 900px) 33vw, 100vw" /><AiNotice compact /></span>
                     <span className="cg-title">{m.title}</span>
-                  </a>
+                  </button>
+                  {related.length > 0 && <div className="cg-links">
+                    {related.map((place) => <a key={place.id} {...linkProps(paths.place(place.id))}>Découvrir {place.name} <Icon name="right" size={14} /></a>)}
+                  </div>}
                 </li>
               );
             })}
           </ul>
         </section>
       )}
+      {view !== null && <Viewer images={images} index={view} corpus={corpus} onChange={setView} onClose={() => setView(null)} />}
 
       <section className="chapter-maps wrap" aria-labelledby="h-maps">
         <h2 id="h-maps">Cartes de l’époque</h2>

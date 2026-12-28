@@ -23,14 +23,42 @@ test.describe('accueil', () => {
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Champigneulles');
     await expect(page.getByRole('link', { name: /Explorer la carte/ })).toBeVisible();
     await expect(page.getByRole('link', { name: /Parcourir les époques/ })).toBeVisible();
-    // Toute restitution IA visible porte sa mention.
-    await expect(page.locator('.gate .ai-notice')).toContainText('Restitution IA');
-    await page.getByRole('button', { name: /Mettre en pause le défilement/ }).click();
-    await expect(page.getByRole('button', { name: /Reprendre le défilement/ })).toBeVisible();
-    const stops = page.getByRole('group', { name: /Choisir une époque de l’ouverture/ }).getByRole('button', { pressed: false });
-    await stops.first().click();
+    await expect(page.locator('.livre')).toHaveAttribute('data-scene', 'prete', { timeout: 40_000 });
     await noHorizontalOverflow(page);
     await shot(page, '00-accueil');
+  });
+
+  test('le livre s’ouvre, se feuillette et mène à une époque', async ({ page }, info) => {
+    // Mouvement réduit : le livre passe d'un état à l'autre sans animation, le parcours reste le même.
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/');
+    await page.getByRole('button', { name: 'Ouvrir le livre' }).click();
+    const regle = page.getByRole('navigation', { name: 'Pages du livre' });
+    await expect(regle.getByRole('button', { name: 'Page suivante' })).toBeFocused({ timeout: 40_000 });
+    await shot(page, '00b-livre-table');
+    await regle.getByRole('button', { name: 'XIXe siècle' }).click();
+    await expect(regle.getByRole('button', { name: 'XIXe siècle' })).toHaveAttribute('aria-pressed', 'true');
+    // Toute restitution IA visible porte sa mention.
+    await expect(page.locator('.pupitre .ai-notice')).toContainText('Restitution IA');
+    await page.waitForTimeout(1200);
+    await shot(page, '00c-livre-xixe');
+    // Sur téléphone, une page à la fois : la page de droite d'abord, puis l'époque suivante.
+    if (info.project.name === 'mobile') {
+      await page.keyboard.press('ArrowRight');
+      await expect(page.locator('.pupitre .ai-notice')).toHaveCount(0);
+    }
+    await page.keyboard.press('ArrowRight');
+    await expect(regle.getByRole('button', { name: 'XXe siècle' })).toHaveAttribute('aria-pressed', 'true');
+    await page.waitForTimeout(800);
+    await page.keyboard.press('Escape');
+    await expect(page.getByRole('button', { name: 'Ouvrir le livre' })).toBeFocused();
+    await page.keyboard.press('Enter');
+    await regle.getByRole('button', { name: 'Antiquité' }).click();
+    const lien = page.getByRole('link', { name: 'Lire toute l’époque : Antiquité' });
+    await lien.focus();
+    await page.keyboard.press('Enter');
+    await expect(page).toHaveURL(/\/epoques\/antiquite$/);
+    await noHorizontalOverflow(page);
   });
 
   test('premier dossier atteint en deux actions au plus', async ({ page }) => {

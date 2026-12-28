@@ -5,7 +5,7 @@ import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 
 /**
- * Pré-compression des fichiers texte du build (.br et .gz à côté de l'original) :
+ * Pré-compression des fichiers texte et du modèle 3D du build (.br et .gz à côté de l'original) :
  * le serveur Fastify les sert directement selon Accept-Encoding (preCompressed),
  * sans coût CPU par requête ni dépendance supplémentaire.
  */
@@ -24,7 +24,7 @@ function precompress(): Plugin {
           return statSync(p).isDirectory() ? walk(p) : [p];
         });
       for (const file of walk(outDir)) {
-        if (!/\.(js|css|html|svg|json|geojson|txt)$/.test(file)) continue;
+        if (!/\.(js|css|html|svg|json|geojson|txt|glb)$/.test(file)) continue;
         const buf = readFileSync(file);
         if (buf.length < 1024) continue;
         writeFileSync(`${file}.br`, brotliCompressSync(buf, { params: { [zlib.BROTLI_PARAM_QUALITY]: 11 } }));

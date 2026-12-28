@@ -63,7 +63,7 @@ Distinguer **attesté**, **hypothèse plausible**, **inconnu**. Une image géné
 
 La carte interactive de la commune propose : limite officielle, fonds IGN actuels, cartes de Cassini et d'état-major, carte de 1950, photographies aériennes de 1950 à 2022, ombrage LiDAR HD, relief 3D, cadastre et lieux-dits, OpenHistoricalMap. Frise de 11 périodes (ou une année, ou une plage), fiches sourcées avec statut attesté / plausible / hypothétique / inconnu et précision de localisation, ancrage actuel (photos réelles datées, liens Géoportail, Remonter le temps, Street View), comparaison avant/après en rideau ou fondu. Depuis la refonte v3 « Atlas documentaire » : accueil illustré (`/`), carte plein écran (`/explorer`), dossiers par époque (`/epoques`), index et dossiers des lieux (`/lieux`), archives et méthode (`/archives`), recherche globale (`/` ou `Ctrl+K`) et administration privée (`/admin`). Voir [REFONTE_V3.md](docs/REFONTE_V3.md) et [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md).
 
-<p align="center"><img src="docs/captures/v1/desktop-00-accueil.png" alt="Capture de l'accueil : restitution du Néolithique en plein cadre, signalée comme hypothèse (mode hors ligne de l'environnement de test)" width="80%"></p>
+<p align="center"><img src="docs/captures/v1/desktop-00-accueil.png" alt="Capture de l'accueil : un livre relié de vert, orné du contour doré de la commune, posé sur un plan de Champigneulles" width="80%"></p>
 
 ### Démarrer
 

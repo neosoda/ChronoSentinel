@@ -549,10 +549,10 @@
     },
     {
       "id": "src-camp-genealogie-lorraine-174",
-      "title": "Jacky Guerlot, « Les grandes Brasseries de Champigneulles », Généalogie Lorraine n° 174, mai 2022, p. 9–10",
-      "url": "https://www.genealogie-lorraine.fr/file/revue/174%20Genealogie%20Lorraine.pdf",
+      "title": "Jackie Guerlot, « Les grandes Brasseries de Champigneulles », Généalogie Lorraine n° 174, décembre 2014, p. 9–10",
+      "url": "https://www.genealogie-lorraine.fr/file/revue/174%20Genealogie%20Lorraine.pdf#page=11",
       "kind": "article",
-      "access": "Texte des pages 9 et 10 extrait et lu le 28 décembre 2026. Attention : coquille « 1996 » pour la fusion SEB/Kronenbourg (1986/1987 selon d’autres sources).",
+      "access": "Numéro de décembre 2014, PDF mis en ligne en mai 2022, vues 11–12. Pages 9 et 10 lues le 28 décembre 2026. Récit à confronter aux archives commerciales. Attention : coquille « 1996 » pour la fusion SEB/Kronenbourg (1986/1987 selon d’autres sources).",
       "rights": "Union des Cercles Généalogiques Lorrains ; citation brève uniquement."
     },
     {
@@ -674,6 +674,258 @@
       "kind": "site_web",
       "access": "Extraits consultés le 28 décembre 2026 (épidémie de choléra d’août-septembre 1832, bilan 1939–1945, histoire de la brasserie).",
       "rights": "Ville de Champigneulles."
+    },
+    {
+      "id": "src-gazette-1874",
+      "status": "publie",
+      "title": "Gazette des tribunaux, 17–18 août 1874, p. 788",
+      "url": "https://www.enap.justice.fr/ARCHIVE/18740817.pdf#page=2",
+      "kind": "article",
+      "access": "Énap, vue 2. Audiences du tribunal civil de la Seine. Interrogatoire du 31 janvier reproduit dans la plaidoirie. Le journal rapporte des versions opposées. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-gazette-1875",
+      "status": "publie",
+      "title": "Gazette des tribunaux, 10–11 mai 1875, p. 451–452",
+      "url": "https://www.enap.justice.fr/ARCHIVE/18750510.pdf",
+      "kind": "article",
+      "access": "Énap, vues 1 et 2. Plaidoirie en appel et jugement du 20 août 1874 reproduit. Issue de l’appel à vérifier. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-sommariva",
+      "status": "publie",
+      "title": "Bibliothèque municipale de Nancy, fonds Comtesse Sommariva",
+      "url": "https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=rnbcd_fonds%3AFONDS%3A2081",
+      "kind": "notice",
+      "access": "CCFr, fonds 2081, mise à jour le 20 avril 2020. Description et historique du legs. Consultation des livres sur place. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-ad54-sommariva",
+      "status": "publie",
+      "title": "AD54, dons et legs, 4 O 554",
+      "url": "https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/4_O_v-web.pdf#page=34",
+      "kind": "archive",
+      "access": "Répertoire, p. 34. Commune et fabrique paroissiale de Champigneulles, 1888–1891. Dossier à consulter. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-ie-0125-0011",
+      "status": "publie",
+      "title": "IMAGE’EST, Brasseries (FI-0125-0011)",
+      "url": "https://www.image-est.fr/fiche-documentaire-brasseries-champigneulles-1284-7436-2-0.html",
+      "kind": "notice",
+      "access": "Vers 1900. Vue extérieure. La chronologie donnée par la notice comporte une incohérence de calendrier. Notice seule, original à examiner. Consultation du 28 décembre 2026.",
+      "rights": "Ayant droit indiqué par IMAGE’EST, IMAGE’EST. Autorisation à demander."
+    },
+    {
+      "id": "src-ie-0004-0027",
+      "status": "publie",
+      "title": "IMAGE’EST, La brasserie vue du ciel (FI-0004-0027)",
+      "url": "https://www.image-est.fr/fiche-documentaire-brasseries-champigneulles-1442-1029-2-0.html",
+      "kind": "notice",
+      "access": "Octobre 1957. La légende du verso situe la malterie et la cheminée entre voie ferrée, canal et Meurthe. Notice seule, original à examiner. Consultation du 28 décembre 2026.",
+      "rights": "Ayant droit indiqué par IMAGE’EST, Gérard Aiguier. Autorisation à demander."
+    },
+    {
+      "id": "src-ie-0824-0060",
+      "status": "publie",
+      "title": "IMAGE’EST, Une lettre à la tonnellerie (FI-0824-0060)",
+      "url": "https://www.image-est.fr/fiche-documentaire-attestation-de-la-grande-brasserie-champigneulles-1442-7026-2-0.html",
+      "kind": "notice",
+      "access": "Attestation du 3 novembre 1900 concernant les relations commerciales avec une tonnellerie de Nancy. Notice seule, original à examiner. Consultation du 28 décembre 2026.",
+      "rights": "Ayant droit indiqué par IMAGE’EST, Edmond Fruhinsholz. Autorisation à demander."
+    },
+    {
+      "id": "src-ie-0981-0302",
+      "status": "publie",
+      "title": "IMAGE’EST, Terrains vagues à l’entrée de Champigneulles (FI-0981-0302)",
+      "url": "https://www.image-est.fr/fiche-documentaire-terrains-vagues-champigneulles-1442-29183-2-0.html",
+      "kind": "notice",
+      "access": "1992. Gare et brasseries à l’arrière-plan. Le pont de prise de vue reste incertain. Notice seule, original à examiner. Consultation du 28 décembre 2026.",
+      "rights": "Ayant droit indiqué par IMAGE’EST, Ville de Maxéville. Autorisation à demander."
+    },
+    {
+      "id": "src-ie-0588-0024",
+      "status": "publie",
+      "title": "IMAGE’EST, Ma première machine (FI-0588-0024)",
+      "url": "https://www.image-est.fr/fiche-documentaire-locomotive-a-vapeur-champigneulles-1442-7380-2-0.html",
+      "kind": "notice",
+      "access": "Jean Imbs, vers 1914–1915. Triage côté Frouard, canal et inscription militaire décrits dans la notice. Notice seule, original à examiner. Consultation du 28 décembre 2026.",
+      "rights": "Ayant droit indiqué par IMAGE’EST, Jean-Pierre Puton. Autorisation à demander."
+    },
+    {
+      "id": "src-insee-log",
+      "status": "publie",
+      "title": "Insee, Champigneulles, population et logement depuis 1968",
+      "url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-54115",
+      "kind": "base_de_donnees",
+      "access": "Dossier communal 54115 du 27 août 2026, tableaux POP T2 et LOG T1, périmètre du 1er janvier 2026. Consultation du 28 décembre 2026.",
+      "rights": "Insee, réutilisation avec mention de la source et du millésime."
+    },
+    {
+      "id": "src-insee-pop",
+      "status": "publie",
+      "title": "Insee, populations de référence 2023",
+      "url": "https://www.insee.fr/fr/statistiques/8643952?geo=COM-54115",
+      "kind": "base_de_donnees",
+      "access": "Commune 54115, publication du 29 décembre 2025, tableau des populations municipale, comptée à part et totale. Consultation du 28 décembre 2026.",
+      "rights": "Insee, réutilisation avec mention de la source et du millésime."
+    },
+    {
+      "id": "src-bassin-11",
+      "status": "publie",
+      "title": "Bassin de Pompey, Au fil de l’eau n° 11, hiver 2025",
+      "url": "https://www.bassinpompey.fr/fileadmin/medias/Publications/Au_Fil_De_L_Eau/20250221-AU_FIL_DE_LEAU-MAG11-BILLIOTTE-210x280.pdf",
+      "kind": "article",
+      "access": "Gare p. 16 et projet du Vieux Village p. 18. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-bassin-17",
+      "status": "publie",
+      "title": "Bassin de Pompey, Au fil de l’eau n° 17, automne 2026",
+      "url": "https://www.bassinpompey.fr/fileadmin/medias/Publications/Au_Fil_De_L_Eau/20260902-AU_FIL_DE_L_EAU-MAG_17-210x280_webBD.pdf",
+      "kind": "article",
+      "access": "Port Canal Gare et Les Vergers p. 8, bilan du Vieux Village p. 9. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-velo-gare",
+      "status": "publie",
+      "title": "Bassin de Pompey, Véloparc",
+      "url": "https://planvelo.bassinpompey.fr/le-velo-sur-le-bassin-de-pompey/veloparc",
+      "kind": "site_web",
+      "access": "Capacités par gare, page sans date. Même producteur que le magazine intercommunal. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-vnf-2019",
+      "status": "publie",
+      "title": "Voies navigables de France, occupation du domaine fluvial",
+      "url": "https://www.vnf.fr/vnf/app/uploads/2019/11/2019CMRE008.pdf",
+      "kind": "archive",
+      "access": "Direction territoriale Nord-Est, avis 2019/CMRE/008 du 5 novembre 2019, p. 1 et partie haute de la p. 2. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-college-franck",
+      "status": "publie",
+      "title": "Ville de Champigneulles, collège Julien Franck",
+      "url": "https://champigneulles.fr/mon-quotidien/services-scolaires/college",
+      "kind": "notice",
+      "access": "Annuaire scolaire, adresse de l’établissement. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-aprab-decors",
+      "status": "publie",
+      "title": "T. Klag, base des céramiques du Bronze final, annexes numériques",
+      "url": "https://aprab.org/supplements/CeramiqueLorraine/",
+      "kind": "base_de_donnees",
+      "access": "APRAB, supplément 14, 2025. Annexe 2, exports du 18 décembre 2011, site 25. Tesson ligne 1610 et Décor lignes 3823–3824, référence 6702. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-ign-vallon",
+      "status": "publie",
+      "title": "IGN, Bellefontaine et ses environs, extraits cartographiques et orthophotographies",
+      "url": "https://remonterletemps.ign.fr/",
+      "kind": "carte",
+      "access": "Géoplateforme, cartes d’état-major et type 1950, quatre millésimes ou séries de vues aériennes. Dates des séries distinctes des prises de vue. Consultation du 28 décembre 2026.",
+      "rights": "Licence Ouverte Etalab 2.0, © IGN."
+    },
+    {
+      "id": "src-wm-146761798",
+      "status": "publie",
+      "title": "ClubChampi, Le préau du collège Julien Franck",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1139202668",
+      "kind": "notice",
+      "access": "Wikimedia Commons, WM-146761798, prise de vue du 2024-03-25. Consultation du 28 décembre 2026.",
+      "rights": "CC BY-SA 4.0"
+    },
+    {
+      "id": "src-wm-146761456",
+      "status": "publie",
+      "title": "ClubChampi, La cour du collège en mars",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=865266727",
+      "kind": "notice",
+      "access": "Wikimedia Commons, WM-146761456, prise de vue du 2024-03-21. Consultation du 28 décembre 2026.",
+      "rights": "CC BY-SA 4.0"
+    },
+    {
+      "id": "src-wm-139290507",
+      "status": "publie",
+      "title": "Lea Colombain, La plaque de la place Antoine Trampitsch",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1271441598",
+      "kind": "notice",
+      "access": "Wikimedia Commons, WM-139290507, prise de vue du 2014-10-28. Consultation du 28 décembre 2026.",
+      "rights": "CC BY-SA 4.0"
+    },
+    {
+      "id": "src-moselle-1899",
+      "status": "publie",
+      "title": "La Moselle, journal républicain démocratique de l’arrondissement de Toul",
+      "url": "https://www.etudes-touloises.fr/archives/92/art1.pdf#page=5",
+      "kind": "article",
+      "access": "31 décembre 1899, palmarès des concours de 1899. Fac-similé dans Études touloises, n° 92, p. 7 de la reprise, colonne de gauche. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-ecoliers",
+      "status": "publie",
+      "title": "Jacques Fournier, Sociétés de tir et de gymnastique à Toul de 1865 à 1914",
+      "url": "https://www.etudes-touloises.fr/archives/84/art3.pdf#page=10",
+      "kind": "article",
+      "access": "Études touloises 84, 1997, p. 32. Début du palmarès de l’école de garçons. Vérifier le bulletin départemental de juillet 1899. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-ecoliers-suite",
+      "status": "publie",
+      "title": "Jacques Fournier, fin du palmarès scolaire et note 56",
+      "url": "https://www.etudes-touloises.fr/archives/84/art4.pdf",
+      "kind": "article",
+      "access": "Études touloises 84, 1997, p. 33. Suite de la même étude, sans confirmation indépendante. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-medaille",
+      "status": "publie",
+      "title": "Amicales numismatiques associées, médaille de Champigneulles",
+      "url": "https://www.ffan.eu/images/BANA/Bulletin%20ANA%20n%C2%B0185.pdf#page=15",
+      "kind": "article",
+      "access": "Bulletin 185, novembre–décembre 2019, p. 13, signé Jacques P. Photographies des deux faces et détails de la devise. Objet sans date. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-boucle-fer",
+      "status": "publie",
+      "title": "Sylvie Deffressigne et Marie-Pierre Koenig, Promenade archéologique dans la boucle de la Moselle à l’âge du Fer",
+      "url": "https://www.etudes-touloises.fr/archives/119/art3.pdf#page=5",
+      "kind": "article",
+      "access": "Études touloises 119, 2006, p. 13–21. Comparaison des fortifications p. 17. Aucun mobilier daté dans le rempart lui-même n’y est présenté. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-chaux",
+      "status": "publie",
+      "title": "Jean-Paul Lagadec, Patrick Duval et James Eveillard, Les fours à chaux de la Cité d’Affrique",
+      "url": "https://www.etudes-touloises.fr/archives/173/ET173art3.pdf#page=5",
+      "kind": "article",
+      "access": "Études touloises 173, 2020, p. 25–30. Rapprochement avec la Fourasse p. 29–30, note 14. Les mesures décrivent Messein. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+    },
+    {
+      "id": "src-bassin-10",
+      "status": "publie",
+      "title": "Bassin de Pompey, Au fil de l’eau n° 10, automne 2024",
+      "url": "https://www.bassinpompey.fr/fileadmin/medias/Publications/Au_Fil_De_L_Eau/20241009-AU_FIL_DE_L_EAU-MAG_10-210x280-PAGES.pdf#page=20",
+      "kind": "article",
+      "access": "Journées du patrimoine, p. 20. Ateliers au port et visites de la brasserie. Consultation du 28 décembre 2026.",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
     },
     {
       "id": "src-pfister-1",
@@ -1137,7 +1389,7 @@
         }
       ],
       "summary": "Commune de Meurthe-et-Moselle (2 400 ha, 6 551 habitants en 2023), entre la forêt de Haye et la vallée de la Meurthe.",
-      "history": "La plus ancienne mention écrite identifiée à ce jour est Campiniola, dans la charte de Gauzelin du 13 janvier 938 (TELMA 5023). Hérisende avait donné un alleu à l’Église, ensuite attribué à l’abbaye de Bouxières. L’acte d’octobre 1130 (TELMA 118146) atteste distinctement Saint-Epvre à Champigneulles. Le texte de 938 ne date pas la fondation du village. Une donation vers 940 attribuée au comte Albolfe n'est connue que par une copie tardive (tradition à vérifier). La « donation de 1156 » longtemps citée est un faux fabriqué en 1580 selon l'édition critique de Bautier : elle ne prouve ni l'événement ni la graphie.\n\nLe territoire communal porte des traces d'occupation bien plus anciennes : mobilier préhistorique et protohistorique aux Pestiférés, enceinte de la Fourasse, établissement gallo-romain Au Sarrazin, atelier sidérurgique médiéval de Noirval-Bonnefontaine. Aucune continuité de peuplement n'est démontrée.\n\n**Un portrait de 1888.** La notice communale décrit les transports, les écoles, les activités industrielles et forestières. L’instituteur indique 2 573 habitants hors garnison en 1888 ; ce chiffre et les données économiques restent à confronter aux recensements. Les ouvrages de Lionnois (1811) et Lepage (1838) rapportent aussi des épisodes concernant la commune, à distinguer de leurs sources originales.\n\n**Un village vu en 1623.** Un acte du duc Henri II décrit un bourg peuplé d’artisans, de belles maisons avec jardins, de longues rues, des vignes, des vergers, des carrières et des fours à chaux. La peste de 1629 et les guerres qui suivent mettent fin à cette prospérité.",
+      "history": "La plus ancienne mention écrite identifiée à ce jour est Campiniola, dans la charte de Gauzelin du 13 janvier 938 (TELMA 5023). Hérisende avait donné un alleu à l’Église, ensuite attribué à l’abbaye de Bouxières. L’acte d’octobre 1130 (TELMA 118146) atteste distinctement Saint-Epvre à Champigneulles. Le texte de 938 ne date pas la fondation du village. Une donation vers 940 attribuée au comte Albolfe n'est connue que par une copie tardive (tradition à vérifier). La « donation de 1156 » longtemps citée est un faux fabriqué en 1580 selon l'édition critique de Bautier : elle ne prouve ni l'événement ni la graphie.\n\nLe territoire communal porte des traces d'occupation bien plus anciennes : mobilier préhistorique et protohistorique aux Pestiférés, enceinte de la Fourasse, établissement gallo-romain Au Sarrazin, atelier sidérurgique médiéval de Noirval-Bonnefontaine. Aucune continuité de peuplement n'est démontrée.\n\n**Un portrait de 1888.** La notice communale décrit les transports, les écoles, les activités industrielles et forestières. L’instituteur indique 2 573 habitants hors garnison en 1888 ; ce chiffre et les données économiques restent à confronter aux recensements. Les ouvrages de Lionnois (1811) et Lepage (1838) rapportent aussi des épisodes concernant la commune, à distinguer de leurs sources originales.\n\n**Un village vu en 1623.** Un acte du duc Henri II décrit un bourg peuplé d’artisans, de belles maisons avec jardins, de longues rues, des vignes, des vergers, des carrières et des fours à chaux. La peste de 1629 et les guerres qui suivent mettent fin à cette prospérité.\n\n**Plus de logements, moins d’habitants.** En 1982, Champigneulles compte 7 919 habitants et 2 778 logements. En 2023, l’Insee recense 6 551 habitants et 3 502 logements. Parmi ces derniers, 3 194 sont des résidences principales. Ces chiffres portent sur le même territoire communal.",
       "dates": [
         {
           "start": 938,
@@ -1193,6 +1445,8 @@
         "src-r19",
         "src-r34",
         "src-r35",
+        "src-insee-pop",
+        "src-insee-log",
         "src-description-1623",
         "src-pfister-3"
       ],
@@ -1253,7 +1507,7 @@
         }
       ],
       "summary": "Le cœur ancien du bourg (« Vieux Champigneulles »), autour de l’église Saint-Epvre et des châteaux de Haut et de Bas.",
-      "history": "Saint-Epvre de Champigneulles est mentionnée dès octobre 1130. L'ancienneté du noyau bâti actuel, son plan ancien et l'emplacement du sanctuaire de 1130 ne sont pas établis par les sources consultées : les plans anciens (cadastre napoléonien, archives) restent à exploiter. La carte d'état-major (1820–1866) et les photographies aériennes de 1950–1965 permettent déjà de suivre l'extension du bourg.\n\n**Deux plans à lire.** Le manuscrit Ms. 820 (113) conserve le plan du bourg daté 1888 (PL_1) et le plan du territoire « en 1832 » (PL_2). Le premier indique notamment les châteaux, l’église, les installations industrielles et les gares. Le second annonce une échelle 1:10 000. Ces documents ne sont pas encore géoréférencés ; leur comparaison avec le cadastre et les repères modernes doit précéder toute superposition.",
+      "history": "Saint-Epvre de Champigneulles est mentionnée dès octobre 1130. L'ancienneté du noyau bâti actuel, son plan ancien et l'emplacement du sanctuaire de 1130 ne sont pas établis par les sources consultées : les plans anciens (cadastre napoléonien, archives) restent à exploiter. La carte d'état-major (1820–1866) et les photographies aériennes de 1950–1965 permettent déjà de suivre l'extension du bourg.\n\n**Deux plans à lire.** Le manuscrit Ms. 820 (113) conserve le plan du bourg daté 1888 (PL_1) et le plan du territoire « en 1832 » (PL_2). Le premier indique notamment les châteaux, l’église, les installations industrielles et les gares. Le second annonce une échelle 1:10 000. Ces documents ne sont pas encore géoréférencés ; leur comparaison avec le cadastre et les repères modernes doit précéder toute superposition.\n\n**Entre la mairie et l’église.** En 2024, les riverains parcourent le quartier pour réfléchir à son aménagement. Deux ans plus tard, une placette relie les bâtiments. Une partie de l’eau des toits rejoint désormais les aménagements paysagers. Le Bassin de Pompey chiffre à 3 250 m² la surface qui ne se déverse plus dans le réseau d’assainissement.",
       "dates": [
         {
           "start": 1888,
@@ -1292,7 +1546,9 @@
         "src-r01",
         "src-ign-bdtopo",
         "src-cadastre-lieux-dits",
-        "src-a05"
+        "src-a05",
+        "src-bassin-11",
+        "src-bassin-17"
       ],
       "claimIds": [
         "claim-ch-02"
@@ -1718,6 +1974,23 @@
         "noirval-bonnefontaine",
         "cartonnerie-ancienne",
         "lieu-dit-piece-bellefontaine"
+      ],
+      "comparisons": [
+        {
+          "id": "cmp-vallon-bois",
+          "title": "Où la forêt a-t-elle gagné du terrain ?",
+          "mode": "side-by-side",
+          "before": {
+            "mediaId": "ign-vue-1950-1965",
+            "label": "Série 1950–1965"
+          },
+          "after": {
+            "mediaId": "ign-vue2022",
+            "label": "Millésime 2022"
+          },
+          "justification": "Même emprise d’un kilomètre de côté autour de la maison forestière. Repérez la clairière et suivez le chemin vers l’est.",
+          "limits": "Les saisons et le contraste diffèrent. Aucune mesure de surface ni attribution des causes du boisement."
+        }
       ]
     },
     {
@@ -1726,7 +1999,7 @@
       "name": "Maison forestière de Bellefontaine",
       "category": "repere_contemporain",
       "summary": "Repère moderne du vallon. Ce n'est pas l'emplacement de la chapelle ni du village de Saint-Barthélemy.",
-      "history": "Selon l'Association Forêt de Haye, la maison a été construite en 1863 pour la pépinière qui servait aux travaux pratiques de l'École forestière de Nancy (Association Forêt de Haye ; AgroParisTech date aussi la pépinière de Bellefontaine de 1863). Elle est postérieure de plusieurs siècles au village de Saint-Barthélemy, dont elle ne marque pas l'emplacement.\n\n**Un site d’enseignement et de recherche.** La pépinière accueille les travaux pratiques des élèves et les observations météorologiques d’Auguste Mathieu dès sa création en 1863, selon l’histoire institutionnelle d’AgroParisTech. Une station de recherches forestières est créée le 27 février 1882 et poursuit notamment les études à Bellefontaine. La notice IMAGE’EST d’un cliché de Victor Riston daté de 1896 documente l’existence de la maison à cette date. La construction en 1863 reste rapportée par les sources secondaires : l’acte de construction n’est pas retrouvé.\n\n**Le patrimoine au XXIe siècle.** La maison figure dans la liste des biens pouvant être aliénés du décret de 2013 (ce n’est pas un acte de vente). Le 8 décembre 2026, L’Est Républicain rapporte une acquisition privée et un projet associatif de restauration. La maison et le parc ne doivent pas être confondus ; l’accès à la propriété n’est pas présumé public. Les travaux achevés ne sont pas établis.",
+      "history": "Selon l'Association Forêt de Haye, la maison a été construite en 1863 pour la pépinière qui servait aux travaux pratiques de l'École forestière de Nancy (Association Forêt de Haye ; AgroParisTech date aussi la pépinière de Bellefontaine de 1863). Elle est postérieure de plusieurs siècles au village de Saint-Barthélemy, dont elle ne marque pas l'emplacement.\n\n**Un site d’enseignement et de recherche.** La pépinière accueille les travaux pratiques des élèves et les observations météorologiques d’Auguste Mathieu dès sa création en 1863, selon l’histoire institutionnelle d’AgroParisTech. Une station de recherches forestières est créée le 27 février 1882 et poursuit notamment les études à Bellefontaine. La notice IMAGE’EST d’un cliché de Victor Riston daté de 1896 documente l’existence de la maison à cette date. La construction en 1863 reste rapportée par les sources secondaires : l’acte de construction n’est pas retrouvé.\n\n**Le patrimoine au XXIe siècle.** La maison figure dans la liste des biens pouvant être aliénés du décret de 2013 (ce n’est pas un acte de vente). Le 8 décembre 2026, L’Est Républicain rapporte une acquisition privée et un projet associatif de restauration. La maison et le parc ne doivent pas être confondus ; l’accès à la propriété n’est pas présumé public. Les travaux achevés ne sont pas établis.\n\n**À quelle hauteur ?** Au repère de la maison, le modèle de terrain de l’IGN situe le sol vers 245 m d’altitude. Environ 220 m plus au sud, il descend à 219 m. Ce relief actuel aide à lire le paysage. Il ne donne pas l’emplacement du hameau médiéval.",
       "dates": [
         {
           "start": 1863,
@@ -1768,7 +2041,9 @@
         "src-agroparistech-bellefontaine",
         "src-mf-riston-1896",
         "src-mf-decret-2013",
-        "src-mf-restauration-2026"
+        "src-mf-restauration-2026",
+        "src-s22",
+        "src-ign-vallon"
       ],
       "relatedPlaceIds": [
         "vallon-de-bellefontaine",
@@ -1824,7 +2099,7 @@
         }
       ],
       "summary": "Éperon barré classé monument historique le 16 septembre 1923. Occupation probable au premier âge du Fer ; le rempart n'est pas daté avec certitude.",
-      "history": "Le promontoire d'environ 6 ha, vers 310 m d'altitude, est barré par un rempart à noyau de chaux observé par Bleicher (1883) puis Louis (1967). Le mobilier des fouilles anciennes est difficile à dater ; une fibule à timbale, signalée mais non publiée, constitue l'indice principal d'une occupation à la fin du Hallstatt. Un prolongement à La Tène ancienne est possible. La datation du rempart actuel reste ouverte, comme ses portes, fossés, la fonction du site et son occupation permanente.\n\nUn relevé LiDAR couvre ce secteur, mais les tracés de rempart qui en ont été tirés restent des hypothèses non expertisées et ne sont pas publiés.\n\n**Les fouilles anciennes.** La notice de 1888 (vues 0006 et 0015) évoque des fouilles de la faculté de Nancy en 1885–1886, dont les inventaires n’auraient pas été laissés à la mairie. Elle interprète l’enceinte comme romaine, une attribution ancienne non validée. Les rapports et inventaires sont à retrouver ; aucun nouveau tracé de rempart n’en est déduit.",
+      "history": "Le promontoire d'environ 6 ha, vers 310 m d'altitude, est barré par un rempart à noyau de chaux observé par Bleicher (1883) puis Louis (1967). Le mobilier des fouilles anciennes est difficile à dater ; une fibule à timbale, signalée mais non publiée, constitue l'indice principal d'une occupation à la fin du Hallstatt. Un prolongement à La Tène ancienne est possible. La datation du rempart actuel reste ouverte, comme ses portes, fossés, la fonction du site et son occupation permanente.\n\nUn relevé LiDAR couvre ce secteur, mais les tracés de rempart qui en ont été tirés restent des hypothèses non expertisées et ne sont pas publiés.\n\n**Les fouilles anciennes.** La notice de 1888 (vues 0006 et 0015) évoque des fouilles de la faculté de Nancy en 1885–1886, dont les inventaires n’auraient pas été laissés à la mairie. Elle interprète l’enceinte comme romaine, une attribution ancienne non validée. Les rapports et inventaires sont à retrouver ; aucun nouveau tracé de rempart n’en est déduit.\n\n**Le problème de la date.** En 2006, Sylvie Deffressigne et Marie-Pierre Koenig rapprochent les remparts de la Fourasse et de Messein et les attribuent à la fin du premier âge du Fer. En 2020, une étude sur Messein rapproche les techniques de cuisson de la chaux. La ressemblance technique ne suffit pas à dater le chantier de Champigneulles.",
       "dates": [
         {
           "start": -620,
@@ -1889,7 +2164,9 @@
         "src-r05",
         "src-s12",
         "src-s22",
-        "src-a05"
+        "src-a05",
+        "src-boucle-fer",
+        "src-chaux"
       ],
       "mediaIds": [
         "photo-fourasse-2012",
@@ -1954,7 +2231,7 @@
       "name": "Les Pestiférés (lotissement de la Talinthe)",
       "category": "site_archeologique",
       "summary": "Fouille de sauvetage de 1986 : mobilier du Paléolithique supérieur, du Néolithique moyen, du Bronze moyen et du Bronze final I, puis gallo-romain et moderne.",
-      "history": "Reconnu en 1985, le site a été décapé sur environ 1 500 m² et fouillé en 1986 sous la direction de F. Boura (1 200 m²), avec une zone de rejets du Bronze d'environ 250 m². L'ensemble E1 réunit les couches 2 et 3 ; 480 individus céramiques (320 fins, 160 grossiers) relèvent de la phase 2 du Bronze final lorrain. Les vases décorés sont 214 selon le texte et 217 selon le tableau : divergence conservée.\n\nCes attestations ne prouvent pas une occupation continue ; le Mésolithique n'est pas documenté et le plan d'un village du Bronze final n'est pas établi. Le rapport original (Boura et al., 1986, 21 p.) reste à obtenir.",
+      "history": "Reconnu en 1985, le site a été décapé sur environ 1 500 m² et fouillé en 1986 sous la direction de F. Boura (1 200 m²), avec une zone de rejets du Bronze d'environ 250 m². L'ensemble E1 réunit les couches 2 et 3 ; 480 individus céramiques (320 fins, 160 grossiers) relèvent de la phase 2 du Bronze final lorrain. Les vases décorés sont 214 selon le texte et 217 selon le tableau : divergence conservée.\n\nCes attestations ne prouvent pas une occupation continue ; le Mésolithique n'est pas documenté et le plan d'un village du Bronze final n'est pas établi. Le rapport original (Boura et al., 1986, 21 p.) reste à obtenir.\n\n**Comment compter les décors ?** Un vase peut porter plusieurs motifs. Dans les deux fichiers de l’APRAB, 222 références apparaissent. Cinq portent une consigne d’exclusion. Le décompte des 217 restantes rejoint le tableau publié. La différence avec le texte reste inexpliquée.",
       "dates": [
         {
           "start": -45000,
@@ -2026,7 +2303,8 @@
       "sourceIds": [
         "src-r06",
         "src-r10",
-        "src-r16"
+        "src-r16",
+        "src-aprab-decors"
       ],
       "documentIds": [
         "doc-boura-1986"
@@ -2043,7 +2321,7 @@
       "name": "Établissement gallo-romain « Au Sarrazin »",
       "category": "site_archeologique",
       "summary": "Établissement rural gallo-romain fouillé en sauvetage vers 1969–1972 : espaces résidentiels, bains, dépôt de bronzes dont une statuette dite de Dionysos.",
-      "history": "Les notices de Gallia (1970, 1972) décrivent un premier ensemble avec dépendances agricoles ou artisanales et espaces résidentiels (hypocauste, piscine, cave avec un dépôt de bronzes probablement destinés à la refonte, dont un Dionysos adolescent lampadophore d'environ 60 cm conservé au Musée lorrain), et un second bâtiment plus petit avec bains, pièce souterraine, statue de déesse-mère et monnaies de Gallien à Magnence. Ces monnaies attestent du mobilier jusqu'au IVe siècle, pas une occupation continue. Plans, phases et dimensions restent à reprendre des rapports.\n\n**Les bronzes.** Kaufmann-Heinimann signale une statuette de Bacchus presque entière, sans bras gauche, dans le dépôt de cave ; monnaies et traces de feu orientent vers une destruction au milieu du IVe siècle. La collecte pour recyclage est une interprétation, non une certitude sur l’usage ou les personnes.",
+      "history": "Les notices de Gallia (1970, 1972) décrivent un premier ensemble avec dépendances agricoles ou artisanales et espaces résidentiels (hypocauste, piscine, cave avec un dépôt de bronzes probablement destinés à la refonte, dont une statuette dite de Dionysos conservée au Musée lorrain), et un second bâtiment plus petit avec bains, pièce souterraine, statue de déesse-mère et monnaies de Gallien à Magnence. Ces monnaies attestent du mobilier jusqu'au IVe siècle, pas une occupation continue. Plans, phases et dimensions restent à reprendre des rapports.\n\n**Les bronzes.** Kaufmann-Heinimann signale une statuette de Bacchus presque entière, sans bras gauche, dans le dépôt de cave ; monnaies et traces de feu orientent vers une destruction au milieu du IVe siècle. La collecte pour recyclage est une interprétation, non une certitude sur l’usage ou les personnes.\n\n**Un bras manquant.** La statuette mesure 61,8 cm de haut. Le bras gauche a disparu. Le Musée lorrain interprète des restes de soudure à l’étain comme les traces d’un drapé. La main droite, levée près du visage, tenait peut-être une lampe. Le musée conserve aussi quatre appliques en bronze représentant Andromède.",
       "dates": [
         {
           "start": -52,
@@ -2120,7 +2398,7 @@
         }
       ],
       "summary": "Atelier de réduction du minerai de fer des XIIIe–XIVe siècles, fouillé en 2013. Son lien avec Saint-Barthélemy et l'abbaye Saint-Arnould reste hypothétique.",
-      "history": "La fouille de 2013 (rapport Dohr, Leroy et al., Inrap, 2015, 353 p.) a mis au jour un établissement de réduction du fer utilisé en plusieurs phases. L'étude dendro-anthracologique de 2025 porte sur près de mille charbons de plus de vingt contextes, presque exclusivement du hêtre : cela ne signifie pas une forêt exclusivement de hêtres. L'activité précisément vers 1350 n'est pas vérifiée et l'appartenance à Saint-Arnould de Metz reste une hypothèse (le titre du rapport porte un point d'interrogation). L'acte de 1320 sur le bois mort ne prouve pas l'approvisionnement de l'atelier.\n\n**La fouille publiée en 2014.** Dohr et Leroy décrivent des fourneaux superposés, des foyers plats et un crassier de plus d’un mètre sur environ 1 200 m². Les fossés suggèrent des circulations d’eau. Cette première étude ne reconnaissait aucun bâtiment, hors indices dispersés. Le bail de 1391 signale de nouveaux systèmes hydrauliques, sans preuve qu’ils correspondent aux vestiges fouillés ni qu’ils existaient en 1350.\n\n**Ce que précise le rapport de 2015.** Son résumé décrit un chantier de 1 500 m² fouillé du 2 septembre au 15 octobre 2013. Des constructions sur poteaux du XIIIe siècle, sans doute temporaires ou saisonnières, précèdent l’atelier. Viennent ensuite une terrasse, des fossés, un chemin de tuiles, un réservoir et plusieurs fourneaux, au bord d’un crassier large de plusieurs dizaines de mètres. L’activité va de la seconde moitié du XIIIe siècle à la fin du XIVe ou au début du XVe. Une habitation occupe les abords aux XVIe et XVIIe siècles.",
+      "history": "La fouille de 2013 (rapport Dohr, Leroy et al., Inrap, 2015, 353 p.) a mis au jour un établissement de réduction du fer utilisé en plusieurs phases. L'étude dendro-anthracologique de 2025 porte sur près de mille charbons de plus de vingt contextes, presque exclusivement du hêtre : cela ne signifie pas une forêt exclusivement de hêtres. L'activité précisément vers 1350 n'est pas vérifiée et l'appartenance à Saint-Arnould de Metz reste une hypothèse (le titre du rapport porte un point d'interrogation). L'acte de 1320 sur le bois mort ne prouve pas l'approvisionnement de l'atelier.\n\n**La fouille publiée en 2014.** Dohr et Leroy décrivent des fourneaux superposés, des foyers plats et un crassier de plus d’un mètre sur environ 1 200 m². Les fossés suggèrent des circulations d’eau. Cette première étude ne reconnaissait aucun bâtiment, hors indices dispersés. Le bail de 1391 signale de nouveaux systèmes hydrauliques, sans preuve qu’ils correspondent aux vestiges fouillés ni qu’ils existaient en 1350.\n\n**Ce que précise le rapport de 2015.** Son résumé décrit un chantier de 1 500 m² fouillé du 2 septembre au 15 octobre 2013. Des constructions sur poteaux du XIIIe siècle, sans doute temporaires ou saisonnières, précèdent l’atelier. Viennent ensuite une terrasse, des fossés, un chemin de tuiles, un réservoir et plusieurs fourneaux, au bord d’un crassier large de plusieurs dizaines de mètres. L’activité va de la seconde moitié du XIIIe siècle à la fin du XIVe ou au début du XVe. Une habitation occupe les abords aux XVIe et XVIIe siècles.\n\n**Le bois du feu.** Les chercheurs ont étudié des charbons issus de plus de vingt contextes de fouille. Le hêtre domine parmi ces restes de combustible. Pour connaître la composition de la forêt entière, il faudrait d’autres indices.",
       "dates": [
         {
           "start": 1200,
@@ -2206,7 +2484,7 @@
         }
       ],
       "summary": "Château construit en 1711 pour le comte de Fontenoy, au sein d'un vaste domaine. Voltaire faillit l'acheter en 1758. Le château et son parc sont un site classé depuis 1955.",
-      "history": "**Un domaine seigneurial.** Selon Lepage (cité par Wikipédia), la famille de Mengin possédait déjà en 1525 à Champigneulles le domaine de la Grande Maison, hérité de la famille de Rémerville, seigneurs du lieu au XVe siècle. Leur héritier, François Christophe Le Prud'homme, comte de Fontenoy, fait bâtir le château en 1711 (date donnée par la DREAL et l'office de tourisme).\n\n**Le château et ses jardins.** L'office de tourisme décrit des jardins à la française avec bassins, jets d'eau, statues, bosquets et orangerie, un duc Léopold venant y goûter le vin du comte (un cépage champenois dit « Plante de Reims »), et un domaine presque autonome avec papeterie, tuilerie, briqueterie, faïencerie, moulin, potager et bergerie. À l'intérieur, un double escalier monumental est coiffé d'un plafond peint en trompe-l'œil attribué à Giacomo Barilli, proche de celui de l'hôtel Ferraris à Nancy (attribution traditionnelle, sans preuve d’archive établie). La notice communale de 1888 mentionne une chapelle édifiée en 1715 et bénie en 1716, un parc clos d'environ 11 ha traversé par le ruisseau, puis la succession du comte de Verdun (vers 1780) et de la comtesse de Sommariva ; le rattachement exact de ces mentions au Château de Bas reste à vérifier.\n\n**Le projet d’achat de Voltaire.** En 1758, le comte de Fontenoy, criblé de dettes, veut vendre. Voltaire s’y intéresse et l’écrit à plusieurs correspondants. Un mémoire imprimé vante alors le domaine : le château, de vastes jardins, un colombier de près de deux mille nids, une tuilerie-briqueterie, une faïencerie, deux papeteries et quatre étangs à truites. Le village compte 128 foyers. Versailles répond de façon évasive à la demande de Stanislas, et l’affaire échoue.\n\n**Aujourd'hui.** Le château, son parc et l'ancien moulin forment un site classé depuis le 5 mai 1955 (11,6 ha). Le château abrite une école.",
+      "history": "**Un domaine seigneurial.** Selon Lepage (cité par Wikipédia), la famille de Mengin possédait déjà en 1525 à Champigneulles le domaine de la Grande Maison, hérité de la famille de Rémerville, seigneurs du lieu au XVe siècle. Leur héritier, François Christophe Le Prud'homme, comte de Fontenoy, fait bâtir le château en 1711 (date donnée par la DREAL et l'office de tourisme).\n\n**Le château et ses jardins.** L'office de tourisme décrit des jardins à la française avec bassins, jets d'eau, statues, bosquets et orangerie, un duc Léopold venant y goûter le vin du comte (un cépage champenois dit « Plante de Reims »), et un domaine presque autonome avec papeterie, tuilerie, briqueterie, faïencerie, moulin, potager et bergerie. À l'intérieur, un double escalier monumental est coiffé d'un plafond peint en trompe-l'œil attribué à Giacomo Barilli, proche de celui de l'hôtel Ferraris à Nancy (attribution traditionnelle, sans preuve d’archive établie). La notice communale de 1888 mentionne une chapelle édifiée en 1715 et bénie en 1716, un parc clos d'environ 11 ha traversé par le ruisseau, puis la succession du comte de Verdun (vers 1780) et de la comtesse de Sommariva ; le rattachement exact de ces mentions au Château de Bas reste à vérifier.\n\n**Le projet d’achat de Voltaire.** En 1758, le comte de Fontenoy, criblé de dettes, veut vendre. Voltaire s’y intéresse et l’écrit à plusieurs correspondants. Un mémoire imprimé vante alors le domaine : le château, de vastes jardins, un colombier de près de deux mille nids, une tuilerie-briqueterie, une faïencerie, deux papeteries et quatre étangs à truites. Le village compte 128 foyers. Versailles répond de façon évasive à la demande de Stanislas, et l’affaire échoue.\n\n**Aujourd'hui.** Le château, son parc et l'ancien moulin forment un site classé depuis le 5 mai 1955 (11,6 ha). Le château abrite une école.\n\n**Quel château ?** La presse judiciaire de 1874 et 1875 situe la comtesse de Sommariva au château de Champigneulles. Elle ne précise ni « de Bas » ni « de Haut ». Il reste à comparer les titres de propriété avec les matrices cadastrales.",
       "dates": [
         {
           "start": 1525,
@@ -2260,6 +2538,8 @@
         "src-ot-chateau-bas",
         "src-a05",
         "src-wp-champigneulles",
+        "src-gazette-1874",
+        "src-gazette-1875",
         "src-pfister-3"
       ],
       "storyIds": [
@@ -2376,7 +2656,7 @@
       "name": "Brasserie de Champigneulles",
       "category": "patrimoine_industriel",
       "summary": "Brasserie fondée en 1897 par Antoine Trampitsch et Victor Hinzelin, présentée comme la plus ancienne brasserie française encore en activité. La légende de saint Arnoul y situe un miracle de la bière.",
-      "history": "**Fondation.** Le 20 juin 1897, Antoine Trampitsch et son associé Victor Hinzelin posent la première pierre d'une brasserie conçue d'emblée comme une usine, desservie par le chemin de fer (office de tourisme, Wikipédia). Trente-deux ouvriers y travaillent la première année. En 1924, la cité Beausoleil est construite pour loger le personnel. La production passe de 7 500 hectolitres en 1897 à 210 000 en 1913 ; vers 1934, l’usine emploie environ mille personnes.\n\n**L'essor.** En 1950 sort la bière en bouteille « Grande Blonde ». La barre du million d’hectolitres est franchie en 1957 ou en 1959, selon les auteurs. Dans les années 1950–1960, la marque sponsorise le Tour de France et les Jeux olympiques de 1968 (office de tourisme). En 1966, elle forme avec d’autres la Société européenne de brasserie. Le groupe BSN en prend le contrôle en 1970. Elle appartient aux Brasseries Kronenbourg de 1986 à 2006, puis au groupe allemand TCB.\n\n**Patrimoine perdu.** Les « Grands Bureaux », ornés d'une tête de Gambrinus sculptée par Alfred Finot, ont été rasés fin 2009. Les cartes postales anciennes des « Grandes Brasseries de Champigneulles » montrent un entrepôt situé à Épinal, pas l'usine.",
+      "history": "**Fondation.** Jackie Guerlot distingue la constitution de la société le 22 mai et la pose de la première pierre le 20 juin. La plaque de la place Antoine Trampitsch retient le mois de mai. Une notice d’IMAGE’EST situe la création en juin. Les statuts restent à retrouver. Trente-deux ouvriers y travaillent la première année. En 1924, la cité Beausoleil est construite pour loger le personnel. La production passe de 7 500 hectolitres en 1897 à 210 000 en 1913 ; vers 1934, l’usine emploie environ mille personnes.\n\n**L'essor.** En 1950 sort la bière en bouteille « Grande Blonde ». La barre du million d’hectolitres est franchie en 1957 ou en 1959, selon les auteurs. Dans les années 1950–1960, la marque sponsorise le Tour de France et les Jeux olympiques de 1968 (office de tourisme). En 1966, elle forme avec d’autres la Société européenne de brasserie. Le groupe BSN en prend le contrôle en 1970. Elle appartient aux Brasseries Kronenbourg de 1986 à 2006, puis au groupe allemand TCB.\n\n**Patrimoine perdu.** Les « Grands Bureaux », ornés d'une tête de Gambrinus sculptée par Alfred Finot, ont été rasés fin 2009. Les cartes postales anciennes des « Grandes Brasseries de Champigneulles » montrent un entrepôt situé à Épinal, pas l'usine.\n\n**Derrière les fûts.** Le 3 novembre 1900, la Grande Brasserie écrit au sujet de ses relations commerciales avec une tonnellerie de Nancy. IMAGE’EST conserve la trace de cette lettre. Le détail des commandes reste à lire.",
       "dates": [
         {
           "start": 1897,
@@ -2419,6 +2699,11 @@
         "src-s08b",
         "src-ot-brasseries",
         "src-wp-champigneulles",
+        "src-camp-genealogie-lorraine-174",
+        "src-wm-139290507",
+        "src-ie-0125-0011",
+        "src-ie-0824-0060",
+        "src-ie-0004-0027",
         "src-camp-wp-brasserie",
         "src-camp-limedia-blog-brasserie"
       ],
@@ -2461,7 +2746,7 @@
       "name": "Gare de Champigneulles",
       "category": "patrimoine_industriel",
       "summary": "Gare de la ligne de Paris à Strasbourg, ouverte avec la section Nancy–Frouard le 10 juillet 1850.",
-      "history": "La section de Nancy à Frouard ouvre le 10 juillet 1850, deux ans avant l’achèvement de la ligne Paris–Strasbourg. Champigneulles devient ensuite un carrefour : la ligne de Château-Salins est mise en service le 21 juin 1873, celle qui contourne Nancy par l’est le 16 mai 1881, et la liaison atteint Sarralbe la même année. Le rail attire les forges, puis la brasserie.\n\nEn 1918, la gare de triage est bombardée. Dans la nuit du 7 janvier 1943, des résistants y coupent 159 tuyaux de frein. Le trafic des marchandises cesse vers Eulmont en 1989. Le bâtiment des voyageurs a été démoli, mais les trains régionaux s’arrêtent toujours. Un terminal de transport combiné a ouvert à proximité le 21 juin 1996.",
+      "history": "La section de Nancy à Frouard ouvre le 10 juillet 1850, deux ans avant l’achèvement de la ligne Paris–Strasbourg. Champigneulles devient ensuite un carrefour : la ligne de Château-Salins est mise en service le 21 juin 1873, celle qui contourne Nancy par l’est le 16 mai 1881, et la liaison atteint Sarralbe la même année. Le rail attire les forges, puis la brasserie.\n\nEn 1918, la gare de triage est bombardée. Dans la nuit du 7 janvier 1943, des résistants y coupent 159 tuyaux de frein. Le trafic des marchandises cesse vers Eulmont en 1989. Le bâtiment des voyageurs a été démoli, mais les trains régionaux s’arrêtent toujours. Un terminal de transport combiné a ouvert à proximité le 21 juin 1996.\n\n**Du triage aux vélos.** Vers 1914–1915, Jean Imbs photographie une locomotive côté Frouard, selon IMAGE’EST. Un siècle plus tard, le trajet jusqu’au quai se lit aussi dans le mobilier de la gare. En 2025, le Bassin de Pompey décrit les nouveaux abris individuels à côté des arceaux. Six vélos peuvent y stationner à couvert.",
       "dates": [
         {
           "start": 1850,
@@ -2497,6 +2782,9 @@
       "sourceIds": [
         "src-wikidata-gare",
         "src-ohm",
+        "src-ie-0588-0024",
+        "src-bassin-11",
+        "src-velo-gare",
         "src-camp-wp-gare",
         "src-maitron-laurent-oberlin",
         "src-geindre-bouxieres"
@@ -3262,7 +3550,7 @@
       "category": "patrimoine_industriel",
       "certainty": "atteste",
       "summary": "Canal ouvert vers 1851–1853 entre la Marne et le Rhin, qui traverse la commune par un pont-canal et dessert un port de plaisance.",
-      "history": "Commencé en 1838 et mis en service entre 1851 (Vitry–Nancy) et 1853 (Nancy–Strasbourg) selon Wikipédia, le canal de la Marne au Rhin devient une voie de transport importante pour l'industrie lorraine. En 1888, l'instituteur cite le canal avec la route nationale et les chemins de fer de l'Est parmi les voies qui desservent la commune ; il favorise les usines qui s'installent près de la gare.\n\nÀ Champigneulles, le canal franchit le ruisseau par un pont-canal (nommé « Pont Canal de Champigneulles » dans OpenStreetMap) et accueille aujourd'hui un port fluvial.",
+      "history": "Commencé en 1838 et mis en service entre 1851 (Vitry–Nancy) et 1853 (Nancy–Strasbourg) selon Wikipédia, le canal de la Marne au Rhin devient une voie de transport importante pour l'industrie lorraine. En 1888, l'instituteur cite le canal avec la route nationale et les chemins de fer de l'Est parmi les voies qui desservent la commune ; il favorise les usines qui s'installent près de la gare.\n\nÀ Champigneulles, le canal franchit le ruisseau par un pont-canal (nommé « Pont Canal de Champigneulles » dans OpenStreetMap) et accueille aujourd'hui un port fluvial.\n\n**Deux panneaux au bord du canal.** Le 5 novembre 2019, Voies navigables de France lance un appel à candidatures pour maintenir deux panneaux publicitaires route de Frouard, en rive gauche. Sur la deuxième page, les deux photographies du haut concernent Champigneulles. La vue du bas montre Dombasle.",
       "dates": [
         {
           "start": 1853,
@@ -3297,7 +3585,8 @@
         "src-wp-canal",
         "src-wp-champigneulles",
         "src-a05",
-        "src-osm"
+        "src-osm",
+        "src-vnf-2019"
       ]
     },
     {
@@ -3888,6 +4177,86 @@
       "eventIds": [],
       "personIds": [],
       "reconstructionIds": []
+    },
+    {
+      "id": "port-canal-gare",
+      "name": "Port Canal Gare",
+      "status": "publie",
+      "category": "quartier",
+      "summary": "Entre halte fluviale et gare, le projet Port Canal Gare porte sur des friches du centre de Champigneulles.",
+      "history": "À l’automne 2026, le Bassin de Pompey signale des acquisitions foncières engagées avec l’établissement public foncier. Le projet prévoit des logements et de nouveaux accès à la halte. Le magazine ne donne ni plan parcellaire ni date de livraison.",
+      "periodIds": [
+        "contemporain"
+      ],
+      "certainty": "atteste",
+      "location": {
+        "precision": "inconnue",
+        "certainty": "inconnu",
+        "method": "Repères documentaires uniquement. Emprise non vérifiée.",
+        "sourceIds": [
+          "src-bassin-17"
+        ]
+      },
+      "present": {
+        "description": "Entre halte fluviale et gare, le projet Port Canal Gare porte sur des friches du centre de Champigneulles.",
+        "landmarks": [
+          "Gare",
+          "Halte fluviale"
+        ],
+        "observedAt": "",
+        "sourceIds": [
+          "src-bassin-17"
+        ]
+      },
+      "sourceIds": [
+        "src-bassin-17"
+      ],
+      "relatedPlaceIds": [
+        "gare",
+        "canal-marne-au-rhin"
+      ]
+    },
+    {
+      "id": "college-julien-franck",
+      "name": "Collège Julien Franck",
+      "status": "publie",
+      "category": "repere_contemporain",
+      "summary": "La ville situe le collège au 36 rue de Nancy. Deux photographies de mars 2024 montrent la cour depuis des angles différents.",
+      "history": "Sur la façade la plus longue, les fenêtres forment des rangées régulières au-dessus du préau. Sur la vue du 21 mars, un arbre sépare les deux bâtiments. Les images ne permettent pas de dater la construction.",
+      "periodIds": [
+        "contemporain"
+      ],
+      "certainty": "atteste",
+      "location": {
+        "precision": "inconnue",
+        "certainty": "inconnu",
+        "method": "Repères documentaires uniquement. Emprise non vérifiée.",
+        "sourceIds": [
+          "src-college-franck",
+          "src-wm-146761456",
+          "src-wm-146761798"
+        ]
+      },
+      "present": {
+        "description": "La ville situe le collège au 36 rue de Nancy. Deux photographies de mars 2024 montrent la cour depuis des angles différents.",
+        "landmarks": [
+          "Rue de Nancy"
+        ],
+        "observedAt": "",
+        "sourceIds": [
+          "src-college-franck",
+          "src-wm-146761456",
+          "src-wm-146761798"
+        ]
+      },
+      "sourceIds": [
+        "src-college-franck",
+        "src-wm-146761456",
+        "src-wm-146761798"
+      ],
+      "relatedPlaceIds": [
+        "champigneulles"
+      ]
     }
   ],
   "events": [
@@ -4046,14 +4415,14 @@
     {
       "id": "evt-brasserie-1897",
       "status": "publie",
-      "title": "Fondation de la brasserie",
+      "title": "La société et la première pierre de la brasserie",
       "date": {
         "start": 1897,
         "end": 1897,
-        "label": "1897 selon la mairie",
+        "label": "Mai et juin 1897 selon Jackie Guerlot",
         "certainty": "plausible"
       },
-      "summary": "Le 20 juin 1897, Antoine Trampitsch et Victor Hinzelin posent la première pierre d'une brasserie conçue d'emblée comme une usine, desservie par le chemin de fer (office de tourisme, Wikipédia).",
+      "summary": "Jackie Guerlot distingue la constitution de la société le 22 mai et la pose de la première pierre le 20 juin. La plaque de la place Antoine Trampitsch retient le mois de mai. Une notice d’IMAGE’EST situe la création en juin. Les statuts restent à retrouver.",
       "kind": "evenement",
       "certainty": "plausible",
       "placeIds": [
@@ -4061,7 +4430,16 @@
       ],
       "sourceIds": [
         "src-s01",
-        "src-s08b"
+        "src-s08b",
+        "src-camp-genealogie-lorraine-174",
+        "src-ie-0125-0011",
+        "src-wm-139290507"
+      ],
+      "personIds": [
+        "antoine-trampitsch",
+        "victor-hinzelin",
+        "theodore-didion",
+        "felicien-cesar"
       ]
     },
     {
@@ -6598,6 +6976,225 @@
       ]
     },
     {
+      "id": "evt-sommariva-1874",
+      "title": "Le château dans les colonnes de la Gazette",
+      "status": "publie",
+      "date": {
+        "start": 1874,
+        "end": 1874,
+        "label": "17 et 18 août 1874",
+        "certainty": "atteste"
+      },
+      "summary": "La Gazette des tribunaux reproduit les réponses de la comtesse de Sommariva sur son séjour au château de Champigneulles. Le texte ne donne pas le nom du château.",
+      "kind": "jalon",
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-gazette-1874"
+      ],
+      "personIds": [
+        "comtesse-sommariva"
+      ]
+    },
+    {
+      "id": "evt-tonnellerie-1900",
+      "title": "Une lettre pour la tonnellerie de Nancy",
+      "status": "publie",
+      "date": {
+        "start": 1900,
+        "end": 1900,
+        "label": "3 novembre 1900",
+        "certainty": "atteste"
+      },
+      "summary": "La notice d’IMAGE’EST décrit une attestation commerciale de la Grande Brasserie. La lettre relie la fabrication de la bière à un autre métier, celui de tonnelier.",
+      "kind": "jalon",
+      "certainty": "atteste",
+      "placeIds": [
+        "brasserie"
+      ],
+      "sourceIds": [
+        "src-ie-0824-0060"
+      ],
+      "personIds": []
+    },
+    {
+      "id": "evt-imbs",
+      "title": "Une locomotive du Génie au triage",
+      "status": "publie",
+      "date": {
+        "start": 1914,
+        "end": 1915,
+        "label": "Vers 1914–1915",
+        "certainty": "plausible"
+      },
+      "summary": "IMAGE’EST attribue à Jean Imbs une vue du triage côté Frouard. Le canal apparaît à l’arrière-plan.",
+      "kind": "jalon",
+      "certainty": "plausible",
+      "placeIds": [
+        "gare",
+        "canal-marne-au-rhin"
+      ],
+      "sourceIds": [
+        "src-ie-0588-0024"
+      ],
+      "personIds": []
+    },
+    {
+      "id": "evt-malterie-1957",
+      "title": "La malterie vue du ciel",
+      "status": "publie",
+      "date": {
+        "start": 1957,
+        "end": 1957,
+        "label": "Octobre 1957",
+        "certainty": "atteste"
+      },
+      "summary": "Le verso du cliché décrit par IMAGE’EST sert de guide. Au pied de la grande cheminée se trouve la brasserie. L’autre grand bâtiment est la malterie, où l’on prépare l’orge.",
+      "kind": "jalon",
+      "certainty": "atteste",
+      "placeIds": [
+        "brasserie",
+        "canal-marne-au-rhin"
+      ],
+      "sourceIds": [
+        "src-ie-0004-0027"
+      ],
+      "personIds": []
+    },
+    {
+      "id": "evt-recensement-1982",
+      "title": "Près de huit mille habitants",
+      "status": "publie",
+      "date": {
+        "start": 1982,
+        "end": 1982,
+        "label": "Recensement de 1982",
+        "certainty": "atteste"
+      },
+      "summary": "De 1975 à 1982, la population passe de 5 992 à 7 919 habitants. Sur la même période, le nombre de résidences principales passe de 1 953 à 2 638.",
+      "kind": "jalon",
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-insee-log"
+      ],
+      "personIds": []
+    },
+    {
+      "id": "evt-recensement-2023",
+      "title": "Pourquoi deux chiffres de population ?",
+      "status": "publie",
+      "date": {
+        "start": 2023,
+        "end": 2023,
+        "label": "Année de référence 2023",
+        "certainty": "atteste"
+      },
+      "summary": "Pour suivre l’évolution du bourg, l’Insee retient 6 551 habitants. La population totale atteint 6 615 personnes en ajoutant les 64 personnes comptées à part.",
+      "kind": "jalon",
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-insee-pop",
+        "src-insee-log"
+      ],
+      "personIds": []
+    },
+    {
+      "id": "evt-vieux-village",
+      "title": "Une placette au Vieux Village",
+      "status": "publie",
+      "date": {
+        "start": 2026,
+        "end": 2026,
+        "label": "Bilan de l’automne 2026",
+        "certainty": "atteste"
+      },
+      "summary": "Le magazine intercommunal montre la nouvelle liaison entre la mairie et Saint-Epvre. La concertation avait débuté en 2024 par des ateliers et une promenade dans le quartier.",
+      "kind": "jalon",
+      "certainty": "atteste",
+      "placeIds": [
+        "centre-ancien",
+        "chateau-de-haut",
+        "eglise-saint-epvre"
+      ],
+      "sourceIds": [
+        "src-bassin-17",
+        "src-bassin-11"
+      ],
+      "personIds": []
+    },
+    {
+      "id": "evt-don-1972",
+      "title": "Le bronze d’Au Sarrazin entre au musée",
+      "status": "publie",
+      "date": {
+        "start": 1972,
+        "end": 1972,
+        "label": "Don de 1972",
+        "certainty": "atteste"
+      },
+      "summary": "Le Musée lorrain inscrit un don de M. Geindre en 1972 pour la statuette découverte en 1969. Le nombre 2007 qui ouvre son numéro d’inventaire ne date donc pas le don.",
+      "kind": "jalon",
+      "certainty": "atteste",
+      "placeIds": [
+        "au-sarrazin"
+      ],
+      "sourceIds": [
+        "src-s16"
+      ],
+      "personIds": []
+    },
+    {
+      "id": "evt-ecole-1898",
+      "title": "Cinq écoliers de Champigneulles au palmarès",
+      "status": "publie",
+      "date": {
+        "start": 1898,
+        "end": 1898,
+        "label": "Championnats scolaires de 1898 selon Jacques Fournier",
+        "certainty": "plausible"
+      },
+      "summary": "L’école de garçons figure au palmarès du championnat national de tir scolaire. Jacques Fournier cite un prix d’honneur, trois médailles et une mention. Il renvoie au bulletin de l’enseignement primaire de juillet 1899.",
+      "kind": "jalon",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-ecoliers",
+        "src-ecoliers-suite"
+      ],
+      "personIds": []
+    },
+    {
+      "id": "evt-port-2024",
+      "title": "La bière passe en cuisine au port",
+      "status": "publie",
+      "date": {
+        "start": 2024,
+        "end": 2024,
+        "label": "Journées du patrimoine 2024",
+        "certainty": "atteste"
+      },
+      "summary": "Au port de Champigneulles, le chef du Gastrolab fait goûter des plats à la bière au fil de deux ateliers. Pendant ce temps, la brasserie ouvre ses portes pour cinq visites.",
+      "kind": "jalon",
+      "certainty": "atteste",
+      "placeIds": [
+        "brasserie"
+      ],
+      "sourceIds": [
+        "src-bassin-10"
+      ],
+      "personIds": []
+    },
+    {
       "id": "evt-frise-navie-duc",
       "status": "publie",
       "title": "Le bac du duc sur la Meurthe",
@@ -7759,7 +8356,7 @@
         "label": "actif en 1897",
         "certainty": "plausible"
       },
-      "summary": "Architecte retenu en 1897 pour concevoir les premiers bâtiments industriels de la Grande Brasserie de la Moselle de Champigneulles-Nancy.",
+      "summary": "Architecte retenu en 1897 pour concevoir les premiers bâtiments industriels de la Grande Brasserie de la Moselle de Champigneulles-Nancy. Les plans signés restent à retrouver.",
       "certainty": "plausible",
       "placeIds": [
         "brasserie"
@@ -7786,7 +8383,8 @@
       "summary": "Né à Champigneulles, médecin-major blessé à la butte de Tahure en 1915 et chevalier de la Légion d’honneur (1925). Il refuse de quitter la commune pendant l’Occupation pour continuer à soigner ses patients. Arrêté avec son épouse et déporté par Écrouves et Drancy, il meurt à Auschwitz le 19 avril 1944. Le collège situé rue de Nancy porte son nom.",
       "certainty": "plausible",
       "placeIds": [
-        "champigneulles"
+        "champigneulles",
+        "college-julien-franck"
       ],
       "sourceIds": [
         "src-camp-wp-personnalites",
@@ -8061,6 +8659,25 @@
       "sourceIds": [
         "src-camp-maitron-malpierre",
         "src-maitron-maquinet"
+      ]
+    },
+    {
+      "id": "comtesse-sommariva",
+      "name": "Comtesse de Sommariva",
+      "status": "publie",
+      "roles": [
+        "Collectionneuse de livres"
+      ],
+      "summary": "Née Seillière, elle partage ses livres entre Paris et Champigneulles. La bibliothèque municipale de Nancy a reçu ses deux collections. Sur certains volumes, on peut encore lire le nom « Sommariva » écrit à la main.",
+      "dates": null,
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-gazette-1874",
+        "src-gazette-1875",
+        "src-sommariva"
       ]
     },
     {
@@ -8932,6 +9549,152 @@
         "src-camp-industrie-lu",
         "src-a05",
         "src-geindre-bouxieres"
+      ]
+    },
+    {
+      "id": "recit-sejour",
+      "status": "publie",
+      "title": "Pourquoi revenir à Champigneulles en 1873 ?",
+      "body": "Le 31 janvier 1874, un magistrat demande à la comtesse de Sommariva pourquoi elle a quitté Paris. Dans le récit publié par la Gazette des tribunaux, elle répond que son médecin lui a conseillé la campagne. Elle appréhendait le trajet et dit l’avoir bien supporté.\n\nSa famille présente le voyage comme un départ sous pression. En appel, son avocat décrit au contraire un retour sur les terres de son enfance. Les deux versions situent la comtesse à Champigneulles pendant l’été 1873. Le journal rapporte un débat judiciaire. Il ne permet pas de trancher la question du consentement.",
+      "kind": "recit",
+      "dates": {
+        "start": 1873,
+        "end": 1875,
+        "label": "Séjour en 1873, débats de 1874 et 1875",
+        "certainty": "atteste"
+      },
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "periodIds": [
+        "xixe"
+      ],
+      "sourceIds": [
+        "src-gazette-1874",
+        "src-gazette-1875",
+        "src-sommariva"
+      ]
+    },
+    {
+      "id": "recit-bibliotheque",
+      "status": "publie",
+      "title": "Où sont passés les livres de la comtesse ?",
+      "body": "Cherchez un nom écrit à la main au revers de la couverture ou sur une page de garde. C’est parfois ce qui distingue un livre de la comtesse de Sommariva à Nancy. Ses deux bibliothèques de Paris et de Champigneulles comptaient ensemble 3 000 volumes. La bibliothèque municipale en possédait déjà 1 400. Elle a réparti les 1 600 autres dans ses rayons, parmi les livres du fonds général.\n\nLe catalogue signale un Roméo et Juliette orné de miniatures de Gigola. On ignore dans laquelle des deux demeures la comtesse le conservait.",
+      "kind": "recit",
+      "dates": null,
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "periodIds": [
+        "xixe"
+      ],
+      "sourceIds": [
+        "src-sommariva"
+      ]
+    },
+    {
+      "id": "recit-chevaux",
+      "status": "publie",
+      "title": "Les chevaux de la brasserie",
+      "body": "Le rail passait près de l’usine. Pour les tournées locales, la brasserie comptait aussi sur les chevaux. Jackie Guerlot en évoque plus de 180 dans son récit des années 1920. Il ne précise pas la date du comptage. Un registre d’écurie permettrait de connaître le nombre de bêtes disponibles pour chaque tournée.",
+      "kind": "recit",
+      "dates": null,
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "periodIds": [
+        "xxe"
+      ],
+      "sourceIds": [
+        "src-camp-genealogie-lorraine-174"
+      ]
+    },
+    {
+      "id": "recit-imbs",
+      "status": "publie",
+      "title": "« Ma première machine »",
+      "body": "Jean Imbs donne ce titre à une photographie de locomotive. La notice d’IMAGE’EST invite à regarder au-delà de la machine. Derrière elle, une ligne d’arbres borde le canal. Le relief aide à reconnaître le côté de Frouard, au triage de Champigneulles. À l’avant, la notice relève une inscription de la 10e compagnie du 5e Génie. La position exacte du photographe reste inconnue.",
+      "kind": "recit",
+      "dates": {
+        "start": 1914,
+        "end": 1915,
+        "label": "Vers 1914–1915",
+        "certainty": "plausible"
+      },
+      "certainty": "plausible",
+      "placeIds": [
+        "gare",
+        "canal-marne-au-rhin"
+      ],
+      "periodIds": [
+        "xxe"
+      ],
+      "sourceIds": [
+        "src-ie-0588-0024"
+      ]
+    },
+    {
+      "id": "recit-tesson",
+      "status": "publie",
+      "title": "Du bout du doigt, sur l’argile",
+      "body": "Sur le fragment n° 107 des Pestiférés, deux gestes se lisent encore. Le potier a incisé des traits obliques sur le rebord du vase. Plus bas, sur la partie arrondie, il a enfoncé le doigt dans l’argile pour former une rangée de creux. Sur le n° 2, les motifs changent. Des cercles concentriques côtoient de petites bosses et des rainures. Les décors ont survécu. Le contenu des vases reste inconnu.",
+      "kind": "recit",
+      "dates": null,
+      "certainty": "atteste",
+      "placeIds": [
+        "pestiferes"
+      ],
+      "periodIds": [
+        "protohistoire"
+      ],
+      "sourceIds": [
+        "src-aprab-decors",
+        "src-r06"
+      ]
+    },
+    {
+      "id": "recit-palmares",
+      "status": "publie",
+      "title": "Deux fois 374 points",
+      "body": "Dans le dernier numéro de La Moselle de 1899, deux concurrents terminent avec le même score dans une catégorie du concours de tir à 200 mètres. Le journal place Fauvel, de Champigneulles, devant Gauthier, de Toul. Tous deux ont 374 points. Le troisième, Noirtin, n’en a qu’un de moins. La colonne ne dit pas comment les premiers ont été départagés.",
+      "kind": "recit",
+      "dates": {
+        "start": 1899,
+        "end": 1899,
+        "label": "31 décembre 1899",
+        "certainty": "atteste"
+      },
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "periodIds": [
+        "xixe"
+      ],
+      "sourceIds": [
+        "src-moselle-1899"
+      ]
+    },
+    {
+      "id": "recit-medaille",
+      "status": "publie",
+      "title": "Une devise à lire à la loupe",
+      "body": "Sur une face, un profil casqué. Sur l’autre, une couronne de feuillage entoure le nom de la société de tir de Champigneulles. Il faut regarder tout au bord, au-dessus du casque, pour déchiffrer la devise latine. Elle signifie « Si tu veux la paix, prépare la guerre ». Le bulletin numismatique attribue la gravure à Charles-Gustave Marey. Aucune date ne permet de relier cette médaille à un concours précis.",
+      "kind": "recit",
+      "dates": null,
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "periodIds": [
+        "xixe",
+        "xxe"
+      ],
+      "sourceIds": [
+        "src-medaille"
       ]
     },
     {
@@ -9956,15 +10719,15 @@
     {
       "id": "doc-camp-genealogie-lorraine-174",
       "status": "publie",
-      "title": "J. Guerlot, « Les grandes Brasseries de Champigneulles », Généalogie Lorraine n° 174 (mai 2022)",
+      "title": "J. Guerlot, « Les grandes Brasseries de Champigneulles », Généalogie Lorraine n° 174 (décembre 2014)",
       "kind": "pdf",
       "date": {
-        "start": 2022,
-        "end": 2022,
-        "label": "Mai 2022",
+        "start": 2014,
+        "end": 2014,
+        "label": "Décembre 2014",
         "certainty": "atteste"
       },
-      "url": "https://www.genealogie-lorraine.fr/file/revue/174%20Genealogie%20Lorraine.pdf",
+      "url": "https://www.genealogie-lorraine.fr/file/revue/174%20Genealogie%20Lorraine.pdf#page=11",
       "holder": "Union des Cercles Généalogiques Lorrains",
       "reference": "Généalogie Lorraine n° 174, p. 9–10",
       "availability": "en_ligne",
@@ -10022,6 +10785,336 @@
       ],
       "sourceIds": [
         "src-camp-maitron-malpierre"
+      ]
+    },
+    {
+      "id": "doc-ie-0125-0011",
+      "status": "publie",
+      "title": "Brasseries",
+      "kind": "archive",
+      "date": {
+        "start": 1900,
+        "end": 1900,
+        "label": "Vers 1900",
+        "certainty": "plausible"
+      },
+      "url": "https://www.image-est.fr/fiche-documentaire-brasseries-champigneulles-1284-7436-2-0.html",
+      "holder": "IMAGE’EST",
+      "reference": "FI-0125-0011",
+      "availability": "a_obtenir",
+      "rights": "Ayant droit indiqué par IMAGE’EST, IMAGE’EST. Autorisation à demander.",
+      "placeIds": [
+        "brasserie"
+      ],
+      "sourceIds": [
+        "src-ie-0125-0011"
+      ]
+    },
+    {
+      "id": "doc-ie-0004-0027",
+      "status": "publie",
+      "title": "La brasserie vue du ciel",
+      "kind": "archive",
+      "date": {
+        "start": 1957,
+        "end": 1957,
+        "label": "1957",
+        "certainty": "atteste"
+      },
+      "url": "https://www.image-est.fr/fiche-documentaire-brasseries-champigneulles-1442-1029-2-0.html",
+      "holder": "IMAGE’EST",
+      "reference": "FI-0004-0027",
+      "availability": "a_obtenir",
+      "rights": "Ayant droit indiqué par IMAGE’EST, Gérard Aiguier. Autorisation à demander.",
+      "placeIds": [
+        "brasserie",
+        "canal-marne-au-rhin"
+      ],
+      "sourceIds": [
+        "src-ie-0004-0027"
+      ]
+    },
+    {
+      "id": "doc-ie-0824-0060",
+      "status": "publie",
+      "title": "Une lettre à la tonnellerie",
+      "kind": "archive",
+      "date": {
+        "start": 1900,
+        "end": 1900,
+        "label": "1900",
+        "certainty": "atteste"
+      },
+      "url": "https://www.image-est.fr/fiche-documentaire-attestation-de-la-grande-brasserie-champigneulles-1442-7026-2-0.html",
+      "holder": "IMAGE’EST",
+      "reference": "FI-0824-0060",
+      "availability": "a_obtenir",
+      "rights": "Ayant droit indiqué par IMAGE’EST, Edmond Fruhinsholz. Autorisation à demander.",
+      "placeIds": [
+        "brasserie"
+      ],
+      "sourceIds": [
+        "src-ie-0824-0060"
+      ]
+    },
+    {
+      "id": "doc-ie-0981-0302",
+      "status": "publie",
+      "title": "Terrains vagues à l’entrée de Champigneulles",
+      "kind": "archive",
+      "date": {
+        "start": 1992,
+        "end": 1992,
+        "label": "1992",
+        "certainty": "atteste"
+      },
+      "url": "https://www.image-est.fr/fiche-documentaire-terrains-vagues-champigneulles-1442-29183-2-0.html",
+      "holder": "IMAGE’EST",
+      "reference": "FI-0981-0302",
+      "availability": "a_obtenir",
+      "rights": "Ayant droit indiqué par IMAGE’EST, Ville de Maxéville. Autorisation à demander.",
+      "placeIds": [
+        "gare",
+        "brasserie"
+      ],
+      "sourceIds": [
+        "src-ie-0981-0302"
+      ]
+    },
+    {
+      "id": "doc-ie-0588-0024",
+      "status": "publie",
+      "title": "Ma première machine",
+      "kind": "archive",
+      "date": {
+        "start": 1914,
+        "end": 1915,
+        "label": "Vers 1914–1915",
+        "certainty": "plausible"
+      },
+      "url": "https://www.image-est.fr/fiche-documentaire-locomotive-a-vapeur-champigneulles-1442-7380-2-0.html",
+      "holder": "IMAGE’EST",
+      "reference": "FI-0588-0024",
+      "availability": "a_obtenir",
+      "rights": "Ayant droit indiqué par IMAGE’EST, Jean-Pierre Puton. Autorisation à demander.",
+      "placeIds": [
+        "gare",
+        "canal-marne-au-rhin"
+      ],
+      "sourceIds": [
+        "src-ie-0588-0024"
+      ]
+    },
+    {
+      "id": "doc-gazette-1874",
+      "status": "publie",
+      "title": "La comtesse répond au tribunal",
+      "kind": "pdf",
+      "date": {
+        "start": 1874,
+        "end": 1874,
+        "label": "1874",
+        "certainty": "atteste"
+      },
+      "url": "https://www.enap.justice.fr/ARCHIVE/18740817.pdf#page=2",
+      "holder": "Énap",
+      "reference": "Gazette des tribunaux, 17–18 août, p. 788",
+      "availability": "consulte",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur.",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-gazette-1874"
+      ]
+    },
+    {
+      "id": "doc-gazette-1875",
+      "status": "publie",
+      "title": "La défense raconte le retour à Champigneulles",
+      "kind": "pdf",
+      "date": {
+        "start": 1875,
+        "end": 1875,
+        "label": "1875",
+        "certainty": "atteste"
+      },
+      "url": "https://www.enap.justice.fr/ARCHIVE/18750510.pdf",
+      "holder": "Énap",
+      "reference": "Gazette des tribunaux, 10–11 mai, p. 451–452",
+      "availability": "consulte",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur.",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-gazette-1875"
+      ]
+    },
+    {
+      "id": "doc-vnf-2019",
+      "status": "publie",
+      "title": "Deux panneaux sur la rive gauche",
+      "kind": "pdf",
+      "date": {
+        "start": 2019,
+        "end": 2019,
+        "label": "2019",
+        "certainty": "atteste"
+      },
+      "url": "https://www.vnf.fr/vnf/app/uploads/2019/11/2019CMRE008.pdf",
+      "holder": "VNF",
+      "reference": "2019/CMRE/008, p. 1–2",
+      "availability": "consulte",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur.",
+      "placeIds": [
+        "canal-marne-au-rhin"
+      ],
+      "sourceIds": [
+        "src-vnf-2019"
+      ]
+    },
+    {
+      "id": "doc-bassin-11",
+      "status": "publie",
+      "title": "La gare et le projet du Vieux Village",
+      "kind": "pdf",
+      "date": {
+        "start": 2025,
+        "end": 2025,
+        "label": "2025",
+        "certainty": "atteste"
+      },
+      "url": "https://www.bassinpompey.fr/fileadmin/medias/Publications/Au_Fil_De_L_Eau/20250221-AU_FIL_DE_LEAU-MAG11-BILLIOTTE-210x280.pdf",
+      "holder": "Bassin de Pompey",
+      "reference": "Au fil de l’eau 11, p. 16 et 18",
+      "availability": "consulte",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur.",
+      "placeIds": [
+        "gare",
+        "centre-ancien"
+      ],
+      "sourceIds": [
+        "src-bassin-11"
+      ]
+    },
+    {
+      "id": "doc-bassin-17",
+      "status": "publie",
+      "title": "Une placette entre mairie et église",
+      "kind": "pdf",
+      "date": {
+        "start": 2026,
+        "end": 2026,
+        "label": "2026",
+        "certainty": "atteste"
+      },
+      "url": "https://www.bassinpompey.fr/fileadmin/medias/Publications/Au_Fil_De_L_Eau/20260902-AU_FIL_DE_L_EAU-MAG_17-210x280_webBD.pdf",
+      "holder": "Bassin de Pompey",
+      "reference": "Au fil de l’eau 17, p. 8–9",
+      "availability": "consulte",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur.",
+      "placeIds": [
+        "port-canal-gare",
+        "centre-ancien",
+        "chateau-de-haut",
+        "eglise-saint-epvre"
+      ],
+      "sourceIds": [
+        "src-bassin-17"
+      ]
+    },
+    {
+      "id": "doc-ad54-sommariva",
+      "status": "publie",
+      "title": "La comtesse, la commune et la paroisse",
+      "kind": "archive",
+      "date": {
+        "start": 1888,
+        "end": 1891,
+        "label": "1888–1891",
+        "certainty": "atteste"
+      },
+      "url": "https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/4_O_v-web.pdf#page=34",
+      "holder": "Archives départementales de Meurthe-et-Moselle",
+      "reference": "4 O 554",
+      "availability": "a_obtenir",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur.",
+      "placeIds": [
+        "champigneulles",
+        "eglise-saint-epvre"
+      ],
+      "sourceIds": [
+        "src-ad54-sommariva"
+      ]
+    },
+    {
+      "id": "doc-moselle-1899",
+      "status": "publie",
+      "title": "Les résultats du concours de 1899",
+      "kind": "pdf",
+      "date": {
+        "start": 1899,
+        "end": 1899,
+        "label": "31 décembre 1899",
+        "certainty": "atteste"
+      },
+      "url": "https://www.etudes-touloises.fr/archives/92/art1.pdf#page=5",
+      "holder": "Études touloises",
+      "reference": "La Moselle, fac-similé repris p. 7 du n° 92",
+      "availability": "consulte",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur.",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-moselle-1899"
+      ]
+    },
+    {
+      "id": "doc-medaille",
+      "status": "publie",
+      "title": "Une médaille de la société de tir",
+      "kind": "pdf",
+      "date": {
+        "start": 2019,
+        "end": 2019,
+        "label": "Bulletin de 2019, objet non daté",
+        "certainty": "atteste"
+      },
+      "url": "https://www.ffan.eu/images/BANA/Bulletin%20ANA%20n%C2%B0185.pdf#page=15",
+      "holder": "Amicales numismatiques associées",
+      "reference": "Bulletin 185, p. 13",
+      "availability": "consulte",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur.",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-medaille"
+      ]
+    },
+    {
+      "id": "doc-boucle-fer",
+      "status": "publie",
+      "title": "Cinq promontoires de la boucle de la Moselle",
+      "kind": "pdf",
+      "date": {
+        "start": 2006,
+        "end": 2006,
+        "label": "2006",
+        "certainty": "atteste"
+      },
+      "url": "https://www.etudes-touloises.fr/archives/119/art3.pdf#page=5",
+      "holder": "Études touloises",
+      "reference": "119, p. 17",
+      "availability": "consulte",
+      "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur.",
+      "placeIds": [
+        "fourasse"
+      ],
+      "sourceIds": [
+        "src-boucle-fer"
       ]
     },
     {
@@ -12657,7 +13750,8 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "placeIds": [
-        "champigneulles"
+        "champigneulles",
+        "college-julien-franck"
       ],
       "sourceIds": [
         "src-commons",
@@ -12665,25 +13759,277 @@
       ]
     },
     {
-      "id": "photo-place-trampitsch-2014",
+      "id": "wm-146761798",
       "status": "publie",
       "kind": "photo_contemporaine",
-      "title": "Plaque de la place Antoine Trampitsch",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Stra%C3%9Fenschild_%22Place_Antoine_Trampitsch%22%2C_photo_Lea_Colombain.jpg/1280px-Stra%C3%9Fenschild_%22Place_Antoine_Trampitsch%22%2C_photo_Lea_Colombain.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fenschild_%22Place_Antoine_Trampitsch%22,_photo_Lea_Colombain.jpg",
-      "alt": "Plaque de rue de la place Antoine Trampitsch à Champigneulles",
-      "caption": "Hommage urbain au cofondateur de la brasserie de Champigneulles (1860–1940). Cliché du 28 octobre 2014.",
-      "dateLabel": "28 octobre 2014",
+      "title": "Le préau du collège Julien Franck",
+      "url": "/media/archives/wm-146761798.webp",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1139202668",
+      "alt": "Le préau du collège Julien Franck",
+      "caption": "Au collège Julien Franck, une longue rangée de fenêtres domine la cour. Au rez-de-chaussée, les poteaux découpent un espace couvert.",
+      "dateLabel": "2024-03-25",
+      "year": 2024,
+      "author": "ClubChampi",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "ClubChampi / Wikimedia Commons, réduction WebP",
+      "placeIds": [
+        "college-julien-franck"
+      ],
+      "sourceIds": [
+        "src-wm-146761798"
+      ]
+    },
+    {
+      "id": "wm-146761456",
+      "status": "publie",
+      "kind": "photo_contemporaine",
+      "title": "La cour du collège en mars",
+      "url": "/media/archives/wm-146761456.webp",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=865266727",
+      "alt": "La cour du collège en mars",
+      "caption": "D’un côté de la cour du collège Julien Franck, une façade aux fenêtres serrées. De l’autre, un bâtiment clair plus court. Entre les deux, un grand arbre.",
+      "dateLabel": "2024-03-21",
+      "year": 2024,
+      "author": "ClubChampi",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "ClubChampi / Wikimedia Commons, réduction WebP",
+      "placeIds": [
+        "college-julien-franck"
+      ],
+      "sourceIds": [
+        "src-wm-146761456"
+      ]
+    },
+    {
+      "id": "wm-139290507",
+      "status": "publie",
+      "kind": "photo_contemporaine",
+      "title": "La plaque de la place Antoine Trampitsch",
+      "url": "/media/archives/wm-139290507.webp",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1271441598",
+      "alt": "Plaque blanche et rouge portant la mention mai 1897",
+      "caption": "La plaque de la place Antoine Trampitsch rappelle le rôle du brasseur et porte la date de mai 1897. Jackie Guerlot situe la pose de la première pierre le mois suivant.",
+      "dateLabel": "2014-10-28",
       "year": 2014,
       "author": "Lea Colombain",
       "licence": "CC BY-SA 4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Lea Colombain / Wikimedia Commons, réduction WebP",
       "placeIds": [
         "brasserie",
         "champigneulles"
       ],
       "sourceIds": [
-        "src-commons"
+        "src-wm-139290507",
+        "src-camp-genealogie-lorraine-174"
+      ]
+    },
+    {
+      "id": "ign-pva-541",
+      "status": "publie",
+      "kind": "photo_ancienne",
+      "title": "Le fort et les voies ferrées",
+      "url": "/media/archives/ign-pva-541.webp",
+      "pageUrl": "https://data.geopf.fr/telechargement/download/pva/3315-0091/IGNF_PVA_1-0__1950-09-14__C3315-0091_1950_F3315-3915_0541.tif",
+      "alt": "Le fort et les voies ferrées",
+      "caption": "Un ouvrage quadrangulaire se distingue à la lisière du bois. Il pourrait s’agir du fort de Frouard. À droite du cliché, des excavations claires longent le couloir de circulation.",
+      "dateLabel": "14 septembre 1950",
+      "year": 1950,
+      "author": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "credit": "© IGN, IGNF_PVA_1-0__1950-09-14__C3315-0091_1950_F3315-3915_0541, extrait WebP, consultation du 28 décembre 2026",
+      "placeIds": [
+        "fort-de-frouard"
+      ],
+      "sourceIds": [
+        "src-ign-vallon"
+      ]
+    },
+    {
+      "id": "ign-pva-542",
+      "status": "publie",
+      "kind": "photo_ancienne",
+      "title": "Le bois autour du fort",
+      "url": "/media/archives/ign-pva-542.webp",
+      "pageUrl": "https://data.geopf.fr/telechargement/download/pva/3315-0091/IGNF_PVA_1-0__1950-09-14__C3315-0091_1950_F3315-3915_0542.tif",
+      "alt": "Le bois autour du fort",
+      "caption": "Sur cette seconde vue de la même mission, suivez le chemin qui traverse la clairière jusqu’à l’ouvrage. Son identification reste à confirmer.",
+      "dateLabel": "14 septembre 1950",
+      "year": 1950,
+      "author": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "credit": "© IGN, IGNF_PVA_1-0__1950-09-14__C3315-0091_1950_F3315-3915_0542, extrait WebP, consultation du 28 décembre 2026",
+      "placeIds": [
+        "fort-de-frouard"
+      ],
+      "sourceIds": [
+        "src-ign-vallon"
+      ]
+    },
+    {
+      "id": "ign-pva-640",
+      "status": "publie",
+      "kind": "photo_ancienne",
+      "title": "La digue de Bellefontaine",
+      "url": "/media/archives/ign-pva-640.webp",
+      "pageUrl": "https://data.geopf.fr/telechargement/download/pva/3415-0231/IGNF_PVA_1-0__1957-04-23__C3415-0231_1957_CDP1185_0640.tif",
+      "alt": "La digue de Bellefontaine",
+      "caption": "Une voie claire borde la retenue et tourne à angle vif sur la digue. En bas à gauche, la clairière et le bâtiment correspondent probablement au parc et à la maison forestière.",
+      "dateLabel": "23 avril 1957",
+      "year": 1957,
+      "author": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "credit": "© IGN, IGNF_PVA_1-0__1957-04-23__C3415-0231_1957_CDP1185_0640, extrait WebP, consultation du 28 décembre 2026",
+      "placeIds": [
+        "vallon-de-bellefontaine",
+        "maison-forestiere"
+      ],
+      "sourceIds": [
+        "src-ign-vallon"
+      ]
+    },
+    {
+      "id": "ign-vue2022",
+      "status": "publie",
+      "kind": "photo_contemporaine",
+      "title": "La clairière de Bellefontaine en 2022",
+      "url": "/media/archives/ign-vue2022.webp",
+      "pageUrl": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2022&FORMAT=image/png&STYLES=&CRS=EPSG:2154&BBOX=930000,6851000,931000,6852000&WIDTH=1000&HEIGHT=1000",
+      "alt": "La clairière de Bellefontaine en 2022",
+      "caption": "Un toit clair se détache dans les arbres. Au nord de la clairière, le quadrillage des parcelles est moins visible que dans les années 2000.",
+      "dateLabel": "Millésime 2022",
+      "year": 2022,
+      "author": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "credit": "© IGN, ORTHOIMAGERY.ORTHOPHOTOS2022, extrait WebP, consultation du 28 décembre 2026",
+      "placeIds": [
+        "vallon-de-bellefontaine",
+        "maison-forestiere"
+      ],
+      "sourceIds": [
+        "src-ign-vallon"
+      ]
+    },
+    {
+      "id": "ign-vue2000-2005",
+      "status": "publie",
+      "kind": "photo_contemporaine",
+      "title": "Le quadrillage dans les bois",
+      "url": "/media/archives/ign-vue2000-2005.webp",
+      "pageUrl": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2000-2005&FORMAT=image/png&STYLES=&CRS=EPSG:2154&BBOX=930000,6851000,931000,6852000&WIDTH=1000&HEIGHT=1000",
+      "alt": "Le quadrillage dans les bois",
+      "caption": "Au nord du vallon, de longues lignes parallèles traversent la végétation. Leur fonction reste à déterminer.",
+      "dateLabel": "Série 2000–2005",
+      "year": null,
+      "author": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "credit": "© IGN, ORTHOIMAGERY.ORTHOPHOTOS2000-2005, extrait WebP, consultation du 28 décembre 2026",
+      "placeIds": [
+        "vallon-de-bellefontaine",
+        "maison-forestiere"
+      ],
+      "sourceIds": [
+        "src-ign-vallon"
+      ]
+    },
+    {
+      "id": "ign-vue-1965-1980",
+      "status": "publie",
+      "kind": "photo_ancienne",
+      "title": "Le vallon entre prés et bois",
+      "url": "/media/archives/ign-vue-1965-1980.webp",
+      "pageUrl": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1965-1980&FORMAT=image/png&STYLES=&CRS=EPSG:2154&BBOX=930000,6851000,931000,6852000&WIDTH=1000&HEIGHT=1000",
+      "alt": "Le vallon entre prés et bois",
+      "caption": "Des bandes claires bordent le chemin au sud de la maison forestière. Comparer les contours de ces espaces ouverts avec ceux de 2022.",
+      "dateLabel": "Série 1965–1980",
+      "year": null,
+      "author": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "credit": "© IGN, ORTHOIMAGERY.ORTHOPHOTOS.1965-1980, extrait WebP, consultation du 28 décembre 2026",
+      "placeIds": [
+        "vallon-de-bellefontaine",
+        "maison-forestiere"
+      ],
+      "sourceIds": [
+        "src-ign-vallon"
+      ]
+    },
+    {
+      "id": "ign-vue-1950-1965",
+      "status": "publie",
+      "kind": "photo_ancienne",
+      "title": "Les espaces ouverts de Bellefontaine",
+      "url": "/media/archives/ign-vue-1950-1965.webp",
+      "pageUrl": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&FORMAT=image/png&STYLES=&CRS=EPSG:2154&BBOX=930000,6851000,931000,6852000&WIDTH=1000&HEIGHT=1000",
+      "alt": "Les espaces ouverts de Bellefontaine",
+      "caption": "Les parcelles au sud et à l’est de la maison forestière apparaissent nettement entre les bois.",
+      "dateLabel": "Série 1950–1965",
+      "year": null,
+      "author": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "credit": "© IGN, ORTHOIMAGERY.ORTHOPHOTOS.1950-1965, extrait WebP, consultation du 28 décembre 2026",
+      "placeIds": [
+        "vallon-de-bellefontaine",
+        "maison-forestiere"
+      ],
+      "sourceIds": [
+        "src-ign-vallon"
+      ]
+    },
+    {
+      "id": "ign-etatmajor40",
+      "status": "publie",
+      "kind": "carte",
+      "title": "Les ateliers du vallon",
+      "url": "/media/archives/ign-etatmajor40.webp",
+      "pageUrl": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&FORMAT=image/png&STYLES=&CRS=EPSG:2154&BBOX=929500,6850800,933500,6852800&WIDTH=1280&HEIGHT=640",
+      "alt": "Les ateliers du vallon",
+      "caption": "En suivant le cours d’eau vers le bourg, on lit les mentions du moulin, de la papeterie et de la tuilerie. Une coupure de feuille traverse la carte.",
+      "dateLabel": "État-major, série 1820–1866",
+      "year": null,
+      "author": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "credit": "© IGN, GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40, extrait WebP, consultation du 28 décembre 2026",
+      "placeIds": [
+        "vallon-de-bellefontaine",
+        "papeterie",
+        "anciens-moulins"
+      ],
+      "sourceIds": [
+        "src-ign-vallon"
+      ]
+    },
+    {
+      "id": "ign-maps-scan50-1950",
+      "status": "publie",
+      "kind": "carte",
+      "title": "Plusieurs Belle Fontaine",
+      "url": "/media/archives/ign-maps-scan50-1950.webp",
+      "pageUrl": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN50.1950&FORMAT=image/png&STYLES=&CRS=EPSG:2154&BBOX=929500,6850800,933500,6852800&WIDTH=1280&HEIGHT=640",
+      "alt": "Plusieurs Belle Fontaine",
+      "caption": "La carte distingue la ferme en aval du secteur boisé en amont. Du côté de la Fourasse, cherchez les mentions du stand et de la mine de fer.",
+      "dateLabel": "Carte type 1950, levé local non daté",
+      "year": null,
+      "author": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "credit": "© IGN, GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN50.1950, extrait WebP, consultation du 28 décembre 2026",
+      "placeIds": [
+        "vallon-de-bellefontaine",
+        "fourasse"
+      ],
+      "sourceIds": [
+        "src-ign-vallon"
       ]
     },
     {
@@ -14515,7 +15861,7 @@
       "status": "recherche",
       "title": "MNT LiDAR du vallon",
       "folder": "Cartographie",
-      "body": "La dalle du dépôt (LHD_FXX_0932_6852) couvre la Fourasse, pas Bellefontaine. Le service d'ombrage LiDAR HD de l'IGN couvre bien le vallon pour la visualisation ; acquérir les dalles MNT correspondantes pour les mesures (CS-002).",
+      "body": "Fourasse, dalle 0932-6852. Bellefontaine, trois dalles supplémentaires acquises hors Git le 28/12/2026, 0930-6851, 0930-6852 et 0931-6852. Voir docs/histoire/campagne-28/atlas.md. CS-002 partiel, bassin amont et mosaïque à contrôler.",
       "placeIds": [
         "saint-barthelemy",
         "fourasse"

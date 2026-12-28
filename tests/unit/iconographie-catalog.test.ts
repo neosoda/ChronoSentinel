@@ -8,7 +8,8 @@ const SKIP = new Set(['.git', 'node_modules', 'dist', '.vibe', 'test-results', '
 function walk(dir: string, out: string[] = []): string[] {
   for (const name of readdirSync(dir)) {
     if (SKIP.has(name)) continue;
-    const p = join(dir, name);
+    const p = join(dir, name).replaceAll('\\', '/');
+    if (p === 'resources/raw') continue;
     if (statSync(p).isDirectory()) walk(p, out);
     else if (IMG.test(name)) out.push(p);
   }

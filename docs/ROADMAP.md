@@ -3,7 +3,7 @@
 | ID | Version | Travail | Critère de sortie | État |
 |---|---|---|---|---|
 | CS-001 | Préparation | Vision, règles, dossier et pivot illustré | documentation cohérente | documenté |
-| CS-002 | V1 | MNT Bellefontaine, coordonnées/datum | inventaire, mosaïque et contrôles | ouvert |
+| CS-002 | V1 | MNT Bellefontaine, coordonnées/datum | inventaire, mosaïque et contrôles | partiel |
 | CS-003 | V1 | H203/H204, Lepage, Geindre, S05/S07 | originaux ou blocages, registre actualisé | ouvert |
 | CS-004 | V1 | Bible, analogues, plan de travail | hypothèses sourcées, revue humaine | ouvert |
 | CS-005 | V1 | Trio maître illustré puis collection | cohérence des vues, droits, revue | ouvert |
@@ -46,7 +46,7 @@ Champigneulles devient le titre principal de l'accueil ; Saint-Barthélemy est u
 | CS-023 | V1.1 | Contrôler visuellement le filtre de dates OpenHistoricalMap (propriétés vérifiées) et la licence Cassini BnF | contrôle documenté | ouvert |
 | CS-024 | V1.1 | Saisie guidée (formulaires) des dates, variantes et comparaisons sans passer par le JSON avancé | ergonomie admin | ouvert |
 | CS-025 | V2 | Géoréférencer le cadastre napoléonien (10 numérisations AD54 2 Num 162 dans le dépôt) puis H 204, et les intégrer comme couches (tuiles générées localement) | résidus mesurés, points d'appui documentés, droits AD54 vérifiés | ouvert, prioritaire (scans disponibles) |
-| CS-026 | V2 | MNT LiDAR HD Bellefontaine (cf. CS-002) et profils | dalles acquises | ouvert |
+| CS-026 | V2 | MNT LiDAR HD Bellefontaine (cf. CS-002) et profils | dalles acquises | partiel |
 | CS-027 | V2 | Photos contemporaines propres (points de vue des comparaisons), Mapillary/Panoramax | photos datées, droits | ouvert |
 | CS-028 | V2 | Comptes multiples / rôles de relecture, sauvegarde automatique du volume | besoin confirmé | différé |
 | CS-029 | V5 | Placement 3D des reconstitutions (GLB) à partir des métadonnées déjà prévues | décision explicite | non engagé |
@@ -118,6 +118,11 @@ Relecture des fiches de lieux, périodes, archives, carte, visionneuses et 36 l�
 - Données : graine régénérée depuis la curation, mentions internes retirées des notices publiques, événements de plusieurs siècles classés dans l'époque qui recouvre le mieux leurs dates (Ve–VIIe siècles à Bellefontaine, XIIIe–XIVe siècles à Noirval, disparition de Saint-Barthélemy). Aucune date ni aucun niveau de preuve modifié.
 - Interface : Zod retiré du chargement public, titres de page et focus clavier à chaque navigation, page « introuvable », documents dans la recherche, image de remplacement dans la visionneuse.
 - Restent ouverts : accord de diffusion des cartes des Naudin (CHR), calage du cadastre et du plan de 1820 (#62), usage du dossier `frontend/`, qui n'est pas déployé, passage à TypeScript 7 et `@eslint/js` 10.
+
+
+## Campagne documentaire du 28 décembre 2026
+
+[Registre et recette](histoire/campagne-28/README.md). Trois dalles du vallon et premier profil acquis. CS-002 et CS-026 restent ouverts pour la couverture amont et la mosaïque. Comparaison documentaire de la maison forestière, douze médias authentiques, deux lieux sans géométrie. Priorités suivantes, H204 et Roussel, statuts de la brasserie et dossiers du Génie. Campagne réunie avec celle de la PR 76 avant fusion dans `main`.
 
 ## Campagne archives ducales et Résistance — 28/12/2026
 

@@ -248,6 +248,14 @@ Nouvelles références HAL vérifiées via API : `halshs-02479293` (Jean Rosen, 
 Fonds complémentaires intégrés : FranceArchives AD54 **227 J 1–6** (Lucien Geindre), **Le Maitron** (65 notices La Malpierre dont Laurent Oberlin et Jean Maquinet), **Assemblée nationale / Sycomore 6489** (Marcel Prenant), **Inventaire national des orgues** (Saint-Epvre, 1850/1885/2008/2024), **industrie.lu** (hauts-fourneaux XIXe siècle), **Armorial de France** (blason 1966), **Limédia Galeries** (blog brasserie 2024), **21e RABN** (crash du 29 juillet 1926 aux Trois-Fourchons), **(18634) Champigneulles** (2 mars 1998).
 22 sources (`src-camp-*`), 16 personnalités, 31 événements (`evt-camp-*`), 12 récits, 8 documents (`doc-camp-*`) et 11 médias Wikimedia Commons CC0/CC BY-SA intégrés dans `data/seed/curation.json`. Divergences conservées : 1986/1987 (Kronenbourg), 2006/2007 (TCB), capital initial 700 000 F / 1 M F, 63 / 65 fusillés à La Malpierre, 1881 / 1931 (mairie au Château de Haut). Homonymes Ardennes (08), maîtres-verriers et auteurs médicaux exclus.
 
+## CS28 — campagne du 28 décembre 2026
+
+[Registre, décomptes et accès](campagne-28/README.md). [CS28-P et H, mobilier et textes](campagne-28/ancien.md), [AT28, relief et prises de vue](campagne-28/atlas.md), [GL174 et fonds Commons](campagne-28/iconographie.md), [CS28-S, T, F, A, V et D, habitants, objets et territoire](campagne-28/presse.md). Les identifiants historiques restent en place. S16 est contrôlée sur la notice du Musée lorrain. R06 est approfondie par les exports de l'annexe 2. Les instruments de recherche ne valent pas lecture des pièces.
+
+### Rapprochement des deux campagnes du 28 décembre 2026
+
+Les deux campagnes citaient le même article de Jackie Guerlot. La source commune est `src-camp-genealogie-lorraine-174` (numéro de décembre 2014, PDF de mai 2022), le document commun `doc-camp-genealogie-lorraine-174`. La première vente de bière est conservée sous `evt-camp-premiere-biere-1898`, la plaque de la place Antoine Trampitsch sous `wm-139290507`. Les fiches de Théodore Didion et de Félicien César sont réunies.
+
 ## R40 et campagne du 28 décembre 2026
 
 R40 : [Annales de l'Est, 1931, étude sur Liverdun](https://gallica.bnf.fr/ark:/12148/bpt6k115503g/f42.item), vues 42-43 consultées. Charte de fondation de la collégiale en 1184, datée à tort de 1188 par dom Calmet. Remplace la lecture de R32.

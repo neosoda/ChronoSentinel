@@ -5,7 +5,7 @@
   "counts": {
     "interne_projet": 52,
     "archive_documentaire": 117,
-    "publie": 222,
+    "publie": 234,
     "en_attente_validation": 13
   },
   "items": [
@@ -478,6 +478,66 @@
       "path": "public/media/archives/charte-gauzelin-938.webp",
       "status": "publie",
       "reference": "media-charte-gauzelin-938"
+    },
+    {
+      "path": "public/media/archives/ign-etatmajor40.webp",
+      "status": "publie",
+      "reference": "ign-etatmajor40"
+    },
+    {
+      "path": "public/media/archives/ign-maps-scan50-1950.webp",
+      "status": "publie",
+      "reference": "ign-maps-scan50-1950"
+    },
+    {
+      "path": "public/media/archives/ign-pva-541.webp",
+      "status": "publie",
+      "reference": "ign-pva-541"
+    },
+    {
+      "path": "public/media/archives/ign-pva-542.webp",
+      "status": "publie",
+      "reference": "ign-pva-542"
+    },
+    {
+      "path": "public/media/archives/ign-pva-640.webp",
+      "status": "publie",
+      "reference": "ign-pva-640"
+    },
+    {
+      "path": "public/media/archives/ign-vue-1950-1965.webp",
+      "status": "publie",
+      "reference": "ign-vue-1950-1965"
+    },
+    {
+      "path": "public/media/archives/ign-vue-1965-1980.webp",
+      "status": "publie",
+      "reference": "ign-vue-1965-1980"
+    },
+    {
+      "path": "public/media/archives/ign-vue2000-2005.webp",
+      "status": "publie",
+      "reference": "ign-vue2000-2005"
+    },
+    {
+      "path": "public/media/archives/ign-vue2022.webp",
+      "status": "publie",
+      "reference": "ign-vue2022"
+    },
+    {
+      "path": "public/media/archives/wm-139290507.webp",
+      "status": "publie",
+      "reference": "wm-139290507"
+    },
+    {
+      "path": "public/media/archives/wm-146761456.webp",
+      "status": "publie",
+      "reference": "wm-146761456"
+    },
+    {
+      "path": "public/media/archives/wm-146761798.webp",
+      "status": "publie",
+      "reference": "wm-146761798"
     },
     {
       "path": "public/media/cartes/naudin/c-05_z-03-03.jpg",

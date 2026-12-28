@@ -24,3 +24,13 @@ Pour le SRA : rapport des Pestiférés/Talinthe (F. Boura, 1986), rapports ancie
 
 ## Références précises — seconde passe (brouillon, non envoyé)
 AD54 : H203 intégral (copie «1430», mémoire de Calmet), H204 scan HD recto-verso et G1029 (1320). SRA/Inrap : F. Boura et al., L'habitat protohistorique de Champigneulles, lotissement de la « Talinthe », 1986, 21 p. et planches ; M. Dohr, M. Leroy et al., Un établissement sidérurgique médiéval : une forge de l'abbaye Saint-Arnould de Metz ?, Inrap, Metz, 2015, 353 p., plans et études p.204–224 et 234–242. Bibliothèques : Bautier 1987 n°51 p.143–144 et apparat ; BM Nancy MS 0595 (0662), BM Épinal ms 58 ; Lepage 1879 p.81–129. Demander conditions de consultation et reproduction, pas de diffusion de coordonnées sensibles. Aucun envoi.
+
+## Compléments issus de la campagne du 28 décembre 2026 (brouillon, non envoyé)
+- **AD54 — Fonds Lucien Geindre, 227 J 1–6** (`FRAD054_0000000624`, 0,60 ml, 1871–1999, accès libre) : vérifier les notes et inventaires éventuels sur Champigneulles et le Sarrazin.
+- **AD54 / greffe commercial** : statuts fondateurs de la « Société Anonyme de la Grande Brasserie de la Moselle de Champigneulles-Nancy » (1897) pour arbitrer le capital initial (700 000 F vs 1 000 000 F) et les bilans 1897–1898.
+- **AD54 — Registres d'état civil et délibérations municipales** : épidémie de choléra de 1832 (10 août – 12 septembre), délibérations sur la mairie au Château de Haut (divergence 1881 / 1931), liste complète des maires XIXe–XXe siècles.
+- **SHD / presse de juillet 1926 (Limédia Kiosque)** : rapport d'accident du Breguet 16 BN 2 du 21e RABN tombé le 29 juillet 1926 dans les bois des Trois-Fourchons (Sgt Cros, Slt Charles Marcieux).
+- **SHD (justice militaire)** : pièces du procès et de l'exécution de Charles Roos le 7 février 1940 à Champigneulles.
+- **Archives municipales / DREAL** : délibération du conseil municipal du 22 août 1953 et plans cadastraux annexés à l'arrêté ministériel du 15 mai 1955 (section F, parcelles 251–263).
+- **Médiathèque / bibliothèques** : Jean Rosen, *La Lettre de la Céramique*, vol. 45, 2018, p. 18–21 (`halshs-02479293`) ; Florian Téreygeol, rapport d'expertise 2016 (`halshs-02532321`).
+

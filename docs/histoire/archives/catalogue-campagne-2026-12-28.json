@@ -1,0 +1,83 @@
+{
+  "campaign": "campagne-recherche-2026-12-28",
+  "scope": "Champigneulles (54250 / INSEE 54115), Préhistoire à nos jours",
+  "date": "2026-12-28",
+  "binariesInGit": false,
+  "downloadedForInspection": [
+    {
+      "id": "pdf-arrete-1955",
+      "title": "Arrêté ministériel du 15 mai 1955 — Classement du Château du Bas et de la partie communale de son parc",
+      "institution": "Ministère de l'Éducation nationale (Direction de l'Architecture, Sites) / DREAL Grand Est",
+      "url": "https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/sitec_arrete_sc54115a.pdf",
+      "documentDate": "1955-05-15",
+      "bytes": 53859,
+      "sha256": "0f0ba9ce8756d77dda96c0b2f4ba8ea16675c9821fdd1b15975742671adb5e2e",
+      "readStatus": "lu_visuellement_integral",
+      "notes": "Parcelles section F : 251, 252p, 253p, 254p, 255p, 256p, 257, 258p, 259, 260p, 261p, 262, 263. Avis Commission des sites 9 juillet 1953, adhésion conseil municipal 22 août 1953."
+    },
+    {
+      "id": "pdf-disser-2024",
+      "title": "Le val Saint-Barthélemy à Champigneulles (Meurthe-et-Moselle) au XIVe siècle, témoin matériel d'initiatives techniques en métallurgie",
+      "author": "Alexandre Disser",
+      "institution": "HAL / CNRS IRAMAT UMR 7065 / Inrap / EPFL Lausanne",
+      "url": "https://hal.science/hal-04627723/document",
+      "documentDate": "2024-06-25",
+      "bytes": 601148,
+      "sha256": "4fe9fcc67c962637c5a8294d0709686dcfad2c62458271110fd84a31f98df661",
+      "readStatus": "lu_visuellement_integral",
+      "notes": "2 pages (notice HAL + page de titre de la communication THEMTECH 2024)."
+    },
+    {
+      "id": "pdf-genealogie-lorraine-174",
+      "title": "Les grandes Brasseries de Champigneulles (Généalogie Lorraine n° 174, p. 9–10)",
+      "author": "Jacky Guerlot",
+      "institution": "Union des Cercles Généalogiques Lorrains",
+      "url": "https://www.genealogie-lorraine.fr/file/revue/174%20Genealogie%20Lorraine.pdf",
+      "documentDate": "2022-05",
+      "bytes": 12218502,
+      "sha256": "b6ca4a7b90bd049cd0755829ddb9ef96f03e03df9551d77f12d5ef88a8367593",
+      "readStatus": "texte_extrait_pages_9_10",
+      "notes": "Maire 1897 Théodore Didion, architecte Félicien César, capital 700 000 F / 1 400 actions, vente 20 mars 1898, décès Trampitsch 7 mars 1940. Coquille '1996' pour la fusion SEB/Kronenbourg signalée."
+    },
+    {
+      "id": "pdf-geindre-stanislas",
+      "title": "Décès de Lucien Geindre (coupure de presse archivée)",
+      "institution": "Académie de Stanislas",
+      "url": "https://www.academie-stanislas.org/academiestanislas/images/Archives/G/Geindre.pdf",
+      "documentDate": "2012",
+      "bytes": 594850,
+      "sha256": "8b561012e1beee7a8f3a15d74294e9e00e9ec8b8707342f99bf99b818ef7888c",
+      "readStatus": "lu_visuellement_integral",
+      "notes": "Confirme naissance 30 juillet 1920, carrière aux aciéries de Pompey, villa gallo-romaine rue Frédéric-Chopin, Dionysos."
+    }
+  ],
+  "halRecordsConsulted": [
+    { "halId": "hal-02535153", "year": 2015, "authors": "Myriam Dohr, Marc Leroy, Anne Gebhardt-Even, Paul Merluzzo, Rachel Prouteau, Julian Wiethold, Enora Billaudeau", "title": "Champigneulles, Meurthe-et-Moselle, Bonnefontaine. Un établissement sidérurgique médiéval : une forge de l'abbaye Saint-Arnould de Metz ?", "pages": 353 },
+    { "halId": "halshs-02532321", "year": 2016, "authors": "Florian Téreygeol", "title": "Rapport d'expertise, Champigneulles, Meurthe-et-Moselle, Bonnefontaine" },
+    { "halId": "halshs-02479293", "year": 2018, "authors": "Jean Rosen", "title": "Faïences à décor polychrome de Saint-Cloud et de Champigneulles au début du XVIIIe siècle", "journal": "La Lettre de la Céramique, vol. 45, p. 18–21" },
+    { "halId": "hal-04627723", "year": 2024, "authors": "Alexandre Disser", "title": "Le val Saint-Barthélemy à Champigneulles (Meurthe-et-Moselle) au XIVe siècle, témoin matériel d'initiatives techniques en métallurgie" },
+    { "halId": "hal-05532640", "year": 2025, "authors": "Rémy Jeannot, Marc Leroy, Olivier Girardclos", "title": "Using dendro-anthracology to understand the links between iron production and forestry economy: the case of the Champigneulles medieval smelting site (54)" }
+  ],
+  "commonsMediaSelected": [
+    { "id": "photo-chateau-bas-porche-2014", "file": "File:Porche 08637.JPG", "licence": "CC BY-SA 3.0", "author": "G.Garitan", "size": "4645x3264", "date": "2014-01" },
+    { "id": "photo-parc-chateau-panorama-2022", "file": "File:Champigneulles parc 1150425.jpg", "licence": "CC BY-SA 4.0", "author": "G.Garitan", "size": "4160x1920", "date": "2022-07-28" },
+    { "id": "photo-parc-bellefontaine-06777", "file": "File:Parc Bellefontaine 06777.JPG", "licence": "CC BY-SA 3.0", "author": "G.Garitan", "size": "4912x3264", "date": "2014-01-03" },
+    { "id": "photo-pot-pharmacie-lorrain-1", "file": "File:Pot pharmacie Champigneulles 08965.JPG", "licence": "CC BY-SA 3.0", "author": "G.Garitan", "size": "3264x4912", "date": "2014-01-14" },
+    { "id": "photo-pot-pharmacie-lorrain-2", "file": "File:Pot pharmacie Champigneulles 08967.JPG", "licence": "CC BY-SA 3.0", "author": "G.Garitan", "size": "3264x4912", "date": "2014-01-14" },
+    { "id": "photo-chauffe-main-commercy-2019", "file": "File:Chauffe main champigneulles 83927.jpg", "licence": "CC BY-SA 4.0", "author": "G.Garitan", "size": "1960x2992", "date": "2019-04-21" },
+    { "id": "photo-plaque-emaillee-cc0-2012", "file": "File:Biere de Champigneulles enamel advert sign.JPG", "licence": "CC0", "author": "AlfvanBeem", "size": "4608x1250", "date": "2012-08-12" },
+    { "id": "photo-affiche-biere-cc0-2012", "file": "File:Musée Européen de la Bière - Beer poster - Champigneulles.JPG", "licence": "CC0", "author": "AlfvanBeem", "size": "4608x3456", "date": "2012-08-15" },
+    { "id": "photo-plaque-reine-cc0-2012", "file": "File:Musée Européen de la Bière - Champigneulles enamel advertising sign.JPG", "licence": "CC0", "author": "AlfvanBeem", "size": "2546x3394", "date": "2012-08-15" },
+    { "id": "photo-college-julien-franck-2024", "file": "File:Collège Julien Franck.jpg", "licence": "CC BY-SA 4.0", "author": "Wikimedia Commons", "size": "4005x2337", "date": "2024-03-21" },
+    { "id": "photo-place-trampitsch-2014", "file": "File:Straßenschild \"Place Antoine Trampitsch\", photo Lea Colombain.jpg", "licence": "CC BY-SA 4.0", "author": "Lea Colombain", "size": "2294x1157", "date": "2014-10-28" }
+  ],
+  "excludedHomonyms": [
+    "Champigneulle (Ardennes, 08) — risque de confusion sur File:Dorf Champigneulle, B.S. Eisenbahn-Betriebs-Komp. Nr. 78.jpg",
+    "Charles et Emmanuel Champigneulle (maîtres-verriers)",
+    "Benoit Champigneulle et Jacqueline Champigneulle (auteurs médicaux HAL)"
+  ],
+  "blockedEndpoints": [
+    { "service": "Gallica SRU", "reason": "Temporary failure in name resolution depuis le conteneur" },
+    { "service": "data.culture.gouv.fr POP Explore v2.1", "reason": "Réponse non-JSON depuis le conteneur" }
+  ]
+}

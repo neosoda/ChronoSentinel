@@ -1,7 +1,7 @@
 {
  "format": "chronosentinel-corpus",
  "version": 1,
- "generatedAt": "2026-12-28T16:00:57.100Z",
+ "generatedAt": "2026-12-28T16:19:52.868Z",
  "meta": {
   "title": "ChronoSentinel — Champigneulles",
   "commune": {
@@ -44,7 +44,7 @@
    ],
    "category": "commune",
    "summary": "Commune de Meurthe-et-Moselle (2 400 ha, 6 551 habitants en 2023), entre la forêt de Haye et la vallée de la Meurthe.",
-   "history": "La plus ancienne mention écrite identifiée à ce jour est Campiniola, dans la charte de Gauzelin du 13 janvier 938 (TELMA 5023). Hérisende avait donné un alleu à l’Église, ensuite attribué à l’abbaye de Bouxières. L’acte d’octobre 1130 (TELMA 118146) atteste distinctement Saint-Epvre à Champigneulles. Le texte de 938 ne date pas la fondation du village. Une donation vers 940 attribuée au comte Albolfe n'est connue que par une copie tardive (tradition à vérifier). La « donation de 1156 » longtemps citée est un faux fabriqué en 1580 selon l'édition critique de Bautier : elle ne prouve ni l'événement ni la graphie.\n\nLe territoire communal porte des traces d'occupation bien plus anciennes : mobilier préhistorique et protohistorique aux Pestiférés, enceinte de la Fourasse, établissement gallo-romain Au Sarrazin, atelier sidérurgique médiéval de Noirval-Bonnefontaine. Aucune continuité de peuplement n'est démontrée.\n\n**Un portrait de 1888.** La notice communale décrit les transports, les écoles, les activités industrielles et forestières. L’instituteur indique 2 573 habitants hors garnison en 1888 ; ce chiffre et les données économiques restent à confronter aux recensements. Les ouvrages de Lionnois (1811) et Lepage (1838) rapportent aussi des épisodes concernant la commune, à distinguer de leurs sources originales.\n\n**Plus de logements, moins d’habitants.** En 1982, Champigneulles compte 7 919 habitants et 2 778 logements. En 2023, l’Insee recense 6 551 habitants et 3 502 logements. Parmi ces derniers, 3 194 sont des résidences principales. Ces chiffres portent sur le même territoire communal.",
+   "history": "La plus ancienne mention écrite identifiée à ce jour est Campiniola, dans la charte de Gauzelin du 13 janvier 938 (TELMA 5023). Hérisende avait donné un alleu à l’Église, ensuite attribué à l’abbaye de Bouxières. L’acte d’octobre 1130 (TELMA 118146) atteste distinctement Saint-Epvre à Champigneulles. Le texte de 938 ne date pas la fondation du village. Une donation vers 940 attribuée au comte Albolfe n'est connue que par une copie tardive (tradition à vérifier). La « donation de 1156 » longtemps citée est un faux fabriqué en 1580 selon l'édition critique de Bautier : elle ne prouve ni l'événement ni la graphie.\n\nLe territoire communal porte des traces d'occupation bien plus anciennes : mobilier préhistorique et protohistorique aux Pestiférés, enceinte de la Fourasse, établissement gallo-romain Au Sarrazin, atelier sidérurgique médiéval de Noirval-Bonnefontaine. Aucune continuité de peuplement n'est démontrée.\n\n**Un portrait de 1888.** La notice communale décrit les transports, les écoles, les activités industrielles et forestières. L’instituteur indique 2 573 habitants hors garnison en 1888 ; ce chiffre et les données économiques restent à confronter aux recensements. Les ouvrages de Lionnois (1811) et Lepage (1838) rapportent aussi des épisodes concernant la commune, à distinguer de leurs sources originales.\n\n**Un village vu en 1623.** Un acte du duc Henri II décrit un bourg peuplé d’artisans, de belles maisons avec jardins, de longues rues, des vignes, des vergers, des carrières et des fours à chaux. La peste de 1629 et les guerres qui suivent mettent fin à cette prospérité.\n\n**Plus de logements, moins d’habitants.** En 1982, Champigneulles compte 7 919 habitants et 2 778 logements. En 2023, l’Insee recense 6 551 habitants et 3 502 logements. Parmi ces derniers, 3 194 sont des résidences principales. Ces chiffres portent sur le même territoire communal.",
    "dates": [
     {
      "start": 938,
@@ -3094,7 +3094,9 @@
     "src-r34",
     "src-r35",
     "src-insee-pop",
-    "src-insee-log"
+    "src-insee-log",
+    "src-description-1623",
+    "src-pfister-3"
    ],
    "mediaIds": [
     "media-naudin-c05-z03-03",
@@ -3137,7 +3139,8 @@
     "ia-pal-sup-28",
     "ia-pal-sup-29",
     "photo-college-julien-franck-2024",
-    "wm-139290507"
+    "wm-139290507",
+    "photo-saule-1930"
    ],
    "documentIds": [
     "doc-cadastre-napoleonien",
@@ -3158,7 +3161,12 @@
     "doc-gazette-1875",
     "doc-ad54-sommariva",
     "doc-moselle-1899",
-    "doc-medaille"
+    "doc-medaille",
+    "doc-description-1623",
+    "doc-proces-sorcellerie",
+    "doc-aucy-1407",
+    "doc-terre-1632",
+    "doc-lavocat-1778"
    ],
    "storyIds": [
     "recit-faux-1580",
@@ -3173,7 +3181,18 @@
     "recit-sejour",
     "recit-bibliotheque",
     "recit-palmares",
-    "recit-medaille"
+    "recit-medaille",
+    "recit-portrait-1623",
+    "recit-bataille-1407",
+    "recit-moulin-1184",
+    "recit-sorcellerie",
+    "recit-peste-1629",
+    "recit-raid-1670",
+    "recit-lavocat",
+    "recit-vapeur-1841",
+    "recit-occupation-1873",
+    "recit-jean-pierre",
+    "recit-resistance-champigneulles"
    ],
    "eventIds": [
     "evt-liberation-1944",
@@ -3204,6 +3223,27 @@
     "evt-recensement-1982",
     "evt-recensement-2023",
     "evt-ecole-1898",
+    "evt-frise-navie-duc",
+    "evt-frise-thiriat-1291",
+    "evt-frise-hesse-1342",
+    "evt-frise-fuite-1477",
+    "evt-frise-seigneurie-1566",
+    "evt-frise-mariatte-1582",
+    "evt-frise-moulin-armures-1605",
+    "evt-frise-foires-1623",
+    "evt-frise-peste-1629",
+    "evt-frise-siege-1633",
+    "evt-frise-raid-1670",
+    "evt-frise-louis-xiv-1681",
+    "evt-frise-ossolinski-1755",
+    "evt-frise-lavocat-1778",
+    "evt-frise-vapeur-1841",
+    "evt-frise-occupation-1873",
+    "evt-frise-tramway-1912",
+    "evt-frise-prouve-1915",
+    "evt-frise-saule-1930",
+    "evt-frise-franck-1944",
+    "evt-frise-crue-1947",
     "evt-t02",
     "evt-t17",
     "evt-t10",
@@ -3234,7 +3274,15 @@
     "pierre-die-malet",
     "laurent-oberlin",
     "jean-maquinet",
-    "comtesse-sommariva"
+    "comtesse-sommariva",
+    "raoul-de-champigneulles",
+    "antoine-lavocat",
+    "louis-thiry",
+    "paul-mougin",
+    "charles-oberlin",
+    "yvonne-kern-oberlin",
+    "robert-weil",
+    "claude-rolland"
    ],
    "reconstructionIds": [
     "rec-lot-complementaire-05",
@@ -3571,17 +3619,20 @@
     "doc-naudin-c06-z03-01",
     "doc-naudin-c42-z01-01",
     "doc-bassin-11",
-    "doc-bassin-17"
+    "doc-bassin-17",
+    "doc-description-1623"
    ],
    "storyIds": [
-    "recit-1888-commune"
+    "recit-1888-commune",
+    "recit-portrait-1623"
    ],
    "eventIds": [
     "evt-notice-1888",
     "evt-frise-ecole-1803",
     "evt-camp-cholera-1832",
     "evt-camp-brice-1848",
-    "evt-vieux-village"
+    "evt-vieux-village",
+    "evt-frise-foires-1623"
    ],
    "personIds": [
     "marc-brice"
@@ -3786,7 +3837,9 @@
     "evt-camp-pieta-1908",
     "evt-camp-saint-paul-1996",
     "evt-camp-orgue-2008",
-    "evt-vieux-village"
+    "evt-vieux-village",
+    "evt-frise-hesse-1342",
+    "evt-frise-jean-1557"
    ],
    "personIds": [
     "henri-de-lorraine",
@@ -4536,7 +4589,8 @@
    ],
    "storyIds": [
     "recit-cuivre-1598",
-    "recit-forge-2013"
+    "recit-forge-2013",
+    "recit-jean-pierre"
    ],
    "eventIds": [
     "evt-projet-cuivre-1598",
@@ -4548,6 +4602,7 @@
     "evt-frise-val-1590",
     "evt-frise-truites-1626",
     "evt-camp-haye-1225",
+    "evt-frise-jean-pierre-1906",
     "evt-t16",
     "evt-t21"
    ],
@@ -5658,7 +5713,7 @@
    ],
    "category": "patrimoine_industriel",
    "summary": "Atelier de réduction du minerai de fer des XIIIe–XIVe siècles, fouillé en 2013. Son lien avec Saint-Barthélemy et l'abbaye Saint-Arnould reste hypothétique.",
-   "history": "La fouille de 2013 (rapport Dohr, Leroy et al., Inrap, 2015, 353 p.) a mis au jour un établissement de réduction du fer utilisé en plusieurs phases. L'étude dendro-anthracologique de 2025 porte sur près de mille charbons de plus de vingt contextes, presque exclusivement du hêtre : cela ne signifie pas une forêt exclusivement de hêtres. L'activité précisément vers 1350 n'est pas vérifiée et l'appartenance à Saint-Arnould de Metz reste une hypothèse (le titre du rapport porte un point d'interrogation). L'acte de 1320 sur le bois mort ne prouve pas l'approvisionnement de l'atelier.\n\n**La fouille publiée en 2014.** Dohr et Leroy décrivent des fourneaux superposés, des foyers plats et un crassier de plus d’un mètre sur environ 1 200 m². Les fossés suggèrent des circulations d’eau ; aucun bâtiment construit n’a été reconnu, hors indices dispersés. Le bail de 1391 signale de nouveaux systèmes hydrauliques, sans preuve qu’ils correspondent aux vestiges fouillés ni qu’ils existaient en 1350.\n\n**Le bois du feu.** Les chercheurs ont étudié des charbons issus de plus de vingt contextes de fouille. Le hêtre domine parmi ces restes de combustible. Pour connaître la composition de la forêt entière, il faudrait d’autres indices.",
+   "history": "La fouille de 2013 (rapport Dohr, Leroy et al., Inrap, 2015, 353 p.) a mis au jour un établissement de réduction du fer utilisé en plusieurs phases. L'étude dendro-anthracologique de 2025 porte sur près de mille charbons de plus de vingt contextes, presque exclusivement du hêtre : cela ne signifie pas une forêt exclusivement de hêtres. L'activité précisément vers 1350 n'est pas vérifiée et l'appartenance à Saint-Arnould de Metz reste une hypothèse (le titre du rapport porte un point d'interrogation). L'acte de 1320 sur le bois mort ne prouve pas l'approvisionnement de l'atelier.\n\n**La fouille publiée en 2014.** Dohr et Leroy décrivent des fourneaux superposés, des foyers plats et un crassier de plus d’un mètre sur environ 1 200 m². Les fossés suggèrent des circulations d’eau. Cette première étude ne reconnaissait aucun bâtiment, hors indices dispersés. Le bail de 1391 signale de nouveaux systèmes hydrauliques, sans preuve qu’ils correspondent aux vestiges fouillés ni qu’ils existaient en 1350.\n\n**Ce que précise le rapport de 2015.** Son résumé décrit un chantier de 1 500 m² fouillé du 2 septembre au 15 octobre 2013. Des constructions sur poteaux du XIIIe siècle, sans doute temporaires ou saisonnières, précèdent l’atelier. Viennent ensuite une terrasse, des fossés, un chemin de tuiles, un réservoir et plusieurs fourneaux, au bord d’un crassier large de plusieurs dizaines de mètres. L’activité va de la seconde moitié du XIIIe siècle à la fin du XIVe ou au début du XVe. Une habitation occupe les abords aux XVIe et XVIIe siècles.\n\n**Le bois du feu.** Les chercheurs ont étudié des charbons issus de plus de vingt contextes de fouille. Le hêtre domine parmi ces restes de combustible. Pour connaître la composition de la forêt entière, il faudrait d’autres indices.",
    "dates": [
     {
      "start": 1200,
@@ -6255,7 +6310,8 @@
     "src-r11",
     "src-r12",
     "src-r13",
-    "src-r27"
+    "src-r27",
+    "src-hal-02535153"
    ],
    "mediaIds": [],
    "documentIds": [
@@ -6298,8 +6354,8 @@
     }
    ],
    "category": "batiment_ancien",
-   "summary": "Château construit en 1711 pour le comte de Fontenoy, au sein d'un vaste domaine. Voltaire voulut l'acheter en 1758. Le château et son parc sont un site classé depuis 1955.",
-   "history": "**Un domaine seigneurial.** Selon Lepage (cité par Wikipédia), la famille de Mengin possédait déjà en 1525 à Champigneulles le domaine de la Grande Maison, hérité de la famille de Rémerville, seigneurs du lieu au XVe siècle. Leur héritier, François Christophe Le Prud'homme, comte de Fontenoy, fait bâtir le château en 1711 (date donnée par la DREAL et l'office de tourisme).\n\n**Le château et ses jardins.** L'office de tourisme décrit des jardins à la française avec bassins, jets d'eau, statues, bosquets et orangerie, un duc Léopold venant y goûter le vin du comte (un cépage champenois dit « Plante de Reims »), et un domaine presque autonome avec papeterie, tuilerie, briqueterie, faïencerie, moulin, potager et bergerie. À l'intérieur, un double escalier monumental est coiffé d'un plafond peint en trompe-l'œil attribué à Giacomo Barilli, proche de celui de l'hôtel Ferraris à Nancy (attribution traditionnelle, sans preuve d’archive établie). La notice communale de 1888 mentionne une chapelle édifiée en 1715 et bénie en 1716, un parc clos d'environ 11 ha traversé par le ruisseau, puis la succession du comte de Verdun (vers 1780) et de la comtesse de Sommariva ; le rattachement exact de ces mentions au Château de Bas reste à vérifier.\n\n**Le projet d’achat de Voltaire.** En 1758, Voltaire demande au duc Stanislas l'autorisation d'acheter le château ; Louis XV, gendre de Stanislas, l'en dissuade selon l'office de tourisme. La mairie rapporte le même projet ; aucune lettre de Voltaire confirmant ce projet n’a encore été consultée.\n\n**Aujourd'hui.** Le château, son parc et l'ancien moulin forment un site classé depuis le 5 mai 1955 (11,6 ha). Le château abrite une école.\n\n**Quel château ?** La presse judiciaire de 1874 et 1875 situe la comtesse de Sommariva au château de Champigneulles. Elle ne précise ni « de Bas » ni « de Haut ». Il reste à comparer les titres de propriété avec les matrices cadastrales.",
+   "summary": "Château construit en 1711 pour le comte de Fontenoy, au sein d'un vaste domaine. Voltaire faillit l'acheter en 1758. Le château et son parc sont un site classé depuis 1955.",
+   "history": "**Un domaine seigneurial.** Selon Lepage (cité par Wikipédia), la famille de Mengin possédait déjà en 1525 à Champigneulles le domaine de la Grande Maison, hérité de la famille de Rémerville, seigneurs du lieu au XVe siècle. Leur héritier, François Christophe Le Prud'homme, comte de Fontenoy, fait bâtir le château en 1711 (date donnée par la DREAL et l'office de tourisme).\n\n**Le château et ses jardins.** L'office de tourisme décrit des jardins à la française avec bassins, jets d'eau, statues, bosquets et orangerie, un duc Léopold venant y goûter le vin du comte (un cépage champenois dit « Plante de Reims »), et un domaine presque autonome avec papeterie, tuilerie, briqueterie, faïencerie, moulin, potager et bergerie. À l'intérieur, un double escalier monumental est coiffé d'un plafond peint en trompe-l'œil attribué à Giacomo Barilli, proche de celui de l'hôtel Ferraris à Nancy (attribution traditionnelle, sans preuve d’archive établie). La notice communale de 1888 mentionne une chapelle édifiée en 1715 et bénie en 1716, un parc clos d'environ 11 ha traversé par le ruisseau, puis la succession du comte de Verdun (vers 1780) et de la comtesse de Sommariva ; le rattachement exact de ces mentions au Château de Bas reste à vérifier.\n\n**Le projet d’achat de Voltaire.** En 1758, le comte de Fontenoy, criblé de dettes, veut vendre. Voltaire s’y intéresse et l’écrit à plusieurs correspondants. Un mémoire imprimé vante alors le domaine : le château, de vastes jardins, un colombier de près de deux mille nids, une tuilerie-briqueterie, une faïencerie, deux papeteries et quatre étangs à truites. Le village compte 128 foyers. Versailles répond de façon évasive à la demande de Stanislas, et l’affaire échoue.\n\n**Aujourd'hui.** Le château, son parc et l'ancien moulin forment un site classé depuis le 5 mai 1955 (11,6 ha). Le château abrite une école.\n\n**Quel château ?** La presse judiciaire de 1874 et 1875 situe la comtesse de Sommariva au château de Champigneulles. Elle ne précise ni « de Bas » ni « de Haut ». Il reste à comparer les titres de propriété avec les matrices cadastrales.",
    "dates": [
     {
      "start": 1525,
@@ -6468,7 +6524,8 @@
     "src-a05",
     "src-wp-champigneulles",
     "src-gazette-1874",
-    "src-gazette-1875"
+    "src-gazette-1875",
+    "src-pfister-3"
    ],
    "mediaIds": [
     "photo-chateau-bas-2014",
@@ -6482,7 +6539,9 @@
    "documentIds": [
     "doc-plan-bourg-1888",
     "doc-camp-arrete-1955",
-    "doc-camp-genealogie-lorraine-174"
+    "doc-camp-genealogie-lorraine-174",
+    "doc-memoire-terre",
+    "doc-pfister-voltaire"
    ],
    "storyIds": [
     "anecdote-voltaire-1758",
@@ -6738,7 +6797,7 @@
    "altNames": [],
    "category": "patrimoine_industriel",
    "summary": "Brasserie fondée en 1897 par Antoine Trampitsch et Victor Hinzelin, présentée comme la plus ancienne brasserie française encore en activité. La légende de saint Arnoul y situe un miracle de la bière.",
-   "history": "**Fondation.** Jackie Guerlot distingue la constitution de la société le 22 mai et la pose de la première pierre le 20 juin. La plaque de la place Antoine Trampitsch retient le mois de mai. Une notice d’IMAGE’EST situe la création en juin. Les statuts restent à retrouver. Dès 1924, une cité ouvrière est construite pour loger les ouvriers.\n\n**L'essor.** En 1950 sort la bière en bouteille « Grande Blonde ». Dans les années 1950–1960, la marque sponsorise le Tour de France et les Jeux olympiques de 1968 (office de tourisme). Selon Wikipédia, la brasserie appartient aux Brasseries Kronenbourg de 1986 à 2006, puis à un groupe allemand.\n\n**Patrimoine perdu.** Les « Grands Bureaux », ornés d'une tête de Gambrinus sculptée par Alfred Finot, ont été rasés fin 2009. Les cartes postales anciennes des « Grandes Brasseries de Champigneulles » montrent un entrepôt situé à Épinal, pas l'usine.\n\n**Derrière les fûts.** Le 3 novembre 1900, la Grande Brasserie écrit au sujet de ses relations commerciales avec une tonnellerie de Nancy. IMAGE’EST conserve la trace de cette lettre. Le détail des commandes reste à lire.",
+   "history": "**Fondation.** Jackie Guerlot distingue la constitution de la société le 22 mai et la pose de la première pierre le 20 juin. La plaque de la place Antoine Trampitsch retient le mois de mai. Une notice d’IMAGE’EST situe la création en juin. Les statuts restent à retrouver. Trente-deux ouvriers y travaillent la première année. En 1924, la cité Beausoleil est construite pour loger le personnel. La production passe de 7 500 hectolitres en 1897 à 210 000 en 1913 ; vers 1934, l’usine emploie environ mille personnes.\n\n**L'essor.** En 1950 sort la bière en bouteille « Grande Blonde ». La barre du million d’hectolitres est franchie en 1957 ou en 1959, selon les auteurs. Dans les années 1950–1960, la marque sponsorise le Tour de France et les Jeux olympiques de 1968 (office de tourisme). En 1966, elle forme avec d’autres la Société européenne de brasserie. Le groupe BSN en prend le contrôle en 1970. Elle appartient aux Brasseries Kronenbourg de 1986 à 2006, puis au groupe allemand TCB.\n\n**Patrimoine perdu.** Les « Grands Bureaux », ornés d'une tête de Gambrinus sculptée par Alfred Finot, ont été rasés fin 2009. Les cartes postales anciennes des « Grandes Brasseries de Champigneulles » montrent un entrepôt situé à Épinal, pas l'usine.\n\n**Derrière les fûts.** Le 3 novembre 1900, la Grande Brasserie écrit au sujet de ses relations commerciales avec une tonnellerie de Nancy. IMAGE’EST conserve la trace de cette lettre. Le détail des commandes reste à lire.",
    "dates": [
     {
      "start": 1897,
@@ -6935,7 +6994,9 @@
     "src-wm-139290507",
     "src-ie-0125-0011",
     "src-ie-0824-0060",
-    "src-ie-0004-0027"
+    "src-ie-0004-0027",
+    "src-camp-wp-brasserie",
+    "src-camp-limedia-blog-brasserie"
    ],
    "mediaIds": [
     "photo-gambrinus-2007",
@@ -6948,21 +7009,24 @@
     "photo-plaque-emaillee-cc0-2012",
     "photo-affiche-biere-cc0-2012",
     "photo-plaque-reine-cc0-2012",
-    "wm-139290507"
+    "wm-139290507",
+    "photo-enseigne-brasserie-2017"
    ],
    "documentIds": [
     "doc-camp-genealogie-lorraine-174",
     "doc-ie-0125-0011",
     "doc-ie-0004-0027",
     "doc-ie-0824-0060",
-    "doc-ie-0981-0302"
+    "doc-ie-0981-0302",
+    "doc-affiche-lauro-1928"
    ],
    "storyIds": [
     "legende-saint-arnoul",
     "recit-tour-de-france-brasserie",
     "recit-brasserie-cheval-philippe",
     "recit-brasserie-1897-chiffres",
-    "recit-chevaux"
+    "recit-chevaux",
+    "recit-trampitsch"
    ],
    "eventIds": [
     "evt-brasserie-1897",
@@ -6984,7 +7048,8 @@
     "evt-camp-brasserie-2026",
     "evt-tonnellerie-1900",
     "evt-malterie-1957",
-    "evt-port-2024"
+    "evt-port-2024",
+    "evt-frise-expo-1909"
    ],
    "personIds": [
     "antoine-trampitsch",
@@ -7011,13 +7076,13 @@
    "name": "Gare de Champigneulles",
    "altNames": [],
    "category": "patrimoine_industriel",
-   "summary": "Gare de la ligne de Paris à Strasbourg, ouverte vers 1850 (date précise à confirmer en archive).",
-   "history": "Wikidata donne une ouverture en 1850 sans référence ; OpenHistoricalMap date les sections voisines de la ligne Paris-Est–Strasbourg de juillet 1850 et juin 1852. OpenHistoricalMap signale aussi la ligne de Champigneulles à Sarralbe (1881–1990) et un raccordement (1873–1990). Données contributives : à confirmer par une source primaire.\n\n**Du triage aux vélos.** Vers 1914–1915, Jean Imbs photographie une locomotive côté Frouard, selon IMAGE’EST. Un siècle plus tard, le trajet jusqu’au quai se lit aussi dans le mobilier de la gare. En 2025, le Bassin de Pompey décrit les nouveaux abris individuels à côté des arceaux. Six vélos peuvent y stationner à couvert.",
+   "summary": "Gare de la ligne de Paris à Strasbourg, ouverte avec la section Nancy–Frouard le 10 juillet 1850.",
+   "history": "La section de Nancy à Frouard ouvre le 10 juillet 1850, deux ans avant l’achèvement de la ligne Paris–Strasbourg. Champigneulles devient ensuite un carrefour : la ligne de Château-Salins est mise en service le 21 juin 1873, celle qui contourne Nancy par l’est le 16 mai 1881, et la liaison atteint Sarralbe la même année. Le rail attire les forges, puis la brasserie.\n\nEn 1918, la gare de triage est bombardée. Dans la nuit du 7 janvier 1943, des résistants y coupent 159 tuyaux de frein. Le trafic des marchandises cesse vers Eulmont en 1989. Le bâtiment des voyageurs a été démoli, mais les trains régionaux s’arrêtent toujours. Un terminal de transport combiné a ouvert à proximité le 21 juin 1996.\n\n**Du triage aux vélos.** Vers 1914–1915, Jean Imbs photographie une locomotive côté Frouard, selon IMAGE’EST. Un siècle plus tard, le trajet jusqu’au quai se lit aussi dans le mobilier de la gare. En 2025, le Bassin de Pompey décrit les nouveaux abris individuels à côté des arceaux. Six vélos peuvent y stationner à couvert.",
    "dates": [
     {
      "start": 1850,
      "end": 2026,
-     "label": "Ouverture vers 1850 (à confirmer)",
+     "label": "10 juillet 1850 : ouverture de la section Nancy–Frouard",
      "certainty": "plausible"
     }
    ],
@@ -7076,7 +7141,10 @@
     "src-ohm",
     "src-ie-0588-0024",
     "src-bassin-11",
-    "src-velo-gare"
+    "src-velo-gare",
+    "src-camp-wp-gare",
+    "src-maitron-laurent-oberlin",
+    "src-geindre-bouxieres"
    ],
    "mediaIds": [
     "photo-gare-2022",
@@ -7092,7 +7160,8 @@
    ],
    "storyIds": [
     "recit-gare-etoile-ferroviaire",
-    "recit-imbs"
+    "recit-imbs",
+    "recit-resistance-champigneulles"
    ],
    "eventIds": [
     "evt-camp-rail-1850",
@@ -7100,9 +7169,13 @@
     "evt-camp-ligne-houdemont-1881",
     "evt-camp-malpierre-mai-1944",
     "evt-camp-orgue-2008",
-    "evt-imbs"
+    "evt-imbs",
+    "evt-frise-bombardement-1918",
+    "evt-frise-sabotage-1943",
+    "evt-frise-terminal-1996"
    ],
    "personIds": [
+    "laurent-oberlin",
     "jean-maquinet"
    ],
    "reconstructionIds": [
@@ -7406,7 +7479,9 @@
     "ign-etatmajor40"
    ],
    "documentIds": [],
-   "storyIds": [],
+   "storyIds": [
+    "recit-moulin-1184"
+   ],
    "eventIds": [],
    "personIds": [],
    "reconstructionIds": [],
@@ -7808,10 +7883,12 @@
    "mediaIds": [],
    "documentIds": [],
    "storyIds": [
-    "memoire-toponymique-saint-barthelemy"
+    "memoire-toponymique-saint-barthelemy",
+    "recit-portrait-1623"
    ],
    "eventIds": [
-    "evt-frise-etang-1560"
+    "evt-frise-etang-1560",
+    "evt-frise-foires-1623"
    ],
    "personIds": [],
    "reconstructionIds": [],
@@ -8646,8 +8723,8 @@
    "name": "Monument des Fusillés de la Malepierre",
    "altNames": [],
    "category": "monument",
-   "summary": "Clairière de la forêt de Haye où l'occupant allemand fusilla au moins 62 résistants ; une stèle y rappelle leur mémoire.",
-   "history": "Pendant l'Occupation, l'armée allemande utilise ce lieu isolé de la forêt, près d'un champ de tir, pour exécuter des résistants. Meurthe-et-Moselle Tourisme en compte « au moins 62 » ; Wikipédia avance 63, dont 11 cheminots du groupe Buffard-Gambetta, d'après C. Favre (La Malpierre, des héros anonymes, 2012) et J.-C. Magrinelli (2018). Une stèle est érigée après la guerre et une cérémonie a lieu chaque année. Les noms, les dates d'exécution et la date de la stèle restent à relever dans les sources primaires.",
+   "summary": "Clairière de la forêt de Haye où l'occupant allemand fusilla au moins 62 résistants et otages ; une stèle y rappelle leur mémoire.",
+   "history": "**Un vallon choisi pour son isolement.** En 1907, l’armée française aménage ici un champ de tir pour le 26e régiment d’infanterie de Nancy. L’occupant en fait un lieu d’exécution, du 31 janvier 1941 au 9 septembre 1944. Le premier fusillé est Alfred Gauthier. Les exécutions les plus nombreuses ont lieu les 21 et 29 juillet 1942, puis le 19 mai 1944. Les derniers, Jacques Deiber, André Fruchard et Maurice Renard, meurent six jours avant la libération de Champigneulles.\n\n**Des noms retrouvés.** Le monument est élevé en septembre 1963. Il évoque un poteau d’exécution. Il faut attendre 2018 pour que deux stèles de granit portent les noms de soixante-trois victimes, grâce notamment aux recherches de Claude Favre et de Jean-Claude Magrinelli. Les bilans publiés vont de 62 à 64 selon les auteurs. Parmi eux figurent onze cheminots du groupe Buffard-Gambetta. Une cérémonie a lieu chaque année.",
    "dates": [
     {
      "start": 1940,
@@ -8694,7 +8771,9 @@
     "src-osm",
     "src-commons",
     "src-tourisme54-malpierre",
-    "src-wp-champigneulles"
+    "src-wp-champigneulles",
+    "src-foretdehaye-malpierre",
+    "src-amicale-malpierre"
    ],
    "mediaIds": [
     "photo-malepierre-2023"
@@ -8703,11 +8782,17 @@
     "doc-camp-maitron-malpierre"
    ],
    "storyIds": [
-    "recit-malpierre-maitron"
+    "recit-malpierre-maitron",
+    "recit-resistance-champigneulles"
    ],
    "eventIds": [
     "evt-frise-malepierre-occupation",
-    "evt-camp-malpierre-mai-1944"
+    "evt-camp-malpierre-mai-1944",
+    "evt-frise-champ-tir-1907",
+    "evt-frise-malpierre-1942",
+    "evt-frise-sabotage-1943",
+    "evt-frise-malpierre-1963",
+    "evt-frise-malpierre-2018"
    ],
    "personIds": [
     "laurent-oberlin",
@@ -9964,12 +10049,15 @@
     "doc-vnf-2019"
    ],
    "storyIds": [
-    "recit-imbs"
+    "recit-imbs",
+    "recit-vapeur-1841"
    ],
    "eventIds": [
     "evt-canal-1853",
     "evt-imbs",
-    "evt-malterie-1957"
+    "evt-malterie-1957",
+    "evt-frise-ossements-1842",
+    "evt-frise-premier-mai-1921"
    ],
    "personIds": [],
    "reconstructionIds": [],
@@ -10431,7 +10519,7 @@
    "altNames": [],
    "category": "patrimoine_industriel",
    "summary": "Faïencerie du début du XVIIIe siècle, dont des pots à pharmacie sont conservés dans des musées lorrains. Emplacement inconnu.",
-   "history": "La notice communale de 1888 mentionne l'ancienne faïencerie de Bonfils au « château Guignon », vers 1700 sur une page et vers 1711 sur une autre (divergence conservée). L'office de tourisme compte une faïencerie parmi les activités du domaine du comte de Fontenoy.\n\nDes pièces subsistent : selon la légende d'une photographie prise au musée Henri-Mathieu de Bruyères, des pots à pharmacie de la faïencerie de Champigneulles y ont été achetés en 1730 pour l'hôpital Saint-Jean ; d'autres pièces sont photographiées au Musée lorrain et au musée de Commercy. Le château Guignon et l'atelier ne sont pas localisés.",
+   "history": "La notice communale de 1888 mentionne l'ancienne faïencerie de Bonfils au « château Guignon », vers 1700 sur une page et vers 1711 sur une autre (divergence conservée). L'office de tourisme compte une faïencerie parmi les activités du domaine du comte de Fontenoy.\n\nDes pièces subsistent : selon la légende d'une photographie prise au musée Henri-Mathieu de Bruyères, des pots à pharmacie de la faïencerie de Champigneulles y ont été achetés en 1730 pour l'hôpital Saint-Jean ; d'autres pièces sont photographiées au Musée lorrain et au musée de Commercy. Le château Guignon et l'atelier ne sont pas localisés.\n\n**Un foyer de savoir-faire.** La manufacture naît vers 1711. Elle manque de fermer entre 1732 et 1738, après un conflit. Antoine Lavocat succède alors à son beau-père à la direction, puis Jacques Chambrette, d’une famille de faïenciers liée à Lunéville, est rappelé de 1738 à 1750. Ses ouvriers essaiment : on retrouve des gens de Champigneulles à Lunéville, aux Islettes, en Argonne, et jusqu’à Holitsch, dans l’actuelle Slovaquie.",
    "dates": [
     {
      "start": 1700,
@@ -10466,7 +10554,8 @@
    "sourceIds": [
     "src-a05",
     "src-ot-chateau-bas",
-    "src-commons-faience"
+    "src-commons-faience",
+    "src-faience-pays-lorrain-1984"
    ],
    "mediaIds": [
     "photo-pots-pharmacie-bruyeres",
@@ -10477,16 +10566,22 @@
    ],
    "documentIds": [
     "doc-notice-1888",
-    "doc-camp-rosen-2018"
+    "doc-camp-rosen-2018",
+    "doc-memoire-terre"
    ],
-   "storyIds": [],
+   "storyIds": [
+    "recit-lavocat"
+   ],
    "eventIds": [
     "evt-frise-faience-1711",
     "evt-frise-faience-declin",
-    "evt-frise-faience-fouilles-1988"
+    "evt-frise-faience-fouilles-1988",
+    "evt-frise-chambrette-1738"
    ],
    "personIds": [
-    "jacques-chambrette"
+    "jacques-chambrette",
+    "antoine-lavocat",
+    "joseph-bernard"
    ],
    "reconstructionIds": [
     "rec-lot-complementaire-08"
@@ -10505,7 +10600,7 @@
    "altNames": [],
    "category": "patrimoine_industriel",
    "summary": "Moulin à papier actif vers 1700, florissant vers 1830, ruiné par un incendie en 1840. La rue de la Papeterie en garde le nom.",
-   "history": "Selon la notice communale de 1888, la croissance du village au XVIIIe siècle doit beaucoup à une papeterie installée vers 1700. L'instituteur rapporte ses débouchés importants vers 1830, un brevet (Gentil) pour fabriquer du papier avec de la paille, des écorces ou des tiges de pommes de terre, puis l'incendie de 1840 : l'usine n'est pas reconstruite et ses ruines sont encore visibles en 1888, au bord du ruisseau, à environ 1 km du centre. Le plan de 1888 la porte en « ruines ». Le lieu-dit « La Papeterie » apparaît dans deux sections du cadastre.\n\nLa rue de la Papeterie et l'arrêt de bus « Papeterie » conservent le nom ; ils ne localisent pas à eux seuls l'usine.",
+   "history": "Selon la notice communale de 1888, la croissance du village au XVIIIe siècle doit beaucoup à une papeterie installée vers 1700. L'instituteur rapporte ses débouchés importants vers 1830, un brevet (Gentil) pour fabriquer du papier avec de la paille, des écorces ou des tiges de pommes de terre, puis l'incendie de 1840 : l'usine n'est pas reconstruite et ses ruines sont encore visibles en 1888, au bord du ruisseau, à environ 1 km du centre. Le plan de 1888 la porte en « ruines ». Le lieu-dit « La Papeterie » apparaît dans deux sections du cadastre.\n\nLa rue de la Papeterie et l'arrêt de bus « Papeterie » conservent le nom ; ils ne localisent pas à eux seuls l'usine.\n\nVers 1758, un mémoire imprimé pour vendre le domaine compte deux papeteries sur la terre de Champigneulles. À la fin du siècle, l’imprimeur nancéien Henry Hæner achète l’usine et son fils Antoine l’a sans doute dirigée. En 1879, un botaniste herborise dans son ancien canal.",
    "dates": [
     {
      "start": 1700,
@@ -10542,7 +10637,10 @@
    "claimIds": [],
    "sourceIds": [
     "src-a05",
-    "src-ot-chateau-bas"
+    "src-ot-chateau-bas",
+    "src-pfister-3",
+    "src-courbe-1883",
+    "src-chatelain-1879"
    ],
    "mediaIds": [
     "media-naudin-c06-z03-01",
@@ -10553,15 +10651,20 @@
     "doc-notice-1888",
     "doc-plan-bourg-1888",
     "doc-naudin-c06-z03-01",
-    "doc-naudin-c42-z01-01"
+    "doc-naudin-c42-z01-01",
+    "doc-memoire-terre"
    ],
    "storyIds": [],
    "eventIds": [
     "evt-papeterie-1840",
     "evt-frise-papeterie-1700",
-    "evt-frise-papeterie-1830"
+    "evt-frise-papeterie-1830",
+    "evt-frise-haener-papeterie",
+    "evt-frise-botanique-1879"
    ],
-   "personIds": [],
+   "personIds": [
+    "henry-haener"
+   ],
    "reconstructionIds": [],
    "relatedPlaceIds": [
     "chateau-de-bas",
@@ -10578,9 +10681,15 @@
    "name": "Hauts-fourneaux, fonderie et forges (XIXe siècle)",
    "altNames": [],
    "category": "patrimoine_industriel",
-   "summary": "Usines sidérurgiques qui employaient plus de 700 ouvriers vers 1880 et firent de Champigneulles une commune industrielle.",
-   "history": "La notice communale de 1888 décrit une commune transformée par la métallurgie : hauts-fourneaux et fonderies (300 ouvriers en 1880, 150 en 1887, en faillite au moment où l'instituteur écrit), forges et laminoirs (plus de 400 ouvriers) produisant des bandes de fer pour roues et essieux. On extrait alors du minerai de fer dans une mine encore exploitée, de la castine et du sable. Le plan du bourg de 1888 localise hauts-fourneaux, fonderie, forges et laminoirs et cités ouvrières entre la gare et le canal.\n\nLa population passe de 1 528 habitants en 1872 à 2 573 en 1886 (recensements). Les chiffres d'ouvriers sont ceux de l'instituteur et restent à recouper avec les archives industrielles.\n\nLe panorama dessiné du bassin de Nancy (cote M-FG-ES-00148, date de catalogue 1850–1950) constitue un complément iconographique à consulter. Ce n’est ni une photographie ni un plan géométrique.",
+   "summary": "Usines nées en 1847, qui employaient plus de 700 ouvriers vers 1880 et firent de Champigneulles une commune industrielle.",
+   "history": "La notice communale de 1888 décrit une commune transformée par la métallurgie : hauts-fourneaux et fonderies (300 ouvriers en 1880, 150 en 1887, en faillite au moment où l'instituteur écrit), forges et laminoirs (plus de 400 ouvriers) produisant des bandes de fer pour roues et essieux. On extrait alors du minerai de fer dans une mine encore exploitée, de la castine et du sable. Le plan du bourg de 1888 localise hauts-fourneaux, fonderie, forges et laminoirs et cités ouvrières entre la gare et le canal.\n\nLa population passe de 1 528 habitants en 1872 à 2 573 en 1886 (recensements). Les chiffres d'ouvriers sont ceux de l'instituteur et restent à recouper avec les archives industrielles.\n\nLe panorama dessiné du bassin de Nancy (cote M-FG-ES-00148, date de catalogue 1850–1950) constitue un complément iconographique à consulter. Ce n’est ni une photographie ni un plan géométrique.\n\n**Un demi-siècle de fer.** Un maître de forges nommé Vivenot crée une première usine en 1847 ; la crise de 1848 l’arrête aussitôt pour quelques années. Karcher et Westermann exploitent le site dans les années 1860, et un nouveau haut-fourneau Vivenot-Lamy s’ajoute en 1867. D’autres installations sont construites en 1872 sous la direction de M. Aerts.",
    "dates": [
+    {
+     "start": 1847,
+     "end": 1847,
+     "label": "1847 : première usine",
+     "certainty": "plausible"
+    },
     {
      "start": 1870,
      "end": 1888,
@@ -10617,7 +10726,11 @@
    "sourceIds": [
     "src-a05",
     "src-wp-champigneulles",
-    "src-r20"
+    "src-r20",
+    "src-geindre-bouxieres",
+    "src-dict-1910",
+    "src-expo-1909",
+    "src-camp-industrie-lu"
    ],
    "mediaIds": [],
    "documentIds": [
@@ -10633,7 +10746,8 @@
     "evt-crise-forges-1887",
     "evt-camp-karcher-1862",
     "evt-camp-vivenot-1867",
-    "evt-camp-forges-liverdun-1881"
+    "evt-camp-forges-liverdun-1881",
+    "evt-frise-forges-1847"
    ],
    "personIds": [],
    "reconstructionIds": [],
@@ -11501,12 +11615,12 @@
    "date": {
     "start": 1758,
     "end": 1758,
-    "label": "1758 selon la mairie",
-    "certainty": "plausible"
+    "label": "Juillet – septembre 1758",
+    "certainty": "atteste"
    },
-   "summary": "Anecdote rapportée par la mairie ; source primaire à obtenir.",
+   "summary": "Voltaire songe à acheter la terre de Champigneulles au comte de Fontenoy. Ses lettres en gardent la trace. En octobre, il se tourne vers Ferney.",
    "kind": "evenement",
-   "certainty": "plausible",
+   "certainty": "atteste",
    "placeIds": [
     "chateau-de-bas"
    ],
@@ -11515,7 +11629,8 @@
    ],
    "claimIds": [],
    "sourceIds": [
-    "src-s01"
+    "src-s01",
+    "src-pfister-3"
    ]
   },
   {
@@ -11604,10 +11719,10 @@
    "date": {
     "start": 2013,
     "end": 2013,
-    "label": "2013",
+    "label": "2 septembre – 15 octobre 2013",
     "certainty": "atteste"
    },
-   "summary": "Rapport Inrap 2015, 353 p.",
+   "summary": "Sur 1 500 m², les archéologues mettent au jour des fourneaux, un réservoir, des fossés et un vaste amas de scories : un atelier de production du fer du Moyen Âge.",
    "kind": "evenement",
    "certainty": "atteste",
    "placeIds": [
@@ -11616,7 +11731,8 @@
    "personIds": [],
    "claimIds": [],
    "sourceIds": [
-    "src-r11"
+    "src-r11",
+    "src-hal-02535153"
    ]
   },
   {
@@ -11810,7 +11926,7 @@
     "label": "1851–1853",
     "certainty": "plausible"
    },
-   "summary": "Chronologie générale (Wikipédia).",
+   "summary": "Le canal relie Vitry-le-François à Nancy en 1851, puis Nancy à Strasbourg en 1853. À Champigneulles, péniches et chemin de fer se côtoient désormais au pied du village.",
    "kind": "evenement",
    "certainty": "plausible",
    "placeIds": [
@@ -12317,16 +12433,16 @@
    "status": "publie",
    "updatedAt": "2026-12-28",
    "createdAt": "2026-12-28",
-   "title": "Autorisation de manufacture de cuivre rapportée par Lionnois",
+   "title": "L’usine à cuivre que Champigneulles n’eut pas",
    "date": {
     "start": 1598,
     "end": 1598,
-    "label": "4 avril 1598, selon Lionnois",
-    "certainty": "plausible"
+    "label": "4 avril 1598",
+    "certainty": "atteste"
    },
-   "summary": "L’autorisation envisage le ruisseau de Champigneulles ou un autre lieu. L’implantation effective n’est pas démontrée.",
+   "summary": "Le duc Charles III autorise un martinet à battre le cuivre sur le ruisseau de Champigneulles ou ailleurs. L’usine sera finalement construite à Nancy, dans la Ville-Neuve.",
    "kind": "document",
-   "certainty": "plausible",
+   "certainty": "atteste",
    "placeIds": [
     "champigneulles",
     "vallon-de-bellefontaine"
@@ -12334,7 +12450,8 @@
    "personIds": [],
    "claimIds": [],
    "sourceIds": [
-    "src-r17"
+    "src-r17",
+    "src-pfister-2"
    ]
   },
   {
@@ -12919,7 +13036,7 @@
     "label": "Après 1728, jusqu’en 1754 (étude de 1999)",
     "certainty": "plausible"
    },
-   "summary": "L’étude de Chantal Soudée Lacombe situe le déclin de la manufacture après 1728, jusqu’en 1754. La chronologie de la cessation d’activité reste à collationner.",
+   "summary": "Un conflit paralyse la manufacture et la conduit au bord de la fermeture entre 1732 et 1738. Jacques Chambrette la relance, sans lui rendre durablement son éclat. Une étude de 1999 suit son déclin jusqu’en 1754.",
    "kind": "jalon",
    "certainty": "plausible",
    "placeIds": [
@@ -12928,7 +13045,8 @@
    "personIds": [],
    "claimIds": [],
    "sourceIds": [
-    "src-frise-faience-histoire"
+    "src-frise-faience-histoire",
+    "src-faience-pays-lorrain-1984"
    ]
   },
   {
@@ -13349,14 +13467,14 @@
    "createdAt": "2026-12-28",
    "title": "La mémoire des fusillés de la Malepierre",
    "date": {
-    "start": 1940,
+    "start": 1941,
     "end": 1944,
-    "label": "1940–1944",
-    "certainty": "plausible"
+    "label": "31 janvier 1941 – 9 septembre 1944",
+    "certainty": "atteste"
    },
-   "summary": "Pendant l’Occupation, des résistants sont exécutés dans le secteur forestier. Le monument rappelle ces victimes ; les listes nominatives et les dates restent à documenter.",
+   "summary": "Pendant l’Occupation, l’armée allemande fusille des résistants et des otages dans un vallon isolé de la forêt de Haye. Soixante-trois noms sont aujourd’hui gravés sur le lieu.",
    "kind": "jalon",
-   "certainty": "plausible",
+   "certainty": "atteste",
    "placeIds": [
     "monument-malepierre"
    ],
@@ -13364,7 +13482,8 @@
    "claimIds": [],
    "sourceIds": [
     "src-tourisme54-malpierre",
-    "src-wp-champigneulles"
+    "src-wp-champigneulles",
+    "src-foretdehaye-malpierre"
    ]
   },
   {
@@ -13690,23 +13809,24 @@
    "status": "publie",
    "updatedAt": "2026-12-28",
    "createdAt": "2026-12-28",
-   "title": "Droit de vaine pâture accordé à Bouxières",
+   "title": "Un droit de pâturage écrit après coup",
    "date": {
     "start": 1206,
     "end": 1206,
-    "label": "1206 (d’après Dom Calmet et Lepage)",
-    "certainty": "plausible"
+    "label": "1206 (date portée par un acte jugé faux)",
+    "certainty": "hypothetique"
    },
-   "summary": "Selon Henri Lepage renvoyant aux preuves de Dom Calmet, le duc Ferry II de Lorraine accorde à l’abbaye de Bouxières-aux-Dames le droit de vaine pâture sur les bans de Champigneulles et de Frouard.",
-   "kind": "document",
-   "certainty": "plausible",
+   "summary": "Un acte daté de 1206 donne à l’abbaye de Bouxières le droit de faire paître ses bêtes à Champigneulles et à Frouard. Dom Calmet puis Lepage l’ont cité. L’historien Christian Pfister le range parmi les faux fabriqués au profit de l’abbaye.",
+   "kind": "jalon_rejete",
+   "certainty": "hypothetique",
    "placeIds": [
     "champigneulles"
    ],
    "personIds": [],
    "claimIds": [],
    "sourceIds": [
-    "src-r03"
+    "src-r03",
+    "src-pfister-1"
    ]
   },
   {
@@ -13783,7 +13903,8 @@
    ],
    "claimIds": [],
    "sourceIds": [
-    "src-camp-wp-personnalites"
+    "src-camp-wp-personnalites",
+    "src-sycomore-brice"
    ]
   },
   {
@@ -14718,6 +14839,901 @@
    ]
   },
   {
+   "id": "evt-frise-navie-duc",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le bac du duc sur la Meurthe",
+   "date": {
+    "start": 1351,
+    "end": 1450,
+    "label": "XIVe–XVe siècle (premiers comptes)",
+    "certainty": "plausible"
+   },
+   "summary": "Les plus anciens comptes du duché mentionnent la « navie » de Champigneulles : un bac, propriété du duc, qui permet de traverser la rivière.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pfister-1"
+   ]
+  },
+  {
+   "id": "evt-frise-thiriat-1291",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Un Nancéien achète des terres au village",
+   "date": {
+    "start": 1291,
+    "end": 1293,
+    "label": "Novembre 1291 – novembre 1293",
+    "certainty": "atteste"
+   },
+   "summary": "Thiriat de Nancy, fils de Gérard la Tartre, acquiert des biens à Champigneulles et à Art-sur-Meurthe. Dès le XIIIe siècle, la bourgeoisie de Nancy place son argent dans les villages voisins.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pfister-1"
+   ]
+  },
+  {
+   "id": "evt-frise-hesse-1342",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le curé de Champigneulles à la cour ducale",
+   "date": {
+    "start": 1342,
+    "end": 1342,
+    "label": "Printemps 1342",
+    "certainty": "atteste"
+   },
+   "summary": "Le duc Raoul choisit Hesse de Sommerviller, curé de Champigneulles, comme aumônier de la collégiale Saint-Georges de Nancy.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles",
+    "eglise-saint-epvre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pfister-1"
+   ]
+  },
+  {
+   "id": "evt-frise-fuite-1477",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La fuite des Bourguignons",
+   "date": {
+    "start": 1477,
+    "end": 1477,
+    "label": "5 janvier 1477",
+    "certainty": "atteste"
+   },
+   "summary": "Charles le Téméraire est battu devant Nancy. Ses soldats en déroute se précipitent par Maxéville et Champigneulles vers le pont de Bouxières, où Campobasso leur barre le passage.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pfister-1"
+   ]
+  },
+  {
+   "id": "evt-frise-jean-1557",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La dalle de Jean, canonnier du duc",
+   "date": {
+    "start": 1557,
+    "end": 1557,
+    "label": "1557",
+    "certainty": "atteste"
+   },
+   "summary": "Une dalle scellée dans le mur de l’église garde le souvenir de Jean, maréchal et canonnier de l’artillerie du duc à Nancy. L’historien Émile Badel la relève à la fin du XIXe siècle.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "eglise-saint-epvre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-badel-1899"
+   ]
+  },
+  {
+   "id": "evt-frise-seigneurie-1566",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La seigneurie change de mains",
+   "date": {
+    "start": 1566,
+    "end": 1566,
+    "label": "1566",
+    "certainty": "atteste"
+   },
+   "summary": "Étienne du Bois, ancien prévôt de Nancy, poursuivi pour ses idées protestantes puis libéré, cède sa seigneurie de Champigneulles à Catherine de Heu, veuve de Jean d’Haussonville.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pfister-2"
+   ]
+  },
+  {
+   "id": "evt-frise-mariatte-1582",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Mariatte, gardienne du troupeau, meurt sur le bûcher",
+   "date": {
+    "start": 1582,
+    "end": 1582,
+    "label": "14 juillet 1582",
+    "certainty": "atteste"
+   },
+   "summary": "Mariatte, veuve de Jean Bustine, gardait les bêtes du village. Accusée de sorcellerie, elle est brûlée. Trois autres femmes de Champigneulles sont poursuivies jusqu’en 1628.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pfister-2"
+   ]
+  },
+  {
+   "id": "evt-frise-moulin-armures-1605",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Un moulin à polir les armures",
+   "date": {
+    "start": 1605,
+    "end": 1605,
+    "label": "1605",
+    "certainty": "plausible"
+   },
+   "summary": "Un moulin de Champigneulles sert à polir les armures. L’eau du village fait alors tourner autre chose que des meules à grain.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-cayon-1846"
+   ]
+  },
+  {
+   "id": "evt-frise-foires-1623",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Quatre foires pour un village d’artisans",
+   "date": {
+    "start": 1623,
+    "end": 1623,
+    "label": "Mars 1623",
+    "certainty": "atteste"
+   },
+   "summary": "Le duc Henri II accorde à Champigneulles quatre foires par an. Son acte dépeint un village peuplé, bien bâti, traversé par le ruisseau de Saint-Barthélemy.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles",
+    "centre-ancien",
+    "ruisseau-saint-barthelemy"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-description-1623"
+   ]
+  },
+  {
+   "id": "evt-frise-peste-1629",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La peste aux portes de Nancy",
+   "date": {
+    "start": 1629,
+    "end": 1629,
+    "label": "1629",
+    "certainty": "atteste"
+   },
+   "summary": "La peste gagne Champigneulles. Nancy coupe toute communication avec le village et dresse des potences sur la route. Un homme qui a passé outre y est pendu.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pfister-3"
+   ]
+  },
+  {
+   "id": "evt-frise-siege-1633",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Les régiments de Louis XIII au village",
+   "date": {
+    "start": 1633,
+    "end": 1633,
+    "label": "Septembre 1633",
+    "certainty": "atteste"
+   },
+   "summary": "Pendant le siège de Nancy, M. de Chastelliers prend ses quartiers à Champigneulles avec les régiments de Navarre et de Castelmoron.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pfister-3"
+   ]
+  },
+  {
+   "id": "evt-frise-raid-1670",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Charles IV échappe aux cavaliers français",
+   "date": {
+    "start": 1670,
+    "end": 1670,
+    "label": "Août 1670",
+    "certainty": "atteste"
+   },
+   "summary": "Des cavaliers du roi débouchent par Champigneulles pour enlever le duc Charles IV à Nancy. Prévenu, celui-ci saute à cheval et disparaît dans les bois.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pfister-3"
+   ]
+  },
+  {
+   "id": "evt-frise-louis-xiv-1681",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Louis XIV déjeune à Champigneulles",
+   "date": {
+    "start": 1681,
+    "end": 1681,
+    "label": "1681",
+    "certainty": "atteste"
+   },
+   "summary": "Après avoir passé ses troupes en revue devant Nancy, le roi rejoint la reine Marie-Thérèse dans son carrosse. Le couple déjeune à Champigneulles avant de gagner Pont-à-Mousson.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pfister-3"
+   ]
+  },
+  {
+   "id": "evt-frise-chambrette-1738",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La faïencerie repart avec Jacques Chambrette",
+   "date": {
+    "start": 1738,
+    "end": 1750,
+    "label": "1738–1750",
+    "certainty": "plausible"
+   },
+   "summary": "Après des années de conflit et une quasi-fermeture, Jacques Chambrette est rappelé à Champigneulles. Sa famille compte parmi les grands noms de la faïence lorraine.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "faiencerie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-faience-pays-lorrain-1984"
+   ]
+  },
+  {
+   "id": "evt-frise-ossolinski-1755",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le duc Ossolinski, hôte du village",
+   "date": {
+    "start": 1755,
+    "end": 1755,
+    "label": "22 septembre 1755",
+    "certainty": "atteste"
+   },
+   "summary": "Une description du costume du duc Ossolinski, préparée pour son portrait par Girardet, est datée de Champigneulles, où ce proche de Stanislas réside alors.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-noel-1853"
+   ]
+  },
+  {
+   "id": "evt-frise-lavocat-1778",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Les machines d’Antoine Lavocat",
+   "date": {
+    "start": 1774,
+    "end": 1778,
+    "label": "1774–1778",
+    "certainty": "atteste"
+   },
+   "summary": "Nommé mécanicien de la cour de Bruxelles en 1774, Antoine Lavocat publie à Nancy, en 1778, un recueil de ses inventions.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-noel-1853"
+   ]
+  },
+  {
+   "id": "evt-frise-haener-papeterie",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "L’imprimeur Hæner reprend la papeterie",
+   "date": {
+    "start": 1793,
+    "end": 1802,
+    "label": "Vers 1801",
+    "certainty": "plausible"
+   },
+   "summary": "Henry Hæner, imprimeur à Nancy, possède la papeterie de Champigneulles. Son fils Antoine l’a sans doute dirigée.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "papeterie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-courbe-1883",
+    "src-pfister-3"
+   ]
+  },
+  {
+   "id": "evt-frise-vapeur-1841",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Un bateau à vapeur sur la Meurthe",
+   "date": {
+    "start": 1841,
+    "end": 1841,
+    "label": "29 avril 1841",
+    "certainty": "atteste"
+   },
+   "summary": "Le Stanislas, baptisé au port du Crosne à Nancy, descend la Meurthe jusqu’à Champigneulles avec l’Austrasien, au son de la musique du 7e léger. La rivière, trop peu profonde, aura raison du projet.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-cayon-1846"
+   ]
+  },
+  {
+   "id": "evt-frise-ossements-1842",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Des piques et des ossements dans le chantier du canal",
+   "date": {
+    "start": 1842,
+    "end": 1842,
+    "label": "1842",
+    "certainty": "plausible"
+   },
+   "summary": "Les terrassiers du canal mettent au jour des ossements, des piques et des pointes de flèches entre Champigneulles et Nancy. Jean Cayon y voit les restes de la bataille de 1407, sans preuve décisive.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "canal-marne-au-rhin"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-cayon-1846"
+   ]
+  },
+  {
+   "id": "evt-frise-forges-1847",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Les premiers hauts-fourneaux",
+   "date": {
+    "start": 1847,
+    "end": 1848,
+    "label": "1847–1848",
+    "certainty": "plausible"
+   },
+   "summary": "Un maître de forges nommé Vivenot crée une usine à fer en 1847. La crise de 1848 éteint le haut-fourneau, qui ne redémarre que quelques années plus tard.",
+   "kind": "jalon",
+   "certainty": "plausible",
+   "placeIds": [
+    "forges-hauts-fourneaux"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-geindre-bouxieres",
+    "src-expo-1909"
+   ]
+  },
+  {
+   "id": "evt-frise-occupation-1873",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "160 soldats prussiens logés au village",
+   "date": {
+    "start": 1873,
+    "end": 1873,
+    "label": "17–18 mars 1873",
+    "certainty": "atteste"
+   },
+   "summary": "À l’annonce du départ prochain des troupes allemandes, des officiers prussiens sont insultés et l’un d’eux est tiré de son cheval. Le général von Strubberg fait occuper le village dès le lendemain.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-occupation-1922"
+   ]
+  },
+  {
+   "id": "evt-frise-botanique-1879",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Une plante rare dans le canal de la papeterie",
+   "date": {
+    "start": 1879,
+    "end": 1879,
+    "label": "1879",
+    "certainty": "atteste"
+   },
+   "summary": "Le docteur Châtelain remarque dans l’ancien canal de la papeterie une forme inhabituelle de plante aquatique. Les ruines de l’usine sont devenues un terrain de botaniste.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "papeterie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-chatelain-1879"
+   ]
+  },
+  {
+   "id": "evt-frise-jean-pierre-1906",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "« C’est la faute à 70 »",
+   "date": {
+    "start": 1906,
+    "end": 1906,
+    "label": "20 septembre 1906",
+    "certainty": "plausible"
+   },
+   "summary": "Le Pays lorrain publie l’histoire de Jean-Pierre, ancien soldat de Metz devenu homme des bois autour de Bellefontaine.",
+   "kind": "document",
+   "certainty": "plausible",
+   "placeIds": [
+    "vallon-de-bellefontaine"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-pays-lorrain-1906"
+   ]
+  },
+  {
+   "id": "evt-frise-champ-tir-1907",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Un champ de tir à la Malpierre",
+   "date": {
+    "start": 1907,
+    "end": 1907,
+    "label": "1907",
+    "certainty": "plausible"
+   },
+   "summary": "L’armée installe au fond d’un vallon un champ de tir pour le 26e régiment d’infanterie de Nancy.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "monument-malepierre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-foretdehaye-malpierre"
+   ]
+  },
+  {
+   "id": "evt-frise-expo-1909",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La bière de Champigneulles pour la Chine et le Japon",
+   "date": {
+    "start": 1909,
+    "end": 1909,
+    "label": "1909",
+    "certainty": "atteste"
+   },
+   "summary": "À l’Exposition de Nancy, la brasserie montre les tonneaux qu’elle envoie en Tunisie et les caisses de bouteilles destinées à la Chine et au Japon.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "brasserie"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-expo-1909"
+   ]
+  },
+  {
+   "id": "evt-frise-tramway-1912",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le tramway file jusqu’à Pompey",
+   "date": {
+    "start": 1912,
+    "end": 1912,
+    "label": "1912",
+    "certainty": "plausible"
+   },
+   "summary": "La ligne de tramway venue de Nancy dépasse Champigneulles et atteint Pompey. Le village possède aussi un dépôt.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-geindre-pompey"
+   ]
+  },
+  {
+   "id": "evt-frise-prouve-1915",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La famille Prouvé à la Haute Rive",
+   "date": {
+    "start": 1915,
+    "end": 1915,
+    "label": "1915",
+    "certainty": "plausible"
+   },
+   "summary": "Pendant la guerre, l’industriel et archéologue Saint-Just Péquart accueille durant plusieurs mois la famille du peintre Victor Prouvé dans sa villa de Champigneulles.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-wp-pequart"
+   ]
+  },
+  {
+   "id": "evt-frise-bombardement-1918",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Les voies ferrées bombardées",
+   "date": {
+    "start": 1918,
+    "end": 1918,
+    "label": "1918",
+    "certainty": "plausible"
+   },
+   "summary": "Des avions bombardent la gare de triage de Champigneulles. Le souffle brise les vitraux de l’église de Bouxières, sur l’autre rive.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "gare"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-geindre-bouxieres"
+   ]
+  },
+  {
+   "id": "evt-frise-premier-mai-1921",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Huit cents ouvriers au port",
+   "date": {
+    "start": 1921,
+    "end": 1921,
+    "label": "1er mai 1921",
+    "certainty": "plausible"
+   },
+   "summary": "Une réunion rassemble environ huit cents travailleurs au port de Champigneulles pour la fête du Travail.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "canal-marne-au-rhin"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-geindre-pompey"
+   ]
+  },
+  {
+   "id": "evt-frise-saule-1930",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le vieux saule photographié",
+   "date": {
+    "start": 1930,
+    "end": 1930,
+    "label": "1930",
+    "certainty": "atteste"
+   },
+   "summary": "Un vieux saule blanc de Champigneulles entre dans les collections photographiques aujourd’hui conservées à la Bibliothèque nationale de France.",
+   "kind": "document",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-commons"
+   ]
+  },
+  {
+   "id": "evt-frise-malpierre-1942",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Vingt-six fusillés en huit jours",
+   "date": {
+    "start": 1942,
+    "end": 1942,
+    "label": "21 et 29 juillet 1942",
+    "certainty": "plausible"
+   },
+   "summary": "Douze hommes sont fusillés à la Malpierre le 21 juillet, quatorze autres le 29.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "monument-malepierre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-amicale-malpierre"
+   ]
+  },
+  {
+   "id": "evt-frise-sabotage-1943",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "159 tuyaux de frein coupés en gare",
+   "date": {
+    "start": 1943,
+    "end": 1943,
+    "label": "Nuit du 7 janvier 1943",
+    "certainty": "atteste"
+   },
+   "summary": "Laurent Oberlin et ses camarades du groupe de Marcel Simon coupent 159 tuyaux de frein sur des wagons. Laurent est fusillé à la Malpierre le 12 juin suivant.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "gare",
+    "monument-malepierre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-maitron-laurent-oberlin"
+   ]
+  },
+  {
+   "id": "evt-frise-franck-1944",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La déportation du docteur Franck",
+   "date": {
+    "start": 1944,
+    "end": 1944,
+    "label": "13 avril 1944",
+    "certainty": "atteste"
+   },
+   "summary": "Médecin de Champigneulles, Julien Franck refuse d’abandonner ses patients. Arrêté comme Juif, il est déporté à Auschwitz avec sa femme Blanche par le convoi 71.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-wp-julien-franck",
+    "src-shoah-franck"
+   ]
+  },
+  {
+   "id": "evt-frise-crue-1947",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La Meurthe au plus haut",
+   "date": {
+    "start": 1947,
+    "end": 1947,
+    "label": "30 décembre 1947",
+    "certainty": "atteste"
+   },
+   "summary": "L’eau atteint 194,65 m d’altitude au repère de Champigneulles, plus haut qu’en décembre 1919, en février 1958 et en avril 1983.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-reperes-crues"
+   ]
+  },
+  {
+   "id": "evt-frise-malpierre-1963",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Un monument dans la clairière",
+   "date": {
+    "start": 1963,
+    "end": 1963,
+    "label": "Septembre 1963",
+    "certainty": "atteste"
+   },
+   "summary": "La clairière des exécutions devient un lieu de mémoire. Le monument, une haute stèle quadrangulaire, évoque un poteau d’exécution.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "monument-malepierre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-foretdehaye-malpierre"
+   ]
+  },
+  {
+   "id": "evt-frise-terminal-1996",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Un terminal pour le rail et la route",
+   "date": {
+    "start": 1996,
+    "end": 1996,
+    "label": "21 juin 1996",
+    "certainty": "plausible"
+   },
+   "summary": "Un terminal de transport combiné ouvre à Champigneulles. Des conteneurs y passent du train au camion, là où circulaient les wagons des forges.",
+   "kind": "evenement",
+   "certainty": "plausible",
+   "placeIds": [
+    "gare"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-camp-wp-gare"
+   ]
+  },
+  {
+   "id": "evt-frise-malpierre-2018",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Soixante-trois noms gravés",
+   "date": {
+    "start": 2018,
+    "end": 2018,
+    "label": "29 septembre 2018",
+    "certainty": "atteste"
+   },
+   "summary": "Deux stèles de granit rendent leur nom aux soixante-trois fusillés de la Malpierre.",
+   "kind": "evenement",
+   "certainty": "atteste",
+   "placeIds": [
+    "monument-malepierre"
+   ],
+   "personIds": [],
+   "claimIds": [],
+   "sourceIds": [
+    "src-foretdehaye-malpierre"
+   ]
+  },
+  {
    "id": "evt-t01",
    "status": "publie",
    "updatedAt": "2026-12-28",
@@ -15145,16 +16161,16 @@
    "status": "publie",
    "updatedAt": "2026-12-28",
    "createdAt": "2026-12-28",
-   "title": "1188 (attribution douteuse) — Champigneulles",
+   "title": "1184 — Champigneulles",
    "date": {
-    "start": 1188,
-    "end": 1188,
-    "label": "1188 (attribution douteuse)",
-    "certainty": "hypothetique"
+    "start": 1184,
+    "end": 1184,
+    "label": "1184",
+    "certainty": "plausible"
    },
-   "summary": "Attribution du moulin de Campagneio de 1188",
+   "summary": "En 1184, la collégiale de Liverdun reçoit le moulin de Champigneulles, récemment construit",
    "kind": "jalon",
-   "certainty": "hypothetique",
+   "certainty": "plausible",
    "placeIds": [
     "champigneulles"
    ],
@@ -15163,6 +16179,7 @@
     "claim-ch-12"
    ],
    "sourceIds": [
+    "src-r40",
     "src-r32"
    ]
   },
@@ -15406,16 +16423,17 @@
    "dates": {
     "start": 1758,
     "end": 1758,
-    "label": "projet d'achat en 1758 selon la mairie",
-    "certainty": "plausible"
+    "label": "projet d’achat en 1758",
+    "certainty": "atteste"
    },
-   "summary": "La mairie rapporte qu'il envisagea d'acheter le Château de Bas en 1758.",
-   "certainty": "plausible",
+   "summary": "En 1758, il négocie l’achat de la terre de Champigneulles, qui appartient au comte de Fontenoy. Ses lettres à Saint-Lambert, à la comtesse de Lutzelbourg et à Tronchin en témoignent. L’affaire échoue et il acquiert Ferney.",
+   "certainty": "atteste",
    "placeIds": [
     "chateau-de-bas"
    ],
    "sourceIds": [
-    "src-s01"
+    "src-s01",
+    "src-pfister-3"
    ]
   },
   {
@@ -15456,19 +16474,20 @@
     "fondateur de la brasserie"
    ],
    "dates": {
-    "start": 1897,
-    "end": 1897,
-    "label": "fondation de la brasserie, 20 juin 1897",
+    "start": 1860,
+    "end": 1940,
+    "label": "4 avril 1860 – 7 mars 1940",
     "certainty": "plausible"
    },
-   "summary": "Fondateur de la brasserie de Champigneulles avec Victor Hinzelin ; une place porte son nom.",
+   "summary": "Né dans une famille slovène de Carinthie, dans le sud de l’Autriche, il apprend la brasserie près de Vienne et à Plzeň avant de gagner la France. En 1897, il fonde la brasserie de Champigneulles avec Victor Hinzelin. Il se retire en 1930. Une place porte son nom.",
    "certainty": "plausible",
    "placeIds": [
     "brasserie"
    ],
    "sourceIds": [
     "src-ot-brasseries",
-    "src-wp-champigneulles"
+    "src-wp-champigneulles",
+    "src-wp-trampitsch"
    ]
   },
   {
@@ -15615,7 +16634,7 @@
     "label": "11 novembre 1805 – 25 juin 1877",
     "certainty": "plausible"
    },
-   "summary": "Cultivateur né et mort à Champigneulles, il est maire de la commune de février à octobre 1848. Le 8 février 1871, il est élu représentant de la Meurthe (puis de la Meurthe-et-Moselle) à l’Assemblée nationale, où il siège à la Gauche républicaine. La notice communale de 1888 le désigne sous le prénom « Antoine Brice ».",
+   "summary": "Cultivateur né et mort à Champigneulles, il est maire de la commune de février à octobre 1848. Le 8 février 1871, il est élu représentant de la Meurthe (puis de la Meurthe-et-Moselle) à l’Assemblée nationale, où il siège à la Gauche républicaine. La notice communale de 1888 le désigne sous le prénom « Antoine Brice ». Fabricant de sucre et distillateur, il quitte le conseil municipal en 1852 plutôt que de prêter serment à l’Empire. Ses usines sont détruites pendant la guerre de 1870.",
    "certainty": "plausible",
    "placeIds": [
     "champigneulles",
@@ -15623,7 +16642,9 @@
    ],
    "sourceIds": [
     "src-camp-wp-personnalites",
-    "src-a05"
+    "src-a05",
+    "src-sycomore-brice",
+    "src-wp-marc-brice"
    ]
   },
   {
@@ -15699,7 +16720,9 @@
     "college-julien-franck"
    ],
    "sourceIds": [
-    "src-camp-wp-personnalites"
+    "src-camp-wp-personnalites",
+    "src-wp-julien-franck",
+    "src-shoah-franck"
    ]
   },
   {
@@ -15720,13 +16743,14 @@
     "label": "25 janvier 1893 – 15 juillet 1983",
     "certainty": "atteste"
    },
-   "summary": "Né à Champigneulles, biologiste et professeur de zoologie, engagé dans la Résistance et décoré de la Croix de guerre 1914–1918 puis fait commandeur de la Légion d’honneur en 1945. Il siège comme député de novembre 1945 à juin 1946 et publie ses mémoires « Toute une vie à gauche » en 1980.",
+   "summary": "Né à Champigneulles, biologiste et professeur de zoologie, engagé dans la Résistance et décoré de la Croix de guerre 1914–1918 puis fait commandeur de la Légion d’honneur en 1945. Il siège comme député de novembre 1945 à juin 1946 et publie ses mémoires « Toute une vie à gauche » en 1980. Chef d’état-major des Francs-tireurs et partisans, il est arrêté en 1944 et déporté à Neuengamme.",
    "certainty": "atteste",
    "placeIds": [
     "champigneulles"
    ],
    "sourceIds": [
-    "src-camp-assemblee-prenant"
+    "src-camp-assemblee-prenant",
+    "src-maitron-prenant"
    ]
   },
   {
@@ -15752,7 +16776,8 @@
     "champigneulles"
    ],
    "sourceIds": [
-    "src-camp-wp-personnalites"
+    "src-camp-wp-personnalites",
+    "src-wp-scherbeck"
    ]
   },
   {
@@ -15779,7 +16804,8 @@
     "monument-aux-morts"
    ],
    "sourceIds": [
-    "src-camp-wp-personnalites"
+    "src-camp-wp-personnalites",
+    "src-wp-pequart"
    ]
   },
   {
@@ -15803,7 +16829,8 @@
     "champigneulles"
    ],
    "sourceIds": [
-    "src-camp-wp-personnalites"
+    "src-camp-wp-personnalites",
+    "src-wp-volral"
    ]
   },
   {
@@ -15828,7 +16855,8 @@
     "champigneulles"
    ],
    "sourceIds": [
-    "src-camp-wp-personnalites"
+    "src-camp-wp-personnalites",
+    "src-wp-fischer"
    ]
   },
   {
@@ -15853,7 +16881,8 @@
     "champigneulles"
    ],
    "sourceIds": [
-    "src-camp-wp-personnalites"
+    "src-camp-wp-personnalites",
+    "src-wp-roos"
    ]
   },
   {
@@ -15895,7 +16924,7 @@
     "label": "1684 – 1751",
     "certainty": "plausible"
    },
-   "summary": "Maître faïencier lié à l’implantation au début du XVIIIe siècle de la manufacture de faïence de Champigneulles, avant le développement des manufactures de Lunéville et de Saint-Clément.",
+   "summary": "Maître faïencier lié à l’implantation au début du XVIIIe siècle de la manufacture de faïence de Champigneulles, avant le développement des manufactures de Lunéville et de Saint-Clément. Il est rappelé à Champigneulles de 1738 à 1750 pour relever l’entreprise.",
    "certainty": "plausible",
    "placeIds": [
     "faiencerie",
@@ -15903,7 +16932,8 @@
    ],
    "sourceIds": [
     "src-camp-aloraf-2018",
-    "src-frise-faience-histoire"
+    "src-frise-faience-histoire",
+    "src-faience-pays-lorrain-1984"
    ]
   },
   {
@@ -15946,14 +16976,16 @@
     "label": "11 août 1903 – 12 juin 1943",
     "certainty": "atteste"
    },
-   "summary": "Né à Champigneulles, membre du groupe de résistants FTP de Marcel Simon. Condamné et fusillé à La Malpierre le 12 juin 1943.",
+   "summary": "Né à Champigneulles, frère de Charles, il est tour à tour soldat au Tonkin, chômeur, manœuvre et lamineur. Membre du groupe FTP de Marcel Simon, il sabote des wagons en gare de Champigneulles en janvier 1943. Condamné, il est fusillé à la Malpierre.",
    "certainty": "atteste",
    "placeIds": [
     "champigneulles",
-    "monument-malepierre"
+    "monument-malepierre",
+    "gare"
    ],
    "sourceIds": [
-    "src-camp-maitron-malpierre"
+    "src-camp-maitron-malpierre",
+    "src-maitron-laurent-oberlin"
    ]
   },
   {
@@ -15980,7 +17012,8 @@
     "gare"
    ],
    "sourceIds": [
-    "src-camp-maitron-malpierre"
+    "src-camp-maitron-malpierre",
+    "src-maitron-maquinet"
    ]
   },
   {
@@ -16002,6 +17035,256 @@
     "src-gazette-1874",
     "src-gazette-1875",
     "src-sommariva"
+   ]
+  },
+  {
+   "id": "raoul-de-champigneulles",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "name": "Raoul de Champigneulles",
+   "roles": [
+    "bienfaiteur du prieuré Notre-Dame de Nancy"
+   ],
+   "dates": {
+    "start": 1170,
+    "end": 1200,
+    "label": "fin du XIIe siècle",
+    "certainty": "plausible"
+   },
+   "summary": "L’un des premiers habitants connus à porter le nom du village. À la fin du XIIe siècle, il compte parmi les bienfaiteurs du prieuré Notre-Dame de Nancy.",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-pfister-1"
+   ]
+  },
+  {
+   "id": "antoine-lavocat",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "name": "Antoine Lavocat",
+   "roles": [
+    "faïencier",
+    "maire",
+    "mécanicien et inventeur"
+   ],
+   "dates": {
+    "start": 1707,
+    "end": 1778,
+    "label": "né le 17 février 1707 ; actif en 1778",
+    "certainty": "plausible"
+   },
+   "summary": "Gendre du directeur de la faïencerie, Antoine Lavocat la dirige à partir de 1732. Un Lavocat est aussi receveur au bureau de Champigneulles, maire du village et inventeur : nommé mécanicien de la cour de Bruxelles en 1774, il publie en 1778 un recueil de machines dédié à Charles-Alexandre de Lorraine. Tout indique un seul et même homme, sans qu’un acte le confirme encore.",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles",
+    "faiencerie"
+   ],
+   "sourceIds": [
+    "src-noel-1853",
+    "src-faience-pays-lorrain-1984",
+    "src-a05"
+   ]
+  },
+  {
+   "id": "joseph-bernard",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "name": "Joseph Bernard",
+   "roles": [
+    "mouleur en faïence"
+   ],
+   "dates": {
+    "start": 1718,
+    "end": 1796,
+    "label": "1718–1796",
+    "certainty": "atteste"
+   },
+   "summary": "Fils du faïencier Gilbert Bernard, il naît à Champigneulles en 1718. Mouleur, il emporte son métier en Argonne, où il meurt en 1796.",
+   "certainty": "atteste",
+   "placeIds": [
+    "faiencerie"
+   ],
+   "sourceIds": [
+    "src-faience-pays-lorrain-1984"
+   ]
+  },
+  {
+   "id": "henry-haener",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "name": "Henry Hæner",
+   "roles": [
+    "imprimeur du roi et de l’évêque à Nancy",
+    "papetier"
+   ],
+   "dates": {
+    "start": 1744,
+    "end": 1801,
+    "label": "baptisé le 5 mai 1744 ; actif en 1801",
+    "certainty": "plausible"
+   },
+   "summary": "Imprimeur à Nancy, il achète la papeterie de Champigneulles, que son fils Antoine a sans doute dirigée. En 1801, il projette d’installer une fabrique de poterie dans l’ancienne abbaye Saint-Léopold de Nancy.",
+   "certainty": "plausible",
+   "placeIds": [
+    "papeterie"
+   ],
+   "sourceIds": [
+    "src-courbe-1883",
+    "src-pfister-2"
+   ]
+  },
+  {
+   "id": "louis-thiry",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "name": "Louis Thiry",
+   "roles": [
+    "agronome"
+   ],
+   "dates": {
+    "start": 1868,
+    "end": 1910,
+    "label": "né le 17 juillet 1868",
+    "certainty": "plausible"
+   },
+   "summary": "Né à Champigneulles, il dirige l’école d’agriculture Mathieu de Dombasle à Tomblaine au début du XXe siècle.",
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-dict-1910"
+   ]
+  },
+  {
+   "id": "paul-mougin",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "name": "Paul Mougin",
+   "roles": [
+    "ingénieur forestier"
+   ],
+   "dates": {
+    "start": 1866,
+    "end": 1939,
+    "label": "30 juin 1866 – 20 mai 1939",
+    "certainty": "atteste"
+   },
+   "summary": "Forestier des Alpes, pionnier de l’étude des avalanches et du reboisement des montagnes. Il finit ses jours à Champigneulles.",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-wp-mougin"
+   ]
+  },
+  {
+   "id": "charles-oberlin",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "name": "Charles Oberlin",
+   "roles": [
+    "chauffeur de chaudières",
+    "résistant"
+   ],
+   "dates": {
+    "start": 1899,
+    "end": 1943,
+    "label": "1er octobre 1899 – 23 août 1943",
+    "certainty": "atteste"
+   },
+   "summary": "Né à Champigneulles, frère de Laurent, il vit au lieu-dit la Fourasse avec sa femme Yvonne Kern et leurs sept enfants. En 1942, il distribue des tracts et cache dans une chambre au-dessus de sa remise plusieurs résistants recherchés. Il est fusillé au Mont-Valérien.",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-maitron-charles-oberlin"
+   ]
+  },
+  {
+   "id": "yvonne-kern-oberlin",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "name": "Yvonne Kern, épouse Oberlin",
+   "roles": [
+    "résistante"
+   ],
+   "dates": {
+    "start": 1904,
+    "end": 1945,
+    "label": "22 juillet 1904 – 29 juin 1945",
+    "certainty": "atteste"
+   },
+   "summary": "Mère de sept enfants, elle héberge avec son mari Charles des résistants recherchés dans leur maison du lieu-dit la Fourasse. Enceinte, elle est arrêtée au lendemain du sabotage de la gare, puis déportée à Ravensbrück le 26 avril 1943. Elle meurt à Paris des suites de sa déportation.",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-maitron-yvonne-kern"
+   ]
+  },
+  {
+   "id": "robert-weil",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "name": "Robert Weil",
+   "roles": [
+    "professeur de physique",
+    "résistant"
+   ],
+   "dates": {
+    "start": 1912,
+    "end": 1992,
+    "label": "22 juillet 1912 – 30 janvier 1992",
+    "certainty": "atteste"
+   },
+   "summary": "Né à Champigneulles, professeur de physique et de chimie, il survit à Auschwitz, Gross-Rosen et Buchenwald. Ses deux filles, Ruth et Danielle-Juliette, ont été assassinées à Auschwitz.",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-wp-weil"
+   ]
+  },
+  {
+   "id": "claude-rolland",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "name": "Claude Rolland (Roland Cratelet)",
+   "roles": [
+    "compositeur",
+    "pianiste"
+   ],
+   "dates": {
+    "start": 1920,
+    "end": 1993,
+    "label": "7 septembre 1920 – 2 juin 1993",
+    "certainty": "atteste"
+   },
+   "summary": "Né à Champigneulles sous le nom de Roland Cratelet, il fait carrière comme compositeur et pianiste accompagnateur.",
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-wp-rolland"
    ]
   }
  ],
@@ -16075,7 +17358,7 @@
    "start": 1610,
    "end": 1788,
    "order": 8,
-   "description": "Guerres du XVIIe siècle, rattachement de la Lorraine à la France (1766). Disparition du village de Saint-Barthélemy au XVIIe siècle, chronologie exacte ouverte. Voltaire envisage l'achat du Château de Bas en 1758 selon la mairie.",
+   "description": "Guerres du XVIIe siècle, rattachement de la Lorraine à la France (1766). Disparition du village de Saint-Barthélemy au XVIIe siècle, chronologie exacte ouverte. En 1758, Voltaire négocie l'achat du Château de Bas, comme le montrent ses lettres.",
    "convention": "1610–1789."
   },
   {
@@ -16114,14 +17397,14 @@
    "createdAt": "2026-12-28",
    "title": "Voltaire et le Château de Bas",
    "kind": "anecdote",
-   "body": "Selon la mairie et l'office de tourisme, Voltaire, séduit par les lieux, demanda en 1758 au duc Stanislas l'autorisation d'acheter le Château de Bas pour s'établir hors du royaume. Louis XV, gendre de Stanislas, l'aurait sommé de refuser. L'anecdote reste à confirmer par la correspondance de Voltaire ou des actes.",
+   "body": "« Je déteste les villes, je ne puis vivre qu’à la campagne », écrit Voltaire à Saint-Lambert le 9 juillet 1758. Installé près de Genève, il cherche une terre en Lorraine. Le comte de Fontenoy, couvert de dettes, lui propose Champigneulles : un beau château, des jardins, des eaux vives, pour 300 000 livres.\n\nIl faut l’accord du duc Stanislas. Celui-ci y est assez favorable, mais il préfère sonder Versailles. La réponse est évasive, et le duc n’ose pas passer outre. À la comtesse de Lutzelbourg, Voltaire écrit qu’il ne doit plus penser à Champigneulles. En octobre, il négocie l’achat de Ferney, qui restera attaché à son nom.\n\nLa tradition locale raconte que Louis XV aurait sommé son beau-père de refuser. Les lettres connues montrent une réponse plus diplomatique, signée de son ministre, l’abbé de Bernis.",
    "dates": {
     "start": 1758,
     "end": 1758,
-    "label": "1758",
-    "certainty": "plausible"
+    "label": "Juillet – octobre 1758",
+    "certainty": "atteste"
    },
-   "certainty": "plausible",
+   "certainty": "atteste",
    "placeIds": [
     "chateau-de-bas"
    ],
@@ -16130,7 +17413,8 @@
    ],
    "sourceIds": [
     "src-s01",
-    "src-ot-chateau-bas"
+    "src-ot-chateau-bas",
+    "src-pfister-3"
    ]
   },
   {
@@ -16364,14 +17648,14 @@
    "createdAt": "2026-12-28",
    "title": "Un projet de manufacture de cuivre en 1598",
    "kind": "recit",
-   "body": "Lionnois (1811, t. II, p. 509–511) rapporte une autorisation du duc Charles III, datée du 4 avril 1598, pour créer une manufacture de cuivre et de laiton, avec martinet et moulin sur le ruisseau de Champigneulles ou dans un autre lieu adapté. L’acte original n’a pas été retrouvé : rien ne prouve que les installations aient réellement été construites ici. Aucun lien n’est établi avec l’atelier médiéval de Noirval.",
+   "body": "Le 4 avril 1598, le duc Charles III accorde un privilège de dix ans pour travailler le cuivre et le laiton. Il prévoit un martinet, gros marteau mû par l’eau, et un moulin à calamine, le minerai de zinc nécessaire au laiton. Le ruisseau de Champigneulles est cité comme emplacement possible, « ou ailleurs ».\n\nCe sera ailleurs. Les comptes du duché montrent que la fabrique s’élève à Nancy, dans la Ville-Neuve, à partir de décembre 1599. Le privilège est renouvelé en 1608 pour quinze ans. Champigneulles a manqué son usine à cuivre ; elle aura plus tard ses papeteries et ses forges.",
    "dates": {
     "start": 1598,
     "end": 1598,
-    "label": "4 avril 1598, selon Lionnois",
-    "certainty": "plausible"
+    "label": "4 avril 1598",
+    "certainty": "atteste"
    },
-   "certainty": "plausible",
+   "certainty": "atteste",
    "placeIds": [
     "champigneulles",
     "vallon-de-bellefontaine"
@@ -16380,7 +17664,8 @@
     "renaissance"
    ],
    "sourceIds": [
-    "src-r17"
+    "src-r17",
+    "src-pfister-2"
    ]
   },
   {
@@ -16390,7 +17675,7 @@
    "createdAt": "2026-12-28",
    "title": "Un officier de Champigneulles lors de l’affaire de Nancy",
    "kind": "recit",
-   "body": "Henri Lepage (1838, p. 380–382) rapporte que, le 31 août 1790, M. Hæner, officier de la garde nationale de Champigneulles, porta secours à Désilles. Lepage s’appuie sur une biographie secondaire encore à retrouver. Le prénom, le domicile et le parcours militaire du personnage restent à vérifier ; son appartenance à la garde locale ne prouve pas qu’il soit né dans la commune.",
+   "body": "Henri Lepage raconte que, le 31 août 1790, pendant la mutinerie de la garnison de Nancy, un M. Hæner, officier de la garde nationale de Champigneulles, porta secours au jeune officier Désilles, blessé en voulant empêcher le combat.\n\nHæner n’est pas un nom du village, mais celui d’une famille d’imprimeurs de Nancy qui posséda la papeterie de Champigneulles. Antoine, le fils, l’a sans doute dirigée. Il pourrait être l’homme de 1790 ; aucun document ne donne son prénom.",
    "dates": {
     "start": 1790,
     "end": 1790,
@@ -16405,7 +17690,8 @@
     "epoque-moderne"
    ],
    "sourceIds": [
-    "src-r18"
+    "src-r18",
+    "src-courbe-1883"
    ]
   },
   {
@@ -16777,7 +18063,7 @@
    "createdAt": "2026-12-28",
    "title": "Des hauts-fourneaux avant la brasserie",
    "kind": "recit",
-   "body": "Bien avant la grande brasserie de 1897, Champigneulles connaît un essor sidérurgique marqué. Repris par Karcher et Westermann avant 1862, puis renforcés par un haut-fourneau Vivenot-Lamy en 1867, les établissements emploient jusqu’à 300 ouvriers aux hauts-fourneaux et fonderies en 1880 et plus de 400 aux forges et laminoirs d’après la notice communale de 1888. Après le rachat de Liverdun en 1881 et une fusion en 1887 avec la Société Métallurgique de Haute Moselle, l’usine ferme face à la crise métallurgique en 1888.",
+   "body": "Bien avant la grande brasserie de 1897, Champigneulles connaît un essor sidérurgique marqué. Une première usine naît en 1847 et souffre aussitôt de la crise de 1848. Repris par Karcher et Westermann avant 1862, puis renforcés par un haut-fourneau Vivenot-Lamy en 1867, les établissements emploient jusqu’à 300 ouvriers aux hauts-fourneaux et fonderies en 1880 et plus de 400 aux forges et laminoirs d’après la notice communale de 1888. Après le rachat de Liverdun en 1881 et une fusion en 1887 avec la Société Métallurgique de Haute Moselle, l’usine ferme face à la crise métallurgique en 1888.",
    "dates": {
     "start": 1862,
     "end": 1888,
@@ -16793,7 +18079,8 @@
    ],
    "sourceIds": [
     "src-camp-industrie-lu",
-    "src-a05"
+    "src-a05",
+    "src-geindre-bouxieres"
    ]
   },
   {
@@ -16954,6 +18241,327 @@
    ],
    "sourceIds": [
     "src-medaille"
+   ]
+  },
+  {
+   "id": "recit-portrait-1623",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Champigneulles en 1623, un beau village sur la route",
+   "kind": "recit",
+   "body": "En mars 1623, le duc Henri II accorde quatre foires annuelles à Champigneulles. Pour justifier ce privilège, son acte fait l’éloge du lieu. On y découvre un grand village peuplé d’artisans, de belles maisons avec jardins, des places spacieuses et de longues rues. L’une d’elles suit « le clair ruisseau de Sainct-Barthélemy ».\n\nLa route amène du monde, l’air est réputé sain. Le pays donne du vin, du grain, des fruits et du chanvre. On tire de la pierre des carrières et l’on cuit la chaux. La Meurthe, dit le texte, est « sablonneuse, poissonneuse et navigable ».\n\nUn acte de ce genre cherche à convaincre et embellit volontiers. Il n’en reste pas moins le plus vivant portrait du village avant la guerre de Trente Ans : six ans plus tard, la peste est là, et les armées suivent.",
+   "dates": {
+    "start": 1623,
+    "end": 1623,
+    "label": "Mars 1623",
+    "certainty": "atteste"
+   },
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles",
+    "centre-ancien",
+    "ruisseau-saint-barthelemy"
+   ],
+   "periodIds": [
+    "epoque-moderne"
+   ],
+   "sourceIds": [
+    "src-description-1623",
+    "src-pfister-3"
+   ]
+  },
+  {
+   "id": "recit-bataille-1407",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "1407 : le repas servi en prison",
+   "kind": "recit",
+   "body": "En 1407, une coalition menée par Louis d’Orléans marche contre le duc de Lorraine Charles II. Ses troupes arrivent par Frouard. Sûrs d’eux, les seigneurs auraient fait demander au duc de leur préparer un repas dans son palais de Nancy.\n\nLe combat s’engage entre Champigneulles et Nancy, au cri de « Prény ! Prény ! ». Les Lorrains l’emportent. Philippe de Nassau, Ferry de Sarrewerden et Jean de Salm sont pris. Le duc tient alors parole : le repas est servi, mais dans les prisons de la porte de la Craffe.\n\nAucun récit écrit sur le moment n’est connu, et l’épisode du repas a tout d’une belle légende. La bataille, elle, est bien réelle : le 18 janvier 1408, Valentine Visconti verse encore 2 000 écus pour la rançon d’un prisonnier, Guillaume de Bracquemont. L’historien Christian Pfister la place en juillet 1407.",
+   "dates": {
+    "start": 1407,
+    "end": 1408,
+    "label": "Juillet 1407 – janvier 1408",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "periodIds": [
+    "bas-moyen-age"
+   ],
+   "sourceIds": [
+    "src-pfister-1"
+   ]
+  },
+  {
+   "id": "recit-moulin-1184",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Un moulin tout neuf en 1184",
+   "kind": "recit",
+   "body": "En 1184, l’évêque de Toul Pierre de Brixey fonde une collégiale à Liverdun. Pour la faire vivre, il lui donne notamment le moulin de Champigneulles, « récemment construit ».\n\nLa charte a longtemps été datée de 1188, à cause d’une erreur dans l’édition de dom Calmet. L’historien Émile Duvernoy l’a corrigée : le pape Lucius III confirme la fondation dès le 24 décembre 1184.\n\nC’est l’une des plus anciennes mentions d’un moulin à Champigneulles. Rien ne dit où il se trouvait.",
+   "dates": {
+    "start": 1184,
+    "end": 1184,
+    "label": "1184",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles",
+    "anciens-moulins"
+   ],
+   "periodIds": [
+    "moyen-age-central"
+   ],
+   "sourceIds": [
+    "src-annales-est-1931"
+   ]
+  },
+  {
+   "id": "recit-sorcellerie",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Quatre femmes accusées de sorcellerie",
+   "kind": "recit",
+   "body": "Mariatte, veuve de Jean Bustine, gardait le troupeau du village. Le 14 juillet 1582, elle meurt sur le bûcher.\n\nEn 1592, Claudon Tasselin, veuve de Jean Parmentier, se pend dans sa prison. Son corps est exposé au bout d’une fourche sur le pâquis, le pré commun du village. En 1596, Catherine Jolief reste quarante-six jours enfermée ; elle semble avoir été relâchée. Le 2 juillet 1628, Pasquotte, veuve de Dieudonné Beney, est exécutée.\n\nTrois de ces quatre femmes étaient veuves. Leurs noms nous sont parvenus par les comptes du duché, qui notaient les frais de prison et de supplice. La Lorraine ducale fut l’une des régions d’Europe où l’on poursuivit le plus la sorcellerie.",
+   "dates": {
+    "start": 1582,
+    "end": 1628,
+    "label": "1582–1628",
+    "certainty": "atteste"
+   },
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "periodIds": [
+    "renaissance",
+    "epoque-moderne"
+   ],
+   "sourceIds": [
+    "src-pfister-2"
+   ]
+  },
+  {
+   "id": "recit-peste-1629",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La route des potences",
+   "kind": "recit",
+   "body": "En 1629, la peste touche Champigneulles d’un côté de Nancy et Villers de l’autre. La ville coupe toute communication avec les deux villages. Des gardes surveillent les chemins et des potences marquent la limite à ne pas franchir.\n\nL’avertissement est sérieux : sur la route de Champigneulles, le corps d’un homme qui avait désobéi reste longtemps suspendu. Ces précautions n’arrêtent pas le mal. En mars 1630, la peste entre dans Nancy.",
+   "dates": {
+    "start": 1629,
+    "end": 1630,
+    "label": "1629–1630",
+    "certainty": "atteste"
+   },
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "periodIds": [
+    "epoque-moderne"
+   ],
+   "sourceIds": [
+    "src-pfister-3"
+   ]
+  },
+  {
+   "id": "recit-raid-1670",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le duc devenu gibier",
+   "kind": "recit",
+   "body": "En août 1670, Louis XIV veut faire enlever le duc de Lorraine Charles IV. Les cavaliers du marquis de Fourille approchent par la forêt de Haye et par la route de Metz. La nuit est noire, le brouillard épais, les guides se perdent. On se cache dans les bois jusqu’à midi pour surprendre le duc à table.\n\nMais l’alerte est donnée : les Français débouchent par Champigneulles et seraient déjà à la chapelle des Trois-Colas ou à la Justice, le lieu où se dressaient les fourches patibulaires, entre le village et Maxéville. Le duc saute à cheval et gagne les bois.\n\nLe soir, épuisé, il frappe à la porte d’un château près de Mirecourt. La dame du lieu lui demande s’il s’est égaré à la chasse. « Je ne suis pas le chasseur, répond-il, je suis le gibier. » Le mot vient des Mémoires du marquis de Beauvau.",
+   "dates": {
+    "start": 1670,
+    "end": 1670,
+    "label": "Août 1670",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "periodIds": [
+    "epoque-moderne"
+   ],
+   "sourceIds": [
+    "src-pfister-3"
+   ]
+  },
+  {
+   "id": "recit-lavocat",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Antoine Lavocat, l’homme aux machines",
+   "kind": "recit",
+   "body": "Au XVIIIe siècle, Champigneulles compte un curieux personnage. Antoine Lavocat dirige la faïencerie, est maire du village et invente des machines. Le 8 juillet 1774, la cour de Bruxelles lui accorde le titre de mécanicien. Quatre ans plus tard, il publie à Nancy un petit livre de trente-huit pages, le Recueil de plusieurs pièces mécaniques, dédié à Charles-Alexandre de Lorraine.\n\nUn autre ouvrage, sans nom d’auteur mais orné de treize planches, lui est attribué : on y voit des charrues et des machines à battre le grain. La notice de l’instituteur, en 1888, se souvenait encore d’un Lavocat serrurier, inventeur et savant en vigne. Aucun acte ne prouve à lui seul que le faïencier, le maire et l’inventeur sont le même homme ; les dates et les lieux y invitent.",
+   "dates": {
+    "start": 1707,
+    "end": 1778,
+    "label": "1707–1778",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "champigneulles",
+    "faiencerie"
+   ],
+   "periodIds": [
+    "epoque-moderne"
+   ],
+   "sourceIds": [
+    "src-noel-1853",
+    "src-a05",
+    "src-faience-pays-lorrain-1984"
+   ]
+  },
+  {
+   "id": "recit-vapeur-1841",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le Stanislas descend la Meurthe",
+   "kind": "recit",
+   "body": "Le 29 avril 1841, on baptise au port du Crosne, à Nancy, un bateau à vapeur nommé Stanislas. En compagnie d’un autre vapeur, l’Austrasien, il descend la Meurthe jusqu’à Champigneulles tandis que joue la musique du 7e régiment léger.\n\nL’avenir semblait à la rivière. Mais la Meurthe manque d’eau et le service est vite abandonné. En dix ans, le canal puis le chemin de fer règlent la question : c’est par eux que l’industrie arrive à Champigneulles.",
+   "dates": {
+    "start": 1841,
+    "end": 1841,
+    "label": "29 avril 1841",
+    "certainty": "atteste"
+   },
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles",
+    "canal-marne-au-rhin"
+   ],
+   "periodIds": [
+    "xixe"
+   ],
+   "sourceIds": [
+    "src-cayon-1846"
+   ]
+  },
+  {
+   "id": "recit-occupation-1873",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "L’officier jeté à bas de son cheval",
+   "kind": "recit",
+   "body": "Le 15 mars 1873, une convention signée à Berlin fixe le départ des troupes allemandes qui occupent la Lorraine depuis la guerre de 1870. La joie déborde. Deux jours plus tard, à Champigneulles, des officiers prussiens sont insultés et l’on tente de faire tomber l’un d’eux de sa monture.\n\nLa réponse est immédiate. Le général von Strubberg annonce au préfet que le village sera occupé dès le lendemain. Le maire doit loger un capitaine, deux lieutenants et cent soixante hommes.",
+   "dates": {
+    "start": 1873,
+    "end": 1873,
+    "label": "17–18 mars 1873",
+    "certainty": "atteste"
+   },
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "periodIds": [
+    "xixe"
+   ],
+   "sourceIds": [
+    "src-occupation-1922"
+   ]
+  },
+  {
+   "id": "recit-jean-pierre",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Jean-Pierre, l’homme des bois de Bellefontaine",
+   "kind": "recit",
+   "body": "« C’est la faute à 70 », répétait Jean-Pierre. En 1870, il était caporal infirmier dans Metz assiégée. Prisonnier, il s’échappe du train qui l’emmène en Allemagne. Son village, Rémilly, est devenu allemand : il ne rentre pas.\n\nIl s’installe dans les bois de Champigneulles et de Bellefontaine et vit de ce que donne la forêt. Le commandant Lalance, qui l’avait connu, raconte son histoire en 1906 dans Le Pays lorrain. Le récit a le ton d’une nouvelle, et l’on ne sait pas quelle part y tient l’invention.",
+   "dates": {
+    "start": 1870,
+    "end": 1906,
+    "label": "De 1870 au récit de 1906",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "vallon-de-bellefontaine",
+    "champigneulles"
+   ],
+   "periodIds": [
+    "xixe",
+    "xxe"
+   ],
+   "sourceIds": [
+    "src-pays-lorrain-1906"
+   ]
+  },
+  {
+   "id": "recit-trampitsch",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "De la Carinthie à Champigneulles",
+   "kind": "recit",
+   "body": "Antoine Trampitsch naît le 4 avril 1860 à Wegscheide, Razpotje en slovène, un hameau de Carinthie, dans le sud de l’Autriche. Sa famille parle slovène et compte quatorze enfants. On le destine à la ferme ; à dix-sept ans, il part apprendre le métier de brasseur.\n\nIl étudie près de Vienne, travaille à Plzeň, le berceau de la bière blonde, puis passe en Alsace et dans l’est de la France. En 1897, avec le soutien de Victor Hinzelin, il achète un terrain à Champigneulles, près de la voie ferrée. La production passe de 25 000 hectolitres en 1898 à 210 000 en 1913.\n\nTrampitsch se retire en 1930 et meurt à Nancy en 1940. Il avait commencé des mémoires, restés inachevés. C’est par eux que l’on connaît son enfance.",
+   "dates": {
+    "start": 1860,
+    "end": 1940,
+    "label": "1860–1940",
+    "certainty": "plausible"
+   },
+   "certainty": "plausible",
+   "placeIds": [
+    "brasserie"
+   ],
+   "periodIds": [
+    "xixe",
+    "xxe"
+   ],
+   "sourceIds": [
+    "src-wp-trampitsch",
+    "src-camp-limedia-blog-brasserie"
+   ]
+  },
+  {
+   "id": "recit-resistance-champigneulles",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La chambre au-dessus de la remise",
+   "kind": "recit",
+   "body": "En 1942, au lieu-dit la Fourasse, Charles Oberlin et sa femme Yvonne Kern élèvent sept enfants. Au-dessus d’une remise, une chambre sert de refuge à des résistants recherchés : Marcel Simon, Boleslaw Nadany, Édouard Marchewska et Laurent, le frère de Charles.\n\nDans la nuit du 7 janvier 1943, le groupe coupe 159 tuyaux de frein sur des wagons en gare de Champigneulles. La police mène trente-huit perquisitions. Nadany est découvert chez les Oberlin. Yvonne, enceinte, est arrêtée. Laurent est fusillé à la Malpierre le 12 juin, Charles au Mont-Valérien le 23 août. Yvonne, déportée à Ravensbrück, meurt en juin 1945, à peine rentrée.\n\nD’autres enfants de Champigneulles paient leur engagement de leur vie. En 1944, Gilbert Dalmart est tué le 9 mars avec son maquis en Saône-et-Loire, à dix-neuf ans. Le cheminot Jean Maquinet est fusillé à la Malpierre le 19 mai. Fernande Volral, engagée en Belgique, est décapitée en Allemagne le 7 août. Léon Stutzmann est tué à Jarville le 3 septembre, douze jours avant la libération du village.",
+   "dates": {
+    "start": 1943,
+    "end": 1945,
+    "label": "1943–1945",
+    "certainty": "atteste"
+   },
+   "certainty": "atteste",
+   "placeIds": [
+    "champigneulles",
+    "monument-malepierre",
+    "gare"
+   ],
+   "periodIds": [
+    "xxe"
+   ],
+   "sourceIds": [
+    "src-maitron-laurent-oberlin",
+    "src-maitron-charles-oberlin",
+    "src-maitron-yvonne-kern",
+    "src-maitron-dalmart",
+    "src-maitron-maquinet",
+    "src-maitron-stutzmann",
+    "src-wp-volral"
    ]
   }
  ],
@@ -17605,6 +19213,19 @@
    "kind": "site_web",
    "access": "Notice pédagogique consultée le 13/12/2026, §4 Roche Plate ; reprise de Stocker et al. (2003) et Hilly/Haguenauer (1979), non confirmation indépendante de R36.",
    "legacyId": "R39",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-r40",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Annales de l’Est, 1931, étude sur Liverdun : charte de fondation de la collégiale, 1184",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k115503g/f42.item",
+   "kind": "site_web",
+   "access": "Vues 42-43 consultées le 28/12/2026 ; correction de la date de 1188 d’après É. Duvernoy et les confirmations pontificales de 1184 et 1186.",
+   "legacyId": "R40",
    "superseded": false,
    "rights": ""
   },
@@ -19006,6 +20627,522 @@
    "access": "Journées du patrimoine, p. 20. Ateliers au port et visites de la brasserie. Consultation du 28 décembre 2026.",
    "superseded": false,
    "rights": "Consultation et lien. Reproduction à vérifier auprès du détenteur."
+  },
+  {
+   "id": "src-pfister-1",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Christian Pfister, Histoire de Nancy, tome I (1902)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k96286701/f339.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026 : bataille de 1407, p. du chapitre sur Charles II (vues 339-340) ; suite de la bataille de Nancy (vue 539) ; dons médiévaux et bénéficiaires (vues 70, 73, 99, 121, 202, 215, 266).",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
+  },
+  {
+   "id": "src-pfister-2",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Christian Pfister, Histoire de Nancy, tome II (1909)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k56730328/f635.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026 : martinet à cuivre de 1598 (vue 635, p. 610) ; seigneurie en 1566 (vue 650) ; liste des procès de sorcellerie dressée par Charles Sadoul (vues 614-618).",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
+  },
+  {
+   "id": "src-pfister-3",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Christian Pfister, Histoire de Nancy, tome III (1908)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9632998j/f739.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026 : peste de 1629 (vue 32), siège de 1633 (vue 49), Conseil souverain de 1634 (vue 101), raid de 1670 (vue 210), passage de Louis XIV en 1681 (vue 240), Voltaire et la terre de Champigneulles (vues 739-741).",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
+  },
+  {
+   "id": "src-annales-est-1931",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Annales de l’Est, 1931 : étude sur Liverdun et sa collégiale",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k115503g/f42.item",
+   "kind": "article",
+   "access": "Consulté le 28/12/2026, vues 42-43. L’étude suit la correction de date proposée par Émile Duvernoy : 1184 et non 1188. Le nom de l’auteur de l’étude n’a pas été relevé.",
+   "superseded": false,
+   "rights": "Consultation sur Gallica. Reproduction à vérifier."
+  },
+  {
+   "id": "src-description-1623",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Description de Champigneulles, mars 1623, publiée dans le Bulletin mensuel de la Société d’archéologie lorraine (1908), p. 283",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k33789t/f293.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026. Original : archives départementales de Meurthe-et-Moselle, B 95, f° 90. Déjà analysé par Henri Lepage, Les Communes de la Meurthe, t. I, p. 221.",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
+  },
+  {
+   "id": "src-badel-1899",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Émile Badel, À travers la Lorraine (1899)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9624235z/f273.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026 : dalle funéraire de l’église (vue 273), brasserie et maisons ouvrières (vue 268).",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
+  },
+  {
+   "id": "src-cayon-1846",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Jean Cayon, Histoire physique, civile, morale et politique de Nancy (1846)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9617968d/f490.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026 : bateau à vapeur de 1841 (vue 490), découvertes d’ossements en 1842 (vue 91), moulin à polir les armures en 1605 (vue 208).",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
+  },
+  {
+   "id": "src-noel-1853",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "François-Jean-Baptiste Noël, Catalogue raisonné des collections lorraines, tome II (1850-1853)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9618502k/f184.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026 : ouvrages d’Antoine Lavocat (vue 184) ; costume du duc Ossolinski, Champigneulles, 22 septembre 1755 (vues 249-250).",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
+  },
+  {
+   "id": "src-courbe-1883",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Charles Courbe, Les rues de Nancy : notice sur Henry Hæner (1883)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9630593g/f107.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026, vue 107.",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
+  },
+  {
+   "id": "src-pays-lorrain-1906",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Commandant Lalance, récit sur Jean-Pierre, Le Pays lorrain, 20 septembre 1906",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k86162w/f402.item",
+   "kind": "article",
+   "access": "Consulté le 28/12/2026, vues 402-406. Récit littéraire d’un témoin, non un document d’état civil.",
+   "superseded": false,
+   "rights": "Numérisation Gallica / BnF. Statut de l’auteur à vérifier avant reproduction."
+  },
+  {
+   "id": "src-occupation-1922",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "La Lorraine sous l’occupation allemande, mars 1871 – septembre 1873 (1922)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k3348679b/f528.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026, vue 528 : lettre du général von Strubberg au préfet, 17 mars 1873.",
+   "superseded": false,
+   "rights": "Consultation sur Gallica. Reproduction à vérifier."
+  },
+  {
+   "id": "src-faience-pays-lorrain-1984",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le Pays lorrain, 1984 : études sur la faïence lorraine",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9603151v/f36.item",
+   "kind": "article",
+   "access": "Consulté le 28/12/2026, vue 36 ; second fascicule de 1984 (bpt6k9600246z), vue 64, pour Joseph Bernard.",
+   "superseded": false,
+   "rights": "Sous droits. Faits résumés, texte non reproduit."
+  },
+  {
+   "id": "src-chatelain-1879",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Mémoires de l’Académie de Stanislas, 1879 : observation botanique du docteur Châtelain",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k33593h/f473.item",
+   "kind": "article",
+   "access": "Consulté le 28/12/2026, vue 473.",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
+  },
+  {
+   "id": "src-expo-1909",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Exposition internationale de l’Est de la France, Nancy 1909 : rapport général (1910)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k96298434/f524.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026, vue 524.",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
+  },
+  {
+   "id": "src-dict-1910",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Dictionnaire biographique illustré, Meurthe-et-Moselle (1910)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9617814h/f29.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026 : usines de Champigneulles et M. Aerts (vue 29), Louis Thiry (vue 981).",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
+  },
+  {
+   "id": "src-geindre-bouxieres",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Lucien Geindre, ouvrage sur Bouxières-aux-Dames (1978)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k3346988q/f224.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026 : forges et hauts-fourneaux (vues 143, 224, 241), bombardement de 1918 (vue 198).",
+   "superseded": false,
+   "rights": "Sous droits. Faits résumés, texte non reproduit."
+  },
+  {
+   "id": "src-geindre-pompey",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Lucien Geindre, ouvrage sur Pompey (2002)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k33646431/f98.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026 : tramway (vue 98), réunion du 1er mai 1921 (vue 107).",
+   "superseded": false,
+   "rights": "Sous droits. Faits résumés, texte non reproduit."
+  },
+  {
+   "id": "src-joconde-lauro",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "POP Joconde M0522059615, « Bières de France Champigneulles », affiche de Maurice Lauro (1928)",
+   "url": "https://pop.culture.gouv.fr/notice/joconde/M0522059615",
+   "kind": "notice",
+   "access": "Notice consultée le 28/12/2026. Musée de la Bière, Stenay, inv. 2009.0.3379.",
+   "superseded": false,
+   "rights": "Reproduction de l’affiche soumise à autorisation."
+  },
+  {
+   "id": "src-foretdehaye-malpierre",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "ASP Forêt de Haye, « La Malpierre »",
+   "url": "https://foretdehaye.org/points-remarquables/la-malpierre/",
+   "kind": "notice",
+   "access": "Consulté le 28/12/2026 : champ de tir de 1907, exécutions du 31 janvier 1941 au 9 septembre 1944, monument de 1963, stèles de 2018.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-sycomore-brice",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Assemblée nationale, base Sycomore : Marc Brice",
+   "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/(num_dept)/1219",
+   "kind": "base_de_donnees",
+   "access": "Notice consultée le 28/12/2026.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-maitron-prenant",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le Maitron, notice « Marcel Prenant »",
+   "url": "https://maitron.fr/prenant-marcel-prenant-eugene-marcel/",
+   "kind": "notice",
+   "access": "Notice consultée le 28/12/2026.",
+   "superseded": false,
+   "rights": "Sous droits. Faits résumés, texte non reproduit."
+  },
+  {
+   "id": "src-maitron-laurent-oberlin",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le Maitron, notice « Laurent Oberlin »",
+   "url": "https://maitron.fr/oberlin-laurent-dit-bernard/",
+   "kind": "notice",
+   "access": "Notice consultée le 28/12/2026.",
+   "superseded": false,
+   "rights": "Sous droits. Faits résumés, texte non reproduit."
+  },
+  {
+   "id": "src-maitron-charles-oberlin",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le Maitron, notice « Charles Oberlin »",
+   "url": "https://maitron.fr/oberlin-charles-oberlin-etienne-bernard-charles/",
+   "kind": "notice",
+   "access": "Notice consultée le 28/12/2026.",
+   "superseded": false,
+   "rights": "Sous droits. Faits résumés, texte non reproduit."
+  },
+  {
+   "id": "src-maitron-yvonne-kern",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le Maitron, notice « Yvonne Kern, épouse Oberlin »",
+   "url": "https://maitron.fr/kern-yvonne-epouse-oberlin-charles/",
+   "kind": "notice",
+   "access": "Notice consultée le 28/12/2026.",
+   "superseded": false,
+   "rights": "Sous droits. Faits résumés, texte non reproduit."
+  },
+  {
+   "id": "src-maitron-maquinet",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le Maitron, notice « Jean Maquinet »",
+   "url": "https://maitron.fr/maquinet-jean-eugene/",
+   "kind": "notice",
+   "access": "Notice consultée le 28/12/2026.",
+   "superseded": false,
+   "rights": "Sous droits. Faits résumés, texte non reproduit."
+  },
+  {
+   "id": "src-maitron-stutzmann",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le Maitron, notice « Léon Stutzmann »",
+   "url": "https://maitron.fr/stutzmann-leon-joseph/",
+   "kind": "notice",
+   "access": "Notice consultée le 28/12/2026.",
+   "superseded": false,
+   "rights": "Sous droits. Faits résumés, texte non reproduit."
+  },
+  {
+   "id": "src-maitron-dalmart",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Le Maitron, notice « Gilbert Dalmart »",
+   "url": "https://maitron.fr/dalmart-gilbert-charles-auguste/",
+   "kind": "notice",
+   "access": "Notice consultée le 28/12/2026.",
+   "superseded": false,
+   "rights": "Sous droits. Faits résumés, texte non reproduit."
+  },
+  {
+   "id": "src-wp-marc-brice",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Wikipédia, article « Marc Brice »",
+   "url": "https://fr.wikipedia.org/wiki/Marc_Brice",
+   "kind": "notice",
+   "access": "Article consulté le 28/12/2026 ; synthèse contributive, utilisée avec les références qu’il cite.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-trampitsch",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Wikipédia, article « Antoine Trampitsch »",
+   "url": "https://fr.wikipedia.org/wiki/Antoine_Trampitsch",
+   "kind": "notice",
+   "access": "Article consulté le 28/12/2026 ; synthèse contributive, utilisée avec les références qu’il cite.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-julien-franck",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Wikipédia, article « Julien Franck »",
+   "url": "https://fr.wikipedia.org/wiki/Julien_Franck",
+   "kind": "notice",
+   "access": "Article consulté le 28/12/2026 ; synthèse contributive, utilisée avec les références qu’il cite.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-scherbeck",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Wikipédia, article « Jean Scherbeck »",
+   "url": "https://fr.wikipedia.org/wiki/Jean_Scherbeck",
+   "kind": "notice",
+   "access": "Article consulté le 28/12/2026 ; synthèse contributive, utilisée avec les références qu’il cite.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-volral",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Wikipédia, article « Fernande Volral »",
+   "url": "https://fr.wikipedia.org/wiki/Fernande_Volral",
+   "kind": "notice",
+   "access": "Article consulté le 28/12/2026 ; synthèse contributive, utilisée avec les références qu’il cite.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-rolland",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Wikipédia, article « Claude Rolland »",
+   "url": "https://fr.wikipedia.org/wiki/Claude_Rolland",
+   "kind": "notice",
+   "access": "Article consulté le 28/12/2026 ; synthèse contributive, utilisée avec les références qu’il cite.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-weil",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Wikipédia, article « Robert Weil (professeur de physique) »",
+   "url": "https://fr.wikipedia.org/wiki/Robert_Weil_(professeur_de_physique)",
+   "kind": "notice",
+   "access": "Article consulté le 28/12/2026 ; synthèse contributive, utilisée avec les références qu’il cite.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-fischer",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Wikipédia, article « Élise Fischer »",
+   "url": "https://fr.wikipedia.org/wiki/Élise_Fischer",
+   "kind": "notice",
+   "access": "Article consulté le 28/12/2026 ; synthèse contributive, utilisée avec les références qu’il cite.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-pequart",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Wikipédia, article « Saint-Just Péquart »",
+   "url": "https://fr.wikipedia.org/wiki/Saint-Just_Péquart",
+   "kind": "notice",
+   "access": "Article consulté le 28/12/2026 ; synthèse contributive, utilisée avec les références qu’il cite.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-mougin",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Wikipédia, article « Paul Mougin »",
+   "url": "https://fr.wikipedia.org/wiki/Paul_Mougin",
+   "kind": "notice",
+   "access": "Article consulté le 28/12/2026 ; synthèse contributive, utilisée avec les références qu’il cite.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-wp-roos",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Wikipédia, article « Charles Roos »",
+   "url": "https://fr.wikipedia.org/wiki/Charles_Roos",
+   "kind": "notice",
+   "access": "Article consulté le 28/12/2026 ; synthèse contributive, utilisée avec les références qu’il cite.",
+   "superseded": false,
+   "rights": "CC BY-SA 4.0"
+  },
+  {
+   "id": "src-shoah-franck",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Mémorial de la Shoah, fiche de Julien Franck (identifiant 567887)",
+   "url": "https://ressources.memorialdelashoah.org/",
+   "kind": "base_de_donnees",
+   "access": "Référence relevée le 28/12/2026 par l’article de Wikipédia ; fiche à rechercher par son identifiant dans le portail.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-reperes-crues",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Repères de crues, sites de Champigneulles (379949, 379951, 379956 et 379957)",
+   "url": "https://www.reperesdecrues.developpement-durable.gouv.fr/node/379949",
+   "kind": "base_de_donnees",
+   "access": "Fiches consultées le 28/12/2026.",
+   "superseded": false,
+   "rights": "Licence Ouverte 2.0"
+  },
+  {
+   "id": "src-hal-02535153",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "HAL hal-02535153, notice du rapport de fouille de Champigneulles, Bonnefontaine (Inrap, 2015)",
+   "url": "https://hal.science/hal-02535153",
+   "kind": "rapport",
+   "access": "Résumé consulté le 28/12/2026. Le rapport lui-même n’a pas été lu.",
+   "superseded": false,
+   "rights": "Notice consultable sur HAL."
+  },
+  {
+   "id": "src-amicale-malpierre",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Amicale de Châteaubriant, Lieux de mémoire : la Malpierre",
+   "url": "https://monument.amicaledechateaubriant.fr/",
+   "kind": "notice",
+   "access": "Consulté le 28/12/2026 : dates des exécutions collectives. Le site compte 64 victimes, le mémorial 63.",
+   "superseded": false,
+   "rights": ""
+  },
+  {
+   "id": "src-emmery-1850",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Catalogue de la collection Emmery (1850)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5506569s/f266.item",
+   "kind": "edition",
+   "access": "Consulté le 28/12/2026, vue 266.",
+   "superseded": false,
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source."
   }
  ],
  "claims": [
@@ -19593,16 +21730,17 @@
    "updatedAt": "2026-12-28",
    "createdAt": "2026-12-28",
    "legacyId": "CH-12",
-   "statement": "Attribution du moulin de Campagneio de 1188",
-   "confidence": "C",
-   "certainty": "hypothetique",
+   "statement": "En 1184, la collégiale de Liverdun reçoit le moulin de Champigneulles, récemment construit",
+   "confidence": "B",
+   "certainty": "plausible",
    "placeIds": [
     "champigneulles"
    ],
    "sourceIds": [
+    "src-r40",
     "src-r32"
    ],
-   "limits": "Attribution douteuse ; ne pas modéliser."
+   "limits": "Charte longtemps datée de 1188 par erreur. Emplacement du moulin inconnu."
   },
   {
    "id": "claim-ch-13",
@@ -20923,6 +23061,204 @@
    ],
    "sourceIds": [
     "src-boucle-fer"
+   ]
+  },
+  {
+   "id": "doc-description-1623",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Création de quatre foires à Champigneulles et description du village",
+   "kind": "acte",
+   "date": {
+    "start": 1623,
+    "end": 1623,
+    "label": "Mars 1623",
+    "certainty": "atteste"
+   },
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k33789t/f293.item",
+   "holder": "Archives départementales de Meurthe-et-Moselle",
+   "reference": "B 95, f° 90 (texte publié en 1908)",
+   "availability": "en_ligne",
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source.",
+   "placeIds": [
+    "champigneulles",
+    "centre-ancien"
+   ],
+   "sourceIds": [
+    "src-description-1623"
+   ]
+  },
+  {
+   "id": "doc-proces-sorcellerie",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Comptes mentionnant les procès de sorcellerie de Champigneulles",
+   "kind": "archive",
+   "date": {
+    "start": 1582,
+    "end": 1628,
+    "label": "1582–1628",
+    "certainty": "atteste"
+   },
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k56730328/f614.item",
+   "holder": "Archives départementales de Meurthe-et-Moselle",
+   "reference": "B 7276, B 7304 à 7306, B 7319, B 7423, B 7426 (cotes relevées par Sadoul)",
+   "availability": "a_obtenir",
+   "rights": "",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-pfister-2"
+   ]
+  },
+  {
+   "id": "doc-aucy-1407",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Récit de la bataille de Champigneulles par Jean d’Aucy",
+   "kind": "archive",
+   "date": null,
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k96286701/f339.item",
+   "holder": "Bibliothèque municipale de Nancy",
+   "reference": "Ms. 727 (81), f° 248",
+   "availability": "a_obtenir",
+   "rights": "",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-pfister-1"
+   ]
+  },
+  {
+   "id": "doc-memoire-terre",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Mémoire sur la terre de Champigneulles",
+   "kind": "autre",
+   "date": {
+    "start": 1758,
+    "end": 1758,
+    "label": "Vers 1758",
+    "certainty": "plausible"
+   },
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9632998j/f739.item",
+   "holder": "Exemplaire conservé non localisé",
+   "reference": "Imprimé, 13 p. in-4°, décrit par Pfister",
+   "availability": "a_obtenir",
+   "rights": "",
+   "placeIds": [
+    "chateau-de-bas",
+    "papeterie",
+    "faiencerie"
+   ],
+   "sourceIds": [
+    "src-pfister-3"
+   ]
+  },
+  {
+   "id": "doc-terre-1632",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Détail des biens, droits et revenus de la terre de Champigneulles",
+   "kind": "archive",
+   "date": {
+    "start": 1632,
+    "end": 1632,
+    "label": "1632",
+    "certainty": "atteste"
+   },
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5506569s/f266.item",
+   "holder": "Lieu de conservation inconnu depuis la vente Emmery",
+   "reference": "Manuscrit signalé au catalogue Emmery (1850)",
+   "availability": "a_obtenir",
+   "rights": "",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-emmery-1850"
+   ]
+  },
+  {
+   "id": "doc-lavocat-1778",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Antoine Lavocat, Recueil de plusieurs pièces mécaniques",
+   "kind": "autre",
+   "date": {
+    "start": 1778,
+    "end": 1778,
+    "label": "Nancy, 1778",
+    "certainty": "atteste"
+   },
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9618502k/f184.item",
+   "holder": "Exemplaire à localiser",
+   "reference": "38 p., décrit dans le catalogue Noël",
+   "availability": "a_obtenir",
+   "rights": "",
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-noel-1853"
+   ]
+  },
+  {
+   "id": "doc-affiche-lauro-1928",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Maurice Lauro, « Bières de France Champigneulles »",
+   "kind": "autre",
+   "date": {
+    "start": 1928,
+    "end": 1928,
+    "label": "1928",
+    "certainty": "atteste"
+   },
+   "url": "https://pop.culture.gouv.fr/notice/joconde/M0522059615",
+   "holder": "Musée de la Bière, Stenay",
+   "reference": "2009.0.3379 ; CDMB 93/2673",
+   "availability": "en_ligne",
+   "rights": "Reproduction de l’affiche soumise à autorisation.",
+   "placeIds": [
+    "brasserie"
+   ],
+   "sourceIds": [
+    "src-joconde-lauro"
+   ]
+  },
+  {
+   "id": "doc-pfister-voltaire",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "title": "Voltaire et la terre de Champigneulles, lettres de 1758 citées par Christian Pfister",
+   "kind": "autre",
+   "date": {
+    "start": 1758,
+    "end": 1758,
+    "label": "Juillet – septembre 1758",
+    "certainty": "atteste"
+   },
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k9632998j/f739.item",
+   "holder": "Bibliothèque nationale de France",
+   "reference": "Histoire de Nancy, t. III, vues 739 à 741",
+   "availability": "en_ligne",
+   "rights": "Domaine public ; numérisation Gallica / BnF, réutilisation non commerciale libre avec mention de la source.",
+   "placeIds": [
+    "chateau-de-bas"
+   ],
+   "sourceIds": [
+    "src-pfister-3"
    ]
   }
  ],
@@ -24082,6 +26418,58 @@
    ],
    "sourceIds": [
     "src-ign-vallon"
+   ]
+  },
+  {
+   "id": "photo-saule-1930",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "kind": "photo_ancienne",
+   "title": "Vieux saule blanc à Champigneulles",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Vieux_saule_blanc_%C3%A0_Champigneulles_-_btv1b10682731t.jpg/1280px-Vieux_saule_blanc_%C3%A0_Champigneulles_-_btv1b10682731t.jpg",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Vieux_saule_blanc_%C3%A0_Champigneulles_-_btv1b10682731t.jpg",
+   "alt": "Vieux saule blanc photographié à Champigneulles en 1930",
+   "caption": "Photographie de 1930 conservée à la Bibliothèque nationale de France. L’emplacement de l’arbre n’est pas connu.",
+   "dateLabel": "1930",
+   "year": 1930,
+   "author": "Auteur inconnu",
+   "licence": "Domaine public",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "champigneulles"
+   ],
+   "sourceIds": [
+    "src-commons"
+   ]
+  },
+  {
+   "id": "photo-enseigne-brasserie-2017",
+   "status": "publie",
+   "updatedAt": "2026-12-28",
+   "createdAt": "2026-12-28",
+   "kind": "photo_contemporaine",
+   "title": "Enseigne Champigneulles",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Enseigne_Champigneulles-1_%282017%29.jpg/1280px-Enseigne_Champigneulles-1_%282017%29.jpg",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Enseigne_Champigneulles-1_(2017).jpg",
+   "alt": "Enseigne portant le nom Champigneulles",
+   "caption": "Une enseigne de la marque, photographiée le 11 février 2017.",
+   "dateLabel": "11 février 2017",
+   "year": 2017,
+   "author": "B. Brassoud",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "credit": "",
+   "aiGenerated": false,
+   "viewpoint": null,
+   "placeIds": [
+    "brasserie"
+   ],
+   "sourceIds": [
+    "src-commons"
    ]
   }
  ],

@@ -255,3 +255,9 @@ Fonds complémentaires intégrés : FranceArchives AD54 **227 J 1–6** (Lucien 
 ### Rapprochement des deux campagnes du 28 décembre 2026
 
 Les deux campagnes citaient le même article de Jackie Guerlot. La source commune est `src-camp-genealogie-lorraine-174` (numéro de décembre 2014, PDF de mai 2022), le document commun `doc-camp-genealogie-lorraine-174`. La première vente de bière est conservée sous `evt-camp-premiere-biere-1898`, la plaque de la place Antoine Trampitsch sous `wm-139290507`. Les fiches de Théodore Didion et de Félicien César sont réunies.
+
+## R40 et campagne du 28 décembre 2026
+
+R40 : [Annales de l'Est, 1931, étude sur Liverdun](https://gallica.bnf.fr/ark:/12148/bpt6k115503g/f42.item), vues 42-43 consultées. Charte de fondation de la collégiale en 1184, datée à tort de 1188 par dom Calmet. Remplace la lecture de R32.
+
+Les autres sources nouvelles sont décrites dans `data/seed/curation.json` (vues lues, date de consultation, droits) et commentées dans le [journal de la campagne](CAMPAGNE_2026-12-28.md).

@@ -38,3 +38,11 @@ AD54 : H203 intégral (copie «1430», mémoire de Calmet), H204 scan HD recto-v
 ## Compléments du 28 décembre 2026, non envoyés
 
 Voir les [demandes par institution](campagne-28/README.md), les [pièces du Val](campagne-28/ancien.md), les [dossiers de la brasserie](campagne-28/iconographie.md) et les [références des inventaires et de la presse](campagne-28/presse.md). Demander la cote complète, la communicabilité, les conditions de photographie et de diffusion et un devis avant toute commande.
+
+## Compléments du 28/12/2026 (brouillon, non envoyé)
+
+AD54 : B 95, f° 90 (mars 1623) ; B 7276, B 7304 à 7306, B 7319, B 7423 et B 7426 (procès de sorcellerie) ; 10 M 109 (tuilerie).
+
+Bibliothèque municipale de Nancy : Ms. 727 (81), f° 248 ; exemplaires éventuels du *Mémoire sur la terre de Champigneulles* (13 p. in-4°, vers 1758) et du *Recueil de plusieurs pièces mécaniques* d'Antoine Lavocat (1778).
+
+La liste classée par priorité est dans le [journal de la campagne](CAMPAGNE_2026-12-28.md#6-fonds-à-demander).

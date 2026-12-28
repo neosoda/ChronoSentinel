@@ -147,7 +147,7 @@ const TIMELINE_YEARS: Record<string, [number, number]> = {
   T17: [935, 935], // date revendiquée, contestée
   T18: [1060, 1080], // vers 1070
   T19: [1116, 1116], // date portée par un faux
-  T20: [1188, 1188],
+  T20: [1184, 1184], // charte longtemps datée de 1188 par erreur
   T21: [1391, 1391],
   T22: [1407, 1407],
 };

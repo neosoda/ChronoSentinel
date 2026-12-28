@@ -123,3 +123,7 @@ Relecture des fiches de lieux, périodes, archives, carte, visionneuses et 36 l�
 ## Campagne documentaire du 28 décembre 2026
 
 [Registre et recette](histoire/campagne-28/README.md). Trois dalles du vallon et premier profil acquis. CS-002 et CS-026 restent ouverts pour la couverture amont et la mosaïque. Comparaison documentaire de la maison forestière, douze médias authentiques, deux lieux sans géométrie. Priorités suivantes, H204 et Roussel, statuts de la brasserie et dossiers du Génie. Campagne réunie avec celle de la PR 76 avant fusion dans `main`.
+
+## Campagne archives ducales et Résistance — 28/12/2026
+
+37 jalons, 10 personnes et 12 récits ajoutés, corrections sur le moulin de 1184, Voltaire, la Malpierre et la gare. Détail, contradictions et fonds à demander : [journal de la campagne](histoire/CAMPAGNE_2026-12-28.md). Restent ouverts : lecture des PDF de HAL et des cartes postales Limédia, demandes aux archives, géoréférencement.

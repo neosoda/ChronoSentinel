@@ -13,7 +13,7 @@ it('les nouveaux jalons sont sourcés, publics et visibles dans une époque', as
   const seed = Corpus.parse(JSON.parse(await readFile(SEED, 'utf8')));
   const publicCorpus = toPublicCorpus(seed);
   const added = publicCorpus.events.filter(e => e.id.startsWith('evt-frise-'));
-  expect(added).toHaveLength(47);
+  expect(added).toHaveLength(84);
   expect(checkIntegrity(seed).filter(i => i.level === 'error')).toEqual([]);
   for (const event of added) {
     expect(event.sourceIds.length).toBeGreaterThan(0);

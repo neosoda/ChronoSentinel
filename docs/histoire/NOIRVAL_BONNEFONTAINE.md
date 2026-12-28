@@ -14,3 +14,8 @@ A : réduction du minerai en fer dans le vallon aux XIIIe–XIVe siècles, combu
 
 ## Notice de fouille consultée le 08/12/2026 (R27)
 [Dohr/Leroy 2014](https://doi.org/10.4000/archeomed.9460) : env. 1 200 m², plusieurs emplacements de réduction dont trois fourneaux superposés ; au moins cinq foyers plats, possible post-réduction. Le crassier de 2013 dépasse un mètre ; les 50 cm concernent une observation de 1973. Indices de circulation d'eau dans des fossés, pas de bâtiment identifié. Bail hydraulique de 1391 et litiges Saint-Arnould/Lenoncourt signalés ; retrouver actes originaux. Le lien du bail à l'atelier fouillé est hypothétique. Céramiques comparées aux XIIIe–XVe, compléter par rapport R11 et études R04/S07. Ni roue hydraulique attestée en 1350, ni lieu de martelage précis. [Archives oubliées : consolidation critique](RECHERCHE_ARCHIVES_OUBLIEES_2026-12-08.md).
+
+
+## Contrôle du 28 décembre 2026
+
+Le résumé de 2025 porte sur les charbons du site. La prédominance du hêtre se rapporte au combustible étudié. [Pièces et limites](campagne-28/ancien.md).

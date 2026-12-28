@@ -31,6 +31,11 @@ INTERNAL_PREFIXES = (
 )
 
 
+def excluded(path):
+    relative = path.relative_to(ROOT)
+    return relative.is_relative_to('resources/raw') or bool(SKIP_DIRS.intersection(relative.parts))
+
+
 def load_json(path):
     return json.loads(path.read_text(encoding='utf-8'))
 
@@ -53,7 +58,7 @@ def main():
     ref_parts = [json.dumps(curation, ensure_ascii=False)]
     for pattern in ('resources/**/*.json', 'resources/**/*.md', 'docs/**/*.json', 'docs/**/*.md'):
         for p in ROOT.glob(pattern):
-            if any(part in SKIP_DIRS for part in p.parts):
+            if excluded(p):
                 continue
             try:
                 ref_parts.append(p.read_text(encoding='utf-8'))
@@ -64,7 +69,7 @@ def main():
     manifests = {}
     for manifest_path in ROOT.rglob('manifest.json'):
         rel = manifest_path.relative_to(ROOT).as_posix()
-        if any(part in SKIP_DIRS for part in manifest_path.parts):
+        if excluded(manifest_path):
             continue
         try:
             data = load_json(manifest_path)
@@ -81,13 +86,13 @@ def main():
     pal_manifest = manifests.get('resources/reconstitutions/paleolithique-superieur/manifest.json', set())
 
     items = []
-    for path in sorted(ROOT.rglob('*')):
+    for path in sorted(ROOT.rglob('*'), key=lambda p: p.parts):
         if not path.is_file():
             continue
         rel = path.relative_to(ROOT).as_posix()
         if not IMG.search(path.name):
             continue
-        if any(part in SKIP_DIRS for part in path.parts):
+        if excluded(path):
             continue
 
         base = path.name

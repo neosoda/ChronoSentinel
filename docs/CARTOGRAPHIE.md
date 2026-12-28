@@ -52,3 +52,8 @@ Aucune géométrie n'est dessinée à la main ni inventée. Sources : objets Ope
 
 ### Points ouverts
 MNT LiDAR HD de Bellefontaine non acquis ; plan H 204 non vu ; cadastre napoléonien non géoréférencé (10 numérisations AD54 FRAD054 2 Num 162/01–10 importées dans `docs/cartographie/cadastre-napoleonien/` ; correspondance avec les 7 feuilles annoncées par France Cadastre et dates à établir) ; dates exactes des missions aériennes et de la feuille Cassini de Nancy à relever ; conditions de réutilisation Cassini BnF à confirmer ; propriétés de date OpenHistoricalMap `start_decdate`/`end_decdate` présentes dans les tuiles (vérifié le 2026-12-07, couches transport_lines, water_lines, water_areas) ; rendu filtré à contrôler visuellement.
+
+
+## Bellefontaine, 28 décembre 2026
+
+[Emprises et profil](histoire/campagne-28/atlas.md). La dalle Fourasse reste distincte. Trois dalles MNT supplémentaires acquises hors Git couvrent la maison, une partie du fond du vallon et le prolongement vers Fontaine Saint-Joseph. Couverture partielle. Aucun tracé médiéval déduit du relief.

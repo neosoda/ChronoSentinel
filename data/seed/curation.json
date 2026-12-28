@@ -498,6 +498,182 @@
       "kind": "carte",
       "access": "Notice de zone du Comité d’Histoire Régionale consultée. Campagne de levés de l’atelier des Naudin : 1728–1739 ; date individuelle non établie. Le village est nommé « Champigneule ». Au nord, la mention « N. D. de Pitié » accompagne un symbole ; à l’ouest, « Moulin à Papier » apparaît dans le vallon. Les chemins, les reliefs et la Meurthe sont figurés. Les deux feuilles ne constituent pas nécessairement des témoignages indépendants.",
       "rights": "Consultation sur le site du Comité d’Histoire Régionale. Reproduction soumise à l’accord préalable du détenteur."
+    },
+    {
+      "id": "src-camp-dreal-arrete-1955",
+      "title": "Arrêté ministériel du 15 mai 1955 — Classement du Château du Bas et de la partie communale de son parc",
+      "url": "https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/sitec_arrete_sc54115a.pdf",
+      "kind": "archive",
+      "access": "Original signé (1 page) consulté visuellement le 28 décembre 2026 via la DREAL Grand Est. Avis de la Commission des Sites de Meurthe-et-Moselle du 9 juillet 1953, adhésion du conseil municipal du 22 août 1953. Parcelles classées (section F) : 251, 252p, 253p, 254p, 255p, 256p, 257, 258p, 259, 260p, 261p, 262 et 263.",
+      "rights": "Document administratif public (Ministère de l’Éducation nationale, Direction de l’Architecture, Sites)."
+    },
+    {
+      "id": "src-camp-hal-disser-2024",
+      "title": "Alexandre Disser, Le val Saint-Barthélemy à Champigneulles (Meurthe-et-Moselle) au XIVe siècle, témoin matériel d’initiatives techniques en métallurgie (HAL, 2024)",
+      "url": "https://hal.science/hal-04627723v1",
+      "kind": "edition",
+      "access": "Notice HAL et PDF (2 pages : fiche et page de titre de la communication, École d’été THEMTECH, EPFL Lausanne, 25 juin 2024) consultés le 28 décembre 2026. Résumé consulté ; exposé complet non joint.",
+      "rights": "HAL Authorization."
+    },
+    {
+      "id": "src-camp-hal-tereygeol-2016",
+      "title": "Florian Téreygeol, Rapport d’expertise — Champigneulles, Bonnefontaine (HAL, 2016)",
+      "url": "https://shs.hal.science/halshs-02532321v1",
+      "kind": "rapport",
+      "access": "Notice bibliographique HAL consultée le 28 décembre 2026 via l’API ouverte HAL ; fichier intégral non disponible en ligne.",
+      "rights": "Notice publique HAL ; rapport à demander."
+    },
+    {
+      "id": "src-camp-hal-rosen-2018",
+      "title": "Jean Rosen, Faïences à décor polychrome de Saint-Cloud et de Champigneulles au début du XVIIIe siècle, La Lettre de la Céramique, vol. 45, 2018, p. 18–21",
+      "url": "https://shs.hal.science/halshs-02479293v1",
+      "kind": "article",
+      "access": "Notice bibliographique HAL consultée le 28 décembre 2026 ; texte intégral non déposé.",
+      "rights": "Notice publique HAL ; article à consulter en bibliothèque."
+    },
+    {
+      "id": "src-camp-geindre-227j",
+      "title": "Archives départementales de Meurthe-et-Moselle — Fonds Lucien Geindre, 227 J 1–6 (FranceArchives)",
+      "url": "https://francearchives.gouv.fr/fr/findingaid/431c9379409087fd20d0d74812629560e30055d3",
+      "kind": "archive",
+      "access": "Répertoire numérique publié en 2022 (identifiant FRAD054_0000000624), 0,60 ml, dates extrêmes 1871–1999, accès libre en salle de lecture. Consulté le 28 décembre 2026.",
+      "rights": "Licence Ouverte Etalab 2.0 pour la description d’archives."
+    },
+    {
+      "id": "src-camp-geindre-stanislas",
+      "title": "Académie de Stanislas — Coupure de presse nécrologique de Lucien Geindre (2012)",
+      "url": "https://www.academie-stanislas.org/academiestanislas/images/Archives/G/Geindre.pdf",
+      "kind": "article",
+      "access": "PDF lu visuellement le 28 décembre 2026. Confirme la naissance le 30 juillet 1920 à Champigneulles, le parcours aux aciéries de Pompey et la fouille de la villa rue Frédéric-Chopin.",
+      "rights": "Consultation en ligne ; droits de reproduction non précisés."
+    },
+    {
+      "id": "src-camp-genealogie-lorraine-174",
+      "title": "Jacky Guerlot, « Les grandes Brasseries de Champigneulles », Généalogie Lorraine n° 174, mai 2022, p. 9–10",
+      "url": "https://www.genealogie-lorraine.fr/file/revue/174%20Genealogie%20Lorraine.pdf",
+      "kind": "article",
+      "access": "Texte des pages 9 et 10 extrait et lu le 28 décembre 2026. Attention : coquille « 1996 » pour la fusion SEB/Kronenbourg (1986/1987 selon d’autres sources).",
+      "rights": "Union des Cercles Généalogiques Lorrains ; citation brève uniquement."
+    },
+    {
+      "id": "src-camp-limedia-blog-brasserie",
+      "title": "Jean-Michel Poiret, « La brasserie-malterie de Champigneulles 1897–1940 », Limédia Galeries, 22 avril 2024",
+      "url": "https://galeries.limedia.fr/blog/brasserie-champigneulles/",
+      "kind": "article",
+      "access": "Article intégral consulté le 28 décembre 2026.",
+      "rights": "Limédia Galeries (Bibliothèques de Nancy)."
+    },
+    {
+      "id": "src-camp-maitron-malpierre",
+      "title": "Le Maitron (Huma-Num / CNRS) — Lieu d’exécution : Champigneulles, La Malpierre",
+      "url": "https://maitron.fr/ylieuxdexecutionsetoudemassacr/champigneulles-la-malpierre-meurthe-et-moselle/",
+      "kind": "base_de_donnees",
+      "access": "Pages 1, 2 et 3 consultées le 28 décembre 2026 : 65 notices biographiques recensées, dont deux natifs de Champigneulles (Laurent Oberlin et Jean Maquinet).",
+      "rights": "Le Maitron, tous droits réservés ; renvoi vers la base originale."
+    },
+    {
+      "id": "src-camp-orgues-saint-epvre",
+      "title": "Inventaire national des orgues — Grand-Orgue de l’église Saint-Epvre, Champigneulles",
+      "url": "https://inventaire-des-orgues.fr/detail/orgue-champigneulles-eglise-saint-epvre-fr-54115-cpign-stepvr1-x/",
+      "kind": "notice",
+      "access": "Fiche technique consultée le 28 décembre 2026 : Joseph Géant (1850), Jean Blési (1885), Yves Koenig et Jean-Louis Helleringer (2008), relevage (2024).",
+      "rights": "Inventaire national des orgues."
+    },
+    {
+      "id": "src-camp-industrie-lu",
+      "title": "industrie.lu — Usine de Champigneulles (hauts-fourneaux, fonderies et forges)",
+      "url": "https://www.industrie.lu/usineChampigneulles.html",
+      "kind": "notice",
+      "access": "Notice consultée le 28 décembre 2026 (extraits de facture du 23 juillet 1864). Synthèse associative à recouper avec les archives départementales.",
+      "rights": "industrie.lu (jmo)."
+    },
+    {
+      "id": "src-camp-rge-2009",
+      "title": "Murielle Georges-Leroy et al., « Le massif forestier, objet pertinent pour la recherche archéologique. L’exemple du massif forestier de Haye », Revue Géographique de l’Est, 49/2-3, 2009",
+      "url": "https://journals.openedition.org/rge/1931",
+      "kind": "article",
+      "access": "Extraits OpenEdition consultés le 28 décembre 2026 (fortifications protohistoriques, parcellaires et Saint-Barthélemy).",
+      "rights": "OpenEdition / Revue Géographique de l’Est."
+    },
+    {
+      "id": "src-camp-wp-brasserie",
+      "title": "Wikipédia — Article « Brasserie de Champigneulles »",
+      "url": "https://fr.wikipedia.org/wiki/Brasserie_de_Champigneulles",
+      "kind": "site_web",
+      "access": "Consulté le 28 décembre 2026 (version du 27 décembre 2026). Synthèse secondaire à recouper avec les archives d’entreprise et la presse citée.",
+      "rights": "CC BY-SA 4.0."
+    },
+    {
+      "id": "src-camp-wp-gare",
+      "title": "Wikipédia — Article « Gare de Champigneulles »",
+      "url": "https://fr.wikipedia.org/wiki/Gare_de_Champigneulles",
+      "kind": "site_web",
+      "access": "Consulté le 28 décembre 2026 (version du 15 novembre 2026). PK 347,179, ouvertures 1850/1873/1881, fréquentation SNCF 2015–2025.",
+      "rights": "CC BY-SA 4.0."
+    },
+    {
+      "id": "src-camp-wp-lignes",
+      "title": "Wikipédia — Lignes de Champigneulles à Sarralbe et de Champigneulles à Houdemont",
+      "url": "https://fr.wikipedia.org/wiki/Ligne_de_Champigneulles_%C3%A0_Sarralbe",
+      "kind": "site_web",
+      "access": "Consulté le 28 décembre 2026. Mise en service vers Château-Salins le 21 juin 1873 ; voie verte de la vallée de l’Amezule depuis 2008.",
+      "rights": "CC BY-SA 4.0."
+    },
+    {
+      "id": "src-camp-wp-asteroide",
+      "title": "Wikipédia — Article « (18634) Champigneulles » (renvoyant au JPL et au Minor Planet Center)",
+      "url": "https://fr.wikipedia.org/wiki/(18634)_Champigneulles",
+      "kind": "site_web",
+      "access": "Consulté le 28 décembre 2026 (découverte ODAS du 2 mars 1998 à Caussols, désignation provisoire 1998 EQ1).",
+      "rights": "CC BY-SA 4.0."
+    },
+    {
+      "id": "src-camp-assemblee-prenant",
+      "title": "Assemblée nationale — Base Sycomore, fiche 6489 (Marcel Prenant)",
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/6489",
+      "kind": "base_de_donnees",
+      "access": "Notice officielle indexée consultée le 28 décembre 2026 : né le 25 janvier 1893 à Champigneulles, mort le 15 juillet 1983 à Paris.",
+      "rights": "Assemblée nationale."
+    },
+    {
+      "id": "src-camp-wp-personnalites",
+      "title": "Wikipédia — Notices biographiques liées à Champigneulles (Marc Brice, Julien Franck, Saint-Just Péquart, Fernande Volral, Jean Scherbeck, Élise Fischer, Charles Roos)",
+      "url": "https://fr.wikipedia.org/wiki/Champigneulles",
+      "kind": "site_web",
+      "access": "Notices individuelles et tableaux récapitulatifs consultés le 28 décembre 2026. À recouper avec les actes d’état civil et dossiers militaires.",
+      "rights": "CC BY-SA 4.0."
+    },
+    {
+      "id": "src-camp-armorial-1966",
+      "title": "L’Armorial des villes et villages de France — Blason de Champigneulles (1966)",
+      "url": "https://armorialdefrance.fr/page_blason.php?ville=1958",
+      "kind": "notice",
+      "access": "Fiche consultée le 28 décembre 2026 : création Pierre Dié Malet, adopté en 1966.",
+      "rights": "Armorial de France."
+    },
+    {
+      "id": "src-camp-albindenis-1926",
+      "title": "Albin Denis — Historique du 21e régiment d’aviation de bombardement de nuit (accident du 29 juillet 1926)",
+      "url": "https://fr.wikipedia.org/wiki/Champigneulles",
+      "kind": "autre",
+      "access": "Récit secondaire repéré le 28 décembre 2026 sur http://albindenis.free.fr/Site_escadrille/Regiment_aviation_21emeRAB.htm (non HTTPS) ; à confirmer dans les archives du SHD et la presse de juillet 1926.",
+      "rights": "Site documentaire privé ; mention factuelle et renvoi uniquement."
+    },
+    {
+      "id": "src-camp-aloraf-2018",
+      "title": "ALORAF — La Dynastie Chambrette et les premières faïenceries lorraines, 1711–1830 (Baccarat, 2018)",
+      "url": "https://openbibart.fr/vibad/index.php?action=getRecordDetail&idt=oba_0052990",
+      "kind": "notice",
+      "access": "Sommaire et notice bibliographique repérés le 28 décembre 2026 (contribution de Guy Marin sur les Chambrette, de Nevers à Champigneulles).",
+      "rights": "ALORAF / Association des Faïences anciennes de Saint-Clément Lunéville."
+    },
+    {
+      "id": "src-camp-mairie-histoire",
+      "title": "Mairie de Champigneulles — Pages Histoire et Patrimoine (choléra 1832, guerre 1939–1945, brasserie)",
+      "url": "https://www.champigneulles.fr/decouvrir-la-ville/tourisme/histoire",
+      "kind": "site_web",
+      "access": "Extraits consultés le 28 décembre 2026 (épidémie de choléra d’août-septembre 1832, bilan 1939–1945, histoire de la brasserie).",
+      "rights": "Ville de Champigneulles."
     }
   ],
   "places": [
@@ -5237,6 +5413,727 @@
       "sourceIds": [
         "src-frise-arboretum-caue"
       ]
+    },
+    {
+      "id": "evt-camp-paturage-1206",
+      "status": "publie",
+      "title": "Droit de vaine pâture accordé à Bouxières",
+      "date": {
+        "start": 1206,
+        "end": 1206,
+        "label": "1206 (d’après Dom Calmet et Lepage)",
+        "certainty": "plausible"
+      },
+      "summary": "Selon Henri Lepage renvoyant aux preuves de Dom Calmet, le duc Ferry II de Lorraine accorde à l’abbaye de Bouxières-aux-Dames le droit de vaine pâture sur les bans de Champigneulles et de Frouard.",
+      "kind": "document",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-r03"
+      ]
+    },
+    {
+      "id": "evt-camp-haye-1225",
+      "status": "publie",
+      "title": "« Champeignole » dans une charte pour la forêt de Haye",
+      "date": {
+        "start": 1225,
+        "end": 1225,
+        "label": "1225 (d’après Dom Calmet et Lepage)",
+        "certainty": "plausible"
+      },
+      "summary": "Dans un acte attribué au duc Mathieu II de Lorraine donnant une partie de la forêt de Haye à l’église de Toul, le village apparaît sous la graphie « Champeignola » ou « Champeignole ».",
+      "kind": "document",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles",
+        "vallon-de-bellefontaine"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-r03"
+      ]
+    },
+    {
+      "id": "evt-camp-cholera-1832",
+      "status": "publie",
+      "title": "Épidémie de choléra « morbus »",
+      "date": {
+        "start": 1832,
+        "end": 1832,
+        "label": "10 août – 12 septembre 1832",
+        "certainty": "plausible"
+      },
+      "summary": "Selon la synthèse historique municipale, l’épidémie de choléra frappe Champigneulles du 10 août au 12 septembre 1832. Les registres d’état civil restent à dépouiller pour établir le nombre exact de victimes.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles",
+        "centre-ancien"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-mairie-histoire"
+      ]
+    },
+    {
+      "id": "evt-camp-brice-1848",
+      "status": "publie",
+      "title": "Marc Brice maire de Champigneulles",
+      "date": {
+        "start": 1848,
+        "end": 1848,
+        "label": "Février – octobre 1848",
+        "certainty": "plausible"
+      },
+      "summary": "Le cultivateur républicain Marc Antoine Brice dirige la commune pendant la révolution de 1848 avant de devenir député de la Meurthe et de la Meurthe-et-Moselle en février 1871.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles",
+        "centre-ancien"
+      ],
+      "personIds": [
+        "marc-brice"
+      ],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-wp-personnalites"
+      ]
+    },
+    {
+      "id": "evt-camp-orgue-1850",
+      "status": "publie",
+      "title": "Construction de l’orgue de Saint-Epvre",
+      "date": {
+        "start": 1850,
+        "end": 1850,
+        "label": "1850",
+        "certainty": "atteste"
+      },
+      "summary": "Le facteur Joseph Géant construit le grand orgue de l’église Saint-Epvre.",
+      "kind": "evenement",
+      "certainty": "atteste",
+      "placeIds": [
+        "eglise-saint-epvre"
+      ],
+      "personIds": [
+        "joseph-geant"
+      ],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-orgues-saint-epvre"
+      ]
+    },
+    {
+      "id": "evt-camp-rail-1850",
+      "status": "publie",
+      "title": "Ouverture de la ligne ferroviaire Nancy–Frouard",
+      "date": {
+        "start": 1850,
+        "end": 1850,
+        "label": "10 juillet 1850",
+        "certainty": "plausible"
+      },
+      "summary": "La section entre Nancy et Frouard de la ligne Paris–Strasbourg est mise en service, reliant la vallée de la Meurthe et ouvrant la desserte de la gare de Champigneulles.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "gare",
+        "champigneulles"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-wp-gare",
+        "src-wikidata-gare"
+      ]
+    },
+    {
+      "id": "evt-camp-karcher-1862",
+      "status": "publie",
+      "title": "Hauts-fourneaux et fonderies Karcher et Westermann",
+      "date": {
+        "start": 1862,
+        "end": 1862,
+        "label": "Avant ou en 1862",
+        "certainty": "plausible"
+      },
+      "summary": "La maison Karcher et Westermann, maîtres de forges à Ars-sur-Moselle, exploite des hauts-fourneaux et fonderies à Champigneulles, attestés par une facture datée du 23 juillet 1864.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "forges-hauts-fourneaux"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-industrie-lu"
+      ]
+    },
+    {
+      "id": "evt-camp-vivenot-1867",
+      "status": "publie",
+      "title": "Création d’un haut-fourneau par Vivenot-Lamy",
+      "date": {
+        "start": 1867,
+        "end": 1867,
+        "label": "1867",
+        "certainty": "plausible"
+      },
+      "summary": "Nouvelle étape de la sidérurgie locale avant la crise industrielle et la fermeture de l’usine vers 1888.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "forges-hauts-fourneaux"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-industrie-lu"
+      ]
+    },
+    {
+      "id": "evt-camp-ligne-sarralbe-1873",
+      "status": "publie",
+      "title": "Ligne ferroviaire de Champigneulles à Château-Salins",
+      "date": {
+        "start": 1873,
+        "end": 1873,
+        "label": "21 juin 1873",
+        "certainty": "plausible"
+      },
+      "summary": "La gare de Champigneulles devient gare de bifurcation avec l’ouverture de la ligne vers Château-Salins (prolongée ensuite vers Sarralbe).",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "gare"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-wp-gare",
+        "src-camp-wp-lignes"
+      ]
+    },
+    {
+      "id": "evt-camp-ligne-houdemont-1881",
+      "status": "publie",
+      "title": "Ligne ferroviaire de Champigneulles à Houdemont",
+      "date": {
+        "start": 1881,
+        "end": 1881,
+        "label": "16 mai 1881",
+        "certainty": "plausible"
+      },
+      "summary": "Inauguration de la ceinture ferroviaire reliant Champigneulles à Houdemont pour desservir la gare aux marchandises de Nancy-Saint-Georges.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "gare"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-wp-gare"
+      ]
+    },
+    {
+      "id": "evt-camp-forges-liverdun-1881",
+      "status": "publie",
+      "title": "Rachat des forges de Liverdun",
+      "date": {
+        "start": 1881,
+        "end": 1881,
+        "label": "1881",
+        "certainty": "plausible"
+      },
+      "summary": "La Société des Forges et Laminoirs de Champigneulles s’associe au rachat de l’usine de Liverdun, avant sa fusion en 1887 avec la Société Métallurgique de Haute Moselle.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "forges-hauts-fourneaux"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-industrie-lu"
+      ]
+    },
+    {
+      "id": "evt-camp-orgue-1885",
+      "status": "publie",
+      "title": "Remaniement de l’orgue par Jean Blési",
+      "date": {
+        "start": 1885,
+        "end": 1885,
+        "label": "1885",
+        "certainty": "atteste"
+      },
+      "summary": "Le facteur Jean Blési apporte d’importantes modifications à l’orgue de l’église Saint-Epvre construit en 1850.",
+      "kind": "evenement",
+      "certainty": "atteste",
+      "placeIds": [
+        "eglise-saint-epvre"
+      ],
+      "personIds": [
+        "joseph-geant"
+      ],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-orgues-saint-epvre"
+      ]
+    },
+    {
+      "id": "evt-camp-premiere-biere-1898",
+      "status": "publie",
+      "title": "Vente de la première bière de Champigneulles",
+      "date": {
+        "start": 1898,
+        "end": 1898,
+        "label": "20 mars 1898",
+        "certainty": "plausible"
+      },
+      "summary": "Neuf mois après la pose de la première pierre (20 juin 1897), la première bière brassée à Champigneulles est commercialisée. La production passe de 7 500–7 598 hl au démarrage à 210 000 hl en 1913.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "personIds": [
+        "antoine-trampitsch",
+        "victor-hinzelin",
+        "felicien-cesar"
+      ],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-genealogie-lorraine-174",
+        "src-frise-brasserie-mairie"
+      ]
+    },
+    {
+      "id": "evt-camp-pieta-1908",
+      "status": "publie",
+      "title": "Classement de la Vierge de Pitié",
+      "date": {
+        "start": 1908,
+        "end": 1908,
+        "label": "5 décembre 1908",
+        "certainty": "atteste"
+      },
+      "summary": "La statue de la Vierge de Pitié conservée dans l’église Saint-Epvre est classée au titre des Monuments historiques (objet mobilier PM54001119).",
+      "kind": "protection",
+      "certainty": "atteste",
+      "placeIds": [
+        "eglise-saint-epvre"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-pop-pm54001119"
+      ]
+    },
+    {
+      "id": "evt-camp-monument-morts-1922",
+      "status": "publie",
+      "title": "Érection du monument aux morts",
+      "date": {
+        "start": 1922,
+        "end": 1923,
+        "label": "1922–1923",
+        "certainty": "plausible"
+      },
+      "summary": "Le monument aux morts est réalisé par Jules Cayette avec l’entrepreneur Georgeot, soutenu notamment par le mécène Saint-Just Péquart. Il est déplacé en 1938.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "monument-aux-morts"
+      ],
+      "personIds": [
+        "jules-cayette",
+        "saint-just-pequart"
+      ],
+      "claimIds": [],
+      "sourceIds": [
+        "src-wp-champigneulles",
+        "src-camp-wp-personnalites"
+      ]
+    },
+    {
+      "id": "evt-camp-crash-1926",
+      "status": "publie",
+      "title": "Accident aérien dans les bois des Trois-Fourchons",
+      "date": {
+        "start": 1926,
+        "end": 1926,
+        "label": "29 juillet 1926",
+        "certainty": "plausible"
+      },
+      "summary": "Un bombardier Breguet 16 BN 2 du 21e régiment d’aviation de bombardement de nuit (Nancy-Essey), pris dans les nuages et le vent, s’écrase sur le territoire de Champigneulles. Le sergent Cros et le sous-lieutenant Charles Marcieux périssent dans l’accident.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-albindenis-1926"
+      ]
+    },
+    {
+      "id": "evt-camp-mairie-chateau-1931",
+      "status": "publie",
+      "title": "La municipalité s’installe au Château de Haut",
+      "date": {
+        "start": 1931,
+        "end": 1931,
+        "label": "1931 (1881 selon une lecture de 1888)",
+        "certainty": "plausible"
+      },
+      "summary": "Après la vente du parc en lotissement en 1924, la commune rachète le Château de Haut en 1931 pour y établir la mairie. Une lecture incertaine de la notice de 1888 mentionne toutefois un hôtel de ville dès 1881.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "chateau-de-haut"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-wp-champigneulles",
+        "src-ot-chateau-haut"
+      ]
+    },
+    {
+      "id": "evt-camp-roos-1940",
+      "status": "publie",
+      "title": "Exécution de Charles Roos",
+      "date": {
+        "start": 1940,
+        "end": 1940,
+        "label": "7 février 1940",
+        "certainty": "plausible"
+      },
+      "summary": "Condamné à mort pour espionnage durant la Drôle de guerre, le dirigeant autonomiste alsacien Charles Roos est fusillé sur le terrain militaire de Champigneulles. La nature exacte des preuves retenues reste débattue par les historiens.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "personIds": [
+        "charles-roos"
+      ],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-wp-personnalites"
+      ]
+    },
+    {
+      "id": "evt-camp-malpierre-mai-1944",
+      "status": "publie",
+      "title": "Exécution collective à La Malpierre",
+      "date": {
+        "start": 1944,
+        "end": 1944,
+        "label": "19 mai 1944",
+        "certainty": "atteste"
+      },
+      "summary": "Plusieurs résistants des FTPF, dont de nombreux cheminots SNCF et le Champigneullais Jean Eugène Maquinet, sont fusillés à La Malpierre. Le Maitron recense au total 65 biographies rattachées au site.",
+      "kind": "evenement",
+      "certainty": "atteste",
+      "placeIds": [
+        "monument-malepierre",
+        "gare"
+      ],
+      "personIds": [
+        "jean-maquinet"
+      ],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-maitron-malpierre"
+      ]
+    },
+    {
+      "id": "evt-camp-expansion-brasserie-1948",
+      "status": "publie",
+      "title": "Acquisitions brassicoles de l’après-guerre",
+      "date": {
+        "start": 1948,
+        "end": 1954,
+        "label": "1948–1954",
+        "certainty": "plausible"
+      },
+      "summary": "Sous l’impulsion de René Hinzelin, la brasserie reprend successivement Tourtel à Tantonville (1948), Fort Carré à Saint-Dizier (1953) et Prieur à Strasbourg-Koenigshoffen (1954).",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-wp-brasserie",
+        "src-frise-brasserie-mairie"
+      ]
+    },
+    {
+      "id": "evt-camp-tour-de-france-1949",
+      "status": "publie",
+      "title": "La brasserie parraine le Tour de France",
+      "date": {
+        "start": 1949,
+        "end": 1965,
+        "label": "1949–1965",
+        "certainty": "plausible"
+      },
+      "summary": "Pendant dix-sept éditions, la marque s’associe à la Grande Boucle sous le slogan « La reine des bières parraine la Petite Reine ».",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-wp-brasserie"
+      ]
+    },
+    {
+      "id": "evt-camp-site-classe-1955",
+      "status": "publie",
+      "title": "Classement du Château du Bas et de son parc communal",
+      "date": {
+        "start": 1955,
+        "end": 1955,
+        "label": "15 mai 1955",
+        "certainty": "atteste"
+      },
+      "summary": "Par arrêté ministériel signé à Paris le 15 mai 1955, le Château du Bas et la partie communale de son parc (section F, parcelles 251 à 263) sont classés parmi les sites pittoresques de Meurthe-et-Moselle.",
+      "kind": "protection",
+      "certainty": "atteste",
+      "placeIds": [
+        "chateau-de-bas",
+        "parc-chateau-de-bas"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-dreal-arrete-1955"
+      ]
+    },
+    {
+      "id": "evt-camp-seb-1966",
+      "status": "publie",
+      "title": "Création de la Société Européenne de Brasserie",
+      "date": {
+        "start": 1966,
+        "end": 1966,
+        "label": "1966",
+        "certainty": "plausible"
+      },
+      "summary": "La fusion des Brasseries de Champigneulles, de la Meuse et de Charmes donne naissance à la Société Européenne de Brasserie (SEB), présidée par René Hinzelin : 23 sites et environ 6 millions d’hectolitres par an.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-frise-brasserie-mairie",
+        "src-camp-wp-brasserie",
+        "src-camp-genealogie-lorraine-174"
+      ]
+    },
+    {
+      "id": "evt-camp-blason-1966",
+      "status": "publie",
+      "title": "Adoption du blason communal",
+      "date": {
+        "start": 1966,
+        "end": 1966,
+        "label": "1966",
+        "certainty": "atteste"
+      },
+      "summary": "La ville adopte son blason créé par Pierre Dié Malet, évoquant les eaux de la Meurthe et du canal, la forêt de Haye, l’anneau de saint Arnoul et la devise « Caritas Pietas ».",
+      "kind": "evenement",
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "personIds": [
+        "pierre-die-malet",
+        "saint-arnoul"
+      ],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-armorial-1966"
+      ]
+    },
+    {
+      "id": "evt-camp-grenoble-1968",
+      "status": "publie",
+      "title": "Sponsor des Jeux olympiques de Grenoble",
+      "date": {
+        "start": 1968,
+        "end": 1968,
+        "label": "1968",
+        "certainty": "plausible"
+      },
+      "summary": "À une époque où la publicité pour la bière reste autorisée dans le sport, la brasserie de Champigneulles sponsorise les Jeux olympiques d’hiver de Grenoble.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-frise-brasserie-mairie",
+        "src-camp-wp-brasserie"
+      ]
+    },
+    {
+      "id": "evt-camp-saint-paul-1996",
+      "status": "publie",
+      "title": "Classement de la statue de saint Paul",
+      "date": {
+        "start": 1996,
+        "end": 1996,
+        "label": "22 octobre 1996",
+        "certainty": "atteste"
+      },
+      "summary": "La statue de saint Paul de l’église Saint-Epvre est classée au titre des Monuments historiques (notice Palissy PM54001120).",
+      "kind": "protection",
+      "certainty": "atteste",
+      "placeIds": [
+        "eglise-saint-epvre"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-pop-pm54001120"
+      ]
+    },
+    {
+      "id": "evt-camp-asteroide-1998",
+      "status": "publie",
+      "title": "Découverte de l’astéroïde (18634) Champigneulles",
+      "date": {
+        "start": 1998,
+        "end": 1998,
+        "label": "2 mars 1998",
+        "certainty": "atteste"
+      },
+      "summary": "Le relevé franco-allemand OCA-DLR Asteroid Survey (ODAS) découvre à Caussols un astéroïde de la ceinture principale baptisé en l’honneur de la commune, aux côtés de (18635) Frouard, (18636) Villedepompey et (18637) Liverdun.",
+      "kind": "evenement",
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-wp-asteroide"
+      ]
+    },
+    {
+      "id": "evt-camp-orgue-2008",
+      "status": "publie",
+      "title": "Restauration de l’orgue et voie verte de l’Amezule",
+      "date": {
+        "start": 2008,
+        "end": 2008,
+        "label": "2008",
+        "certainty": "atteste"
+      },
+      "summary": "Yves Koenig et Jean-Louis Helleringer restaurent l’orgue de l’église Saint-Epvre (relevage effectué en 2024). La même année, les premiers kilomètres de l’ancienne ligne Champigneulles–Sarralbe sont aménagés en voie verte dans la vallée de l’Amezule.",
+      "kind": "evenement",
+      "certainty": "atteste",
+      "placeIds": [
+        "eglise-saint-epvre",
+        "gare"
+      ],
+      "personIds": [
+        "joseph-geant"
+      ],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-orgues-saint-epvre",
+        "src-camp-wp-lignes"
+      ]
+    },
+    {
+      "id": "evt-camp-relance-marque-2012",
+      "status": "publie",
+      "title": "Relance de la marque historique Champigneulles",
+      "date": {
+        "start": 2012,
+        "end": 2012,
+        "label": "2012",
+        "certainty": "plausible"
+      },
+      "summary": "Reprise par le groupe TCB Beverages, la brasserie relance début 2012 la commercialisation de sa marque historique et engage une phase de modernisation industrielle.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-wp-brasserie"
+      ]
+    },
+    {
+      "id": "evt-camp-pet-2015",
+      "status": "publie",
+      "title": "Premières bières françaises en bouteille PET",
+      "date": {
+        "start": 2015,
+        "end": 2015,
+        "label": "Mars 2015",
+        "certainty": "plausible"
+      },
+      "summary": "La brasserie de Champigneulles devient la première brasserie française à conditionner de la bière en bouteilles PET, avec une production largement tournée vers l’exportation européenne.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-wp-brasserie"
+      ]
+    },
+    {
+      "id": "evt-camp-brasserie-2026",
+      "status": "publie",
+      "title": "Sobriété hydrique et boutique ouverte au public",
+      "date": {
+        "start": 2026,
+        "end": 2026,
+        "label": "2026",
+        "certainty": "plausible"
+      },
+      "summary": "La brasserie réduit sa consommation d’eau de cinq à trois litres par litre de bière, développe la gamme sans alcool et inaugure une boutique ouverte au public en novembre 2026.",
+      "kind": "evenement",
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "personIds": [],
+      "claimIds": [],
+      "sourceIds": [
+        "src-camp-wp-brasserie"
+      ]
     }
   ],
   "people": [
@@ -5483,6 +6380,388 @@
       "sourceIds": [
         "src-ot-brasseries",
         "src-wp-champigneulles"
+      ]
+    },
+    {
+      "id": "lucien-geindre",
+      "status": "publie",
+      "name": "Lucien Geindre",
+      "roles": [
+        "historien local",
+        "archéologue",
+        "ingénieur aux aciéries de Pompey"
+      ],
+      "dates": {
+        "start": 1920,
+        "end": 2012,
+        "label": "30 juillet 1920 – 2012",
+        "certainty": "atteste"
+      },
+      "summary": "Né à Champigneulles, il mène sa carrière aux aciéries de Pompey et consacre ses recherches à l’histoire du Val de Lorraine. Il met au jour la villa gallo-romaine du Sarrazin (rue Frédéric-Chopin) et sa statuette de Dionysos, et publie « Champigneulles et le Val Saint-Barthélemy ». Président de l’Académie de Stanislas et chevalier des Arts et des Lettres, ses dossiers sur Pompey et la tour Eiffel forment le fonds 227 J aux Archives départementales.",
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles",
+        "au-sarrazin",
+        "saint-barthelemy"
+      ],
+      "sourceIds": [
+        "src-camp-geindre-227j",
+        "src-camp-geindre-stanislas",
+        "src-a03"
+      ]
+    },
+    {
+      "id": "marc-brice",
+      "status": "publie",
+      "name": "Marc Antoine Brice",
+      "roles": [
+        "cultivateur",
+        "maire de Champigneulles",
+        "député"
+      ],
+      "dates": {
+        "start": 1805,
+        "end": 1877,
+        "label": "11 novembre 1805 – 25 juin 1877",
+        "certainty": "plausible"
+      },
+      "summary": "Cultivateur né et mort à Champigneulles, il est maire de la commune de février à octobre 1848. Le 8 février 1871, il est élu représentant de la Meurthe (puis de la Meurthe-et-Moselle) à l’Assemblée nationale, où il siège à la Gauche républicaine. La notice communale de 1888 le désigne sous le prénom « Antoine Brice ».",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles",
+        "centre-ancien"
+      ],
+      "sourceIds": [
+        "src-camp-wp-personnalites",
+        "src-a05"
+      ]
+    },
+    {
+      "id": "theodore-didion",
+      "status": "publie",
+      "name": "Théodore Didion",
+      "roles": [
+        "maire de Champigneulles (1897)"
+      ],
+      "dates": {
+        "start": 1897,
+        "end": 1897,
+        "label": "en fonction en 1897",
+        "certainty": "plausible"
+      },
+      "summary": "Maire de Champigneulles lors de la fondation de la brasserie en 1897 ; selon l’article de Jacky Guerlot, il appuie la demande d’autorisation préfectorale présentée par Antoine Trampitsch et Victor Hinzelin.",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles",
+        "brasserie"
+      ],
+      "sourceIds": [
+        "src-camp-genealogie-lorraine-174"
+      ]
+    },
+    {
+      "id": "felicien-cesar",
+      "status": "publie",
+      "name": "Félicien César",
+      "roles": [
+        "architecte"
+      ],
+      "dates": {
+        "start": 1897,
+        "end": 1897,
+        "label": "actif en 1897",
+        "certainty": "plausible"
+      },
+      "summary": "Architecte retenu en 1897 pour concevoir les premiers bâtiments industriels de la Grande Brasserie de la Moselle de Champigneulles-Nancy.",
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "sourceIds": [
+        "src-camp-genealogie-lorraine-174"
+      ]
+    },
+    {
+      "id": "julien-franck",
+      "status": "publie",
+      "name": "Julien Franck",
+      "roles": [
+        "médecin",
+        "ancien combattant",
+        "victime de la Shoah"
+      ],
+      "dates": {
+        "start": 1879,
+        "end": 1944,
+        "label": "17 juillet 1879 – 19 avril 1944",
+        "certainty": "plausible"
+      },
+      "summary": "Né à Champigneulles, médecin-major blessé à la butte de Tahure en 1915 et chevalier de la Légion d’honneur (1925). Il refuse de quitter la commune pendant l’Occupation pour continuer à soigner ses patients. Arrêté avec son épouse et déporté par Écrouves et Drancy, il meurt à Auschwitz le 19 avril 1944. Le collège situé rue de Nancy porte son nom.",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-camp-wp-personnalites"
+      ]
+    },
+    {
+      "id": "marcel-prenant",
+      "status": "publie",
+      "name": "Marcel Prenant",
+      "roles": [
+        "zoologiste",
+        "parasitologiste",
+        "résistant",
+        "député"
+      ],
+      "dates": {
+        "start": 1893,
+        "end": 1983,
+        "label": "25 janvier 1893 – 15 juillet 1983",
+        "certainty": "atteste"
+      },
+      "summary": "Né à Champigneulles, biologiste et professeur de zoologie, engagé dans la Résistance et décoré de la Croix de guerre 1914–1918 puis fait commandeur de la Légion d’honneur en 1945. Il siège comme député de novembre 1945 à juin 1946 et publie ses mémoires « Toute une vie à gauche » en 1980.",
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-camp-assemblee-prenant"
+      ]
+    },
+    {
+      "id": "jean-scherbeck",
+      "status": "publie",
+      "name": "Jean Scherbeck",
+      "roles": [
+        "photographe",
+        "dessinateur",
+        "peintre portraitiste"
+      ],
+      "dates": {
+        "start": 1898,
+        "end": 1989,
+        "label": "2 juin 1898 – 9 décembre 1989",
+        "certainty": "plausible"
+      },
+      "summary": "Né à Champigneulles et formé à Nancy auprès d’Émile Friant et d’Henri Royer, Jean Scherbeck laisse une œuvre de portraits dessinés, peints et photographiés marquée par la Lorraine. Une rue de la commune porte son nom.",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-camp-wp-personnalites"
+      ]
+    },
+    {
+      "id": "saint-just-pequart",
+      "status": "publie",
+      "name": "Saint-Just Péquart",
+      "roles": [
+        "industriel",
+        "archéologue préhistorien",
+        "mécène"
+      ],
+      "dates": {
+        "start": 1881,
+        "end": 1944,
+        "label": "15 mars 1881 – 11 septembre 1944",
+        "certainty": "plausible"
+      },
+      "summary": "Avec son épouse Marthe, il vit dans la propriété de la Haute Rive à Champigneulles et compte parmi les principaux mécènes du monument aux morts (1922–1923). Célèbre pour ses fouilles mésolithiques et paléolithiques (Téviec, Hœdic, Mas-d’Azil), il préside la Société préhistorique française en 1935. Engagé dans la Milice en 1943, il est arrêté et exécuté après un jugement sommaire à Montpellier le 11 septembre 1944.",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles",
+        "monument-aux-morts"
+      ],
+      "sourceIds": [
+        "src-camp-wp-personnalites"
+      ]
+    },
+    {
+      "id": "fernande-volral",
+      "status": "publie",
+      "name": "Fernande Volral",
+      "roles": [
+        "résistante belge"
+      ],
+      "dates": {
+        "start": 1920,
+        "end": 1944,
+        "label": "7 octobre 1920 – 7 août 1944",
+        "certainty": "plausible"
+      },
+      "summary": "Née à Champigneulles, elle s’engage en Belgique dès 1941 comme agent de liaison des partisans armés et participe à des actions de sabotage. Arrêtée en février 1943, déportée en Allemagne et condamnée à mort, elle est exécutée à Wolfenbüttel le 7 août 1944 à vingt-trois ans. Des rues de Jette et de Charleroi portent son nom.",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-camp-wp-personnalites"
+      ]
+    },
+    {
+      "id": "elise-fischer",
+      "status": "publie",
+      "name": "Élise Fischer",
+      "roles": [
+        "journaliste",
+        "romancière"
+      ],
+      "dates": {
+        "start": 1948,
+        "end": 2023,
+        "label": "13 juillet 1948 – 25 décembre 2023",
+        "certainty": "plausible"
+      },
+      "summary": "Née Monique Mathiot à Champigneulles dans une famille d’ouvrier sidérurgiste, journaliste et romancière, elle a ancré de nombreux récits dans la Lorraine industrielle et populaire.",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-camp-wp-personnalites"
+      ]
+    },
+    {
+      "id": "charles-roos",
+      "status": "publie",
+      "name": "Charles (Karl) Roos",
+      "roles": [
+        "enseignant",
+        "homme politique alsacien"
+      ],
+      "dates": {
+        "start": 1878,
+        "end": 1940,
+        "label": "7 septembre 1878 – 7 février 1940",
+        "certainty": "plausible"
+      },
+      "summary": "Homme politique et figure du mouvement autonomiste alsacien, condamné à mort pour espionnage pendant la Drôle de guerre et fusillé sur le terrain militaire de Champigneulles le 7 février 1940. Les historiens débattent encore de la solidité des preuves retenues lors de ce procès.",
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-camp-wp-personnalites"
+      ]
+    },
+    {
+      "id": "joseph-geant",
+      "status": "publie",
+      "name": "Joseph Géant",
+      "roles": [
+        "facteur d’orgues"
+      ],
+      "dates": {
+        "start": 1850,
+        "end": 1850,
+        "label": "actif en 1850",
+        "certainty": "atteste"
+      },
+      "summary": "Facteur d’orgues auteur de l’instrument installé en 1850 dans l’église Saint-Epvre de Champigneulles, ensuite remanié par Jean Blési en 1885 et restauré en 2008.",
+      "certainty": "atteste",
+      "placeIds": [
+        "eglise-saint-epvre"
+      ],
+      "sourceIds": [
+        "src-camp-orgues-saint-epvre"
+      ]
+    },
+    {
+      "id": "jacques-chambrette",
+      "status": "publie",
+      "name": "Jacques Chambrette (père)",
+      "roles": [
+        "maître faïencier"
+      ],
+      "dates": {
+        "start": 1684,
+        "end": 1751,
+        "label": "1684 – 1751",
+        "certainty": "plausible"
+      },
+      "summary": "Maître faïencier lié à l’implantation au début du XVIIIe siècle de la manufacture de faïence de Champigneulles, avant le développement des manufactures de Lunéville et de Saint-Clément.",
+      "certainty": "plausible",
+      "placeIds": [
+        "faiencerie",
+        "chateau-de-bas"
+      ],
+      "sourceIds": [
+        "src-camp-aloraf-2018",
+        "src-frise-faience-histoire"
+      ]
+    },
+    {
+      "id": "pierre-die-malet",
+      "status": "publie",
+      "name": "Pierre Dié Malet",
+      "roles": [
+        "héraldiste",
+        "créateur du blason communal"
+      ],
+      "dates": {
+        "start": 1966,
+        "end": 1966,
+        "label": "1966 (adoption du blason)",
+        "certainty": "atteste"
+      },
+      "summary": "Créateur du blason de Champigneulles adopté par la commune en 1966, associant les armes de la Lorraine, le sanglier de la forêt de Haye, l’anneau de saint Arnoul et la devise « Caritas Pietas ».",
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-camp-armorial-1966"
+      ]
+    },
+    {
+      "id": "laurent-oberlin",
+      "status": "publie",
+      "name": "Laurent Oberlin (dit Bernard)",
+      "roles": [
+        "résistant FTP"
+      ],
+      "dates": {
+        "start": 1903,
+        "end": 1943,
+        "label": "11 août 1903 – 12 juin 1943",
+        "certainty": "atteste"
+      },
+      "summary": "Né à Champigneulles, membre du groupe de résistants FTP de Marcel Simon. Condamné et fusillé à La Malpierre le 12 juin 1943.",
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles",
+        "monument-malepierre"
+      ],
+      "sourceIds": [
+        "src-camp-maitron-malpierre"
+      ]
+    },
+    {
+      "id": "jean-maquinet",
+      "status": "publie",
+      "name": "Jean Eugène Maquinet",
+      "roles": [
+        "cheminot SNCF",
+        "résistant FTPF"
+      ],
+      "dates": {
+        "start": 1912,
+        "end": 1944,
+        "label": "23 novembre 1912 – 19 mai 1944",
+        "certainty": "atteste"
+      },
+      "summary": "Né à Champigneulles, aide-ouvrier ajusteur à la SNCF et membre des Francs-tireurs et partisans français. Il est fusillé à La Malpierre le 19 mai 1944 lors d’une exécution collective visant de nombreux cheminots résistants.",
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles",
+        "monument-malepierre",
+        "gare"
+      ],
+      "sourceIds": [
+        "src-camp-maitron-malpierre"
       ]
     }
   ],
@@ -5835,6 +7114,291 @@
       ],
       "sourceIds": [
         "src-r27"
+      ]
+    },
+    {
+      "id": "recit-asteroide-18634",
+      "status": "publie",
+      "title": "Un astéroïde nommé Champigneulles",
+      "kind": "anecdote",
+      "body": "Le 2 mars 1998, depuis l’observatoire de Caussols dans les Alpes-Maritimes, le programme franco-allemand OCA-DLR Asteroid Survey (ODAS) repère un petit corps rocheux de la ceinture principale, provisoirement immatriculé 1998 EQ1. Baptisé (18634) Champigneulles, il accomplit un tour du Soleil en 4,35 ans environ. La même nuit d’observation a donné naissance à trois voisins célèbres dans le ciel du Bassin de Pompey : (18635) Frouard, (18636) Villedepompey et (18637) Liverdun.",
+      "dates": {
+        "start": 1998,
+        "end": 1998,
+        "label": "2 mars 1998",
+        "certainty": "atteste"
+      },
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "periodIds": [
+        "xxe"
+      ],
+      "sourceIds": [
+        "src-camp-wp-asteroide"
+      ]
+    },
+    {
+      "id": "recit-plante-de-reims",
+      "status": "publie",
+      "title": "La « Plante de Reims », le vin du comte de Fontenoy",
+      "kind": "anecdote",
+      "body": "Au début du XVIIIe siècle, lorsque le comte de Fontenoy fait aménager le Château de Bas, il commande un cépage venu de Champagne connu sous le nom de « Plante de Reims ». Selon les notices patrimoniales locales, le duc Léopold y vient volontiers avec sa cour pour goûter ce vin de Champigneulles, produit au milieu d’un domaine presque autonome réunissant moulin, potager, bergerie, papeterie, tuilerie et faïencerie.",
+      "dates": {
+        "start": 1711,
+        "end": 1729,
+        "label": "Début du XVIIIe siècle",
+        "certainty": "plausible"
+      },
+      "certainty": "plausible",
+      "placeIds": [
+        "chateau-de-bas",
+        "parc-chateau-de-bas"
+      ],
+      "periodIds": [
+        "epoque-moderne"
+      ],
+      "sourceIds": [
+        "src-ot-chateau-bas"
+      ]
+    },
+    {
+      "id": "recit-tour-de-france-brasserie",
+      "status": "publie",
+      "title": "« La reine des bières parraine la Petite Reine »",
+      "kind": "anecdote",
+      "body": "Entre 1949 et 1965, la brasserie de Champigneulles associe son image au Tour de France cycliste avec un slogan resté dans les mémoires : « La reine des bières parraine la Petite Reine ». Quelques années plus tard, en 1968, la marque sponsorise aussi les Jeux olympiques d’hiver de Grenoble, avant que l’évolution de la législation n’éloigne la publicité pour la bière alcoolisée des compétitions sportives.",
+      "dates": {
+        "start": 1949,
+        "end": 1968,
+        "label": "1949–1968",
+        "certainty": "plausible"
+      },
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "periodIds": [
+        "xxe"
+      ],
+      "sourceIds": [
+        "src-camp-wp-brasserie",
+        "src-frise-brasserie-mairie"
+      ]
+    },
+    {
+      "id": "recit-brasserie-cheval-philippe",
+      "status": "publie",
+      "title": "La jument « Philippe » cachée pendant l’Occupation",
+      "kind": "anecdote",
+      "body": "Selon le récit publié par la mairie de Champigneulles, après la réquisition d’une partie des camions et chevaux de la brasserie en 1939, les occupants veulent saisir les derniers attelages. Les ouvriers auraient dissimulé des chevaux dans les caves, ne présentant aux autorités que « la Philippe », une vieille jument de vingt ans qui finit pourtant elle aussi par être réquisitionnée.",
+      "dates": {
+        "start": 1940,
+        "end": 1944,
+        "label": "Seconde Guerre mondiale",
+        "certainty": "plausible"
+      },
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "periodIds": [
+        "xxe"
+      ],
+      "sourceIds": [
+        "src-frise-brasserie-mairie"
+      ]
+    },
+    {
+      "id": "recit-orgue-saint-epvre",
+      "status": "publie",
+      "title": "L’orgue de Joseph Géant à Saint-Epvre",
+      "kind": "recit",
+      "body": "Installé en 1850 par le facteur Joseph Géant, le grand orgue de l’église Saint-Epvre a été profondément transformé en 1885 par Jean Blési. Restauré en 2008 par Yves Koenig et Jean-Louis Helleringer, puis relevé en 2024, l’instrument conserve deux claviers (Grand-Orgue et Récit expressif) et un pédalier qui accompagnent toujours la vie paroissiale.",
+      "dates": {
+        "start": 1850,
+        "end": 2024,
+        "label": "1850–2024",
+        "certainty": "atteste"
+      },
+      "certainty": "atteste",
+      "placeIds": [
+        "eglise-saint-epvre"
+      ],
+      "periodIds": [
+        "xixe"
+      ],
+      "sourceIds": [
+        "src-camp-orgues-saint-epvre"
+      ]
+    },
+    {
+      "id": "recit-site-classe-1955",
+      "status": "publie",
+      "title": "Le classement du Château du Bas en 1955",
+      "kind": "recit",
+      "body": "Par arrêté ministériel signé à Paris le 15 mai 1955, l’État classe parmi les sites pittoresques de Meurthe-et-Moselle le Château du Bas et la partie de son parc appartenant à la commune. L’acte original, conservé et diffusé par la DREAL Grand Est, fait suite à l’avis de la Commission des Sites du 9 juillet 1953 et à l’adhésion du conseil municipal le 22 août 1953 ; il énumère précisément les parcelles 251 à 263 de la section F.",
+      "dates": {
+        "start": 1955,
+        "end": 1955,
+        "label": "15 mai 1955",
+        "certainty": "atteste"
+      },
+      "certainty": "atteste",
+      "placeIds": [
+        "chateau-de-bas",
+        "parc-chateau-de-bas"
+      ],
+      "periodIds": [
+        "xxe"
+      ],
+      "sourceIds": [
+        "src-camp-dreal-arrete-1955"
+      ]
+    },
+    {
+      "id": "recit-malpierre-maitron",
+      "status": "publie",
+      "title": "La Malpierre : les noms conservés par Le Maitron",
+      "kind": "recit",
+      "body": "Dans cette clairière isolée de la forêt de Haye, le monument rappelle la mémoire de 63 résistants fusillés selon la synthèse monumentale courante, tandis que le dictionnaire biographique Le Maitron (Huma-Num / CNRS) rattache 65 notices à Champigneulles et La Malpierre. Parmi eux figurent onze cheminots du groupe Buffard-Gambetta ainsi que deux natifs de la commune : Laurent Oberlin, exécuté le 12 juin 1943, et Jean Eugène Maquinet, fusillé le 19 mai 1944.",
+      "dates": {
+        "start": 1941,
+        "end": 1944,
+        "label": "1941–1944",
+        "certainty": "atteste"
+      },
+      "certainty": "atteste",
+      "placeIds": [
+        "monument-malepierre"
+      ],
+      "periodIds": [
+        "xxe"
+      ],
+      "sourceIds": [
+        "src-camp-maitron-malpierre",
+        "src-wp-champigneulles"
+      ]
+    },
+    {
+      "id": "recit-brasserie-1897-chiffres",
+      "status": "publie",
+      "title": "Les débuts de la brasserie : des chiffres à recouper",
+      "kind": "recit",
+      "body": "Fondée le 20 juin 1897 par Antoine Trampitsch et Victor Hinzelin, directeur du journal L’Impartial de l’Est, la brasserie s’appuie sur un embranchement ferroviaire pensé dès l’origine. Quelques écarts subsistent entre les récits publiés : le capital de départ est donné pour 700 000 francs (1 400 actions) dans Généalogie Lorraine n° 174 et pour un million de francs sur le site municipal ; le rapprochement entre la SEB et Kronenbourg est daté de 1986 ou 1987, et la reprise par TCB Beverages de 2006 ou 2007. Les statuts et bilans déposés en archives permettront de trancher.",
+      "dates": {
+        "start": 1897,
+        "end": 2007,
+        "label": "1897–2007",
+        "certainty": "plausible"
+      },
+      "certainty": "plausible",
+      "placeIds": [
+        "brasserie"
+      ],
+      "periodIds": [
+        "xixe"
+      ],
+      "sourceIds": [
+        "src-camp-genealogie-lorraine-174",
+        "src-frise-brasserie-mairie",
+        "src-camp-wp-brasserie",
+        "src-camp-limedia-blog-brasserie"
+      ]
+    },
+    {
+      "id": "recit-gare-etoile-ferroviaire",
+      "status": "publie",
+      "title": "Quand Champigneulles était une gare de bifurcation",
+      "kind": "recit",
+      "body": "Aujourd’hui simple halte entre Nancy et Frouard (26 322 voyageurs en 2025), la gare de Champigneulles fut longtemps un nœud ferroviaire important. Après l’ouverture de la ligne Paris–Strasbourg entre Nancy et Frouard le 10 juillet 1850, elle voit partir la ligne vers Château-Salins et Sarralbe (21 juin 1873), puis celle vers Houdemont (16 mai 1881). Son bâtiment voyageurs de style « Est » a été démoli, mais le tracé des anciennes voies subsiste en partie depuis 2008 grâce à la voie verte de la vallée de l’Amezule.",
+      "dates": {
+        "start": 1850,
+        "end": 2025,
+        "label": "1850–2025",
+        "certainty": "plausible"
+      },
+      "certainty": "plausible",
+      "placeIds": [
+        "gare"
+      ],
+      "periodIds": [
+        "xixe"
+      ],
+      "sourceIds": [
+        "src-camp-wp-gare",
+        "src-camp-wp-lignes"
+      ]
+    },
+    {
+      "id": "recit-crash-trois-fourchons-1926",
+      "status": "publie",
+      "title": "Un avion du 21e régiment tombe aux Trois-Fourchons",
+      "kind": "anecdote",
+      "body": "Le matin du 29 juillet 1926, un Breguet 16 BN 2 du 21e régiment d’aviation de bombardement de nuit basé à Nancy-Essey décolle pour une mission d’observation vers Toul. Pris dans de gros nuages et un vent violent au-dessus de la forêt de Haye, l’appareil pique et s’écrase dans le sous-bois dense des Trois-Fourchons, sur le territoire de Champigneulles. Le sergent Cros et le sous-lieutenant Charles Marcieux sont tués sur le coup ; le dossier militaire et la presse de juillet 1926 restent à consulter pour confirmer les circonstances.",
+      "dates": {
+        "start": 1926,
+        "end": 1926,
+        "label": "29 juillet 1926",
+        "certainty": "plausible"
+      },
+      "certainty": "plausible",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "periodIds": [
+        "xxe"
+      ],
+      "sourceIds": [
+        "src-camp-albindenis-1926"
+      ]
+    },
+    {
+      "id": "recit-blason-1966",
+      "status": "publie",
+      "title": "Lire le blason de Champigneulles",
+      "kind": "recit",
+      "body": "Adopté en 1966 et dessiné par Pierre Dié Malet, le blason communal résume plusieurs siècles d’histoire locale : l’aigle d’argent tient l’anneau d’or de saint Arnoul (lié à la légende du miracle de la bière) au-dessus d’une bande ondulée évoquant les cours d’eau, d’une hure de sanglier rappelant la forêt de Haye, d’une épée et d’un râteau, le tout accompagné de la mention « CARITAS PIETAS ».",
+      "dates": {
+        "start": 1966,
+        "end": 1966,
+        "label": "1966",
+        "certainty": "atteste"
+      },
+      "certainty": "atteste",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "periodIds": [
+        "xxe"
+      ],
+      "sourceIds": [
+        "src-camp-armorial-1966"
+      ]
+    },
+    {
+      "id": "recit-siderurgie-xixe",
+      "status": "publie",
+      "title": "Des hauts-fourneaux avant la brasserie",
+      "kind": "recit",
+      "body": "Bien avant la grande brasserie de 1897, Champigneulles connaît un essor sidérurgique marqué. Repris par Karcher et Westermann avant 1862, puis renforcés par un haut-fourneau Vivenot-Lamy en 1867, les établissements emploient jusqu’à 300 ouvriers aux hauts-fourneaux et fonderies en 1880 et plus de 400 aux forges et laminoirs d’après la notice communale de 1888. Après le rachat de Liverdun en 1881 et une fusion en 1887 avec la Société Métallurgique de Haute Moselle, l’usine ferme face à la crise métallurgique en 1888.",
+      "dates": {
+        "start": 1862,
+        "end": 1888,
+        "label": "1862–1888",
+        "certainty": "plausible"
+      },
+      "certainty": "plausible",
+      "placeIds": [
+        "forges-hauts-fourneaux"
+      ],
+      "periodIds": [
+        "xixe"
+      ],
+      "sourceIds": [
+        "src-camp-industrie-lu",
+        "src-a05"
       ]
     }
   ],
@@ -6439,6 +8003,195 @@
       ],
       "sourceIds": [
         "src-naudin-c42-z01-01"
+      ]
+    },
+    {
+      "id": "doc-camp-arrete-1955",
+      "status": "publie",
+      "title": "Arrêté ministériel de classement du Château du Bas (15 mai 1955)",
+      "kind": "acte",
+      "date": {
+        "start": 1955,
+        "end": 1955,
+        "label": "15 mai 1955",
+        "certainty": "atteste"
+      },
+      "url": "https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/sitec_arrete_sc54115a.pdf",
+      "holder": "DREAL Grand Est / Ministère de l’Éducation nationale",
+      "reference": "SC54115A · Section F, parcelles 251 à 263",
+      "availability": "en_ligne",
+      "rights": "Document administratif public.",
+      "placeIds": [
+        "chateau-de-bas",
+        "parc-chateau-de-bas"
+      ],
+      "sourceIds": [
+        "src-camp-dreal-arrete-1955"
+      ]
+    },
+    {
+      "id": "doc-camp-fonds-geindre-227j",
+      "status": "publie",
+      "title": "Fonds Lucien Geindre — Répertoire numérique (227 J 1–6)",
+      "kind": "archive",
+      "date": {
+        "start": 1871,
+        "end": 1999,
+        "label": "1871–1999 (inventaire 2022)",
+        "certainty": "atteste"
+      },
+      "url": "https://francearchives.gouv.fr/fr/findingaid/431c9379409087fd20d0d74812629560e30055d3",
+      "holder": "Archives départementales de Meurthe-et-Moselle",
+      "reference": "227 J 1–6 · FRAD054_0000000624 · 0,60 ml",
+      "availability": "a_obtenir",
+      "rights": "Licence Ouverte Etalab 2.0 pour la notice ; archives privées communicables en accès libre.",
+      "placeIds": [
+        "champigneulles",
+        "au-sarrazin"
+      ],
+      "sourceIds": [
+        "src-camp-geindre-227j"
+      ]
+    },
+    {
+      "id": "doc-camp-disser-2024",
+      "status": "publie",
+      "title": "A. Disser, Le val Saint-Barthélemy au XIVe siècle, témoin matériel d’initiatives techniques en métallurgie (2024)",
+      "kind": "autre",
+      "date": {
+        "start": 2024,
+        "end": 2024,
+        "label": "25 juin 2024",
+        "certainty": "atteste"
+      },
+      "url": "https://hal.science/hal-04627723v1",
+      "holder": "HAL / CNRS IRAMAT UMR 7065 / Inrap",
+      "reference": "hal-04627723v1 · École d’été THEMTECH, EPFL Lausanne",
+      "availability": "en_ligne",
+      "rights": "HAL Authorization.",
+      "placeIds": [
+        "noirval-bonnefontaine",
+        "saint-barthelemy"
+      ],
+      "sourceIds": [
+        "src-camp-hal-disser-2024"
+      ]
+    },
+    {
+      "id": "doc-camp-tereygeol-2016",
+      "status": "publie",
+      "title": "F. Téreygeol, Rapport d’expertise — Bonnefontaine (2016)",
+      "kind": "rapport",
+      "date": {
+        "start": 2016,
+        "end": 2016,
+        "label": "2016",
+        "certainty": "atteste"
+      },
+      "url": "https://shs.hal.science/halshs-02532321v1",
+      "holder": "HAL / CNRS",
+      "reference": "halshs-02532321v1",
+      "availability": "a_obtenir",
+      "rights": "Notice publique ; texte intégral non déposé.",
+      "placeIds": [
+        "noirval-bonnefontaine"
+      ],
+      "sourceIds": [
+        "src-camp-hal-tereygeol-2016"
+      ]
+    },
+    {
+      "id": "doc-camp-rosen-2018",
+      "status": "publie",
+      "title": "J. Rosen, Faïences à décor polychrome de Saint-Cloud et de Champigneulles au début du XVIIIe siècle (2018)",
+      "kind": "autre",
+      "date": {
+        "start": 2018,
+        "end": 2018,
+        "label": "2018",
+        "certainty": "atteste"
+      },
+      "url": "https://shs.hal.science/halshs-02479293v1",
+      "holder": "La Lettre de la Céramique, vol. 45, p. 18–21",
+      "reference": "halshs-02479293v1",
+      "availability": "a_obtenir",
+      "rights": "Notice publique ; texte intégral non déposé.",
+      "placeIds": [
+        "faiencerie"
+      ],
+      "sourceIds": [
+        "src-camp-hal-rosen-2018"
+      ]
+    },
+    {
+      "id": "doc-camp-genealogie-lorraine-174",
+      "status": "publie",
+      "title": "J. Guerlot, « Les grandes Brasseries de Champigneulles », Généalogie Lorraine n° 174 (mai 2022)",
+      "kind": "pdf",
+      "date": {
+        "start": 2022,
+        "end": 2022,
+        "label": "Mai 2022",
+        "certainty": "atteste"
+      },
+      "url": "https://www.genealogie-lorraine.fr/file/revue/174%20Genealogie%20Lorraine.pdf",
+      "holder": "Union des Cercles Généalogiques Lorrains",
+      "reference": "Généalogie Lorraine n° 174, p. 9–10",
+      "availability": "en_ligne",
+      "rights": "Consultation en ligne ; droits réservés à l’éditeur.",
+      "placeIds": [
+        "brasserie",
+        "chateau-de-bas"
+      ],
+      "sourceIds": [
+        "src-camp-genealogie-lorraine-174"
+      ]
+    },
+    {
+      "id": "doc-camp-geindre-stanislas",
+      "status": "publie",
+      "title": "Nécrologie de Lucien Geindre (coupure conservée par l’Académie de Stanislas)",
+      "kind": "pdf",
+      "date": {
+        "start": 2012,
+        "end": 2012,
+        "label": "2012",
+        "certainty": "atteste"
+      },
+      "url": "https://www.academie-stanislas.org/academiestanislas/images/Archives/G/Geindre.pdf",
+      "holder": "Académie de Stanislas, Nancy",
+      "reference": "Archives / G / Geindre.pdf",
+      "availability": "en_ligne",
+      "rights": "Consultation en ligne ; droits de l’éditeur d’origine non précisés.",
+      "placeIds": [
+        "champigneulles",
+        "au-sarrazin"
+      ],
+      "sourceIds": [
+        "src-camp-geindre-stanislas"
+      ]
+    },
+    {
+      "id": "doc-camp-maitron-malpierre",
+      "status": "publie",
+      "title": "Le Maitron — Répertoire des fusillés et exécutés à Champigneulles, La Malpierre",
+      "kind": "autre",
+      "date": {
+        "start": 1941,
+        "end": 1944,
+        "label": "1941–1944 (base consultée 2026)",
+        "certainty": "atteste"
+      },
+      "url": "https://maitron.fr/ylieuxdexecutionsetoudemassacr/champigneulles-la-malpierre-meurthe-et-moselle/",
+      "holder": "Le Maitron / UAR 2028 Huma-Num CNRS",
+      "reference": "65 notices biographiques",
+      "availability": "en_ligne",
+      "rights": "Tous droits réservés au Maitron ; lien externe.",
+      "placeIds": [
+        "monument-malepierre"
+      ],
+      "sourceIds": [
+        "src-camp-maitron-malpierre"
       ]
     }
   ],
@@ -8683,6 +10436,242 @@
       ],
       "sourceIds": [
         "src-naudin-c42-z01-01"
+      ]
+    },
+    {
+      "id": "photo-chateau-bas-porche-2014",
+      "status": "publie",
+      "kind": "photo_contemporaine",
+      "title": "Porche du Château de Bas",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Porche_08637.JPG/1280px-Porche_08637.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porche_08637.JPG",
+      "alt": "Porche d’entrée du Château de Bas à Champigneulles",
+      "caption": "Photographie de janvier 2014.",
+      "dateLabel": "Janvier 2014",
+      "year": 2014,
+      "author": "G.Garitan",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "placeIds": [
+        "chateau-de-bas"
+      ],
+      "sourceIds": [
+        "src-commons"
+      ]
+    },
+    {
+      "id": "photo-parc-chateau-panorama-2022",
+      "status": "publie",
+      "kind": "photo_contemporaine",
+      "title": "Vue panoramique du parc du Château de Bas",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Champigneulles_parc_1150425.jpg/1280px-Champigneulles_parc_1150425.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Champigneulles_parc_1150425.jpg",
+      "alt": "Allées et pelouses du parc du Château de Bas à Champigneulles",
+      "caption": "Photographie du 28 juillet 2022.",
+      "dateLabel": "28 juillet 2022",
+      "year": 2022,
+      "author": "G.Garitan",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "placeIds": [
+        "parc-chateau-de-bas"
+      ],
+      "sourceIds": [
+        "src-commons"
+      ]
+    },
+    {
+      "id": "photo-parc-bellefontaine-06777",
+      "status": "publie",
+      "kind": "photo_contemporaine",
+      "title": "Parc du château côté Bellefontaine",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Parc_Bellefontaine_06777.JPG/1280px-Parc_Bellefontaine_06777.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Parc_Bellefontaine_06777.JPG",
+      "alt": "Vue du parc à Champigneulles vers Bellefontaine",
+      "caption": "Photographie du 3 janvier 2014.",
+      "dateLabel": "3 janvier 2014",
+      "year": 2014,
+      "author": "G.Garitan",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "placeIds": [
+        "parc-chateau-de-bas",
+        "chateau-de-haut"
+      ],
+      "sourceIds": [
+        "src-commons"
+      ]
+    },
+    {
+      "id": "photo-pot-pharmacie-lorrain-1",
+      "status": "publie",
+      "kind": "document",
+      "title": "Pot de pharmacie attribué à Champigneulles (Musée lorrain)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Pot_pharmacie_Champigneulles_08965.JPG/1280px-Pot_pharmacie_Champigneulles_08965.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pot_pharmacie_Champigneulles_08965.JPG",
+      "alt": "Pot de pharmacie en faïence exposé au Musée lorrain, attribué à Champigneulles",
+      "caption": "Faïence présentée au Musée lorrain (Nancy). L’attribution exclusive à Champigneulles plutôt qu’à Lunéville reste discutée par les spécialistes.",
+      "dateLabel": "14 janvier 2014 (cliché)",
+      "year": 2014,
+      "author": "G.Garitan",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "placeIds": [
+        "faiencerie"
+      ],
+      "sourceIds": [
+        "src-commons-faience",
+        "src-frise-faience-production"
+      ]
+    },
+    {
+      "id": "photo-pot-pharmacie-lorrain-2",
+      "status": "publie",
+      "kind": "document",
+      "title": "Second pot de pharmacie attribué à Champigneulles (Musée lorrain)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Pot_pharmacie_Champigneulles_08967.JPG/1280px-Pot_pharmacie_Champigneulles_08967.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pot_pharmacie_Champigneulles_08967.JPG",
+      "alt": "Second pot de pharmacie en faïence exposé au Musée lorrain, attribué à Champigneulles",
+      "caption": "Autre pièce de la vitrine consacrée aux faïences lorraines au Musée lorrain.",
+      "dateLabel": "14 janvier 2014 (cliché)",
+      "year": 2014,
+      "author": "G.Garitan",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "placeIds": [
+        "faiencerie"
+      ],
+      "sourceIds": [
+        "src-commons-faience",
+        "src-frise-faience-production"
+      ]
+    },
+    {
+      "id": "photo-chauffe-main-commercy-2019",
+      "status": "publie",
+      "kind": "document",
+      "title": "Chauffe-main en faïence attribué à Champigneulles (Musée de Commercy)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Chauffe_main_champigneulles_83927.jpg/1280px-Chauffe_main_champigneulles_83927.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chauffe_main_champigneulles_83927.jpg",
+      "alt": "Chauffe-main en faïence attribué à Champigneulles, conservé au musée de Commercy",
+      "caption": "Objet exposé au musée de la Céramique et de l’Ivoire de Commercy.",
+      "dateLabel": "21 avril 2019 (cliché)",
+      "year": 2019,
+      "author": "G.Garitan",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "placeIds": [
+        "faiencerie"
+      ],
+      "sourceIds": [
+        "src-commons-faience"
+      ]
+    },
+    {
+      "id": "photo-plaque-emaillee-cc0-2012",
+      "status": "publie",
+      "kind": "document",
+      "title": "Plaque émaillée publicitaire « Bière de Champigneulles »",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Biere_de_Champigneulles_enamel_advert_sign.JPG/1280px-Biere_de_Champigneulles_enamel_advert_sign.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Biere_de_Champigneulles_enamel_advert_sign.JPG",
+      "alt": "Plaque émaillée ancienne pour la bière de Champigneulles",
+      "caption": "Publicité émaillée photographiée le 12 août 2012 (collection du Musée européen de la bière).",
+      "dateLabel": "12 août 2012 (cliché)",
+      "year": 2012,
+      "author": "AlfvanBeem",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "placeIds": [
+        "brasserie"
+      ],
+      "sourceIds": [
+        "src-commons"
+      ]
+    },
+    {
+      "id": "photo-affiche-biere-cc0-2012",
+      "status": "publie",
+      "kind": "document",
+      "title": "Affiche publicitaire de la brasserie de Champigneulles",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Mus%C3%A9e_Europ%C3%A9en_de_la_Bi%C3%A8re_-_Beer_poster_-_Champigneulles.JPG/1280px-Mus%C3%A9e_Europ%C3%A9en_de_la_Bi%C3%A8re_-_Beer_poster_-_Champigneulles.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Europ%C3%A9en_de_la_Bi%C3%A8re_-_Beer_poster_-_Champigneulles.JPG",
+      "alt": "Affiche publicitaire ancienne pour la bière de Champigneulles au Musée européen de la bière",
+      "caption": "Affiche conservée au Musée européen de la bière à Stenay (cliché du 15 août 2012).",
+      "dateLabel": "15 août 2012 (cliché)",
+      "year": 2012,
+      "author": "AlfvanBeem",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "placeIds": [
+        "brasserie"
+      ],
+      "sourceIds": [
+        "src-commons"
+      ]
+    },
+    {
+      "id": "photo-plaque-reine-cc0-2012",
+      "status": "publie",
+      "kind": "document",
+      "title": "Plaque émaillée verticale Champigneulles (Musée de Stenay)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Mus%C3%A9e_Europ%C3%A9en_de_la_Bi%C3%A8re_-_Champigneulles_enamel_advertising_sign.JPG/1280px-Mus%C3%A9e_Europ%C3%A9en_de_la_Bi%C3%A8re_-_Champigneulles_enamel_advertising_sign.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Europ%C3%A9en_de_la_Bi%C3%A8re_-_Champigneulles_enamel_advertising_sign.JPG",
+      "alt": "Plaque publicitaire émaillée verticale de la bière de Champigneulles",
+      "caption": "Pièce publicitaire conservée au Musée européen de la bière à Stenay (cliché du 15 août 2012).",
+      "dateLabel": "15 août 2012 (cliché)",
+      "year": 2012,
+      "author": "AlfvanBeem",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "placeIds": [
+        "brasserie"
+      ],
+      "sourceIds": [
+        "src-commons"
+      ]
+    },
+    {
+      "id": "photo-college-julien-franck-2024",
+      "status": "publie",
+      "kind": "photo_contemporaine",
+      "title": "Collège Julien Franck",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Coll%C3%A8ge_Julien_Franck.jpg/1280px-Coll%C3%A8ge_Julien_Franck.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Coll%C3%A8ge_Julien_Franck.jpg",
+      "alt": "Façade du collège Julien Franck rue de Nancy à Champigneulles",
+      "caption": "Établissement nommé en hommage au docteur Julien Franck (1879–1944), situé rue de Nancy où se trouvait son cabinet. Cliché du 21 mars 2024.",
+      "dateLabel": "21 mars 2024",
+      "year": 2024,
+      "author": "Contributeur Wikimedia Commons",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "placeIds": [
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-commons",
+        "src-camp-wp-personnalites"
+      ]
+    },
+    {
+      "id": "photo-place-trampitsch-2014",
+      "status": "publie",
+      "kind": "photo_contemporaine",
+      "title": "Plaque de la place Antoine Trampitsch",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Stra%C3%9Fenschild_%22Place_Antoine_Trampitsch%22%2C_photo_Lea_Colombain.jpg/1280px-Stra%C3%9Fenschild_%22Place_Antoine_Trampitsch%22%2C_photo_Lea_Colombain.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fenschild_%22Place_Antoine_Trampitsch%22,_photo_Lea_Colombain.jpg",
+      "alt": "Plaque de rue de la place Antoine Trampitsch à Champigneulles",
+      "caption": "Hommage urbain au cofondateur de la brasserie de Champigneulles (1860–1940). Cliché du 28 octobre 2014.",
+      "dateLabel": "28 octobre 2014",
+      "year": 2014,
+      "author": "Lea Colombain",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "placeIds": [
+        "brasserie",
+        "champigneulles"
+      ],
+      "sourceIds": [
+        "src-commons"
       ]
     }
   ],

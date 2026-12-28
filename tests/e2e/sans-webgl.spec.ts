@@ -26,3 +26,11 @@ test('sans WebGL : les fonds IGN sont demandés et les couches raster restent s�
   await expect(page.getByRole('radio', { name: 'Plan IGN' })).toBeChecked();
   await expect(page.getByRole('checkbox', { name: /Relief 3D/ })).toHaveCount(0);
 });
+
+test('accueil sans WebGL : image du livre et liens, sans commande inutile', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('img', { name: /Un grand livre relié de cuir vert/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Ouvrir le livre' })).toHaveCount(0);
+  await page.getByRole('link', { name: 'Parcourir les époques' }).click();
+  await expect(page).toHaveURL(/\/epoques$/);
+});

@@ -11,7 +11,7 @@ Statuts :
   ou couvert par un manifeste de lot en revue (ex. Paléolithique supérieur) ;
 - archive_documentaire : original conservé dans resources/ ou docs/, référencé
   par une notice (document, source, manifeste) mais non diffusé dans l'application ;
-- interne_projet : visuel de marque, maquette, capture d'écran ou média du prototype ;
+- interne_projet : visuel de marque, maquette, capture d'écran, texture du livre de l'accueil ou média du prototype ;
 - orphelin : aucun rattachement trouvé (doit rester vide ; signalé sinon).
 
 Usage : python3 -I scripts/audit-iconographie.py
@@ -27,7 +27,7 @@ IMG = re.compile(r'\.(png|jpe?g|webp|gif|svg|tiff?)$', re.I)
 SKIP_DIRS = {'.git', 'node_modules', 'dist', '.vibe', 'test-results', 'playwright-report', 'var', 'qa'}
 INTERNAL_PREFIXES = (
     'assets/', 'docs/app-captures/', 'docs/captures/', 'docs/design/',
-    'prototype/', 'frontend/public/', 'public/favicon.svg',
+    'prototype/', 'frontend/public/', 'public/favicon.svg', 'src/ui/livre/assets/',
 )
 
 

@@ -3,7 +3,7 @@
   "version": 1,
   "generatedBy": "scripts/audit-iconographie.py",
   "counts": {
-    "interne_projet": 52,
+    "interne_projet": 68,
     "archive_documentaire": 117,
     "publie": 234,
     "en_attente_validation": 13
@@ -75,6 +75,16 @@
       "reference": "visuel interne (marque, maquette, capture ou prototype)"
     },
     {
+      "path": "docs/captures/v1/desktop-00b-livre-table.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/desktop-00c-livre-xixe.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
       "path": "docs/captures/v1/desktop-01-carte-xixe.png",
       "status": "interne_projet",
       "reference": "visuel interne (marque, maquette, capture ou prototype)"
@@ -116,6 +126,16 @@
     },
     {
       "path": "docs/captures/v1/mobile-00-accueil.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/mobile-00b-livre-table.png",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "docs/captures/v1/mobile-00c-livre-xixe.png",
       "status": "interne_projet",
       "reference": "visuel interne (marque, maquette, capture ou prototype)"
     },
@@ -2088,6 +2108,66 @@
       "path": "resources/reconstitutions/revue-2026-12-12/champigneulles-au-sarrazin-vers-0200-vue-immersive-v01.png",
       "status": "en_attente_validation",
       "reference": "lot en revue humaine, non publié (dossier de travail documenté)"
+    },
+    {
+      "path": "src/ui/livre/assets/couverture-normale.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "src/ui/livre/assets/couverture-orm.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "src/ui/livre/assets/couverture.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "src/ui/livre/assets/dos.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "src/ui/livre/assets/fenetre.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "src/ui/livre/assets/papier-normale.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "src/ui/livre/assets/papier.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "src/ui/livre/assets/plan.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "src/ui/livre/assets/portrait-mobile.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "src/ui/livre/assets/portrait.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "src/ui/livre/assets/tranche-normale.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
+    },
+    {
+      "path": "src/ui/livre/assets/tranche.webp",
+      "status": "interne_projet",
+      "reference": "visuel interne (marque, maquette, capture ou prototype)"
     }
   ]
 }

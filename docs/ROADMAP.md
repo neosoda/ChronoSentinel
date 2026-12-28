@@ -118,3 +118,7 @@ Relecture des fiches de lieux, périodes, archives, carte, visionneuses et 36 l�
 - Données : graine régénérée depuis la curation, mentions internes retirées des notices publiques, événements de plusieurs siècles classés dans l'époque qui recouvre le mieux leurs dates (Ve–VIIe siècles à Bellefontaine, XIIIe–XIVe siècles à Noirval, disparition de Saint-Barthélemy). Aucune date ni aucun niveau de preuve modifié.
 - Interface : Zod retiré du chargement public, titres de page et focus clavier à chaque navigation, page « introuvable », documents dans la recherche, image de remplacement dans la visionneuse.
 - Restent ouverts : accord de diffusion des cartes des Naudin (CHR), calage du cadastre et du plan de 1820 (#62), usage du dossier `frontend/`, qui n'est pas déployé, passage à TypeScript 7 et `@eslint/js` 10.
+
+## Campagne archives ducales et Résistance — 28/12/2026
+
+37 jalons, 10 personnes et 12 récits ajoutés, corrections sur le moulin de 1184, Voltaire, la Malpierre et la gare. Détail, contradictions et fonds à demander : [journal de la campagne](histoire/CAMPAGNE_2026-12-28.md). Restent ouverts : lecture des PDF de HAL et des cartes postales Limédia, demandes aux archives, géoréférencement.

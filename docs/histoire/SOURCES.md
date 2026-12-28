@@ -239,3 +239,9 @@ Voir [audit et recherche complémentaire](RECHERCHE_COMPLEMENTAIRE_2026-12-12.md
 ## Fonds de la maison forestière de Bellefontaine — 13 décembre 2026
 
 Voir [dossier d'intégration](bellefontaine-fonds-2026-12-13/README.md), [dossier maison forestière](bellefontaine-fonds-2026-12-13/ChronoSentinel-maison-forestiere-bellefontaine.md), [dossier obélisque Lorentz](bellefontaine-fonds-2026-12-13/ChronoSentinel-obelisque-bernard-lorentz.md) et [inventaire des médias](bellefontaine-fonds-2026-12-13/inventaire-medias.json). Sept sources ajoutées dans `data/seed/curation.json` : `src-mf-fonds-local` (deux vues du monument, provenance initiale non établie), `src-mf-morius` (IMAGE’EST, manuscrit Morius 84, 1868), `src-mf-riston-1896` (IMAGE’EST, Victor Riston, FI-0607-1360, notice consultée le 13/12/2026 : « Bellefontaine. La maison forestière. » en marge de la plaque), `src-mf-pisciculture-1904`, `src-mf-pepiniere-1925`, `src-mf-restauration-2026` (L’Est Républicain, 8/12/2026, titre consulté, article réservé aux abonnés) et `src-mf-decret-2013` (Légifrance). Les notices IMAGE’EST sont des notices consultées, pas des originaux acquis. Divergence conservée : pisciculture 1902 (ASP) ou 1903 (notice IMAGE’EST). Huit photographies de la galerie ASP, non datées et sans photographe identifié ; diffusion accordée par Neo le 13/12/2026, licence d’origine non documentée.
+
+## R40 et campagne du 28 décembre 2026
+
+R40 : [Annales de l'Est, 1931, étude sur Liverdun](https://gallica.bnf.fr/ark:/12148/bpt6k115503g/f42.item), vues 42-43 consultées. Charte de fondation de la collégiale en 1184, datée à tort de 1188 par dom Calmet. Remplace la lecture de R32.
+
+Les autres sources nouvelles sont décrites dans `data/seed/curation.json` (vues lues, date de consultation, droits) et commentées dans le [journal de la campagne](CAMPAGNE_2026-12-28.md).

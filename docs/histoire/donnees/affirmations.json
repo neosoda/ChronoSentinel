@@ -359,13 +359,14 @@
     },
     {
       "id": "CH-12",
-      "confidence": "C",
+      "confidence": "B",
       "site": "Champigneulles",
-      "statement": "Attribution du moulin de Campagneio de 1188",
+      "statement": "En 1184, la collégiale de Liverdun reçoit le moulin de Champigneulles, récemment construit",
       "sourceIds": [
+        "R40",
         "R32"
       ],
-      "limits": "Attribution douteuse ; ne pas modéliser."
+      "limits": "Charte longtemps datée de 1188 par erreur. Emplacement du moulin inconnu."
     },
     {
       "id": "CH-13",

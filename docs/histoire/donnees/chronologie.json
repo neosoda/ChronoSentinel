@@ -155,12 +155,12 @@
     },
     {
       "id": "T20",
-      "period": "1188 (attribution douteuse)",
+      "period": "1184",
       "site": "Champigneulles",
       "claimIds": [
         "CH-12"
       ],
-      "confidence": "C"
+      "confidence": "B"
     },
     {
       "id": "T13",

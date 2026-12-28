@@ -24,3 +24,11 @@ Pour le SRA : rapport des Pestiférés/Talinthe (F. Boura, 1986), rapports ancie
 
 ## Références précises — seconde passe (brouillon, non envoyé)
 AD54 : H203 intégral (copie «1430», mémoire de Calmet), H204 scan HD recto-verso et G1029 (1320). SRA/Inrap : F. Boura et al., L'habitat protohistorique de Champigneulles, lotissement de la « Talinthe », 1986, 21 p. et planches ; M. Dohr, M. Leroy et al., Un établissement sidérurgique médiéval : une forge de l'abbaye Saint-Arnould de Metz ?, Inrap, Metz, 2015, 353 p., plans et études p.204–224 et 234–242. Bibliothèques : Bautier 1987 n°51 p.143–144 et apparat ; BM Nancy MS 0595 (0662), BM Épinal ms 58 ; Lepage 1879 p.81–129. Demander conditions de consultation et reproduction, pas de diffusion de coordonnées sensibles. Aucun envoi.
+
+## Compléments du 28/12/2026 (brouillon, non envoyé)
+
+AD54 : B 95, f° 90 (mars 1623) ; B 7276, B 7304 à 7306, B 7319, B 7423 et B 7426 (procès de sorcellerie) ; 10 M 109 (tuilerie).
+
+Bibliothèque municipale de Nancy : Ms. 727 (81), f° 248 ; exemplaires éventuels du *Mémoire sur la terre de Champigneulles* (13 p. in-4°, vers 1758) et du *Recueil de plusieurs pièces mécaniques* d'Antoine Lavocat (1778).
+
+La liste classée par priorité est dans le [journal de la campagne](CAMPAGNE_2026-12-28.md#6-fonds-à-demander).

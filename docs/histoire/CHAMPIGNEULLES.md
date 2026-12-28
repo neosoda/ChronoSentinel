@@ -35,7 +35,7 @@ La première mention au début du XIVe siècle est réfutée par l'acte de 1130 
 | 935 (date revendiquée) | Campineola dans acte contesté | X comme attestation authentique selon rapport, R25 ; contrôle critique restant |
 | Vers 1070 | Amalwinus de Campeniulis | B, R30, folio à lire |
 | 1116 (date portée) | Pont et pêcherie mentionnés | X pour confirmation impériale, C pour ouvrages ; faux médiéval R26 |
-| 1188 | Moulin Campagneio | C pour attribution, R32 |
+| 1184 | Moulin de Champigneulles donné à la collégiale de Liverdun | B, R40 ; charte longtemps datée de 1188 (R32) |
 | 1192–1225 | Variantes et droits forestiers | B/C, sources à contrôler |
 | 1230/1231 | Affrontement Lorraine/Bar | C, chronique à retrouver |
 | 1391 | Bail hydraulique sidérurgique signalé | B, R27 ; original et relation à l'atelier à contrôler |
@@ -43,3 +43,7 @@ La première mention au début du XIVe siècle est réfutée par l'acte de 1130 
 | XVe siècle | Fouerasse, usages forestiers, maison forte | B/C selon objet, documents à contrôler |
 
 Ne pas remplacer les phases déjà documentées ; 1156 X et 1320 A selon passe précédente. Pour 500–1000, sépultures signalées sans preuve de continuité. Les nouvelles expériences sont des dossiers de recherche.
+
+## Jalons complémentaires du 28/12/2026
+
+Voir le [journal de la campagne](CAMPAGNE_2026-12-28.md) : foires de 1623, sorcellerie, peste, raid de 1670, Voltaire confirmé par ses lettres, occupation de 1873, Résistance.

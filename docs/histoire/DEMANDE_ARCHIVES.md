@@ -34,3 +34,7 @@ AD54 : H203 intégral (copie «1430», mémoire de Calmet), H204 scan HD recto-v
 - **Archives municipales / DREAL** : délibération du conseil municipal du 22 août 1953 et plans cadastraux annexés à l'arrêté ministériel du 15 mai 1955 (section F, parcelles 251–263).
 - **Médiathèque / bibliothèques** : Jean Rosen, *La Lettre de la Céramique*, vol. 45, 2018, p. 18–21 (`halshs-02479293`) ; Florian Téreygeol, rapport d'expertise 2016 (`halshs-02532321`).
 
+
+## Compléments du 28 décembre 2026, non envoyés
+
+Voir les [demandes par institution](campagne-28/README.md), les [pièces du Val](campagne-28/ancien.md), les [dossiers de la brasserie](campagne-28/iconographie.md) et les [références des inventaires et de la presse](campagne-28/presse.md). Demander la cote complète, la communicabilité, les conditions de photographie et de diffusion et un devis avant toute commande.

@@ -10,3 +10,8 @@ Les dimensions de 338 m, largeur 9 m, hauteur résiduelle 1,30 m rapportées dan
 
 ## Rapport Gemini du 08/12/2026
 [Archives oubliées : consolidation critique](RECHERCHE_ARCHIVES_OUBLIEES_2026-12-08.md). Gemini S03/S04 mentionne 500 m de levée, terrasse périphérique, 325 m et observations 1885/1901/1912. À confronter aux mesures et à l'historique déjà documentés (310 m/338 m ; observation Bleicher 1883). Ne pas promouvoir le rempart à une datation certaine 500–400 av. J.-C. ni qualifier automatiquement d'oppidum. Vérifier plans et dimensions ; Fouerasse au XVe siècle constitue une piste toponymique distincte de l'enceinte.
+
+
+## Contrôle du 28 décembre 2026
+
+Divergence avec la datation proposée en 2006. La comparaison technique de 2020 ne suffit pas à dater le rempart. [Pièces et limites](campagne-28/presse.md).

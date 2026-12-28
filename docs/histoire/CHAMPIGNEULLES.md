@@ -43,3 +43,8 @@ La première mention au début du XIVe siècle est réfutée par l'acte de 1130 
 | XVe siècle | Fouerasse, usages forestiers, maison forte | B/C selon objet, documents à contrôler |
 
 Ne pas remplacer les phases déjà documentées ; 1156 X et 1320 A selon passe précédente. Pour 500–1000, sépultures signalées sans preuve de continuité. Les nouvelles expériences sont des dossiers de recherche.
+
+
+## Contrôle du 28 décembre 2026
+
+Deux bibliothèques, cinq écoliers au palmarès, la gare et les transformations du Vieux Village. [Pièces et limites](campagne-28/README.md).

@@ -1,0 +1,69 @@
+{
+  "consultation": "2026-12-28",
+  "notices": "ancien.md",
+  "documents": [
+    {
+      "fichier": "resources/raw/28/ancien/R06.pdf",
+      "url": "https://aprab.org/supplements/CeramiqueLorraine/catalogue/07-CHAMPIGNEULLES%20-%2025/07-CHAMPIGNEULLES%20-%2025.pdf",
+      "contenu": "Champigneulles, les Pestiférés, 7/45, étude Ph. Mervelet et V. Blouet",
+      "octets": 806703,
+      "sha256": "bdbdcf14e8b2fd6a71b20d16326298b6b9abacdb30bd8f50654375318d487689"
+    },
+    {
+      "fichier": "resources/raw/28/ancien/intro.pdf",
+      "url": "https://aprab.org/supplements/CeramiqueLorraine/00-Intro.pdf",
+      "contenu": "Catalogue des sites, introduction, entrée 07",
+      "octets": 168889,
+      "sha256": "7f43ae72fb06b9acec197b943d4ad9279135b55a190c8c85e860fa3bdf21fd03"
+    },
+    {
+      "fichier": "resources/raw/28/ancien/fig3.xlsx",
+      "url": "https://aprab.org/supplements/CeramiqueLorraine/catalogue/07-CHAMPIGNEULLES%20-%2025/Fig.3_Champigneulles_25.xlsx",
+      "contenu": "T. Klag, fig. 3, Inv. site 25 par Str, l. 1–23",
+      "octets": 12101,
+      "sha256": "5d5070b1eb91beed2caf0dbf6bb7d43820825583059d839306c05ab2db1a0c25"
+    },
+    {
+      "fichier": "resources/raw/28/ancien/Ann.1_Liste sites avec ensembles.xlsx",
+      "url": "https://aprab.org/supplements/CeramiqueLorraine/Annexes/Chap.1._Annexes/Ann.1_Liste%20sites%20avec%20ensembles.xlsx",
+      "contenu": "M.-P. Koenig, ann. 1, classement chrono, l. 10",
+      "octets": 22665,
+      "sha256": "27e7c5ef72a3cc8eafb4e956688216a188325f9c139f255b01ce6bed44b0d002"
+    },
+    {
+      "fichier": "resources/raw/28/ancien/Base_Décor_18.12.2011.xls",
+      "url": "https://aprab.org/supplements/CeramiqueLorraine/Annexes/Chap.1._Annexes/Ann.2_.Exports%20base%2018.12.2011/Base_D%C3%A9cor_18.12.2011.xls",
+      "contenu": "T. Klag, ann. 2, Décor, filtrer site 25, l. 3713–4506",
+      "octets": 7235584,
+      "sha256": "69665838892a0260e69562f98d38aa7d7016753a692a5bd08e15ccde75a031c4"
+    },
+    {
+      "fichier": "resources/raw/28/ancien/Base_Décor_position_18.12.2011.xls",
+      "url": "https://aprab.org/supplements/CeramiqueLorraine/Annexes/Chap.1._Annexes/Ann.2_.Exports%20base%2018.12.2011/Base_D%C3%A9cor_position_18.12.2011.xls",
+      "contenu": "T. Klag, ann. 2, Décor position, l. 2989–3219",
+      "octets": 4576768,
+      "sha256": "8ee60146198673921cf21f6fb34d0379b6369b9d069faa05e09954e09720a319"
+    },
+    {
+      "fichier": "resources/raw/28/ancien/Base_Tesson_18.12.2011.xls",
+      "url": "https://aprab.org/supplements/CeramiqueLorraine/Annexes/Chap.1._Annexes/Ann.2_.Exports%20base%2018.12.2011/Base_Tesson_18.12.2011.xls",
+      "contenu": "T. Klag, ann. 2, Tesson, l. 1312–1791",
+      "octets": 11416064,
+      "sha256": "6f5e30bcb98baa7d834eeff9598ff222b6d752db9c2a2b8f2b967ce2ef621530"
+    },
+    {
+      "fichier": "resources/raw/28/ancien/S06.pdf",
+      "url": "https://als.univ-lorraine.fr/wp-content/uploads/fichiers-seances-passees/2022/2022-04-14/Le_massif_forestier_objet_pertinent_pour.pdf",
+      "contenu": "Georges-Leroy et al., massif de Haye, PDF p. 11–12, § 20–26",
+      "octets": 2893683,
+      "sha256": "0643c4ff6acc95e3459214a3d04438bcdce7e4d28296e6c9208988a6ed6fb0af"
+    },
+    {
+      "fichier": "resources/raw/28/ancien/R04.pdf",
+      "url": "https://productionfer.sciencesconf.org/data/pages/book_productionfer_fr.pdf",
+      "contenu": "Jeannot et al., Noirval-Bonnefontaine, PDF p. 66",
+      "octets": 833124,
+      "sha256": "da05b46e33aa24660db8a58c595bbaa3c486a6b99a0610e9906e8a9656e582cf"
+    }
+  ]
+}

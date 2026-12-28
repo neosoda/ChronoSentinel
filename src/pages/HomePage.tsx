@@ -1,10 +1,7 @@
-import { useEffect, useMemo, useState } from 'react';
-import type { Corpus, Media, Place } from '../../shared/schema';
+import { useEffect, useState } from 'react';
+import type { Corpus, Place } from '../../shared/schema';
 import { CATEGORY_LABELS } from '../../shared/logic';
-import {
-  HERO_SIZES, coverOf, depictedLabel, depictedYear, isVanished, periodOfYear, periodRange, placeMedia,
-  placeSpan, restitutions, sortedPeriods,
-} from '../app/content';
+import { coverOf, depictedLabel, isVanished, periodRange, placeMedia, placeSpan, sortedPeriods } from '../app/content';
 import { setActivePeriod } from '../app/period';
 import { linkProps, paths } from '../app/router';
 import { useCorpus } from '../app/useCorpus';
@@ -12,18 +9,8 @@ import { CERTAINTY_HELP, CertaintyMark } from '../ui/Certainty';
 import { AiNotice, Credit, Picture } from '../ui/Figure';
 import { Icon } from '../ui/Icon';
 import { Failure, Loading, Shell } from '../ui/Shell';
+import { Livre } from '../ui/livre/Livre';
 
-/** Escales de l'ouverture : une restitution par grande époque, dans l'ordre du temps. */
-const HERO_STOPS = [
-  'ia-lot-complementaire-14',
-  'ia-lot-complementaire-11',
-  'ia-lot-complementaire-15',
-  'ia-lot-complementaire-03',
-  'ia-lot-complementaire-07',
-  'ia-lot-complementaire-05',
-  'ia-lot-complementaire-06',
-  'ia-lot-complementaire-12',
-];
 const FEATURED = ['saint-barthelemy', 'chateau-de-bas', 'moulin-des-generations', 'gare', 'eglise-saint-epvre', 'fourasse'];
 const DIPTYCHS = ['chateau-de-bas', 'gare', 'eglise-saint-epvre'];
 
@@ -38,13 +25,9 @@ export function HomePage() {
 }
 
 function Home({ corpus }: { corpus: Corpus }) {
-  const stops = useMemo(() => {
-    const list = HERO_STOPS.map((id) => corpus.media.find((m) => m.id === id)).filter((m): m is Media => Boolean(m));
-    return list.length ? list : restitutions(corpus).slice(0, 8);
-  }, [corpus]);
   return (
     <>
-      {stops.length > 0 ? <TimeGate corpus={corpus} stops={stops} /> : <PlainHero />}
+      <Livre corpus={corpus} />
       <Perspectives />
       <Featured corpus={corpus} />
       <Diptychs corpus={corpus} />
@@ -52,97 +35,6 @@ function Home({ corpus }: { corpus: Corpus }) {
       <Vanished corpus={corpus} />
       <Method />
     </>
-  );
-}
-
-/* ------------------------------------------------------------------ Ouverture */
-
-function TimeGate({ corpus, stops }: { corpus: Corpus; stops: Media[] }) {
-  const [i, setI] = useState(0);
-  const [playing, setPlaying] = useState(() => !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
-  const [hold, setHold] = useState(false);
-  const [warm, setWarm] = useState(false);
-  const [prev, setPrev] = useState<number | null>(null);
-  const go = (k: number) => { setPrev(i); setI(k); };
-  useEffect(() => { const t = window.setTimeout(() => setWarm(true), 2500); return () => window.clearTimeout(t); }, []);
-  const m = stops[i];
-  const place = corpus.places.find((p) => m.placeIds.includes(p.id) && p.id !== 'champigneulles') ?? null;
-  const period = periodOfYear(corpus.periods, depictedYear(corpus, m));
-
-  // Défilement lent, suspendu au survol, au focus, ou par le bouton Pause (WCAG 2.2.2).
-  useEffect(() => {
-    if (!playing || hold || stops.length < 2) return;
-    const t = window.setTimeout(() => { setPrev(i); setI((i + 1) % stops.length); }, 7000);
-    return () => window.clearTimeout(t);
-  }, [i, playing, hold, stops.length]);
-
-  return (
-    <section
-      className="gate"
-      aria-labelledby="gate-title"
-      onMouseEnter={() => setHold(true)}
-      onMouseLeave={() => setHold(false)}
-      onFocus={() => setHold(true)}
-      onBlur={() => setHold(false)}
-    >
-      <div className="gate-images" aria-hidden="true">
-        {stops.map((s, k) => {
-          // L'image courante d'abord ; la suivante n'est demandée qu'après l'affichage de la première (LCP).
-          const near = k === i || k === prev || (warm && k === (i + 1) % stops.length);
-          return near ? <Picture key={s.id} m={s} eager={k === i} sizes={HERO_SIZES} className={k === i ? 'is-on' : ''} /> : null;
-        })}
-      </div>
-      <div className="gate-shade" aria-hidden="true" />
-
-      <div className="gate-content wrap-wide">
-        <p className="eyebrow">Musée numérique · de la Préhistoire à nos jours</p>
-        <h1 id="gate-title" className="gate-title">Champigneulles</h1>
-        <p className="gate-sign">Explorez les lieux. Traversez les siècles.</p>
-        <div className="gate-actions">
-          <a className="btn btn-primary btn-lg" {...linkProps(paths.map())}>Explorer la carte <Icon name="right" size={18} /></a>
-          <a className="btn btn-ghost btn-lg" {...linkProps(paths.periods)}>Parcourir les époques</a>
-        </div>
-      </div>
-
-      <div className="gate-foot wrap-wide">
-        <div className="gate-caption" aria-live="polite">
-          <AiNotice />
-          <p>
-            <strong>{m.title}</strong>
-            {place && <> · <a {...linkProps(paths.place(place.id))}>Découvrir {place.name}</a></>}
-          </p>
-        </div>
-        <div className="gate-ruler" role="group" aria-label="Choisir une époque de l’ouverture">
-          {stops.map((s, k) => (
-            <button key={s.id} aria-pressed={k === i} onClick={() => { go(k); setPlaying(false); }}>
-              <span className="gate-year">{depictedLabel(corpus, s).replace(/^Vers /, 'v. ').replace(' — évocation générale', '')}</span>
-              <span className="gate-tick" aria-hidden="true">{k === i && playing && !hold && <span className="gate-progress" key={i} />}</span>
-            </button>
-          ))}
-          <button className="gate-play" onClick={() => setPlaying(!playing)} aria-label={playing ? 'Mettre en pause le défilement' : 'Reprendre le défilement'}>
-            {playing ? <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" className="icon"><path d="M8 5v14M16 5v14" /></svg>
-              : <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" className="icon"><path d="M7 5l12 7-12 7z" /></svg>}
-          </button>
-        </div>
-        {period && <p className="sr-only">Époque : {period.name}</p>}
-      </div>
-    </section>
-  );
-}
-
-function PlainHero() {
-  return (
-    <section className="gate gate-plain" aria-labelledby="gate-title">
-      <div className="gate-content wrap-wide">
-        <p className="eyebrow">Musée numérique · de la Préhistoire à nos jours</p>
-        <h1 id="gate-title" className="gate-title">Champigneulles</h1>
-        <p className="gate-sign">Explorez les lieux. Traversez les siècles.</p>
-        <div className="gate-actions">
-          <a className="btn btn-primary btn-lg" {...linkProps(paths.map())}>Explorer la carte <Icon name="right" size={18} /></a>
-          <a className="btn btn-ghost btn-lg" {...linkProps(paths.periods)}>Parcourir les époques</a>
-        </div>
-      </div>
-    </section>
   );
 }
 

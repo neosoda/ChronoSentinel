@@ -33,3 +33,8 @@ Attesté localement : mention de l'église vers 1130, sidérurgie dans le secteu
 
 ## Opération Bellefontaine (08/12/2026)
 [Archives oubliées : consolidation critique](RECHERCHE_ARCHIVES_OUBLIEES_2026-12-08.md). Élargir le récit à un paysage productif (fer, charbon de bois, forêt, eau et droits), sans déduire la disposition des maisons ni l'activité exacte en 1350. R27 : notice des fouilles 2013 et bail hydraulique 1391, litiges Saint-Arnould/Lenoncourt ; lien précis à l'atelier et au village non prouvé. Le moulin vers 1350 demeure D ; 1391 n'autorise pas de roue hydraulique attestée dans la scène 1350. Priorité : H204, Lepage, Geindre, rapport Inrap et bail, MNT propre à Bellefontaine, confrontation aux plans et photos contemporains. Ne pas modifier les scènes validées ni inventer d'emplacement. Distinguer POI de médiation et preuves.
+
+
+## Contrôle du 28 décembre 2026
+
+Planche de Roussel signalée en 1879 à demander. Le modèle de terrain partiel ne fournit aucune position du hameau. [Pièces et limites](campagne-28/ancien.md).

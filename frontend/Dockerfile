@@ -14,7 +14,7 @@ COPY docs/histoire/donnees/chronologie.json docs/histoire/donnees/affirmations.j
 COPY docs/cartographie/reperes.geojson /app/docs/cartographie/reperes.geojson
 RUN npm run build
 
-FROM nginx:1.29-alpine
+FROM nginx:1.31-alpine
 COPY frontend/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /app/frontend/dist/ /usr/share/nginx/html/
 EXPOSE 80

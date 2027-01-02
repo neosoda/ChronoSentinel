@@ -2,7 +2,7 @@ import { randomBytes, randomUUID } from 'node:crypto';
 import { captureServerError } from './sentry';
 import { existsSync } from 'node:fs';
 import { mkdir, writeFile } from 'node:fs/promises';
-import { join, resolve } from 'node:path';
+import { extname, join, resolve } from 'node:path';
 import { brotliCompressSync, gzipSync, constants as zlibConstants } from 'node:zlib';
 import Fastify, { type FastifyReply, type FastifyRequest } from 'fastify';
 import cookie from '@fastify/cookie';
@@ -485,7 +485,8 @@ export async function buildApp(opts: AppOptions) {
       },
     });
     app.setNotFoundHandler((req, reply) => {
-      if (req.method === 'GET' && !req.url.startsWith('/api/') && !req.url.startsWith('/media/uploads/')) {
+      const pathname = req.url.split('?', 1)[0];
+      if ((req.method === 'GET' || req.method === 'HEAD') && !pathname.startsWith('/api/') && !pathname.startsWith('/media/uploads/') && !extname(pathname)) {
         return reply.type('text/html').header('cache-control', 'no-cache').sendFile('index.html', webDir);
       }
       return reply.code(404).send({ error: 'Introuvable' });

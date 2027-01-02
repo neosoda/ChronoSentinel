@@ -1,3 +1,4 @@
+import './sentry';
 import { resolve } from 'node:path';
 import { buildApp, DEFAULT_TRUSTED_PROXIES } from './app';
 

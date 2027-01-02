@@ -1,4 +1,5 @@
 import { randomBytes, randomUUID } from 'node:crypto';
+import { captureServerError } from './sentry';
 import { existsSync } from 'node:fs';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
@@ -166,7 +167,10 @@ export async function buildApp(opts: AppOptions) {
     }
     if (err instanceof HttpError) return reply.code(err.statusCode).send({ error: err.message, details: err.details });
     const code = err.statusCode && err.statusCode >= 400 && err.statusCode < 600 ? err.statusCode : 500;
-    if (code >= 500) app.log.error(err);
+    if (code >= 500) {
+      app.log.error(err);
+      captureServerError(err);
+    }
     return reply.code(code).send({ error: code >= 500 ? 'Erreur interne' : err.message });
   });
 
@@ -179,7 +183,7 @@ export async function buildApp(opts: AppOptions) {
   const publicPack = () => {
     if (!packed || packed.version !== store.version) {
       const raw = Buffer.from(store.cachedPublic(() => {
-        const corpus = toPublicCorpus(store.publicInput());
+        const corpus = toPublicCorpus(store.corpus);
         if (carto) corpus.mapLayers = [...corpus.mapLayers.filter(l => l.id !== carto.id), carto];
         return JSON.stringify(corpus);
       }));
@@ -210,7 +214,7 @@ export async function buildApp(opts: AppOptions) {
     reply
       .type('application/geo+json; charset=utf-8')
       .header('content-disposition', 'attachment; filename="chronosentinel-lieux.geojson"');
-    return placesToGeoJSON(toPublicCorpus(store.publicInput()));
+    return placesToGeoJSON(toPublicCorpus(store.corpus));
   });
 
   // ------------------------------------------------------------------- admin
@@ -264,7 +268,7 @@ export async function buildApp(opts: AppOptions) {
     admin.addHook('preHandler', requireAdmin);
 
     admin.get('/api/admin/corpus', async () => store.corpus);
-    admin.get('/api/admin/integrity', async () => [...checkIntegrity(store.corpus), ...store.publicationIssues(store.corpus)]);
+    admin.get('/api/admin/integrity', async () => checkIntegrity(store.corpus));
 
     admin.get('/api/admin/history', async (req) => {
       const q = z
@@ -431,7 +435,7 @@ export async function buildApp(opts: AppOptions) {
         const draft = structuredClone(store.corpus);
         apply(draft);
         const parsed = Corpus.safeParse(draft);
-        const issues = parsed.success ? [...checkIntegrity(parsed.data), ...store.publicationIssues(parsed.data)] : [];
+        const issues = parsed.success ? checkIntegrity(parsed.data) : [];
         return { dryRun: true, ...report, valid: parsed.success && !issues.some((i) => i.level === 'error') && !report.errors.length, issues, schemaIssues: parsed.success ? [] : parsed.error.issues.slice(0, 30) };
       }
       if (body.format === 'geojson') {
@@ -481,11 +485,7 @@ export async function buildApp(opts: AppOptions) {
       },
     });
     app.setNotFoundHandler((req, reply) => {
-      // Seules les pages de l'application reçoivent index.html : un fichier absent (image, script
-      // d'un ancien déploiement, robots.txt) doit répondre 404, pas du HTML en 200.
-      const path = req.url.split('?')[0];
-      const isFile = /^\/(api|assets|media|geo)(\/|$)/.test(path) || /\.[a-z0-9]{2,11}$/i.test(path);
-      if ((req.method === 'GET' || req.method === 'HEAD') && !isFile) {
+      if (req.method === 'GET' && !req.url.startsWith('/api/') && !req.url.startsWith('/media/uploads/')) {
         return reply.type('text/html').header('cache-control', 'no-cache').sendFile('index.html', webDir);
       }
       return reply.code(404).send({ error: 'Introuvable' });
